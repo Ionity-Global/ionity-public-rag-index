@@ -7,6 +7,7 @@
 
 import CORPUS from "./public_corpus.json";
 import { INDEX_HTML, LLMS_TXT, LLMS_FULL_TXT, AI_TXT, SCHEMA_JSONLD, SVG_ASSETS } from "./ui_bundle.js";
+import { CODEX_HTML, CODEX_BOOK_MD, CODEX_COOKBOOK_MD, CODEX_POC_MD, CODEX_NOTES_MD } from "./codex_memoria_bundle.js";
 
 const CORS_HEADERS = {
   "access-control-allow-origin": "*",
@@ -337,6 +338,55 @@ export default {
       });
     }
 
+    // 0B-2. Serve Codex Memoria Book, Cookbook, PoC & Da Vinci x Ionity Plates
+    if (path === "/codex-memoria" || path === "/codex-memoria/index.html") {
+      ctx.waitUntil(logAndNotifyAccess(request, env, "/codex-memoria", ""));
+      return textResponse(CODEX_HTML, "text/html; charset=utf-8", 300);
+    }
+    if (path === "/codex-memoria/book.md") {
+      ctx.waitUntil(logAndNotifyAccess(request, env, path, ""));
+      return textResponse(CODEX_BOOK_MD, "text/markdown; charset=utf-8", 300);
+    }
+    if (path === "/codex-memoria/cookbook.md" || path === "/codex-memoria/cookbook") {
+      ctx.waitUntil(logAndNotifyAccess(request, env, path, ""));
+      return textResponse(CODEX_COOKBOOK_MD, "text/markdown; charset=utf-8", 300);
+    }
+    if (path === "/codex-memoria/poc.md") {
+      ctx.waitUntil(logAndNotifyAccess(request, env, path, ""));
+      return textResponse(CODEX_POC_MD, "text/markdown; charset=utf-8", 300);
+    }
+    if (path === "/codex-memoria/notes.md") {
+      ctx.waitUntil(logAndNotifyAccess(request, env, path, ""));
+      return textResponse(CODEX_NOTES_MD, "text/markdown; charset=utf-8", 300);
+    }
+    if (path.startsWith("/files/codex-memoria/")) {
+      const fn = decodeURIComponent(path.slice("/files/codex-memoria/".length));
+      if (!/^[A-Za-z0-9_.-]+\.(jpg|jpeg|png|svg|md)$/i.test(fn)) {
+        return jsonResponse({ error: "Invalid Codex Memoria filename" }, 400, 0);
+      }
+      ctx.waitUntil(logAndNotifyAccess(request, env, path, ""));
+      const ghRaw = `https://raw.githubusercontent.com/Ionity-Global/ionity-public-rag-index/main/public/files/codex-memoria/${encodeURIComponent(fn)}`;
+      const up = await fetch(ghRaw);
+      if (!up.ok) return jsonResponse({ error: "Codex Memoria asset not found on upstream vault", file: fn }, 404, 0);
+      const lower = fn.toLowerCase();
+      const ctype = lower.endsWith(".jpg") || lower.endsWith(".jpeg")
+        ? "image/jpeg"
+        : lower.endsWith(".png")
+          ? "image/png"
+          : lower.endsWith(".svg")
+            ? "image/svg+xml; charset=utf-8"
+            : "text/markdown; charset=utf-8";
+      return new Response(up.body, {
+        status: 200,
+        headers: {
+          ...CORS_HEADERS,
+          "content-type": ctype,
+          "content-disposition": `inline; filename="${fn}"`,
+          "cache-control": "public, max-age=86400"
+        }
+      });
+    }
+
     // 0C. Streamable HTTP JSON-RPC 2.0 MCP Server Endpoint (/mcp)
     if (path === "/mcp") {
       ctx.waitUntil(logAndNotifyAccess(request, env, "/mcp", request.method));
@@ -529,6 +579,10 @@ export default {
       const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://index.ionity.co.za/</loc></url>
+  <url><loc>https://index.ionity.co.za/codex-memoria</loc></url>
+  <url><loc>https://index.ionity.co.za/codex-memoria/book.md</loc></url>
+  <url><loc>https://index.ionity.co.za/codex-memoria/cookbook.md</loc></url>
+  <url><loc>https://index.ionity.co.za/codex-memoria/poc.md</loc></url>
   <url><loc>https://index.ionity.co.za/llms.txt</loc></url>
   <url><loc>https://index.ionity.co.za/llms-full.txt</loc></url>
   <url><loc>https://index.ionity.co.za/api/tree</loc></url>

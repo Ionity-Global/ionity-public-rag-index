@@ -44,7 +44,7 @@ index.ionity.co.za/  [IONITY PUBLIC RAG, MCP FILE-TOOLS, WORLD GUARDRAILS & ML I
 │   └── github_gists_11_total_7_public_4_secret/  (GitHub Gists (11 Total: 7 Public + 4 Secret))
 ├── 09_games_wow_addons_and_books/  # Games, WoW Addons, 5 Books & Media (2 sub-folders)
 │   ├── original_games_world_of_warcraft_addon_suite/  (Original Games & World of Warcraft Addon Suite)
-│   └── 5_authored_books_philosophical_treatises_201/  (5 Authored Books & Philosophical Treatises (2019–2026))
+│   └── 5_authored_books_philosophical_treatises_201/  (6 Authored Books, Codices & Treatises incl. Codex Memoria (2019–2026))
 ├── 11_public_ai_rag_endpoints/  # Public AI RAG API, Folder Tree & Telemetry (2 sub-folders)
 │   ├── machine_readable_ai_discovery_llms_txt_llms_/  (Machine-Readable AI Discovery (/llms.txt, /llms-full.txt, /ai.txt))
 │   └── structured_json_feeds_api_rag_api_tree_api_m/  (Structured JSON Feeds (/api/rag, /api/tree, /api/markets, /api/licenses))

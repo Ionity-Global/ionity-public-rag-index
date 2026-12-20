@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 650" width="1120" height="650">
+
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07080D"/>
+      <stop offset="55%" stop-color="#0B101B"/>
+      <stop offset="100%" stop-color="#07080D"/>
+    </linearGradient>
+    <linearGradient id="cyanBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00D2FF" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#1656A2" stop-opacity="0.34"/>
+    </linearGradient>
+    <linearGradient id="goldGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF9500" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#1656A2" stop-opacity="0.16"/>
+    </linearGradient>
+    <pattern id="davinciGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1656A2" stroke-width="0.6" stroke-opacity="0.22"/>
+    </pattern>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00D2FF"/>
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FF9500"/>
+    </marker>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .title { font-family: 'Chakra Petch', 'Segoe UI', sans-serif; font-weight: 700; fill: #EEF2FB; letter-spacing: 0.8px; }
+      .subtitle { font-family: 'Inter', 'Segoe UI', sans-serif; font-weight: 400; fill: #9FB2D4; }
+      .mono { font-family: 'JetBrains Mono', 'Consolas', monospace; fill: #00D2FF; }
+      .goldMono { font-family: 'JetBrains Mono', 'Consolas', monospace; fill: #FF9500; }
+      .label { font-family: 'Inter', 'Segoe UI', sans-serif; font-weight: 600; fill: #EEF2FB; }
+      .small { font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 12px; fill: #B8C7E0; }
+      .codex { font-family: 'Georgia', serif; font-style: italic; fill: #FF9500; opacity: 0.88; }
+    </style>
+  </defs>
+
+  <rect width="1120" height="650" fill="url(#bgGrad)" rx="16"/>
+  <rect width="1120" height="650" fill="url(#davinciGrid)" rx="16"/>
+  <!-- Da Vinci Vitruvian construction geometry -->
+  <circle cx="560" cy="345" r="279.5" fill="none" stroke="#FF9500" stroke-opacity="0.11" stroke-dasharray="6 6"/>
+  <circle cx="560" cy="345" r="172.7" fill="none" stroke="#00D2FF" stroke-opacity="0.09" stroke-dasharray="3 5"/>
+  <rect x="14" y="14" width="1092" height="622" rx="12" fill="none" stroke="#1656A2" stroke-opacity="0.65" stroke-width="1.2"/>
+  <rect x="20" y="20" width="1080" height="610" rx="9" fill="none" stroke="#FF9500" stroke-opacity="0.22" stroke-width="0.7"/>
+  <!-- Header Banner -->
+  <text x="42" y="50" class="goldMono" font-size="12">PLATE IV-A · IONITY GLOBAL // AEDi ARCHITECTURE CODEX</text>
+  <text x="42" y="78" class="title" font-size="22">Ionity Sovereign Memory — 7-Step Turn Context & Online Learning Loop</text>
+  <text x="42" y="100" class="subtitle" font-size="13">Episodic .ionity.ai [N] + Encrypted fusion.vault (AES-256-GCM) + Official Ionity Index [I] + Real-Time Preference Tuning</text>
+  <text x="1078" y="50" text-anchor="end" class="codex" font-size="13">Proportio Divina · φ = 1.618 · www.ionity.co.za</text>
+  <line x1="42" y1="114" x2="1078" y2="114" stroke="#1656A2" stroke-opacity="0.55" stroke-width="1"/>
+
+  <rect x="44" y="140" width="318" height="104" rx="10" fill="#0B101B" stroke="#00D2FF" stroke-width="1.6"/>
+  <text x="62" y="168" class="title" font-size="14.5">1. fusion.vault (AES-256-GCM)</text>
+  <text x="62" y="192" class="mono" font-size="10.5" fill="#00D2FF">Argon2id Derived Key · Durable & Semantic</text>
+  <text x="62" y="216" class="small" font-size="11.5">Hybrid 62% Vector + 38% Keyword + Boosts</text>
+  <path d="M 362 192 C 405 192, 405 312, 446 312" fill="none" stroke="#00D2FF" stroke-width="1.8" marker-end="url(#arrowCyan)"/>
+  <rect x="44" y="270" width="318" height="104" rx="10" fill="#0B101B" stroke="#FF9500" stroke-width="1.6"/>
+  <text x="62" y="298" class="title" font-size="14.5">2. .ionity.ai Folder Ledger [N]</text>
+  <text x="62" y="322" class="mono" font-size="10.5" fill="#FF9500">HTML5 + JSON State · SHA-256 Hash Chain</text>
+  <text x="62" y="346" class="small" font-size="11.5">Append-only episodic 'what is alive here'</text>
+  <path d="M 362 322 C 405 322, 405 312, 446 312" fill="none" stroke="#FF9500" stroke-width="1.8" marker-end="url(#arrowCyan)"/>
+  <rect x="44" y="400" width="318" height="104" rx="10" fill="#0B101B" stroke="#00D2FF" stroke-width="1.6"/>
+  <text x="62" y="428" class="title" font-size="14.5">3. Ionity Index Snapshot [I]</text>
+  <text x="62" y="452" class="mono" font-size="10.5" fill="#00D2FF">Official Ecosystem & Policy 986 AED Facts</text>
+  <text x="62" y="476" class="small" font-size="11.5">Live /api/rag + signed attribution</text>
+  <path d="M 362 452 C 405 452, 405 312, 446 312" fill="none" stroke="#00D2FF" stroke-width="1.8" marker-end="url(#arrowCyan)"/>
+  <rect x="452" y="205" width="256" height="220" rx="14" fill="url(#cyanBlue)" stroke="#00D2FF" stroke-width="2.2"/>
+  <text x="580" y="236" text-anchor="middle" class="goldMono" font-size="11">4. WORKING MEMORY</text>
+  <text x="580" y="262" text-anchor="middle" class="title" font-size="16">Assembled Prompt</text>
+  <text x="580" y="288" text-anchor="middle" class="small" font-size="11.5">score = w_v·sim + w_k·kw</text>
+  <text x="580" y="306" text-anchor="middle" class="small" font-size="11.5">+ boost_path/tag + boost_mem</text>
+  <rect x="476" y="326" width="208" height="78" rx="8" fill="#07080D" stroke="#FF9500" stroke-width="1.5"/>
+  <text x="580" y="354" text-anchor="middle" class="title" font-size="14">Stateless LLM Core</text>
+  <text x="580" y="376" text-anchor="middle" class="mono" font-size="10.5">Cited Reply [Vault] [N] [I]</text>
+  <text x="580" y="394" text-anchor="middle" class="small" font-size="10">Zero model weight mutation</text>
+  <path d="M 708 312 C 748 312, 748 192, 786 192" fill="none" stroke="#00D2FF" stroke-width="1.8" marker-end="url(#arrowGold)"/>
+  <rect x="792" y="140" width="284" height="104" rx="10" fill="#0B101B" stroke="#00D2FF" stroke-width="1.6"/>
+  <text x="810" y="168" class="title" font-size="14">5. Vault Chat & Memory Commit</text>
+  <text x="810" y="192" class="goldMono" font-size="10">Encrypted session + citations persisted</text>
+  <text x="810" y="216" class="small" font-size="11">AES-256-GCM authenticated write</text>
+  <path d="M 708 312 C 748 312, 748 322, 786 322" fill="none" stroke="#FF9500" stroke-width="1.8" marker-end="url(#arrowGold)"/>
+  <rect x="792" y="270" width="284" height="104" rx="10" fill="#0B101B" stroke="#FF9500" stroke-width="1.6"/>
+  <text x="810" y="298" class="title" font-size="14">6. .ionity.ai Chain Append</text>
+  <text x="810" y="322" class="goldMono" font-size="10">hash_n = SHA256(hash_(n-1) || canonical)</text>
+  <text x="810" y="346" class="small" font-size="11">Appends chat / aedi / agent / learning entry</text>
+  <path d="M 708 312 C 748 312, 748 452, 786 452" fill="none" stroke="#FF9500" stroke-width="1.8" marker-end="url(#arrowGold)"/>
+  <rect x="792" y="400" width="284" height="104" rx="10" fill="#0B101B" stroke="#FF9500" stroke-width="1.6"/>
+  <text x="810" y="428" class="title" font-size="14">7. Online Retrieval Learning</text>
+  <text x="810" y="452" class="goldMono" font-size="10">Helpful / Not Helpful -> Redact PII/Keys</text>
+  <text x="810" y="476" class="small" font-size="11">Updates ml/{dataset,model,preferences} + Profile</text>
+  <path d="M 934 504 L 934 566 L 200 566 L 200 248" fill="none" stroke="#FF9500" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#arrowGold)"/>
+  <rect x="385" y="551" width="390" height="26" rx="6" fill="#07080D" stroke="#FF9500"/>
+  <text x="580" y="568" text-anchor="middle" class="goldMono" font-size="10.5">LIVE FEEDBACK LOOP -> TUNES 62/38 WEIGHTS &amp; SOURCE BOOSTS</text>
+
+  <line x1="42" y1="604" x2="1078" y2="604" stroke="#1656A2" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="42" y="624" class="small">Portability: .ionityvault encrypted bundle + SHA-256 integrity audit across vault, vector index, Ionity Index & .ionity.ai</text>
+  <text x="1078" y="624" text-anchor="end" class="mono" font-size="11">IONITY SOVEREIGN INTELLIGENCE · CLEAN-ROOM SPEC</text>
+</svg>

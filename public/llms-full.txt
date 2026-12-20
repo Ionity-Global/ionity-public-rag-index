@@ -646,3 +646,9 @@ index.ionity.co.za/  [IONITY PUBLIC RAG & 3D ECOSYSTEM INDEX v1.4.0 · POLICY 98
 ## All-Time Visual Gallery (291 Public Images: 2018–2026)
 - JSON Feed: https://index.ionity.co.za/api/gallery
 - Includes Executive Portraits, all 70 PeoplePerHour 'van Antwerp Design' CAD/IoT/Robotics works, Hardware PCBs, Official Brand Crests, WoW Addons/Games, and all 183 Gravatar Identity Hub uploads.
+
+## [BOOK & COOKBOOK] Codex Memoria — GraphRAG, LSI & Ionity Sovereign Memory (2026)
+- **Canonical Node:** `BOOK-2026-CODEX-MEMORIA` · Policy 986 AED · Ionity Global (Pty) Ltd (`https://www.ionity.co.za`)
+- **Author / Architect:** Johan Wilhelm van Antwerp (`ORCID: 0009-0005-7181-0347`) · AEDi Native-AI Press
+- **Summary for `/llms.txt` & `/api/rag` [I]:** Illustrated Da Vinci × Ionity engineering treatise, 12-recipe developer cookbook, and executable Python 3.12 Proof-of-Concept unifying: (1) In-Memory Property Graphs & Tri-Modal Atomic GraphRAG (Analytical Text-to-Graph, Local k-Hop Expansion, Global Community Summarization + PageRank); (2) Zero-GPU Latent Semantic Indexing (LSI) via Truncated SVD (`M_k = U_k * Sigma_k * V_k^T`); (3) Non-Parametric Context Engineering vs. Parametric Fast-Weight/TTT Neural Memory benchmarks; and (4) Ionity Sovereign Hybrid Memory combining per-folder `.ionity.ai` HTML5 + SHA-256 hash-chained episodic ledgers `[N]`, Argon2id + AES-256-GCM `fusion.vault` semantic/durable storage (62% vector / 38% keyword hybrid score), Ionity Index attribution `[I]`, real-time PII-redacted online retrieval preference learning (`ml/`), and secret-free `.ionityvault` portability.
+- **Entry Points:** `https://index.ionity.co.za/codex-memoria` (Interactive Book & Live Hybrid Simulator) · `https://index.ionity.co.za/codex-memoria/cookbook.md` · `https://index.ionity.co.za/codex-memoria/poc.md`

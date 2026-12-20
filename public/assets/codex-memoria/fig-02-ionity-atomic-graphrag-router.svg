@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620">
+
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07080D"/>
+      <stop offset="55%" stop-color="#0B101B"/>
+      <stop offset="100%" stop-color="#07080D"/>
+    </linearGradient>
+    <linearGradient id="cyanBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00D2FF" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#1656A2" stop-opacity="0.34"/>
+    </linearGradient>
+    <linearGradient id="goldGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF9500" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#1656A2" stop-opacity="0.16"/>
+    </linearGradient>
+    <pattern id="davinciGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1656A2" stroke-width="0.6" stroke-opacity="0.22"/>
+    </pattern>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00D2FF"/>
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FF9500"/>
+    </marker>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .title { font-family: 'Chakra Petch', 'Segoe UI', sans-serif; font-weight: 700; fill: #EEF2FB; letter-spacing: 0.8px; }
+      .subtitle { font-family: 'Inter', 'Segoe UI', sans-serif; font-weight: 400; fill: #9FB2D4; }
+      .mono { font-family: 'JetBrains Mono', 'Consolas', monospace; fill: #00D2FF; }
+      .goldMono { font-family: 'JetBrains Mono', 'Consolas', monospace; fill: #FF9500; }
+      .label { font-family: 'Inter', 'Segoe UI', sans-serif; font-weight: 600; fill: #EEF2FB; }
+      .small { font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 12px; fill: #B8C7E0; }
+      .codex { font-family: 'Georgia', serif; font-style: italic; fill: #FF9500; opacity: 0.88; }
+    </style>
+  </defs>
+
+  <rect width="1120" height="620" fill="url(#bgGrad)" rx="16"/>
+  <rect width="1120" height="620" fill="url(#davinciGrid)" rx="16"/>
+  <!-- Da Vinci Vitruvian construction geometry -->
+  <circle cx="560" cy="330" r="266.6" fill="none" stroke="#FF9500" stroke-opacity="0.11" stroke-dasharray="6 6"/>
+  <circle cx="560" cy="330" r="164.8" fill="none" stroke="#00D2FF" stroke-opacity="0.09" stroke-dasharray="3 5"/>
+  <rect x="14" y="14" width="1092" height="592" rx="12" fill="none" stroke="#1656A2" stroke-opacity="0.65" stroke-width="1.2"/>
+  <rect x="20" y="20" width="1080" height="580" rx="9" fill="none" stroke="#FF9500" stroke-opacity="0.22" stroke-width="0.7"/>
+  <!-- Header Banner -->
+  <text x="42" y="50" class="goldMono" font-size="12">PLATE I-B · IONITY GLOBAL // AEDi ARCHITECTURE CODEX</text>
+  <text x="42" y="78" class="title" font-size="22">Atomic Tri-Modal GraphRAG Execution Architecture</text>
+  <text x="42" y="100" class="subtitle" font-size="13">Single-query in-engine context synthesis routing Analytical, Local Neighborhood, and Global Community intents</text>
+  <text x="1078" y="50" text-anchor="end" class="codex" font-size="13">Proportio Divina · φ = 1.618 · www.ionity.co.za</text>
+  <line x1="42" y1="114" x2="1078" y2="114" stroke="#1656A2" stroke-opacity="0.55" stroke-width="1"/>
+
+  <rect x="46" y="255" width="185" height="120" rx="12" fill="url(#cyanBlue)" stroke="#00D2FF" stroke-width="2"/>
+  <text x="138" y="292" text-anchor="middle" class="goldMono" font-size="11">USER / AGENT TURN</text>
+  <text x="138" y="316" text-anchor="middle" class="title" font-size="15">Natural Query</text>
+  <text x="138" y="338" text-anchor="middle" class="small" font-size="11">+ Intent Classifier</text>
+  <text x="138" y="356" text-anchor="middle" class="mono" font-size="10">q -> {A | L | G}</text>
+  <polygon points="315,315 370,260 425,315 370,370" fill="url(#goldGlow)" stroke="#FF9500" stroke-width="2"/>
+  <text x="370" y="312" text-anchor="middle" class="label" font-size="12">AEDi</text>
+  <text x="370" y="328" text-anchor="middle" class="goldMono" font-size="10">ROUTER</text>
+  <line x1="231" y1="315" x2="309" y2="315" stroke="#00D2FF" stroke-width="2" marker-end="url(#arrowCyan)"/>
+  <path d="M 425 315 C 460 315, 460 189, 495 189" fill="none" stroke="#00D2FF" stroke-width="1.9" marker-end="url(#arrowCyan)"/>
+  <rect x="502" y="145" width="338" height="92" rx="10" fill="#0B101B" stroke="#00D2FF" stroke-width="1.5"/>
+  <text x="520" y="169" class="mono" font-size="10.5" fill="#00D2FF">LANE 1 · ANALYTICAL</text>
+  <text x="520" y="190" class="title" font-size="14.5">Schema-Aware Text-to-Graph Query</text>
+  <text x="520" y="210" class="goldMono" font-size="10.5">SHOW SCHEMA INFO -> Cypher AST</text>
+  <text x="520" y="227" class="small" font-size="11">Exact aggregations, counts, shortest paths</text>
+  <path d="M 840 189 C 875 189, 875 315, 908 315" fill="none" stroke="#00D2FF" stroke-width="1.9" marker-end="url(#arrowGold)"/>
+  <path d="M 425 315 C 460 315, 460 316, 495 316" fill="none" stroke="#FF9500" stroke-width="1.9" marker-end="url(#arrowCyan)"/>
+  <rect x="502" y="272" width="338" height="92" rx="10" fill="#0B101B" stroke="#FF9500" stroke-width="1.5"/>
+  <text x="520" y="296" class="mono" font-size="10.5" fill="#FF9500">LANE 2 · LOCAL SEARCH</text>
+  <text x="520" y="317" class="title" font-size="14.5">Vector Pivot + k-Hop Expansion</text>
+  <text x="520" y="337" class="goldMono" font-size="10.5">HNSW Seed -> MATCH (e)-[r*1..2]-(n)</text>
+  <text x="520" y="354" class="small" font-size="11">Entity-centric facts, dependencies & lineage</text>
+  <path d="M 840 316 C 875 316, 875 315, 908 315" fill="none" stroke="#FF9500" stroke-width="1.9" marker-end="url(#arrowGold)"/>
+  <path d="M 425 315 C 460 315, 460 443, 495 443" fill="none" stroke="#00D2FF" stroke-width="1.9" marker-end="url(#arrowCyan)"/>
+  <rect x="502" y="399" width="338" height="92" rx="10" fill="#0B101B" stroke="#00D2FF" stroke-width="1.5"/>
+  <text x="520" y="423" class="mono" font-size="10.5" fill="#00D2FF">LANE 3 · GLOBAL THEMES</text>
+  <text x="520" y="444" class="title" font-size="14.5">Community Detection + Centrality</text>
+  <text x="520" y="464" class="goldMono" font-size="10.5">Leiden / Louvain Clusters + PageRank</text>
+  <text x="520" y="481" class="small" font-size="11">Dataset-wide executive synthesis & themes</text>
+  <path d="M 840 443 C 875 443, 875 315, 908 315" fill="none" stroke="#00D2FF" stroke-width="1.9" marker-end="url(#arrowGold)"/>
+  <rect x="914" y="205" width="162" height="220" rx="12" fill="url(#goldGlow)" stroke="#FF9500" stroke-width="2"/>
+  <text x="995" y="238" text-anchor="middle" class="goldMono" font-size="10.5">ATOMIC OUTPUT</text>
+  <text x="995" y="262" text-anchor="middle" class="title" font-size="15">Grounded</text>
+  <text x="995" y="282" text-anchor="middle" class="title" font-size="15">Subgraph</text>
+  <line x1="932" y1="298" x2="1058" y2="298" stroke="#FF9500" stroke-opacity="0.4"/>
+  <text x="995" y="320" text-anchor="middle" class="small" font-size="11">• Verified Nodes</text>
+  <text x="995" y="340" text-anchor="middle" class="small" font-size="11">• Typed Edges</text>
+  <text x="995" y="360" text-anchor="middle" class="small" font-size="11">• Provenance IDs</text>
+  <rect x="930" y="378" width="130" height="32" rx="6" fill="#07080D" stroke="#00D2FF"/>
+  <text x="995" y="399" text-anchor="middle" class="mono" font-size="11">Stateless LLM</text>
+
+  <line x1="42" y1="574" x2="1078" y2="574" stroke="#1656A2" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="42" y="594" class="small">Atomic GraphRAG executes vector seed, multi-hop expansion, ranking & serialization inside one engine round-trip</text>
+  <text x="1078" y="594" text-anchor="end" class="mono" font-size="11">IONITY SOVEREIGN INTELLIGENCE · CLEAN-ROOM SPEC</text>
+</svg>

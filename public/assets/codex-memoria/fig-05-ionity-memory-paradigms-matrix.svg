@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620">
+
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07080D"/>
+      <stop offset="55%" stop-color="#0B101B"/>
+      <stop offset="100%" stop-color="#07080D"/>
+    </linearGradient>
+    <linearGradient id="cyanBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00D2FF" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#1656A2" stop-opacity="0.34"/>
+    </linearGradient>
+    <linearGradient id="goldGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF9500" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#1656A2" stop-opacity="0.16"/>
+    </linearGradient>
+    <pattern id="davinciGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1656A2" stroke-width="0.6" stroke-opacity="0.22"/>
+    </pattern>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00D2FF"/>
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FF9500"/>
+    </marker>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .title { font-family: 'Chakra Petch', 'Segoe UI', sans-serif; font-weight: 700; fill: #EEF2FB; letter-spacing: 0.8px; }
+      .subtitle { font-family: 'Inter', 'Segoe UI', sans-serif; font-weight: 400; fill: #9FB2D4; }
+      .mono { font-family: 'JetBrains Mono', 'Consolas', monospace; fill: #00D2FF; }
+      .goldMono { font-family: 'JetBrains Mono', 'Consolas', monospace; fill: #FF9500; }
+      .label { font-family: 'Inter', 'Segoe UI', sans-serif; font-weight: 600; fill: #EEF2FB; }
+      .small { font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 12px; fill: #B8C7E0; }
+      .codex { font-family: 'Georgia', serif; font-style: italic; fill: #FF9500; opacity: 0.88; }
+    </style>
+  </defs>
+
+  <rect width="1120" height="620" fill="url(#bgGrad)" rx="16"/>
+  <rect width="1120" height="620" fill="url(#davinciGrid)" rx="16"/>
+  <!-- Da Vinci Vitruvian construction geometry -->
+  <circle cx="560" cy="330" r="266.6" fill="none" stroke="#FF9500" stroke-opacity="0.11" stroke-dasharray="6 6"/>
+  <circle cx="560" cy="330" r="164.8" fill="none" stroke="#00D2FF" stroke-opacity="0.09" stroke-dasharray="3 5"/>
+  <rect x="14" y="14" width="1092" height="592" rx="12" fill="none" stroke="#1656A2" stroke-opacity="0.65" stroke-width="1.2"/>
+  <rect x="20" y="20" width="1080" height="580" rx="9" fill="none" stroke="#FF9500" stroke-opacity="0.22" stroke-width="0.7"/>
+  <!-- Header Banner -->
+  <text x="42" y="50" class="goldMono" font-size="12">PLATE III-A · IONITY GLOBAL // AEDi ARCHITECTURE CODEX</text>
+  <text x="42" y="78" class="title" font-size="22">Agent Memory Taxonomy — External Context vs. Fast-Weights vs. Ionity Sovereign</text>
+  <text x="42" y="100" class="subtitle" font-size="13">Architectural trade-offs across non-parametric orchestration, test-time parametric updates, and cryptographic hybrid memory</text>
+  <text x="1078" y="50" text-anchor="end" class="codex" font-size="13">Proportio Divina · φ = 1.618 · www.ionity.co.za</text>
+  <line x1="42" y1="114" x2="1078" y2="114" stroke="#1656A2" stroke-opacity="0.55" stroke-width="1"/>
+
+  <rect x="45" y="138" width="335" height="412" rx="12" fill="#0B101B" stroke="#00D2FF" stroke-width="1.8"/>
+  <rect x="45" y="138" width="335" height="66" rx="12" fill="#00D2FF" fill-opacity="0.14"/>
+  <text x="65" y="164" class="mono" font-size="11" fill="#00D2FF">I. NON-PARAMETRIC</text>
+  <text x="65" y="188" class="title" font-size="15.5">Context Engineering (External)</text>
+  <text x="65" y="228" class="goldMono" font-size="10.5">SUBSTRATE</text>
+  <text x="65" y="247" class="small" font-size="12">External DB, Vector Store, Graphs</text>
+  <line x1="65" y1="259" x2="360" y2="259" stroke="#1656A2" stroke-opacity="0.35"/>
+  <text x="65" y="280" class="goldMono" font-size="10.5">MODEL WEIGHTS</text>
+  <text x="65" y="299" class="small" font-size="12">100% Frozen during inference</text>
+  <line x1="65" y1="311" x2="360" y2="311" stroke="#1656A2" stroke-opacity="0.35"/>
+  <text x="65" y="332" class="goldMono" font-size="10.5">WRITE PATH</text>
+  <text x="65" y="351" class="small" font-size="12">Extract facts -> Embed -> Store</text>
+  <line x1="65" y1="363" x2="360" y2="363" stroke="#1656A2" stroke-opacity="0.35"/>
+  <text x="65" y="384" class="goldMono" font-size="10.5">READ PATH</text>
+  <text x="65" y="403" class="small" font-size="12">Top-K Retrieval -> Prompt Window</text>
+  <line x1="65" y1="415" x2="360" y2="415" stroke="#1656A2" stroke-opacity="0.35"/>
+  <text x="65" y="436" class="goldMono" font-size="10.5">AUDITABILITY</text>
+  <text x="65" y="455" class="small" font-size="12">High — human-readable records</text>
+  <line x1="65" y1="467" x2="360" y2="467" stroke="#1656A2" stroke-opacity="0.35"/>
+  <text x="65" y="488" class="goldMono" font-size="10.5">BOTTLENECK</text>
+  <text x="65" y="507" class="small" font-size="12">O(N²) context window token cost</text>
+  <rect x="392" y="138" width="335" height="412" rx="12" fill="#0B101B" stroke="#5746E3" stroke-width="1.8"/>
+  <rect x="392" y="138" width="335" height="66" rx="12" fill="#5746E3" fill-opacity="0.14"/>
+  <text x="412" y="164" class="mono" font-size="11" fill="#5746E3">II. PARAMETRIC / TTT</text>
+  <text x="412" y="188" class="title" font-size="15.5">Fast-Weight Neural Memory</text>
+  <text x="412" y="228" class="goldMono" font-size="10.5">SUBSTRATE</text>
+  <text x="412" y="247" class="small" font-size="12">Auxiliary fast-weight matrices W_f</text>
+  <line x1="412" y1="259" x2="707" y2="259" stroke="#1656A2" stroke-opacity="0.35"/>
+  <text x="412" y="280" class="goldMono" font-size="10.5">MODEL WEIGHTS</text>
+  <text x="412" y="299" class="small" font-size="12">Plastic at test-time (ΔW_f ∝ ∇L)</text>
+  <line x1="412" y1="311" x2="707" y2="311" stroke="#1656A2" stroke-opacity="0.35"/>
+  <text x="412" y="332" class="goldMono" font-size="10.5">WRITE PATH</text>
+  <text x="412" y="351" class="small" font-size="12">Surprise gradient compresses stream</text>
+  <line x1="412" y1="363" x2="707" y2="363" stroke="#1656A2" stroke-opacity="0.35"/>
+  <text x="412" y="384" class="goldMono" font-size="10.5">READ PATH</text>
+  <text x="412" y="403" class="small" font-size="12">Implicit forward pass y = f(x; W_f)</text>
+  <line x1="412" y1="415" x2="707" y2="415" stroke="#1656A2" stroke-opacity="0.35"/>
+  <text x="412" y="436" class="goldMono" font-size="10.5">AUDITABILITY</text>
+  <text x="412" y="455" class="small" font-size="12">Opaque — dense tensor weights</text>
+  <line x1="412" y1="467" x2="707" y2="467" stroke="#1656A2" stroke-opacity="0.35"/>
+  <text x="412" y="488" class="goldMono" font-size="10.5">BOTTLENECK</text>
+  <text x="412" y="507" class="small" font-size="12">Catastrophic interference / lossy</text>
+  <rect x="739" y="138" width="335" height="412" rx="12" fill="#0B101B" stroke="#FF9500" stroke-width="1.8"/>
+  <rect x="739" y="138" width="335" height="66" rx="12" fill="#FF9500" fill-opacity="0.14"/>
+  <text x="759" y="164" class="mono" font-size="11" fill="#FF9500">III. IONITY NATIVE</text>
+  <text x="759" y="188" class="title" font-size="15.5">Sovereign Hybrid (.ionity.ai + Vault)</text>
+  <text x="759" y="228" class="goldMono" font-size="10.5">SUBSTRATE</text>
+  <text x="759" y="247" class="small" font-size="12">SHA-256 HTML5 + AES-256-GCM Vault</text>
+  <line x1="759" y1="259" x2="1054" y2="259" stroke="#1656A2" stroke-opacity="0.35"/>
+  <text x="759" y="280" class="goldMono" font-size="10.5">MODEL WEIGHTS</text>
+  <text x="759" y="299" class="small" font-size="12">Stateless LLM + Online Rank Weights</text>
+  <line x1="759" y1="311" x2="1054" y2="311" stroke="#1656A2" stroke-opacity="0.35"/>
+  <text x="759" y="332" class="goldMono" font-size="10.5">WRITE PATH</text>
+  <text x="759" y="351" class="small" font-size="12">Hash-chain append + Argon2id Vault</text>
+  <line x1="759" y1="363" x2="1054" y2="363" stroke="#1656A2" stroke-opacity="0.35"/>
+  <text x="759" y="384" class="goldMono" font-size="10.5">READ PATH</text>
+  <text x="759" y="403" class="small" font-size="12">[N] Folder + [I] Index + 62/38 Hybrid</text>
+  <line x1="759" y1="415" x2="1054" y2="415" stroke="#1656A2" stroke-opacity="0.35"/>
+  <text x="759" y="436" class="goldMono" font-size="10.5">AUDITABILITY</text>
+  <text x="759" y="455" class="small" font-size="12">Cryptographic tamper-evident chain</text>
+  <line x1="759" y1="467" x2="1054" y2="467" stroke="#1656A2" stroke-opacity="0.35"/>
+  <text x="759" y="488" class="goldMono" font-size="10.5">ADAPTATION</text>
+  <text x="759" y="507" class="small" font-size="12">Real-time feedback tunes retrieval</text>
+
+  <line x1="42" y1="574" x2="1078" y2="574" stroke="#1656A2" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="42" y="594" class="small">Ionity decouples reasoning (stateless frontier/local LLM) from verifiable episodic (.ionity.ai) & encrypted durable (fusion.vault) state</text>
+  <text x="1078" y="594" text-anchor="end" class="mono" font-size="11">IONITY SOVEREIGN INTELLIGENCE · CLEAN-ROOM SPEC</text>
+</svg>

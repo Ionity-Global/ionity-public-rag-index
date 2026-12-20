@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 640" width="1120" height="640">
+
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07080D"/>
+      <stop offset="55%" stop-color="#0B101B"/>
+      <stop offset="100%" stop-color="#07080D"/>
+    </linearGradient>
+    <linearGradient id="cyanBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00D2FF" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#1656A2" stop-opacity="0.34"/>
+    </linearGradient>
+    <linearGradient id="goldGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF9500" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#1656A2" stop-opacity="0.16"/>
+    </linearGradient>
+    <pattern id="davinciGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1656A2" stroke-width="0.6" stroke-opacity="0.22"/>
+    </pattern>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00D2FF"/>
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FF9500"/>
+    </marker>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .title { font-family: 'Chakra Petch', 'Segoe UI', sans-serif; font-weight: 700; fill: #EEF2FB; letter-spacing: 0.8px; }
+      .subtitle { font-family: 'Inter', 'Segoe UI', sans-serif; font-weight: 400; fill: #9FB2D4; }
+      .mono { font-family: 'JetBrains Mono', 'Consolas', monospace; fill: #00D2FF; }
+      .goldMono { font-family: 'JetBrains Mono', 'Consolas', monospace; fill: #FF9500; }
+      .label { font-family: 'Inter', 'Segoe UI', sans-serif; font-weight: 600; fill: #EEF2FB; }
+      .small { font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 12px; fill: #B8C7E0; }
+      .codex { font-family: 'Georgia', serif; font-style: italic; fill: #FF9500; opacity: 0.88; }
+    </style>
+  </defs>
+
+  <rect width="1120" height="640" fill="url(#bgGrad)" rx="16"/>
+  <rect width="1120" height="640" fill="url(#davinciGrid)" rx="16"/>
+  <!-- Da Vinci Vitruvian construction geometry -->
+  <circle cx="560" cy="340" r="275.2" fill="none" stroke="#FF9500" stroke-opacity="0.11" stroke-dasharray="6 6"/>
+  <circle cx="560" cy="340" r="170.1" fill="none" stroke="#00D2FF" stroke-opacity="0.09" stroke-dasharray="3 5"/>
+  <rect x="14" y="14" width="1092" height="612" rx="12" fill="none" stroke="#1656A2" stroke-opacity="0.65" stroke-width="1.2"/>
+  <rect x="20" y="20" width="1080" height="600" rx="9" fill="none" stroke="#FF9500" stroke-opacity="0.22" stroke-width="0.7"/>
+  <!-- Header Banner -->
+  <text x="42" y="50" class="goldMono" font-size="12">PLATE I-A · IONITY GLOBAL // AEDi ARCHITECTURE CODEX</text>
+  <text x="42" y="78" class="title" font-size="22">In-Memory Property Graph & PageRank Centrality Topology</text>
+  <text x="42" y="100" class="subtitle" font-size="13">Directed labeled property graph (G = (V, E, L, P)) with live damping-0.85 PageRank importance scores</text>
+  <text x="1078" y="50" text-anchor="end" class="codex" font-size="13">Proportio Divina · φ = 1.618 · www.ionity.co.za</text>
+  <line x1="42" y1="114" x2="1078" y2="114" stroke="#1656A2" stroke-opacity="0.55" stroke-width="1"/>
+
+  <line x1="190.8" y1="247.0" x2="312.5" y2="321.9" stroke="#FF9500" stroke-opacity="0.72" stroke-width="1.8" marker-end="url(#arrowGold)"/>
+  <rect x="197.6" y="274.5" width="108" height="19" rx="4" fill="#07080D" fill-opacity="0.9" stroke="#FF9500" stroke-opacity="0.4" stroke-width="0.8"/>
+  <text x="251.6" y="287.5" text-anchor="middle" class="mono" font-size="9.5" fill="#FF9500">:FEEDS_MEMORY</text>
+  <line x1="195.5" y1="442.6" x2="312.8" y2="368.5" stroke="#FF9500" stroke-opacity="0.72" stroke-width="1.8" marker-end="url(#arrowGold)"/>
+  <rect x="200.2" y="395.5" width="108" height="19" rx="4" fill="#07080D" fill-opacity="0.9" stroke="#FF9500" stroke-opacity="0.4" stroke-width="0.8"/>
+  <text x="254.2" y="408.5" text-anchor="middle" class="mono" font-size="9.5" fill="#FF9500">:STREAMS_STATE</text>
+  <line x1="523.5" y1="245.8" x2="388.2" y2="323.2" stroke="#FF9500" stroke-opacity="0.72" stroke-width="1.8" marker-end="url(#arrowGold)"/>
+  <rect x="401.9" y="274.5" width="108" height="19" rx="4" fill="#07080D" fill-opacity="0.9" stroke="#FF9500" stroke-opacity="0.4" stroke-width="0.8"/>
+  <text x="455.9" y="287.5" text-anchor="middle" class="mono" font-size="9.5" fill="#FF9500">:ROUTES_TOOLS</text>
+  <line x1="518.0" y1="469.5" x2="204.0" y2="465.5" stroke="#00D2FF" stroke-opacity="0.72" stroke-width="1.8" marker-end="url(#arrowCyan)"/>
+  <rect x="307.0" y="457.5" width="108" height="19" rx="4" fill="#07080D" fill-opacity="0.9" stroke="#00D2FF" stroke-opacity="0.4" stroke-width="0.8"/>
+  <text x="361.0" y="470.5" text-anchor="middle" class="mono" font-size="9.5" fill="#00D2FF">:EMITS_RADAR</text>
+  <line x1="560.0" y1="428.0" x2="560.0" y2="269.0" stroke="#00D2FF" stroke-opacity="0.72" stroke-width="1.8" marker-end="url(#arrowCyan)"/>
+  <rect x="506.0" y="338.5" width="108" height="19" rx="4" fill="#07080D" fill-opacity="0.9" stroke="#00D2FF" stroke-opacity="0.4" stroke-width="0.8"/>
+  <text x="560.0" y="351.5" text-anchor="middle" class="mono" font-size="9.5" fill="#00D2FF">:TRIGGERS_EVENT</text>
+  <line x1="357.5" y1="216.9" x2="352.6" y2="301.1" stroke="#FF9500" stroke-opacity="0.72" stroke-width="1.8" marker-end="url(#arrowGold)"/>
+  <rect x="301.1" y="249.0" width="108" height="19" rx="4" fill="#07080D" fill-opacity="0.9" stroke="#FF9500" stroke-opacity="0.4" stroke-width="0.8"/>
+  <text x="355.1" y="262.0" text-anchor="middle" class="mono" font-size="9.5" fill="#FF9500">:GROUNDS_RAG</text>
+  <line x1="519.3" y1="214.8" x2="402.7" y2="185.7" stroke="#00D2FF" stroke-opacity="0.72" stroke-width="1.8" marker-end="url(#arrowCyan)"/>
+  <rect x="407.0" y="190.2" width="108" height="19" rx="4" fill="#07080D" fill-opacity="0.9" stroke="#00D2FF" stroke-opacity="0.4" stroke-width="0.8"/>
+  <text x="461.0" y="203.2" text-anchor="middle" class="mono" font-size="9.5" fill="#00D2FF">:QUERIES_BOLT</text>
+  <line x1="353.8" y1="473.0" x2="351.3" y2="389.0" stroke="#FF9500" stroke-opacity="0.72" stroke-width="1.8" marker-end="url(#arrowGold)"/>
+  <rect x="298.5" y="421.0" width="108" height="19" rx="4" fill="#07080D" fill-opacity="0.9" stroke="#FF9500" stroke-opacity="0.4" stroke-width="0.8"/>
+  <text x="352.5" y="434.0" text-anchor="middle" class="mono" font-size="9.5" fill="#FF9500">:INJECTS_CIT_N</text>
+  <line x1="351.2" y1="387.0" x2="353.7" y2="471.0" stroke="#00D2FF" stroke-opacity="0.72" stroke-width="1.8" marker-end="url(#arrowCyan)"/>
+  <rect x="298.5" y="419.0" width="108" height="19" rx="4" fill="#07080D" fill-opacity="0.9" stroke="#00D2FF" stroke-opacity="0.4" stroke-width="0.8"/>
+  <text x="352.5" y="432.0" text-anchor="middle" class="mono" font-size="9.5" fill="#00D2FF">:APPENDS_SHA256</text>
+  <line x1="195.8" y1="215.0" x2="317.3" y2="185.4" stroke="#00D2FF" stroke-opacity="0.72" stroke-width="1.8" marker-end="url(#arrowCyan)"/>
+  <rect x="202.5" y="190.2" width="108" height="19" rx="4" fill="#07080D" fill-opacity="0.9" stroke="#00D2FF" stroke-opacity="0.4" stroke-width="0.8"/>
+  <text x="256.5" y="203.2" text-anchor="middle" class="mono" font-size="9.5" fill="#00D2FF">:SYNCS_VECTORS</text>
+  <circle cx="350" cy="345" r="51.6" fill="url(#goldGlow)" stroke="#FF9500" stroke-width="2.2" filter="url(#softGlow)"/>
+  <text x="350" y="341" text-anchor="middle" class="label" font-size="12">AEDi-Core</text>
+  <text x="350" y="356" text-anchor="middle" class="small" font-size="10">:Orchestrator</text>
+  <text x="350" y="370" text-anchor="middle" class="goldMono" font-size="10">PR=0.449</text>
+  <circle cx="155" cy="225" r="31.0" fill="url(#cyanBlue)" stroke="#00D2FF" stroke-width="2.2" filter="url(#softGlow)"/>
+  <text x="155" y="221" text-anchor="middle" class="label" font-size="12">Vault-GCM</text>
+  <text x="155" y="236" text-anchor="middle" class="small" font-size="10">:CryptoStore</text>
+  <text x="155" y="250" text-anchor="middle" class="goldMono" font-size="10">PR=0.021</text>
+  <circle cx="160" cy="465" r="31.5" fill="url(#cyanBlue)" stroke="#00D2FF" stroke-width="2.2" filter="url(#softGlow)"/>
+  <text x="160" y="461" text-anchor="middle" class="label" font-size="12">Edge-X870M</text>
+  <text x="160" y="476" text-anchor="middle" class="small" font-size="10">:ComputeNode</text>
+  <text x="160" y="490" text-anchor="middle" class="goldMono" font-size="10">PR=0.031</text>
+  <circle cx="560" cy="225" r="31.5" fill="url(#cyanBlue)" stroke="#00D2FF" stroke-width="2.2" filter="url(#softGlow)"/>
+  <text x="560" y="221" text-anchor="middle" class="label" font-size="12">MCP-Gateway</text>
+  <text x="560" y="236" text-anchor="middle" class="small" font-size="10">:ProtocolBus</text>
+  <text x="560" y="250" text-anchor="middle" class="goldMono" font-size="10">PR=0.031</text>
+  <circle cx="560" cy="470" r="31.0" fill="url(#cyanBlue)" stroke="#00D2FF" stroke-width="2.2" filter="url(#softGlow)"/>
+  <text x="560" y="466" text-anchor="middle" class="label" font-size="12">Sensor-60GHz</text>
+  <text x="560" y="481" text-anchor="middle" class="small" font-size="10">:Telemetry</text>
+  <text x="560" y="495" text-anchor="middle" class="goldMono" font-size="10">PR=0.021</text>
+  <circle cx="360" cy="175" r="32.1" fill="url(#cyanBlue)" stroke="#00D2FF" stroke-width="2.2" filter="url(#softGlow)"/>
+  <text x="360" y="171" text-anchor="middle" class="label" font-size="12">Graph-Index</text>
+  <text x="360" y="186" text-anchor="middle" class="small" font-size="10">:KnowledgeHub</text>
+  <text x="360" y="200" text-anchor="middle" class="goldMono" font-size="10">PR=0.044</text>
+  <circle cx="355" cy="515" r="49.4" fill="url(#cyanBlue)" stroke="#00D2FF" stroke-width="2.2" filter="url(#softGlow)"/>
+  <text x="355" y="511" text-anchor="middle" class="label" font-size="12">Folder-Chain</text>
+  <text x="355" y="526" text-anchor="middle" class="small" font-size="10">:AuditLedger</text>
+  <text x="355" y="540" text-anchor="middle" class="goldMono" font-size="10">PR=0.403</text>
+  <rect x="700" y="138" width="378" height="435" rx="12" fill="#0B101B" fill-opacity="0.92" stroke="#1656A2" stroke-width="1.3"/>
+  <text x="720" y="168" class="title" font-size="15">1. Declarative Graph Pattern</text>
+  <rect x="718" y="180" width="342" height="132" rx="8" fill="#07080D" stroke="#00D2FF" stroke-opacity="0.35"/>
+  <text x="730" y="202" class="mono" font-size="11.5">MATCH (src)-[r]->(hub:Orchestrator)</text>
+  <text x="730" y="221" class="mono" font-size="11.5">WHERE hub.id = 'AEDi-Core'</text>
+  <text x="730" y="240" class="mono" font-size="11.5">CALL graph.pagerank(0.85, 60)</text>
+  <text x="730" y="259" class="mono" font-size="11.5">YIELD node, rank</text>
+  <text x="730" y="278" class="mono" font-size="11.5">RETURN node.id, rank</text>
+  <text x="730" y="297" class="mono" font-size="11.5">ORDER BY rank DESC LIMIT 5;</text>
+  <text x="720" y="342" class="title" font-size="15">2. Computed Centrality Ranking</text>
+  <text x="722" y="374" class="label" font-size="11.5">AEDi-Core</text>
+  <rect x="832" y="362" width="195" height="16" rx="4" fill="#FF9500" fill-opacity="0.78"/>
+  <text x="1033" y="374" class="mono" font-size="11">0.4493</text>
+  <text x="722" y="407" class="label" font-size="11.5">Folder-Chain</text>
+  <rect x="832" y="395" width="175" height="16" rx="4" fill="#00D2FF" fill-opacity="0.78"/>
+  <text x="1013" y="407" class="mono" font-size="11">0.4033</text>
+  <text x="722" y="440" class="label" font-size="11.5">Graph-Index</text>
+  <rect x="832" y="428" width="18" height="16" rx="4" fill="#00D2FF" fill-opacity="0.78"/>
+  <text x="856" y="440" class="mono" font-size="11">0.0435</text>
+  <text x="722" y="473" class="label" font-size="11.5">Edge-X870M</text>
+  <rect x="832" y="461" width="13" height="16" rx="4" fill="#00D2FF" fill-opacity="0.78"/>
+  <text x="851" y="473" class="mono" font-size="11">0.0305</text>
+  <text x="722" y="506" class="label" font-size="11.5">MCP-Gateway</text>
+  <rect x="832" y="494" width="13" height="16" rx="4" fill="#00D2FF" fill-opacity="0.78"/>
+  <text x="851" y="506" class="mono" font-size="11">0.0305</text>
+  <text x="722" y="539" class="label" font-size="11.5">Vault-GCM</text>
+  <rect x="832" y="527" width="9" height="16" rx="4" fill="#00D2FF" fill-opacity="0.78"/>
+  <text x="847" y="539" class="mono" font-size="11">0.0214</text>
+
+  <line x1="42" y1="594" x2="1078" y2="594" stroke="#1656A2" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="42" y="614" class="small">Clean-room property graph topology over Bolt (:7687) · O(k·deg) pointer-hopping vs relational JOIN explosion</text>
+  <text x="1078" y="614" text-anchor="end" class="mono" font-size="11">IONITY SOVEREIGN INTELLIGENCE · CLEAN-ROOM SPEC</text>
+</svg>

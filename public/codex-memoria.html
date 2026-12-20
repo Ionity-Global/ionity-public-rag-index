@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Codex Memoria · GraphRAG, LSI &amp; Sovereign Agent Memory | index.ionity.co.za</title>
+  <meta name="description" content="Codex Memoria — Official Ionity Global (Pty) Ltd Da Vinci × Native-AI Illustrated Book, 12-Recipe Engineering Cookbook, and AEDi Sovereign Cortex Proof-of-Concept (GraphRAG, LSI SVD, Context vs. Fast-Weights, .ionity.ai & fusion.vault).">
+  <meta name="author" content="Johan Wilhelm van Antwerp — Ionity Global (Pty) Ltd">
+  <link rel="icon" type="image/svg+xml" href="/assets/official/ionity-favicon.svg">
+  <link rel="canonical" href="https://index.ionity.co.za/codex-memoria">
+  <meta property="og:title" content="Codex Memoria · GraphRAG, LSI &amp; Sovereign Agent Memory | Ionity Global">
+  <meta property="og:description" content="Illustrated Da Vinci × Ionity Book, 12-Recipe Cookbook &amp; AEDi Sovereign Cortex PoC on index.ionity.co.za.">
+  <meta property="og:url" content="https://index.ionity.co.za/codex-memoria">
+  <meta property="og:image" content="https://index.ionity.co.za/files/codex-memoria/cover-codex-ionity.jpg">
+  <meta name="theme-color" content="#07080D">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,600;1,500;1,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Book",
+    "@id": "https://index.ionity.co.za/codex-memoria#book",
+    "name": "Codex Memoria: Vitruvian Graph Intelligence, Latent Geometry & Sovereign Agent Memory",
+    "url": "https://index.ionity.co.za/codex-memoria",
+    "image": "https://index.ionity.co.za/files/codex-memoria/cover-codex-ionity.jpg",
+    "author": {
+      "@type": "Person",
+      "name": "Johan Wilhelm van Antwerp",
+      "identifier": "https://orcid.org/0009-0005-7181-0347"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Ionity Global (Pty) Ltd",
+      "url": "https://www.ionity.co.za"
+    },
+    "inLanguage": "en-ZA",
+    "datePublished": "2026-12-20",
+    "genre": "Artificial Intelligence & Systems Engineering"
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #07080D;
+      --bg-elev: #0B101B;
+      --bg-card: #0E1525;
+      --blue: #1656A2;
+      --cyan: #00D2FF;
+      --gold: #FF9500;
+      --text: #EEF2FB;
+      --muted: #9FB2D4;
+      --border: rgba(22, 86, 162, 0.52);
+      --gold-border: rgba(255, 149, 0, 0.38);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(circle at 18% 8%, rgba(22, 86, 162, 0.22), transparent 40%),
+        radial-gradient(circle at 85% 15%, rgba(255, 149, 0, 0.10), transparent 36%),
+        var(--bg);
+      color: var(--text);
+      font-family: 'Inter', system-ui, sans-serif;
+      line-height: 1.68;
+    }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 60;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding: 12px 28px;
+      background: rgba(7, 8, 13, 0.92);
+      border-bottom: 1px solid var(--border);
+      backdrop-filter: blur(14px);
+    }
+    .topbar-left { display: flex; align-items: center; gap: 14px; }
+    .topbar-left img { height: 28px; width: auto; }
+    .back-link {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      color: var(--cyan);
+      text-decoration: none;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(0, 210, 255, 0.35);
+      background: rgba(0, 210, 255, 0.08);
+    }
+    .back-link:hover { background: rgba(0, 210, 255, 0.18); }
+    .mode-tabs { display: flex; gap: 8px; flex-wrap: wrap; }
+    .mode-btn {
+      font-family: 'Chakra Petch', sans-serif;
+      font-weight: 600;
+      font-size: 13.5px;
+      padding: 7px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--bg-elev);
+      color: var(--muted);
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+    .mode-btn.active, .mode-btn:hover {
+      color: #fff;
+      border-color: var(--gold);
+      background: rgba(255, 149, 0, 0.15);
+    }
+
+    .layout {
+      display: grid;
+      grid-template-columns: 280px minmax(0, 1fr);
+      min-height: calc(100vh - 58px);
+    }
+    aside {
+      position: sticky;
+      top: 58px;
+      height: calc(100vh - 58px);
+      overflow-y: auto;
+      padding: 26px 20px;
+      background: rgba(11, 16, 27, 0.94);
+      border-right: 1px solid var(--border);
+    }
+    .brand-badge {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      color: var(--gold);
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+    }
+    .brand-title {
+      font-family: 'Chakra Petch', sans-serif;
+      font-size: 22px;
+      font-weight: 700;
+      margin: 6px 0 4px;
+      color: #fff;
+    }
+    .brand-sub {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-size: 16px;
+      color: var(--cyan);
+      margin-bottom: 18px;
+    }
+    nav a {
+      display: block;
+      padding: 8px 11px;
+      margin-bottom: 4px;
+      border-radius: 8px;
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 13px;
+      border: 1px solid transparent;
+    }
+    nav a:hover {
+      color: #fff;
+      background: rgba(0, 210, 255, 0.08);
+      border-color: rgba(0, 210, 255, 0.3);
+    }
+    nav .nav-sec {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10.5px;
+      color: var(--gold);
+      margin: 16px 0 6px 6px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+    .print-btn {
+      margin-top: 16px;
+      width: 100%;
+      padding: 10px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--cyan);
+      background: rgba(0, 210, 255, 0.12);
+      color: #fff;
+      font-family: 'Chakra Petch', sans-serif;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    main {
+      max-width: 1060px;
+      padding: 42px 52px 96px;
+      margin: 0 auto;
+      width: 100%;
+    }
+    .view-pane { display: none; }
+    .view-pane.active { display: block; }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1.25fr 0.9fr;
+      gap: 34px;
+      align-items: center;
+      padding: 34px;
+      border-radius: 20px;
+      background: linear-gradient(145deg, rgba(14,21,37,0.95), rgba(7,8,13,0.96));
+      border: 1px solid var(--gold-border);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55), 0 0 32px rgba(0, 210, 255, 0.08);
+      margin-bottom: 48px;
+    }
+    .hero h1 {
+      font-family: 'Chakra Petch', sans-serif;
+      font-size: 42px;
+      line-height: 1.08;
+      margin: 10px 0 14px;
+    }
+    .epigraph {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-size: 20px;
+      color: var(--gold);
+      border-left: 3px solid var(--gold);
+      padding-left: 16px;
+      margin: 18px 0;
+    }
+    .hero-cover {
+      width: 100%;
+      border-radius: 14px;
+      border: 1px solid var(--gold-border);
+      box-shadow: 0 16px 40px rgba(0,0,0,0.65);
+      cursor: zoom-in;
+    }
+    .pill-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+    .pill {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: rgba(22, 86, 162, 0.24);
+      border: 1px solid rgba(0, 210, 255, 0.35);
+      color: var(--cyan);
+    }
+
+    section.folio {
+      margin-bottom: 52px;
+      padding: 36px 38px;
+      border-radius: 18px;
+      background: rgba(11, 16, 27, 0.88);
+      border: 1px solid var(--border);
+    }
+    .folio-kicker {
+      font-family: 'JetBrains Mono', monospace;
+      color: var(--gold);
+      font-size: 12px;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+    }
+    h2 { font-family: 'Chakra Petch', sans-serif; font-size: 29px; margin: 6px 0 12px; color: #fff; }
+    h3 { font-family: 'Chakra Petch', sans-serif; font-size: 19px; color: var(--cyan); margin-top: 26px; }
+    figure {
+      margin: 24px 0;
+      background: #07080D;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px;
+      text-align: center;
+    }
+    figure img { max-width: 100%; height: auto; border-radius: 10px; cursor: zoom-in; }
+    figcaption { margin-top: 10px; font-size: 12px; color: var(--muted); font-family: 'JetBrains Mono', monospace; }
+    .formula-box, pre {
+      background: #07080D;
+      border: 1px solid rgba(0, 210, 255, 0.28);
+      border-left: 3px solid var(--cyan);
+      border-radius: 8px;
+      padding: 14px 18px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 13px;
+      color: #EEF2FB;
+      margin: 16px 0;
+      overflow-x: auto;
+      line-height: 1.55;
+    }
+    .notes-callout {
+      background: rgba(255, 149, 0, 0.07);
+      border: 1px solid var(--gold-border);
+      border-radius: 12px;
+      padding: 18px 22px;
+      margin-top: 22px;
+    }
+    .notes-callout h4 { margin: 0 0 10px; font-family: 'Chakra Petch', sans-serif; color: var(--gold); font-size: 16px; }
+    table { width: 100%; border-collapse: collapse; margin: 18px 0; font-size: 13.5px; }
+    th, td { border: 1px solid var(--border); padding: 10px 13px; text-align: left; }
+    th { background: rgba(22, 86, 162, 0.25); font-family: 'Chakra Petch', sans-serif; color: var(--cyan); }
+    code { font-family: 'JetBrains Mono', monospace; color: var(--cyan); font-size: 0.92em; }
+
+    .recipe-grid { display: grid; grid-template-columns: 1fr; gap: 22px; }
+    .recipe-card {
+      background: rgba(11, 16, 27, 0.9);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 26px 30px;
+    }
+    .recipe-num { font-family: 'JetBrains Mono', monospace; color: var(--gold); font-size: 11.5px; }
+
+    .sim-card {
+      background: #07080D;
+      border: 1px solid var(--cyan);
+      border-radius: 14px;
+      padding: 24px;
+      margin-top: 22px;
+    }
+    .sim-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 16px;
+      margin: 16px 0;
+    }
+    .sim-control label {
+      display: flex;
+      justify-content: space-between;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+    .sim-control input[type="range"] { width: 100%; accent-color: var(--cyan); }
+    .sim-score { font-family: 'Chakra Petch', sans-serif; font-size: 28px; color: var(--gold); font-weight: 700; }
+    .btn-row { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 12px; }
+    .btn {
+      padding: 8px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      color: #fff;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+    }
+    .btn.helpful { border-color: var(--cyan); color: var(--cyan); }
+    .btn.demote { border-color: var(--gold); color: var(--gold); }
+
+    #lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(4, 6, 11, 0.94);
+      z-index: 999;
+      align-items: center;
+      justify-content: center;
+      padding: 32px;
+      cursor: zoom-out;
+    }
+    #lightbox img { max-width: 95vw; max-height: 92vh; border-radius: 12px; border: 1px solid var(--cyan); }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 26px;
+      margin-top: 40px;
+      color: var(--muted);
+      font-size: 13px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    footer a { color: var(--cyan); text-decoration: none; }
+
+    @media (max-width: 960px) {
+      .layout { grid-template-columns: 1fr; }
+      aside { position: static; height: auto; border-right: none; border-bottom: 1px solid var(--border); }
+      .hero { grid-template-columns: 1fr; }
+      main { padding: 24px 18px 64px; }
+    }
+    @media print {
+      .topbar, aside, .sim-card, .print-btn { display: none !important; }
+      .view-pane { display: block !important; }
+      body { background: #07080D !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      .layout { display: block; }
+      main { max-width: 100%; padding: 0; }
+    }
+  </style>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-left">
+    <a class="back-link" href="/">← Back to 3D Orb Gateway</a>
+    <span style="font-family:'Chakra Petch',sans-serif;font-weight:700;letter-spacing:0.5px;">IONITY GLOBAL · CODEX MEMORIA</span>
+  </div>
+  <div class="mode-tabs" role="tablist">
+    <button class="mode-btn active" id="tab-book" onclick="setMode('book')">📖 Illustrated Book</button>
+    <button class="mode-btn" id="tab-cookbook" onclick="setMode('cookbook')">🧪 12-Recipe Cookbook</button>
+    <button class="mode-btn" id="tab-poc" onclick="setMode('poc')">🛡️ PoC &amp; Live 62/38 Lab</button>
+  </div>
+</header>
+
+<div class="layout">
+  <aside>
+    <div class="brand-badge">Book #6 · AEDi Native-AI Press</div>
+    <div class="brand-title">CODEX MEMORIA</div>
+    <div class="brand-sub">Da Vinci Proportion × Sovereign AI</div>
+    <nav>
+      <div class="nav-sec">Book Folios</div>
+      <a href="#prologue" onclick="setMode('book')">Prologue · Vitruvian AI Anatomy</a>
+      <a href="#folio-1" onclick="setMode('book')">Folio I · Atomic GraphRAG</a>
+      <a href="#folio-2" onclick="setMode('book')">Folio II · LSI &amp; SVD Geometry</a>
+      <a href="#folio-3" onclick="setMode('book')">Folio III · Memory Hemispheres</a>
+      <a href="#folio-4" onclick="setMode('book')">Folio IV · .ionity.ai &amp; fusion.vault</a>
+
+      <div class="nav-sec">Cookbook &amp; Lab</div>
+      <a href="#cookbook-top" onclick="setMode('cookbook')">All 12 Engineering Recipes</a>
+      <a href="#poc-top" onclick="setMode('poc')">Sovereign Cortex PoC &amp; Simulator</a>
+
+      <div class="nav-sec">Machine-Readable Feeds [I]</div>
+      <a href="/codex-memoria/book.md" target="_blank">Raw Book Markdown (.md) ↗</a>
+      <a href="/codex-memoria/cookbook.md" target="_blank">Raw Cookbook (.md) ↗</a>
+      <a href="/codex-memoria/poc.md" target="_blank">Raw PoC Spec (.md) ↗</a>
+      <a href="/codex-memoria/notes.md" target="_blank">Master Field Notes (.md) ↗</a>
+      <a href="/api/rag?q=codex+memoria+graphrag+lsi" target="_blank">Query in /api/rag ↗</a>
+      <a href="https://www.ionity.co.za" target="_blank" rel="noopener">www.ionity.co.za ↗</a>
+    </nav>
+    <button class="print-btn" onclick="window.print()">Export / Print Book PDF</button>
+  </aside>
+
+  <main>
+    <!-- ==================== VIEW 1: ILLUSTRATED BOOK ==================== -->
+    <div class="view-pane active" id="pane-book">
+      <section class="hero" id="prologue">
+        <div>
+          <div class="brand-badge">BOOK-2026-CODEX-MEMORIA · POLICY 986 AED · CLEAN-ROOM EDITION</div>
+          <h1>CODEX MEMORIA</h1>
+          <p style="font-size:17px;color:var(--muted);margin:0 0 12px;">
+            <strong>Vitruvian Graph Intelligence, Latent Semantic Geometry &amp; Ionity Sovereign Agent Memory</strong>
+          </p>
+          <div class="epigraph">
+            “AI-native, not AI-attached — four organs, four jobs: the Brain, the Books, the Hands, and the Nervous System, bound by unbroken cryptographic memory.”
+          </div>
+          <p style="font-size:14.5px;color:var(--muted);">
+            Authored by <strong>Johan Wilhelm van Antwerp</strong> (<a href="https://orcid.org/0009-0005-7181-0347" style="color:var(--cyan);" target="_blank">ORCID: 0009-0005-7181-0347</a>) · <strong>Ionity Global (Pty) Ltd</strong> (Centurion, South Africa). Uniting <strong>Atomic GraphRAG</strong>, <strong>Truncated SVD Latent Semantic Indexing</strong>, <strong>Context vs. Fast-Weight Memory</strong>, and <strong>Ionity Fusion Sovereign Memory (<code>.ionity.ai</code> + <code>fusion.vault</code>)</strong>.
+          </p>
+          <div class="pill-row">
+            <span class="pill">01 · Atomic GraphRAG</span>
+            <span class="pill">02 · LSI SVD (M = UΣVᵀ)</span>
+            <span class="pill">03 · Context vs Fast-Weights</span>
+            <span class="pill">04 · .ionity.ai + fusion.vault</span>
+          </div>
+        </div>
+        <div>
+          <img class="hero-cover zoomable" src="/files/codex-memoria/cover-codex-ionity.jpg" alt="Codex Memoria — Vitruvian Ionity Cover Art">
+        </div>
+      </section>
+
+      <section class="folio" id="folio-1">
+        <div class="folio-kicker">Folio I · Relational Topology</div>
+        <h2>In-Memory Property Graphs &amp; Atomic GraphRAG</h2>
+        <p>
+          Flat vector search retrieves isolated paragraphs that <em>sound</em> like a question, yet severs multi-hop dependencies connecting entities across an enterprise. An <strong>in-memory labeled property graph</strong> <code>G = (V, E, L, T, P)</code> restores causal topology in RAM via index-free pointer adjacency—traversing <code>k</code> hops in <code>O(d̄ᵏ)</code> microseconds regardless of archive scale.
+        </p>
+        <figure>
+          <img class="zoomable" src="/files/codex-memoria/plate-01-graphrag.jpg" alt="Folio I Plate — Property Graph Constellation">
+          <figcaption>FOLIO PLATE I · Da Vinci perspective constellation of multi-hop graph centrality converging into reasoning.</figcaption>
+        </figure>
+        <figure>
+          <img class="zoomable" src="/assets/codex-memoria/fig-01-ionity-property-graph-pagerank.svg" alt="Property Graph and PageRank">
+          <figcaption>ENGINEERING GRAPH I-A · Directed property graph with damping-0.85 PageRank scores over Bolt (:7687).</figcaption>
+        </figure>
+        <h3>Tri-Modal Atomic GraphRAG Routing</h3>
+        <table>
+          <thead>
+            <tr><th>Intent Class</th><th>Ground Truth Location</th><th>Atomic Pipeline</th><th>Production Guardrail</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Analytical</strong></td><td>Counts, ratios &amp; aggregations</td><td>Schema-Guided Text-to-Cypher</td><td>Inject <code>SHOW SCHEMA INFO</code> + read-only role</td></tr>
+            <tr><td><strong>Local</strong></td><td><code>1..2</code> hops around anchor entities</td><td>HNSW Vector Pivot + Neighborhood Walk</td><td>Cap supernode fan-out via PageRank top-K</td></tr>
+            <tr><td><strong>Global</strong></td><td>Corpus-wide themes &amp; risks</td><td>Leiden / Louvain Community Summaries</td><td>Rank cluster digests by query relevance</td></tr>
+          </tbody>
+        </table>
+        <figure>
+          <img class="zoomable" src="/assets/codex-memoria/fig-02-ionity-atomic-graphrag-router.svg" alt="Atomic Tri-Modal GraphRAG Router">
+          <figcaption>ENGINEERING GRAPH I-B · AEDi Tri-Modal GraphRAG Router dispatching Analytical, Local, and Global pipelines.</figcaption>
+        </figure>
+        <div class="notes-callout">
+          <h4>Important Engineering Notes · GraphRAG</h4>
+          <ul>
+            <li>Always pass <code>--schema-info-enabled=true</code> so coding agents inspect live node/edge schemas before generating <code>openCypher</code>.</li>
+            <li>Pair HNSW vector seeding with exact lexical lookup so statutory identifiers (<code>Policy 986 AED</code>) never vanish in dense compression.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="folio" id="folio-2">
+        <div class="folio-kicker">Folio II · Spectral Linear Algebra</div>
+        <h2>Latent Semantic Indexing (LSI) &amp; Singular Value Geometry</h2>
+        <p>
+          Lexical retrieval stumbles on <strong>synonymy</strong> (distinct words, shared concept) and <strong>polysemy</strong> (shared word, distinct contexts). <strong>Latent Semantic Indexing</strong> builds a TF-IDF normalized document–term matrix <code>M</code> and extracts its optimal rank-<code>k</code> Frobenius approximation (Eckart–Young–Mirsky theorem) via Truncated Singular Value Decomposition:
+        </p>
+        <div class="formula-box">
+          M_(d×t) ≈ U_k · Σ_k · V_kᵀ &nbsp;&nbsp;|&nbsp;&nbsp; Query Projection: q_k = q · V_k &nbsp;&nbsp;|&nbsp;&nbsp; Rank: cos(θ) = (q_k · d_i) / (‖q_k‖ ‖d_i‖)
+        </div>
+        <figure>
+          <img class="zoomable" src="/files/codex-memoria/plate-02-lsi-svd.jpg" alt="Folio II Plate — SVD Geometric Prism">
+          <figcaption>FOLIO PLATE II · Geometric optics prism decomposing sparse lexical grids into orthogonal latent concept planes.</figcaption>
+        </figure>
+        <figure>
+          <img class="zoomable" src="/assets/codex-memoria/fig-03-ionity-lsi-svd-decomposition.svg" alt="LSI SVD Matrix Decomposition">
+          <figcaption>ENGINEERING GRAPH II-A · Exact k=2 SVD factorization on Ionity Sovereign AIoT &amp; Vault corpus.</figcaption>
+        </figure>
+        <figure>
+          <img class="zoomable" src="/assets/codex-memoria/fig-04-ionity-lsi-concept-projection.svg" alt="LSI 2D Concept Space Projection">
+          <figcaption>ENGINEERING GRAPH II-B · 2D concept coordinates and cosine query vector folding.</figcaption>
+        </figure>
+        <div class="notes-callout">
+          <h4>Important Engineering Notes · LSI &amp; SVD</h4>
+          <ul>
+            <li><strong>100% Interpretable &amp; Sovereign Offline:</strong> Every row of <code>V_kᵀ</code> exposes exact vocabulary weights and executes on pure CPU without external embedding APIs.</li>
+            <li><strong>SEO Myth vs. Edge Reality:</strong> “LSI keywords” is web-marketing folklore; major web engines run neural transformers. LSI shines in air-gapped Edge AIoT nodes, deterministic forensic discovery, and zero-GPU fallback vaults.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="folio" id="folio-3">
+        <div class="folio-kicker">Folio III · Cognitive Substrates</div>
+        <h2>Agent Memory: Context Engineering vs. Fast-Weight Plasticity</h2>
+        <p>
+          Because base LLMs are stateless across turns, persistent cognition requires either orchestrating external records around frozen weights (<strong>Non-Parametric Context Engineering</strong>) or updating plastic auxiliary weights during inference (<strong>Parametric / Fast-Weight Test-Time Training</strong>).
+        </p>
+        <figure>
+          <img class="zoomable" src="/files/codex-memoria/plate-03-agent-memory.jpg" alt="Folio III Plate — Dual Hemisphere Agent Memory">
+          <figcaption>FOLIO PLATE III · External archival orchestration (left) vs. self-rewiring fast-weight neural rings (right).</figcaption>
+        </figure>
+        <figure>
+          <img class="zoomable" src="/assets/codex-memoria/fig-05-ionity-memory-paradigms-matrix.svg" alt="Agent Memory Taxonomy">
+          <figcaption>ENGINEERING GRAPH III-A · Trade-offs across Non-Parametric, Parametric TTT, and Ionity Sovereign Hybrid memory.</figcaption>
+        </figure>
+      </section>
+
+      <section class="folio" id="folio-4">
+        <div class="folio-kicker">Folio IV · Our Own Type</div>
+        <h2>Ionity Sovereign Hybrid Memory (<code>.ionity.ai</code> + <code>fusion.vault</code>)</h2>
+        <p>
+          Ionity Fusion resolves the memory paradox by pairing tamper-evident per-folder HTML5 ledgers (<code>.ionity.ai</code>) with Argon2id + AES-256-GCM durable semantic vaults (<code>fusion.vault</code>) and real-time online retrieval learning:
+        </p>
+        <figure>
+          <img class="zoomable" src="/files/codex-memoria/plate-04-ionity-fusion.jpg" alt="Folio IV Plate — Ionity Hybrid Sovereign Memory">
+          <figcaption>FOLIO PLATE IV · SHA-256 ledger chain (left), Argon2id + AES-256-GCM dodecahedral vault (center), and 62/38 hybrid feedback scale (right).</figcaption>
+        </figure>
+        <table>
+          <thead>
+            <tr><th>Memory Type</th><th>Where It Lives</th><th>What It Does</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Working Memory</strong></td><td>Current prompt context</td><td>Chunks + memories + folder note <code>[N]</code> + Ionity Index <code>[I]</code> for this turn</td></tr>
+            <tr><td><strong>Episodic / Audit</strong></td><td><code>.ionity.ai</code> per folder</td><td>Append-only HTML5 + JSON SHA-256 chain of what happened, when, where &amp; by which device</td></tr>
+            <tr><td><strong>Semantic File Memory</strong></td><td><code>fusion.vault</code> chunks + vectors</td><td>AES-256-GCM encrypted searchable workspace knowledge (indexer skips <code>.ionity.ai</code>)</td></tr>
+            <tr><td><strong>Durable Memory</strong></td><td><code>fusion.vault</code> memories</td><td>Facts, preferences, decisions, file paths &amp; cross-memory links</td></tr>
+            <tr><td><strong>Learning Memory</strong></td><td>Vault ML state + <code>ml/</code> files</td><td>PII-redacted feedback tuning 62/38 blend + embedded <em>AEDi learning profile</em></td></tr>
+            <tr><td><strong>Procedural Memory</strong></td><td><code>SKILL.md</code> + sub-agents</td><td>Operational playbooks governing specialized agent execution</td></tr>
+            <tr><td><strong>External Knowledge</strong></td><td>Ionity Index + <code>/api/rag</code></td><td>Official Ionity ecosystem, brand, hardware &amp; Policy 986 AED facts <code>[I]</code></td></tr>
+            <tr><td><strong>Provenance</strong></td><td>SHA-256 chains &amp; digests</td><td>Verifies vault, vector index, Ionity Index &amp; <code>.ionity.ai</code>; secret-free <code>.ionityvault</code></td></tr>
+          </tbody>
+        </table>
+        <figure>
+          <img class="zoomable" src="/assets/codex-memoria/fig-06-ionity-fusion-turn-lifecycle.svg" alt="Ionity 7-Step Turn Lifecycle">
+          <figcaption>ENGINEERING GRAPH IV-A · Complete 7-step cited turn synthesis and online preference learning loop.</figcaption>
+        </figure>
+      </section>
+    </div>
+
+    <!-- ==================== VIEW 2: 12-RECIPE COOKBOOK ==================== -->
+    <div class="view-pane" id="pane-cookbook">
+      <div id="cookbook-top" style="margin-bottom:28px;">
+        <div class="brand-badge">PRACTICAL IMPLEMENTATION RECIPES</div>
+        <h2>The Ionity Cognitive &amp; Sovereign Memory Cookbook (12 Recipes)</h2>
+        <p style="color:var(--muted);">
+          Clean-room, copy-pasteable engineering patterns across In-Memory GraphRAG, Truncated SVD LSI, Context vs. Fast-Weight Memory, and Ionity <code>.ionity.ai</code> + <code>fusion.vault</code>. Download full Markdown: <a href="/codex-memoria/cookbook.md" style="color:var(--cyan);" target="_blank">/codex-memoria/cookbook.md ↗</a>
+        </p>
+      </div>
+      <div class="recipe-grid">
+        <div class="recipe-card">
+          <div class="recipe-num">RECIPES 01–03 · IN-MEMORY PROPERTY GRAPHS &amp; ATOMIC GRAPHRAG</div>
+          <h3>Collision-Safe Bolt Runtime, PageRank Centrality &amp; Tri-Modal Intent Router</h3>
+          <pre>def classify_graphrag_intent(question: str) -> str:
+    q = question.lower().strip()
+    if re.search(r"\b(how many|count|total|average|sum|ratio)\b", q):
+        return "analytical"   # SHOW SCHEMA INFO -> Read-Only Text-to-Cypher
+    if re.search(r"\b(overall|main themes|summarize all|global)\b", q):
+        return "global"       # Leiden/Louvain Community Digests + PageRank
+    return "local"            # HNSW Seed + MATCH (e)-[r*1..2]-(nbr)</pre>
+        </div>
+
+        <div class="recipe-card">
+          <div class="recipe-num">RECIPES 04–06 · LATENT SEMANTIC INDEXING (TRUNCATED SVD)</div>
+          <h3>Zero-GPU TF-IDF Matrix, Rank-k SVD Factorization &amp; Cosine Query Folding</h3>
+          <pre>U, S, Vt = np.linalg.svd(M_tfidf_norm, full_matrices=False)
+Uk, Sk, Vtk = U[:, :k], S[:k], Vt[:k, :]
+doc_vectors = Uk * Sk                  # Scaled document coordinates in R^k
+q_concept = (q_tf * idf) @ Vtk.T       # Fold query into latent concept space
+scores = (doc_vectors @ q_concept) / (np.linalg.norm(doc_vectors, axis=1) * np.linalg.norm(q_concept))</pre>
+        </div>
+
+        <div class="recipe-card">
+          <div class="recipe-num">RECIPES 07–08 · CONTEXT ENGINEERING VS. PARAMETRIC FAST-WEIGHTS</div>
+          <h3>Cited Prompt Window Assembly &amp; Test-Time Associative Matrix (ΔW_f)</h3>
+          <pre># Surprise-gated delta rule fast-weight update during inference:
+pred = W_f @ k_unit
+error = pred - v_unit
+W_f = (1.0 - decay) * W_f - lr * np.outer(error, k_unit)
+# PoC Benchmark (dim=16): 4 items -> 0.9047 cosine recall | 32 items -> 0.1838 (interference)</pre>
+        </div>
+
+        <div class="recipe-card">
+          <div class="recipe-num">RECIPES 09–12 · IONITY SOVEREIGN HYBRID MEMORY (.ionity.ai + fusion.vault)</div>
+          <h3>SHA-256 HTML5 Folder Chain, Argon2id + AES-256-GCM Vault &amp; Online Learning</h3>
+          <pre># 1. Tamper-evident .ionity.ai link:
+canonical = json.dumps(entry_without_hash, sort_keys=True, separators=(",", ":"))
+entry_hash = hashlib.sha256(f"{prev_hash}:{canonical}".encode("utf-8")).hexdigest()
+
+# 2. Argon2id + AES-256-GCM fusion.vault seal:
+key = Argon2id(salt=salt, length=32, iterations=2, lanes=4, memory_cost=65536).derive(passphrase)
+ciphertext = AESGCM(key).encrypt(nonce, vault_bytes, b"ionity.fusion.vault.v1")
+
+# 3. Hybrid 62% Vector / 38% Keyword Retrieval + Online Feedback Boosts:
+score = (w_vec * vec_sim) + (w_kw * kw_cov) + path_tag_boost + (0.06 if is_memory else 0.0)</pre>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== VIEW 3: POC & LIVE SIMULATOR ==================== -->
+    <div class="view-pane" id="pane-poc">
+      <section class="folio" id="poc-top">
+        <div class="folio-kicker">ION-POC-2026-CORTEX-001 · VERIFIED PYTHON 3.12 RUNTIME</div>
+        <h2>AEDi Sovereign Cortex PoC &amp; Live 62/38 Hybrid Simulator</h2>
+        <p>
+          Explore the interactive hybrid scoring lab below, or fetch the full PoC specification (<a href="/codex-memoria/poc.md" style="color:var(--cyan);" target="_blank">/codex-memoria/poc.md ↗</a>).
+        </p>
+        <div class="formula-box" id="live-formula">
+          score = 0.62 × vec_sim + 0.38 × kw_cov + path_tag_boost + memory_boost
+        </div>
+        <div class="sim-card">
+          <div class="sim-grid">
+            <div class="sim-control">
+              <label><span>Vector Similarity</span><span id="v-sim-lbl">0.88</span></label>
+              <input type="range" id="v-sim" min="0" max="1" step="0.01" value="0.88">
+            </div>
+            <div class="sim-control">
+              <label><span>Keyword Coverage</span><span id="k-cov-lbl">0.40</span></label>
+              <input type="range" id="k-cov" min="0" max="1" step="0.01" value="0.40">
+            </div>
+            <div class="sim-control">
+              <label><span>Vector Blend (w_vec)</span><span id="w-vec-lbl">0.62</span></label>
+              <input type="range" id="w-vec" min="0.40" max="0.80" step="0.01" value="0.62">
+            </div>
+            <div class="sim-control">
+              <label><span>Source/Tag Boost</span><span id="p-bst-lbl">+0.00</span></label>
+              <input type="range" id="p-bst" min="-0.25" max="0.25" step="0.01" value="0.00">
+            </div>
+          </div>
+          <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;margin-top:14px;">
+            <div>
+              <label style="font-family:'JetBrains Mono',monospace;font-size:12.5px;cursor:pointer;">
+                <input type="checkbox" id="is-mem" checked> Durable Vault Memory Entry (+0.06 priority boost)
+              </label>
+              <div class="btn-row">
+                <button class="btn helpful" onclick="applyFeedback(true)">👍 Mark Reply Helpful (+Boost &amp; Tune)</button>
+                <button class="btn demote" onclick="applyFeedback(false)">👎 Mark Not Helpful (-Demote)</button>
+                <button class="btn" onclick="resetSim()">Reset 62/38 Baseline</button>
+              </div>
+            </div>
+            <div style="text-align:right;">
+              <div style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--muted);">COMPUTED HYBRID SCORE</div>
+              <div class="sim-score" id="score-out">0.7576</div>
+            </div>
+          </div>
+        </div>
+
+        <h3>Empirical Verification Matrix (Python 3.12 PoC)</h3>
+        <table>
+          <thead>
+            <tr><th>Subsystem</th><th>Verified Mechanism</th><th>Measured Result</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>.ionity.ai Chain</strong></td><td>Sequential SHA-256 across 4 HTML5+JSON entries + tamper test at <code>seq=0</code></td><td><code>verified = true</code> · Tamper blocked immediately</td></tr>
+            <tr><td><strong>fusion.vault</strong></td><td>Argon2id (64 MiB, 4 lanes) + AES-256-GCM authenticated seal</td><td>Full encrypt/decrypt round-trip verified</td></tr>
+            <tr><td><strong>LSI SVD Engine</strong></td><td>Rank-4 Truncated SVD across 19 chunks / 525 terms (skips <code>.ionity.ai</code>)</td><td><code>σ = [1.6397, 1.2254, 1.1438, 1.1056]</code></td></tr>
+            <tr><td><strong>Fast-Weight TTT</strong></td><td>16×16 associative matrix under-load (4 items) vs overloaded (32 items)</td><td><code>0.9047</code> cosine → drops to <code>0.1838</code></td></tr>
+            <tr><td><strong>Online Learning</strong></td><td><code>Helpful</code> rating + PII/API-key redaction + <em>AEDi learning profile</em></td><td>Top chunk lifted <code>0.6868 → 0.7443</code>; keys redacted</td></tr>
+            <tr><td><strong>.ionityvault</strong></td><td>Portable encrypted bundle export</td><td><code>provider_secrets</code> strictly excluded</td></tr>
+          </tbody>
+        </table>
+      </section>
+    </div>
+
+    <footer>
+      <div>
+        <strong>Ionity Global (Pty) Ltd</strong> (Reg. <code>2026/276325/07</code>) &amp; <strong>Antwerp Designs</strong> (Reg. <code>2018/649581/07</code>) · Centurion, South Africa<br>
+        Johan Wilhelm van Antwerp · Clean-room IP-sanitized publication · Unaffiliated with <code>ionity.com</code> · Policy 986 AED v7.3.1
+      </div>
+      <div>
+        <a href="/">index.ionity.co.za</a> ·
+        <a href="https://www.ionity.co.za">www.ionity.co.za</a> ·
+        <a href="https://www.ionity.today">www.ionity.today</a> ·
+        <a href="/policy-986">Policy 986 AED</a>
+      </div>
+    </footer>
+  </main>
+</div>
+
+<div id="lightbox" onclick="this.style.display='none'">
+  <img id="lightbox-img" src="" alt="Expanded plate">
+</div>
+
+<script>
+  function setMode(mode) {
+    ['book', 'cookbook', 'poc'].forEach(m => {
+      document.getElementById('pane-' + m).classList.toggle('active', m === mode);
+      document.getElementById('tab-' + m).classList.toggle('active', m === mode);
+    });
+  }
+  if (location.hash === '#cookbook') setMode('cookbook');
+  if (location.hash === '#poc') setMode('poc');
+
+  const els = {
+    vSim: document.getElementById('v-sim'),
+    kCov: document.getElementById('k-cov'),
+    wVec: document.getElementById('w-vec'),
+    pBst: document.getElementById('p-bst'),
+    isMem: document.getElementById('is-mem'),
+    out: document.getElementById('score-out'),
+    formula: document.getElementById('live-formula')
+  };
+
+  function recompute() {
+    const vs = parseFloat(els.vSim.value);
+    const kc = parseFloat(els.kCov.value);
+    const wv = parseFloat(els.wVec.value);
+    const wk = +(1 - wv).toFixed(2);
+    const pb = parseFloat(els.pBst.value);
+    const mb = els.isMem.checked ? 0.06 : 0.00;
+    const total = (wv * vs) + (wk * kc) + pb + mb;
+
+    document.getElementById('v-sim-lbl').textContent = vs.toFixed(2);
+    document.getElementById('k-cov-lbl').textContent = kc.toFixed(2);
+    document.getElementById('w-vec-lbl').textContent = `${wv.toFixed(2)} / ${wk.toFixed(2)} kw`;
+    document.getElementById('p-bst-lbl').textContent = (pb >= 0 ? '+' : '') + pb.toFixed(2);
+    els.out.textContent = total.toFixed(4);
+    els.formula.textContent = `score = ${wv.toFixed(2)} × ${vs.toFixed(2)} + ${wk.toFixed(2)} × ${kc.toFixed(2)} + (${pb >= 0 ? '+' : ''}${pb.toFixed(2)}) + ${mb.toFixed(2)} = ${total.toFixed(4)}`;
+  }
+
+  function applyFeedback(helpful) {
+    let pb = parseFloat(els.pBst.value) + (helpful ? 0.04 : -0.04);
+    let wv = parseFloat(els.wVec.value) + (helpful ? 0.01 : -0.01);
+    els.pBst.value = Math.max(-0.25, Math.min(0.25, pb)).toFixed(2);
+    els.wVec.value = Math.max(0.40, Math.min(0.80, wv)).toFixed(2);
+    recompute();
+  }
+
+  function resetSim() {
+    els.vSim.value = 0.88;
+    els.kCov.value = 0.40;
+    els.wVec.value = 0.62;
+    els.pBst.value = 0.00;
+    els.isMem.checked = true;
+    recompute();
+  }
+
+  ['v-sim', 'k-cov', 'w-vec', 'p-bst', 'is-mem'].forEach(id => {
+    document.getElementById(id).addEventListener('input', recompute);
+    document.getElementById(id).addEventListener('change', recompute);
+  });
+  recompute();
+
+  document.querySelectorAll('.zoomable').forEach(img => {
+    img.addEventListener('click', () => {
+      document.getElementById('lightbox-img').src = img.src;
+      document.getElementById('lightbox').style.display = 'flex';
+    });
+  });
+</script>
+</body>
+</html>
