@@ -1,4 +1,4 @@
-# Ionity Global & Johan Wilhelm van Antwerp — Official Public RAG & Ecosystem Index (v1.3.0)
+# Ionity Global & Johan Wilhelm van Antwerp — Official Public RAG & Ecosystem Index (v1.4.0)
 > Gateway: https://index.ionity.co.za | Governance: Policy 986 AED v7.3.1 · License AED 900 / AED 990 · RULES 991
 > Founder & Lead Systems Architect: Johan Wilhelm van Antwerp (ORCID: https://orcid.org/0009-0005-7181-0347)
 > Entities: Ionity Global (Pty) Ltd (Reg. 2026/276325/07) · Antwerp Designs (Est. 2018, Reg. 2018/649581/07) · AEDI Framework
@@ -6,6 +6,8 @@
 ## Direct Machine-Readable Endpoints (CORS *)
 - Full Single-Shot Markdown Corpus: https://index.ionity.co.za/llms-full.txt
 - Ranked RAG Search JSON: https://index.ionity.co.za/api/rag?q=markets+licenses+logos
+- Security & Zero-Trust Portfolio JSON: https://index.ionity.co.za/api/security
+- All-Time Visual Gallery (291 Images) JSON: https://index.ionity.co.za/api/gallery
 - Virtual Folder Tree & !FOLDERPATHVISUAL: https://index.ionity.co.za/api/tree
 - All 13 Markets & 6 Global Corridors JSON: https://index.ionity.co.za/api/markets
 - All 12 Official Licenses & Policies JSON: https://index.ionity.co.za/api/licenses
@@ -17,7 +19,7 @@
 
 ## Folder Structure (!FOLDERPATHVISUAL)
 ```text
-index.ionity.co.za/  [IONITY PUBLIC RAG & 3D ECOSYSTEM INDEX v1.3.0 · POLICY 986 AED v7.3.1]
+index.ionity.co.za/  [IONITY PUBLIC RAG & 3D ECOSYSTEM INDEX v1.4.0 · POLICY 986 AED v7.3.1]
 ├── 00_identity_and_credentials/  # Johan W. van Antwerp & Corporate Lineage (3 sub-folders)
 │   ├── biography_statutory_ids_disambiguations/  (Biography, Statutory IDs & Disambiguations)
 │   ├── qualifications_trade_mastery_6_pillar_stac/  (Qualifications, Trade Mastery & 6-Pillar Stack)
@@ -109,3 +111,27 @@ index.ionity.co.za/  [IONITY PUBLIC RAG & 3D ECOSYSTEM INDEX v1.3.0 · POLICY 98
 - **Ionity Native-AI Lockup & Ion Orbitals Emblem**: /assets/official/ionity-today-logo.svg (PNG: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/02-marks/ionity-ai-lockup-transparent.png)
 - **Ionity Ecosystems Eagle Crest (ionity.world)**: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/02-marks/ionity-ecosystems-eagle.svg (PNG: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/02-marks/ionity-ecosystems-eagle.png)
 - **Ionity Global Animated Badge & Sticker Pack v2.0**: https://ionity-global-pty-ltd.github.io/ionity-assets/Ionity%20GIF/v2/web-800/ionity-ionity-global-badge.gif (PNG: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-global-badge-932.png)
+
+## Sovereign Security, Zero-Trust & Cyber Defense (18 Systems — IP-Safe Posture)
+- **MCP-SERVER-BLACKHOLE (Host 4 Sovereign DNS Threat-Shield)** (`01 · DNS, Perimeter & Threat-Shield Defense` · `DNSSEC, Zero-Trust DNS, NIST CSF 2.0, CIS Controls v8.1`): Sovereign DNS threat-shield enforcing 91,060+ active DNSSEC rules, Shannon-entropy zero-day Domain Generation Algorithm (DGA) detection, malicious domain sinkholing, and real-time operator telemetry without third-party DNS leakage.
+- **INOT-MCP3-FilerShield (4-Zone Encrypted Anti-Malware Filer)** (`01 · DNS, Perimeter & Threat-Shield Defense` · `ClamAV Multi-Zone, AES-256 Vaulting, ISO/IEC 27001`): Four-zone isolated file ingestion & anti-malware pipeline featuring automated ClamAV threat scanning, ransomware canary tripwires, tamper-evident quarantine, and encrypted sovereign storage.
+- **Suricata IDS/IPS, SSH Audit Telemetry & Cloudflare Edge Defense** (`01 · DNS, Perimeter & Threat-Shield Defense` · `Suricata C, Rust ssh-log-cli, Cloudflare DNSSEC / WAF`): Deep-packet network intrusion monitoring paired with Rust SSH session audit tooling and Cloudflare DNSSEC, Bot Fight, and Zero-Trust edge routing across production domains.
+- **Project NETZER (v4.0 Passive Read-Only Network Guardian)** (`02 · Passive Air-Gapped & Hardware Isolation Appliances` · `Read-Only Passive Tap, Cellular Out-of-Band, Zero LAN Exposure`): Three-tier passive hardware listener architecture observing anomalies without sitting inline as a single point of failure, reporting over isolated cellular paths into a closed monitoring DOME.
+- **Ionity Gate^Flame & ESP32-MCP Privacy Appliance** (`02 · Passive Air-Gapped & Hardware Isolation Appliances` · `RF Attack-Surface Reduction, Hardware Thermal Verification`): Dedicated silver-enclosure edge privacy and DNS guardian appliance engineered deliberately without 5G/unverified baseband modules to eliminate remote cellular backdoor vectors.
+- **Cerberus-4 Multi-MCU Gateway & Physical USB Security Key** (`02 · Passive Air-Gapped & Hardware Isolation Appliances` · `Hardware UART Isolation, Physical Token Auth`): Multi-layered security gateway pairing hardware-isolated microcontroller channels with a central compute core, alongside custom ESP32-S3 physical USB keys gating privileged AI/agent operations.
+- **DOME Guard + DOME VPN Endpoint Security Suite** (`03 · Endpoint, Mobile, VPN & Sovereign Browser Security` · `OpenVPN, Quarantine-First EDR, Registry Integrity`): Endpoint protection and system-healer suite built to quarantine threats cleanly without destroying legitimate engineering toolchains, bundled with encrypted flat-rate VPN tunneling.
+- **Ionity Shield (v1.1.0-AEDI Android Security APK) & WireGuard Mesh** (`03 · Endpoint, Mobile, VPN & Sovereign Browser Security` · `Android VpnService, WireGuard, Web3 IPFS/ENS Guard`): Lightweight (~13 MB) triple-wall Android security suite combining a local zero-cloud DNS threat firewall, Web3 phishing/domain guard, and WireGuard/OpenVPN industrial edge tunneling.
+- **IONITY Global Framework Sovereign Browser & Ionity SSO** (`03 · Endpoint, Mobile, VPN & Sovereign Browser Security` · `SAML 2.0, Workspace OAuth, Zero-Cookie Isolation`): Sovereign desktop browser shell with native tracker/ad blocking telemetry and session isolation, integrated with Ionity Global's centralized SSO authentication portal.
+- **Cryptonic AES-256-GCM Encryption & Document Lock Suite** (`04 · Cryptography, Code Signing & Tamper-Evident Provenance` · `AES-256-GCM, Offline Local AI, GPL-3.0`): Desktop cryptographic vault for authenticated AES-256-GCM file encryption and Microsoft Office document locking/unlocking with 100% local offline security assistance.
+- **Signed Atomic OTA (CL/CI-IO-OTA), SBOMs & Multi-Root Signing** (`04 · Cryptography, Code Signing & Tamper-Evident Provenance` · `RSA / ECC-ED25519, OpenPGP, SSH SHA-256, C2PA, SBOM`): Cryptographically signed firmware updates (rejecting unsigned builds with automatic rollback), hash-chained forensic event logs, C2PA SVG manifests, OpenPGP (9B16E0F4E6ED961BB), Microsoft Store (ionity.xyz) & SignPath trust.
+- **AiD Steganographic Sigil & StripIT Metadata Sanitizer** (`04 · Cryptography, Code Signing & Tamper-Evident Provenance` · `ION-PDD-AID-2026-001, WIPO AIII Provenance`): Browser-verifiable steganographic authorship watermarking paired with StripIT automated removal of sensitive EXIF/geolocation/author metadata prior to public release.
+- **IA-MCP v4 Enterprise Cloud, IAM & Tenant Security Auditor** (`05 · Enterprise Cloud Security Audits & Regulatory Compliance` · `ISO/IEC 27001, NIST CSF 2.0, CIS v8.1, COBIT 2019, King IV`): Standalone audit engine evaluating cloud tenants (AWS, Azure, M365, GCP), IAM/MFA hygiene, storage exposure, network segmentation, and annual penetration-testing readiness.
+- **Ionity WebAudit & Edge Micro-Audit** (`05 · Enterprise Cloud Security Audits & Regulatory Compliance` · `OWASP Headers, TLS/DNSSEC, ECTA / POPIA`): Automated web-estate security posture scanner producing board-ready remediation scorecards across SSL/TLS, DNSSEC, security headers, and exposed endpoints.
+- **POPIA / FICA 14-Control Coldline WORM Vaults & KYB Verification** (`05 · Enterprise Cloud Security Audits & Regulatory Compliance` · `POPIA Act 4 of 2013, FICA, GDPR, WORM Immutable Audit`): Fourteen-control POPIA/FICA compliance pipeline featuring immutable Coldline WORM document retention in Johannesburg (africa-south1) and automated CIPC/KYB entity verification.
+- **Camera-Free RF Intrusion & Presence Radar (CSI + 24/60 GHz mmWave)** (`06 · Camera-Free Physical Security, Guarding & Civic Safety` · `Wi-Fi CSI DensePose, 24 GHz / 60 GHz mmWave, POPIA Privacy`): Detects human presence, posture, gait, falls, and perimeter movement through RF channel state and mmWave radar with zero optical cameras—eliminating surveillance footage leaks.
+- **Ndaka Command Physical Guarding Suite (GuardPost & PatrolProof)** (`06 · Camera-Free Physical Security, Guarding & Civic Safety` · `Biometric Attendance, NFC Patrol Proof, Digital OB`): Integrated guarding operations stack uniting biometric post sign-in, cryptographic NFC checkpoint verification, digital occurrence books, and Sentinel radar alerts.
+- **Flora Biometric Safety Vault, Pathfinder & CACH OUT** (`06 · Camera-Free Physical Security, Guarding & Civic Safety` · `Biometric Vault, EviSafe Forensic Audio/GPS, Work-Hours Consent`): Civic and workforce protection apps including Flora's biometric hidden vault with safe-word forensic recording, Pathfinder's strictly consent-bound work-hours safety check-ins, and CACH OUT peer alerts.
+
+## All-Time Visual Gallery (291 Public Images: 2018–2026)
+- JSON Feed: https://index.ionity.co.za/api/gallery
+- Includes Executive Portraits, all 70 PeoplePerHour 'van Antwerp Design' CAD/IoT/Robotics works, Hardware PCBs, Official Brand Crests, WoW Addons/Games, and all 183 Gravatar Identity Hub uploads.

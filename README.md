@@ -1,4 +1,4 @@
-# Ionity Public RAG, Uniform Relations & 3D Ecosystem Index (`v1.3.0`)
+# Ionity Public RAG, Uniform Relations & 3D Ecosystem Index (`v1.4.0`)
 
 **Live Production Gateway:** [https://index.ionity.co.za](https://index.ionity.co.za)  
 **Founder & Principal Architect:** Johan Wilhelm van Antwerp ([ORCID: 0009-0005-7181-0347](https://orcid.org/0009-0005-7181-0347))  
@@ -7,46 +7,46 @@
 
 ---
 
-## `!FOLDERPATHVISUAL` — Canonical 12-Folder Ecosystem Structure
+## `!FOLDERPATHVISUAL` — Canonical 14-Folder Ecosystem Structure
 
 ```text
-index.ionity.co.za/  [IONITY PUBLIC RAG & 3D ECOSYSTEM INDEX v1.3.0 · POLICY 986 AED v7.3.1]
+index.ionity.co.za/  [IONITY PUBLIC RAG, SECURITY & ALL-TIME GALLERY INDEX v1.4.0 · POLICY 986 AED v7.3.1]
 ├── 00_identity_and_credentials/  # Johan W. van Antwerp & Corporate Lineage (3 sub-folders)
 │   ├── biography_statutory_ids_disambiguations/  (Biography, Statutory IDs & Disambiguations)
-│   ├── qualifications_trade_mastery_6_pillar_stac/  (Qualifications, Trade Mastery & 6-Pillar Stack)
-│   └── career_timeline_1990_2027_16_landmark_dist/  (Career Timeline (1990–2027) & 16 Landmark Distinctions)
+│   ├── qualifications_trade_mastery_6_pillar_stack/  (Qualifications, Trade Mastery & 6-Pillar Stack)
+│   └── career_timeline_1990_2027_16_landmark_distin/  (Career Timeline (1990–2027) & 16 Landmark Distinctions)
 ├── 01_markets_and_global_corridors/  # Markets Entered (13 Sectors) & Global Corridors (6) (3 sub-folders)
-│   ├── industrial_mining_energy_aerospace_automot/  (Industrial, Mining, Energy, Aerospace & Automotive (5 Sectors))
-│   ├── medical_defence_cyber_guarding_legal_tax_g/  (Medical, Defence/Cyber, Guarding, Legal/Tax & Government (5 Sectors))
-│   └── fintech_education_agritech_6_global_delive/  (Fintech, Education, AgriTech & 6 Global Delivery Corridors)
+│   ├── industrial_mining_energy_aerospace_automotiv/  (Industrial, Mining, Energy, Aerospace & Automotive (5 Sectors))
+│   ├── medical_defence_cyber_guarding_legal_tax_gov/  (Medical, Defence/Cyber, Guarding, Legal/Tax & Government (5 Sectors))
+│   └── fintech_education_agritech_6_global_delivery/  (Fintech, Education, AgriTech & 6 Global Delivery Corridors)
 ├── 02_websites_and_cloud_apps/  # Websites & Cloud Portals (37) (4 sub-folders)
 │   ├── core_corporate_identity/  (Core Corporate & Identity)
 │   ├── cloud_saas_product_portals/  (Cloud SaaS & Product Portals)
 │   ├── games_interactive_specialized_domains/  (Games, Interactive & Specialized Domains)
 │   └── antwerp_designs_craft_heritage_2018/  (Antwerp Designs & Craft Heritage (2018+))
-├── 03_social_media_and_profiles/  # Social Media & Profiles (34) (5 sub-folders)
+├── 03_social_media_and_profiles/  # Social Media & Profiles (40) (5 sub-folders)
 │   ├── executive_identity_research/  (Executive, Identity & Research)
 │   ├── github_developer_ecosystem/  (GitHub & Developer Ecosystem)
 │   ├── social_media_microblogging/  (Social Media & Microblogging)
 │   ├── video_streaming_gaming/  (Video, Streaming & Gaming)
 │   └── freelance_patronage_public_vaults/  (Freelance, Patronage & Public Vaults)
 ├── 04_official_logos_templates_and_brand/  # Official Logos, Templates & Brand System (3 sub-folders)
-│   ├── official_ionity_aedi_antwerp_designs_logos/  (Official Ionity, AEDI & Antwerp Designs Logos (10+ Marks))
-│   ├── official_word_templates_docx_architecture_/  (Official Word Templates (.DOCX) & Architecture Standards (.PDF))
-│   └── design_tokens_css_scss_json_ts_yaml_citati/  (Design Tokens (CSS/SCSS/JSON/TS/YAML) & CITATION.cff)
+│   ├── official_ionity_aedi_antwerp_designs_logos_1/  (Official Ionity, AEDI & Antwerp Designs Logos (10+ Marks))
+│   ├── official_word_templates_docx_architecture_st/  (Official Word Templates (.DOCX) & Architecture Standards (.PDF))
+│   └── design_tokens_css_scss_json_ts_yaml_citation/  (Design Tokens (CSS/SCSS/JSON/TS/YAML) & CITATION.cff)
 ├── 05_all_licenses_policy986_and_compliance/  # All Licenses (12), Policy 986 AED & Standards (3 sub-folders)
-│   ├── policy_986_aed_license_aed_900_990_haas_eu/  (Policy 986 AED, License AED 900 / 990 & HaaS EULA)
-│   ├── open_source_creative_commons_rtp_nft_signi/  (Open-Source, Creative Commons, RTP-NFT & Signing Rules)
-│   └── 10_step_pddp_12_aedi_ai_principles_wipo_ai/  (10-Step PDDP, 12 AEDI AI Principles & WIPO AIII Focus)
+│   ├── policy_986_aed_license_aed_900_990_haas_eula/  (Policy 986 AED, License AED 900 / 990 & HaaS EULA)
+│   ├── open_source_creative_commons_rtp_nft_signing/  (Open-Source, Creative Commons, RTP-NFT & Signing Rules)
+│   └── 10_step_pddp_12_aedi_ai_principles_wipo_aiii/  (10-Step PDDP, 12 AEDI AI Principles & WIPO AIII Focus)
 ├── 06_sovereign_4host_ai_and_mcp_stack/  # Sovereign 4-Host AI Stack & Custom MCP Servers (2 sub-folders)
-│   ├── hosts_1_4_sovereign_cluster_491_491_securi/  (Hosts 1–4 Sovereign Cluster (491/491 Security Tests))
-│   └── enterprise_mcp_servers_6_stage_aedi_traini/  (Enterprise MCP Servers & 6-Stage AEDI Training Pipeline)
+│   ├── hosts_1_4_sovereign_cluster_491_491_security/  (Hosts 1–4 Sovereign Cluster (491/491 Security Tests))
+│   └── enterprise_mcp_servers_6_stage_aedi_training/  (Enterprise MCP Servers & 6-Stage AEDI Training Pipeline)
 ├── 07_hardware_pcb_sensing_and_cad_fleet/  # Hardware, PCB, Sensing & CAD Fleet (20 Systems) (2 sub-folders)
-│   ├── edge_ai_motherboards_energy_pcbs_micro_col/  (Edge AI Motherboards, Energy PCBs & Micro-Colocation)
-│   └── camera_free_csi_mmwave_radar_lidar_medical/  (Camera-Free CSI/mmWave Radar, LiDAR, Medical & 3D CAD)
+│   ├── edge_ai_motherboards_energy_pcbs_micro_coloc/  (Edge AI Motherboards, Energy PCBs & Micro-Colocation)
+│   └── camera_free_csi_mmwave_radar_lidar_medical_3/  (Camera-Free CSI/mmWave Radar, LiDAR, Medical & 3D CAD)
 ├── 08_enterprise_saas_security_and_mobile/  # Enterprise SaaS, Security, Desktop & Mobile (25 Suites) (2 sub-folders)
-│   ├── cloud_saas_clinical_pwas_operations_suites/  (Cloud SaaS, Clinical PWAs & Operations Suites (11))
-│   └── endpoint_security_desktop_utilities_offlin/  (Endpoint Security, Desktop Utilities & Offline Mobile Apps (14))
+│   ├── cloud_saas_clinical_pwas_operations_suites_1/  (Cloud SaaS, Clinical PWAs & Operations Suites (11))
+│   └── endpoint_security_desktop_utilities_offline_/  (Endpoint Security, Desktop Utilities & Offline Mobile Apps (14))
 ├── 10_github_415_repositories_and_11_gists/  # GitHub Atlas (415 Repos & 11 Gists) (6 sub-folders)
 │   ├── antwerpdesignsionity_242_repos/  (AntwerpDesignsIonity (242 Repos))
 │   ├── ionity_global_pty_ltd_67_repos/  (Ionity-Global-Pty-Ltd (67 Repos))
@@ -55,20 +55,33 @@ index.ionity.co.za/  [IONITY PUBLIC RAG & 3D ECOSYSTEM INDEX v1.3.0 · POLICY 98
 │   ├── shout_it_now_south_africa_2_repos/  (Shout-It-Now-South-Africa (2 Repos))
 │   └── github_gists_11_total_7_public_4_secret/  (GitHub Gists (11 Total: 7 Public + 4 Secret))
 ├── 09_games_wow_addons_and_books/  # Games, WoW Addons, 5 Books & Media (2 sub-folders)
-│   ├── original_games_world_of_warcraft_addon_sui/  (Original Games & World of Warcraft Addon Suite)
-│   └── 5_authored_books_philosophical_treatises_2/  (5 Authored Books & Philosophical Treatises (2019–2026))
-└── 11_public_ai_rag_endpoints/  # Public AI RAG API, Folder Tree & Telemetry (2 sub-folders)
-    ├── machine_readable_ai_discovery_llms_txt_llm/  (Machine-Readable AI Discovery (/llms.txt, /llms-full.txt, /ai.txt))
-    └── structured_json_feeds_api_rag_api_tree_api/  (Structured JSON Feeds (/api/rag, /api/tree, /api/markets, /api/licenses))
+│   ├── original_games_world_of_warcraft_addon_suite/  (Original Games & World of Warcraft Addon Suite)
+│   └── 5_authored_books_philosophical_treatises_201/  (5 Authored Books & Philosophical Treatises (2019–2026))
+├── 11_public_ai_rag_endpoints/  # Public AI RAG API, Folder Tree & Telemetry (2 sub-folders)
+│   ├── machine_readable_ai_discovery_llms_txt_llms_/  (Machine-Readable AI Discovery (/llms.txt, /llms-full.txt, /ai.txt))
+│   └── structured_json_feeds_api_rag_api_tree_api_m/  (Structured JSON Feeds (/api/rag, /api/tree, /api/markets, /api/licenses))
+├── 12_security_cyber_defense_and_zero_trust/  # Security, Zero-Trust & Cyber Defense (18 Systems) (6 sub-folders)
+│   ├── 01_dns_perimeter_threat_shield_defense/  (01 · DNS, Perimeter & Threat-Shield Defense)
+│   ├── 02_passive_air_gapped_hardware_isolation_app/  (02 · Passive Air-Gapped & Hardware Isolation Appliances)
+│   ├── 03_endpoint_mobile_vpn_sovereign_browser_sec/  (03 · Endpoint, Mobile, VPN & Sovereign Browser Security)
+│   ├── 04_cryptography_code_signing_tamper_evident_/  (04 · Cryptography, Code Signing & Tamper-Evident Provenance)
+│   ├── 05_enterprise_cloud_security_audits_regulato/  (05 · Enterprise Cloud Security Audits & Regulatory Compliance)
+│   └── 06_camera_free_physical_security_guarding_ci/  (06 · Camera-Free Physical Security, Guarding & Civic Safety)
+└── 13_alltime_visual_gallery_2018_2026/  # All-Time Visual Gallery (291 Images · 2018–2026) (6 sub-folders)
+    ├── 01_johan_w_van_antwerp_portraits_origins_9_i/  (01 · Johan W. van Antwerp Portraits & Origins (9 Images))
+    ├── 02_antwerp_designs_70_peopleperhour_cad_robo/  (02 · Antwerp Designs — 70 PeoplePerHour CAD, Robotics & IoT Works (70 Images))
+    ├── 03_hardware_edge_ai_nodes_4k_engineering_art/  (03 · Hardware, Edge AI Nodes & 4K Engineering Art (9 Images))
+    ├── 04_official_brand_crests_motion_team_cards_1/  (04 · Official Brand Crests, Motion & Team Cards (10 Images))
+    ├── 05_games_wow_addons_apps_video_frames_10_ima/  (05 · Games, WoW Addons, Apps & Video Frames (10 Images))
+    └── 06_gravatar_identity_hub_all_183_chronologic/  (06 · Gravatar Identity Hub — All 183 Chronological Gallery Uploads (183 Images))
 ```
 
 ## Public AI & Developer Endpoints (`CORS: *`)
 
-- `GET /llms.txt` & `GET /llms-full.txt` — Markdown AI RAG Corpus (`558` entries)
+- `GET /llms.txt` & `GET /llms-full.txt` — Markdown AI RAG Corpus
 - `GET /api/rag?q=...` — Ranked RAG Search JSON + `llm_context_markdown`
-- `GET /api/tree` — Interactive Folder Hierarchy JSON + `!FOLDERPATHVISUAL`
-- `GET /api/markets` — All **13 Industry Markets**, Sub-Markets & **6 Global Corridors**
-- `GET /api/licenses` — All **12 Official Licenses, Policies & Stamps**
-- `GET /api/relations` — Uniform Ecosystem Relations Matrix
-- `GET /api/sites` (`37`) · `GET /api/socials` (`34`) · `GET /api/assets` (`10` Official Logos + Templates)
-- `GET /api/repos` — All **415 GitHub Repos** (`242` Public Clickable + `173` Private Non-Clickable with `url: null`) & **11 Gists**
+- `GET /api/security` — **18 Sovereign Security & Zero-Trust Systems** across 6 defense layers (IP-safe posture)
+- `GET /api/gallery` — **291 All-Time Public Images** (`2018–2026`: Portraits, all **70 PeoplePerHour** CAD/IoT works, Hardware, Official Logos, Games/WoW & **183 Gravatar** uploads)
+- `GET /api/tree` — 14-Folder Hierarchy JSON + `!FOLDERPATHVISUAL`
+- `GET /api/markets` (`13` Sectors + `6` Corridors) · `GET /api/licenses` (`12` Licenses) · `GET /api/relations`
+- `GET /api/sites` (`37`) · `GET /api/socials` (`40`) · `GET /api/assets` · `GET /api/repos` (`415` Repos: `242` Public Clickable + `173` Private Non-Clickable)

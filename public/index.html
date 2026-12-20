@@ -499,6 +499,67 @@
     .consent-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 14px 0; }
     .consent-box { background: var(--ionity-surface-1); border: 1px solid var(--ionity-border); border-radius: 11px; padding: 11px 13px; font-size: 12.5px; }
 
+
+    /* Visual Gallery Grid & Full-Screen Lightbox */
+    .gal-grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(235px, 1fr)); gap: 14px;
+    }
+    .gal-card {
+      background: var(--ionity-bg); border: 1px solid var(--ionity-border);
+      border-radius: 14px; overflow: hidden; cursor: pointer;
+      box-shadow: var(--shadow-sm); display: flex; flex-direction: column;
+      transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+    }
+    .gal-card:hover {
+      transform: translateY(-3px); border-color: var(--ionity-purple); box-shadow: var(--shadow-md);
+    }
+    .gal-thumb-wrap {
+      height: 175px; background: var(--ionity-surface-2);
+      display: flex; align-items: center; justify-content: center; overflow: hidden; position: relative;
+    }
+    .gal-thumb-wrap img {
+      width: 100%; height: 100%; object-fit: cover; transition: transform 0.25s ease;
+    }
+    .gal-card:hover .gal-thumb-wrap img { transform: scale(1.05); }
+    .gal-era-pill {
+      position: absolute; top: 8px; right: 8px;
+      background: rgba(12, 15, 24, 0.76); color: #fff;
+      font: 600 10px/1 'Roboto Mono', monospace; padding: 4px 7px; border-radius: 99px;
+      backdrop-filter: blur(6px);
+    }
+    .gal-meta { padding: 11px 13px; flex: 1; display: flex; flex-direction: column; justify-content: space-between; gap: 6px; }
+    .gal-title { font-weight: 700; font-size: 12.5px; line-height: 1.35; color: var(--ionity-text); }
+    .gal-src { font: 500 10.5px/1.2 'Roboto Mono', monospace; color: var(--ionity-purple); }
+
+    .lightbox-backdrop {
+      position: fixed; inset: 0; z-index: 120;
+      background: rgba(8, 10, 16, 0.90); backdrop-filter: blur(10px);
+      display: none; flex-direction: column; align-items: center; justify-content: center; padding: 20px;
+    }
+    .lightbox-backdrop.open { display: flex; }
+    .lightbox-img-stage {
+      max-width: min(1160px, 94vw); max-height: 74vh;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .lightbox-img-stage img {
+      max-width: 100%; max-height: 74vh; border-radius: 12px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.65); border: 1px solid rgba(255,255,255,0.16);
+      background: #121622;
+    }
+    .lightbox-bar {
+      margin-top: 14px; max-width: min(960px, 94vw); width: 100%;
+      background: rgba(20, 25, 38, 0.92); border: 1px solid rgba(255,255,255,0.14);
+      border-radius: 12px; padding: 12px 16px; color: #f1f4fa;
+      display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+    }
+    .lb-btn {
+      appearance: none; border: 1px solid rgba(255,255,255,0.22);
+      background: rgba(255,255,255,0.08); color: #fff;
+      font: 600 12px/1 'Roboto', sans-serif; padding: 8px 13px; border-radius: 8px;
+      cursor: pointer; text-decoration: none;
+    }
+    .lb-btn:hover { background: var(--ionity-purple); border-color: var(--ionity-purple); }
+
     @media (max-width: 1024px) {
       .orb-inspector { top: auto; left: 10px; right: 10px; bottom: 10px; width: auto; height: 42vh; }
       .orb-quick-strip { display: none; }
@@ -519,15 +580,17 @@
     </a>
 
     <nav class="tp-tabs" aria-label="Primary Sections">
-      <button class="tp-tab active" data-tab="orb" onclick="switchTab('orb')">🪐 3D Orb Network</button>
+      <button class="tp-tab active" data-tab="orb" onclick="switchTab('orb')">🪐 3D Orbs (14)</button>
+      <button class="tp-tab" data-tab="security" onclick="switchTab('security')">🛡️ Security (<span id="cntSecurity">18</span>)</button>
+      <button class="tp-tab" data-tab="gallery" onclick="switchTab('gallery')">🖼️ Gallery (<span id="cntGallery">291</span>)</button>
       <button class="tp-tab" data-tab="tree" onclick="switchTab('tree')">📁 Folder Tree &amp; Relations</button>
       <button class="tp-tab" data-tab="markets" onclick="switchTab('markets')">🌍 Markets (<span id="cntMarkets">13</span>)</button>
       <button class="tp-tab" data-tab="sites" onclick="switchTab('sites')">🌐 Websites (<span id="cntSites">37</span>)</button>
-      <button class="tp-tab" data-tab="socials" onclick="switchTab('socials')">👤 Socials (<span id="cntSocials">34</span>)</button>
-      <button class="tp-tab" data-tab="assets" onclick="switchTab('assets')">🎨 Official Logos &amp; Templates</button>
+      <button class="tp-tab" data-tab="socials" onclick="switchTab('socials')">👤 Socials (<span id="cntSocials">40</span>)</button>
+      <button class="tp-tab" data-tab="assets" onclick="switchTab('assets')">🎨 Logos &amp; Templates</button>
       <button class="tp-tab" data-tab="repos" onclick="switchTab('repos')">💻 GitHub (<span id="cntRepos">415</span>)</button>
-      <button class="tp-tab" data-tab="legal" onclick="switchTab('legal')">⚖️ All Licenses (<span id="cntLicenses">12</span>)</button>
-      <button class="tp-tab" data-tab="rag" onclick="switchTab('rag')">🤖 AI RAG API</button>
+      <button class="tp-tab" data-tab="legal" onclick="switchTab('legal')">⚖️ Licenses (<span id="cntLicenses">12</span>)</button>
+      <button class="tp-tab" data-tab="rag" onclick="switchTab('rag')">🤖 AI RAG</button>
     </nav>
 
     <div class="tp-actions">
@@ -549,8 +612,8 @@
       <div class="orb-hud-top">
         <div class="orb-breadcrumb-bar">
           <img src="/assets/official/ionity-favicon.svg" alt="" style="width:20px;height:20px;border-radius:5px;" />
-          <span class="orb-crumb" id="orbBreadcrumb">All 12 Ecosystem Orbs · Click an Orb to split into Sub-Orbs &amp; Sub-Items</span>
-          <button id="btnCollapseSplit" class="btn-collapse-split" onclick="collapseOrbSplit()">↺ Reset to All 12 Orbs</button>
+          <span class="orb-crumb" id="orbBreadcrumb">All 14 Ecosystem Orbs · Click an Orb to split into Sub-Orbs &amp; Sub-Items</span>
+          <button id="btnCollapseSplit" class="btn-collapse-split" onclick="collapseOrbSplit()">↺ Reset to All 14 Orbs</button>
         </div>
         <div class="orb-help-note">
           <strong>3-Level Deep Split + Uniform Relations:</strong> Click any <strong>Primary Orb</strong> to split Sub-Orbs &amp; highlight cross-related Orbs; click a <strong>Sub-Orb</strong> to split even deeper into <strong>Sub-Item Leaf Orbs</strong>.
@@ -814,6 +877,84 @@
     </div>
   </section>
 
+
+  <!-- =========================================================================
+       VIEW: SECURITY, ZERO-TRUST & CYBER DEFENSE (18 SYSTEMS — IP-SAFE POSTURE)
+       ========================================================================= -->
+  <section id="view-security" class="tp-view">
+    <div class="tp-container">
+      <div class="tp-section-hero">
+        <div>
+          <span class="tp-kicker">SOVEREIGN CYBERSECURITY · ZERO-TRUST · HARDWARE ISOLATION · CRYPTO PROVENANCE</span>
+          <h1>Security, Zero-Trust &amp; Cyber Defense Architecture (18 Systems)</h1>
+          <p>Comprehensive defense-in-depth engineering across DNS threat-shields, 4-zone anti-malware filers, passive out-of-band hardware guardians, developer-safe endpoint AV/VPN, mobile DNS/WireGuard firewalls, AES-256-GCM encryption, cryptographic OTA/SBOM signing, cloud tenant audits, and camera-free RF radar.</p>
+        </div>
+        <img class="tp-hero-crest" src="/assets/official/ionity-favicon.svg" alt="Ionity Security" />
+      </div>
+
+      <div class="tp-notice-banner">
+        <img src="/assets/icon-private-lock.svg" alt="IP Boundary" style="width:20px;height:20px;flex-shrink:0;" />
+        <div>
+          <strong>Strict IP &amp; Operational Security Boundary (Policy 986 AED):</strong> Capabilities, architectural layers, and compliance standards (<code>ISO/IEC 27001</code>, <code>NIST CSF 2.0</code>, <code>CIS v8.1</code>, <code>COBIT 2019</code>, <code>POPIA/FICA</code>) are documented publicly below without exposing proprietary source code, internal rulesets, network topologies, or cryptographic keys.
+        </div>
+      </div>
+
+      <div id="securityFilterBar" class="tp-filter-bar"></div>
+      <div id="securityContainer"></div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       VIEW: ALL-TIME VISUAL GALLERY (291 PUBLIC IMAGES · 2018–2026)
+       ========================================================================= -->
+  <section id="view-gallery" class="tp-view">
+    <div class="tp-container">
+      <div class="tp-section-hero">
+        <div>
+          <span class="tp-kicker">ALL-TIME PUBLIC VISUAL ARCHIVE (2018–2026) · ANTWERP DESIGNS · PEOPLEPERHOUR · GRAVATAR · IONITY</span>
+          <h1>All-Time Visual Gallery — Johan W. van Antwerp &amp; Antwerp Designs (291 Images)</h1>
+          <p>Complete chronological visual archive uniting founder portraits, all <strong>70 scraped PeoplePerHour ('van Antwerp Design')</strong> CAD/CAM, robotics &amp; IoT portfolio works, custom hardware PCBs, official crests, WoW addons/games, and all <strong>183 Gravatar Identity Hub</strong> uploads. Click any image for full-resolution Lightbox inspection.</p>
+        </div>
+        <img class="tp-hero-crest" src="https://dw3i9sxi97owk.cloudfront.net/uploads/036a7465b96948300d25d6c511239b5f.png" onerror="this.src='/assets/official/ionity-favicon.svg'" alt="van Antwerp Design" />
+      </div>
+
+      <div class="seg-card" style="margin-bottom:16px;">
+        <div class="seg-card-title" style="margin-bottom:5px;">⭐ PeoplePerHour ('van Antwerp Design') — Top Endorsed Rank 5 · 100% Rating · 70 Portfolio Works Scraped</div>
+        <div style="font-size:12.5px;color:var(--ionity-text-muted);line-height:1.55;">
+          Verified international 5-star CAD/CAM &amp; product engineering track record (2019–2025+): <em>Acoustic Speaker Cube 2D/3D CAD</em> (Saratoga, CA, USA) · <em>Engineering &amp; Product Design</em> (Lemont, IL, USA) · <em>Product Design with CAD</em> (Hannover, Germany) · <em>Building Product Design Consulting</em> (Douglasville, GA, USA) · <a href="http://pph.me/johanvanantwerp" target="_blank" rel="noopener" style="color:var(--ionity-purple);font-weight:600;">Open Live PeoplePerHour Profile ↗</a>
+        </div>
+      </div>
+
+      <div class="tp-filter-bar">
+        <div id="galleryChips" style="display:flex;gap:6px;flex-wrap:wrap;"></div>
+        <input id="gallerySearchInput" class="tp-inline-input" type="search" placeholder="Filter 291 images by keyword or year..." oninput="renderGalleryView()" />
+      </div>
+
+      <div id="galleryStatsLine" style="font-family:'Roboto Mono',monospace;font-size:12px;color:var(--ionity-text-muted);margin-bottom:14px;"></div>
+      <div id="galleryGrid" class="gal-grid"></div>
+    </div>
+  </section>
+
+  <!-- HIGH-RES LIGHTBOX VIEWER MODAL -->
+  <div id="lightboxBackdrop" class="lightbox-backdrop" onclick="if(event.target===this) closeLightbox()">
+    <div class="lightbox-img-stage">
+      <img id="lbImg" src="" alt="" />
+    </div>
+    <div class="lightbox-bar">
+      <div style="max-width:560px;">
+        <div id="lbTitle" style="font-weight:700;font-size:14px;"></div>
+        <div id="lbSub" style="font-family:'Roboto Mono',monospace;font-size:11px;color:#9da7bd;margin-top:3px;"></div>
+      </div>
+      <div style="display:flex;gap:7px;align-items:center;flex-wrap:wrap;">
+        <button class="lb-btn" onclick="stepLightbox(-1)">← Prev</button>
+        <button class="lb-btn" onclick="stepLightbox(1)">Next →</button>
+        <a id="lbSourceLink" class="lb-btn" href="#" target="_blank" rel="noopener">Source Page ↗</a>
+        <a id="lbFullLink" class="lb-btn" href="#" target="_blank" rel="noopener">Full-Res File ↗</a>
+        <button class="lb-btn" onclick="closeLightbox()">✕ Close</button>
+      </div>
+    </div>
+  </div>
+
   <!-- OFFICIAL RULES 991 & POLICY 986 FOOTER -->
   <footer class="tp-footer">
     <div class="tp-footer-inner">
@@ -908,6 +1049,126 @@
     document.getElementById("cntSocials").textContent = CORPUS.socials_directory.length;
     document.getElementById("cntRepos").textContent = CORPUS.all_repos.length;
     document.getElementById("cntLicenses").textContent = CORPUS.licenses_directory.length;
+
+    document.getElementById("cntSecurity").textContent = (CORPUS.security_directory || []).length;
+    document.getElementById("cntGallery").textContent = (CORPUS.gallery_directory || []).length;
+
+    // -------------------------------------------------------------------------
+    // POPULATE SECURITY & ZERO-TRUST VIEW (18 SYSTEMS — IP-SAFE)
+    // -------------------------------------------------------------------------
+    let activeSecDomain = "ALL";
+    function renderSecurityView() {
+      const secList = CORPUS.security_directory || [];
+      const domains = ["ALL", ...new Set(secList.map(s => s.domain))];
+      document.getElementById("securityFilterBar").innerHTML = domains.map(d =>
+        `<button class="tp-chip ${activeSecDomain===d?'active':''}" onclick="window.__setSecDom('${esc(d)}')">${esc(d === 'ALL' ? 'All 6 Security Domains (' + secList.length + ')' : d)}</button>`
+      ).join("");
+
+      const targetDoms = activeSecDomain === "ALL" ? domains.slice(1) : [activeSecDomain];
+      document.getElementById("securityContainer").innerHTML = targetDoms.map(d => {
+        const items = secList.filter(s => s.domain === d);
+        return `<h3 class="tp-group-heading">🛡️ ${esc(d)} (${items.length})</h3>
+          <div class="tp-grid">${items.map(s => `
+            <div class="tp-card">
+              <div>
+                <div class="tp-card-top">
+                  <span class="tp-card-title">${esc(s.name)}</span>
+                  <span class="tp-badge">${esc(s.code)}</span>
+                </div>
+                <div style="font-family:'Roboto Mono',monospace;font-size:11px;color:var(--ionity-purple);margin-bottom:6px;">${esc(s.posture)}</div>
+                <p class="tp-card-desc">${esc(s.summary)}</p>
+                <div style="display:flex;flex-wrap:wrap;gap:4px;margin-bottom:8px;">
+                  ${(s.standards || []).map(st => `<span class="seg-subchip">${esc(st)}</span>`).join("")}
+                </div>
+              </div>
+              <div class="tp-card-foot">
+                <span style="color:var(--ionity-text-subtle);font-size:10.5px;">🔒 ${esc(s.ip_note)}</span>
+                ${s.live_url ? `<a href="${esc(s.live_url)}" target="_blank" rel="noopener" style="color:var(--ionity-purple);font-weight:700;text-decoration:none;white-space:nowrap;">Portal ↗</a>` : ""}
+              </div>
+            </div>`).join("")}</div>`;
+      }).join("");
+    }
+    window.__setSecDom = (d) => { activeSecDomain = d; renderSecurityView(); };
+    renderSecurityView();
+
+    // -------------------------------------------------------------------------
+    // POPULATE ALL-TIME VISUAL GALLERY (291 IMAGES) + LIGHTBOX VIEWER
+    // -------------------------------------------------------------------------
+    let activeGalCol = "ALL";
+    let currentFilteredGallery = [];
+    let currentLbIndex = 0;
+
+    function buildGalleryChips() {
+      const gal = CORPUS.gallery_directory || [];
+      const cols = ["ALL", ...new Set(gal.map(g => g.collection))];
+      document.getElementById("galleryChips").innerHTML = cols.map(c => {
+        const cnt = c === "ALL" ? gal.length : gal.filter(x => x.collection === c).length;
+        const shortC = c === "ALL" ? `All Images (${cnt})` : `${c.replace(/^\d+\s*·\s*/, '')} (${cnt})`;
+        return `<button class="tp-chip ${activeGalCol===c?'active':''}" onclick="window.__setGalCol('${esc(c)}')">${esc(shortC)}</button>`;
+      }).join("");
+    }
+
+    window.renderGalleryView = function() {
+      buildGalleryChips();
+      const gal = CORPUS.gallery_directory || [];
+      const q = (document.getElementById("gallerySearchInput").value || "").trim().toLowerCase();
+      currentFilteredGallery = gal.filter(it => {
+        if (activeGalCol !== "ALL" && it.collection !== activeGalCol) return false;
+        if (q && !(it.title + " " + it.collection + " " + it.era + " " + it.source_label).toLowerCase().includes(q)) return false;
+        return true;
+      });
+      document.getElementById("galleryStatsLine").textContent = `Showing ${currentFilteredGallery.length} of ${gal.length} verified all-time public images (Click any card for high-resolution Lightbox)`;
+      document.getElementById("galleryGrid").innerHTML = currentFilteredGallery.map((it, idx) => `
+        <div class="gal-card" onclick="openLightbox(${idx})">
+          <div class="gal-thumb-wrap">
+            <img loading="lazy" src="${esc(it.thumb_url)}" onerror="this.src='/assets/official/ionity-favicon.svg'" alt="${esc(it.title)}" />
+            <span class="gal-era-pill">${esc(it.era)}</span>
+          </div>
+          <div class="gal-meta">
+            <div class="gal-title">${esc(it.title)}</div>
+            <div class="gal-src">${esc(it.source_label)} ${it.dims ? '· ' + esc(it.dims) : ''}</div>
+          </div>
+        </div>
+      `).join("");
+    };
+
+    window.__setGalCol = function(col) {
+      activeGalCol = col;
+      window.renderGalleryView();
+    };
+    window.jumpToGalleryCollection = function(col) {
+      activeGalCol = col || "ALL";
+      window.switchTab("gallery");
+      window.renderGalleryView();
+    };
+
+    window.openLightbox = function(idx) {
+      if (!currentFilteredGallery.length) return;
+      currentLbIndex = (idx + currentFilteredGallery.length) % currentFilteredGallery.length;
+      const it = currentFilteredGallery[currentLbIndex];
+      document.getElementById("lbImg").src = it.full_url;
+      document.getElementById("lbTitle").textContent = `${it.title} (${currentLbIndex + 1} / ${currentFilteredGallery.length})`;
+      document.getElementById("lbSub").textContent = `${it.collection} · Era: ${it.era} · Source: ${it.source_label}`;
+      document.getElementById("lbSourceLink").href = it.source_url || it.full_url;
+      document.getElementById("lbFullLink").href = it.full_url;
+      document.getElementById("lightboxBackdrop").classList.add("open");
+      sendTrackerBeacon("gallery_lightbox", it.id, it.title.slice(0, 60));
+    };
+    window.closeLightbox = function() {
+      document.getElementById("lightboxBackdrop").classList.remove("open");
+      document.getElementById("lbImg").src = "";
+    };
+    window.stepLightbox = function(delta) {
+      window.openLightbox(currentLbIndex + delta);
+    };
+    document.addEventListener("keydown", (e) => {
+      if (!document.getElementById("lightboxBackdrop").classList.contains("open")) return;
+      if (e.key === "Escape") window.closeLightbox();
+      if (e.key === "ArrowRight") window.stepLightbox(1);
+      if (e.key === "ArrowLeft") window.stepLightbox(-1);
+    });
+    window.renderGalleryView();
+
 
     function getCookie(name) {
       const m = document.cookie.match(new RegExp("(^| )" + name + "=([^;]+)"));
@@ -1589,6 +1850,8 @@
       const actionRow = document.getElementById("inspActionRow");
       if (node.action_tab) {
         const labels = {
+          security: `Open Full Security & Zero-Trust Hub (${(CORPUS.security_directory||[]).length} Systems) →`,
+          gallery: `Open All-Time Visual Gallery (${(CORPUS.gallery_directory||[]).length} Images) →`,
           markets: `Open Full 13 Markets & 6 Global Corridors →`,
           sites: `Open All ${CORPUS.sites_directory.length} Websites & Cloud Portals →`,
           socials: `Open All ${CORPUS.socials_directory.length} Socials & Profiles →`,
@@ -1612,6 +1875,7 @@
                 : `<span class="seg-subchip" title="${esc(sn.detail)}">🔹 ${esc(sn.label)}</span>`
             ).join("")}</div>`
           : "";
+        const galBtn = seg.filter_collection ? `<button class="tp-btn-secondary" style="margin-top:8px;padding:6px 10px;font-size:11px;width:100%;justify-content:center;" onclick="jumpToGalleryCollection('${esc(seg.filter_collection)}')">View Collection in Full Gallery Grid →</button>` : '';
         const orgBtn = seg.filter_org
           ? `<button class="tp-btn-secondary" style="margin-top:8px;padding:6px 10px;font-size:11px;width:100%;justify-content:center;" onclick="jumpToOrgRepos('${esc(seg.filter_org)}')">Browse All ${esc(seg.filter_org)} Repos →</button>`
           : "";
@@ -1622,7 +1886,7 @@
           </div>
           <ul class="seg-bullets">${seg.bullets.slice(0, 7).map(b => `<li>${linkifyBullet(b)}</li>`).join("")}</ul>
           ${subChips}
-          ${orgBtn}
+          ${orgBtn}${galBtn}
         </div>`;
       }).join("");
 
@@ -1649,7 +1913,7 @@
         o.userData.labelEl.classList.toggle("is-related", oid !== node.id && relSet.has(oid));
       });
 
-      document.getElementById("orbBreadcrumb").textContent = `All 12 Orbs  ›  ${node.short_label} (Split into ${node.segments.length} Sub-Orbs · Click a Sub-Orb for Level-3 Sub-Items)`;
+      document.getElementById("orbBreadcrumb").textContent = `All 14 Orbs  ›  ${node.short_label} (Split into ${node.segments.length} Sub-Orbs · Click a Sub-Orb for Level-3 Sub-Items)`;
       document.getElementById("btnCollapseSplit").classList.add("visible");
 
       // Draw Uniform Cross-Relation Arcs to Related Primary Orbs!
@@ -1732,7 +1996,7 @@
     function selectAndSplitLevel3SubOrb(node, seg, childOrb) {
       clearLeafOrbs();
       activeChildOrbs.forEach(c => c.userData.labelEl.classList.toggle("is-selected", c === childOrb));
-      document.getElementById("orbBreadcrumb").textContent = `All 12 Orbs  ›  ${node.short_label}  ›  ${seg.title}`;
+      document.getElementById("orbBreadcrumb").textContent = `All 14 Orbs  ›  ${node.short_label}  ›  ${seg.title}`;
       renderInspectorForNode(node, seg.id);
       sendTrackerBeacon("orb_split_L3", seg.id, seg.title);
 
@@ -1805,7 +2069,7 @@
         o.userData.labelEl.classList.remove("is-selected");
         o.userData.labelEl.classList.remove("is-related");
       });
-      document.getElementById("orbBreadcrumb").textContent = "All 12 Ecosystem Orbs · Click an Orb to split into Sub-Orbs & Sub-Items";
+      document.getElementById("orbBreadcrumb").textContent = "All 14 Ecosystem Orbs · Click an Orb to split into Sub-Orbs & Sub-Items";
       document.getElementById("btnCollapseSplit").classList.remove("visible");
       cameraTween = {
         fromPos: camera.position.clone(),

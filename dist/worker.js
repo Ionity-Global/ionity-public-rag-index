@@ -5,8 +5,8 @@ var __name = (target, value) => __defProp(target, "name", { value, configurable:
 var public_corpus_default = {
   gateway: "https://index.ionity.co.za",
   name: "Ionity Public RAG, Uniform Relations & 3D Ecosystem Index",
-  version: "1.3.0",
-  compiled_at: "2026-12-20T15:00:00+02:00",
+  version: "1.4.0",
+  compiled_at: "2026-12-20T15:25:00+02:00",
   governance: "Policy 986 AED v7.3.1 | License AED 900 / AED 990 | RULES 991",
   subject: {
     name: "Johan Wilhelm van Antwerp",
@@ -17,19 +17,22 @@ var public_corpus_default = {
     contact: "ai@ionity.today"
   },
   counts: {
-    orb_categories: 12,
+    orb_categories: 14,
+    security_systems: 18,
+    gallery_images_alltime: 291,
+    peopleperhour_portfolio_images: 70,
+    gravatar_gallery_images: 183,
     markets_entered: 13,
     geographic_corridors: 6,
     licenses_and_policies: 12,
     official_logos: 10,
-    uniform_relations_flagships: 15,
     live_sites_and_portals: 37,
-    social_and_dev_profiles: 34,
+    social_and_dev_profiles: 40,
     total_github_repos: 415,
     public_clickable_repos: 242,
     private_nonclickable_repos: 173,
     total_github_gists: 11,
-    total_rag_entries: 558
+    total_rag_entries: 588
   },
   official_logos: [
     {
@@ -783,7 +786,7 @@ var public_corpus_default = {
   folder_tree: {
     name: "index.ionity.co.za/",
     type: "root",
-    meta: "Ionity Public RAG & 3D Ecosystem Index v1.3.0 (Policy 986 AED v7.3.1)",
+    meta: "Ionity Public RAG, Security & All-Time Gallery Index v1.4.0 (291 Images \xB7 18 Security Systems)",
     children: [
       {
         name: "00_identity_and_credentials/",
@@ -832,7 +835,7 @@ var public_corpus_default = {
             ]
           },
           {
-            name: "qualifications_trade_mastery_6_pillar_stac/",
+            name: "qualifications_trade_mastery_6_pillar_stack/",
             type: "subfolder",
             meta: "Qualifications, Trade Mastery & 6-Pillar Stack",
             url: "https://www.credly.com/users/antwerpdesigns/",
@@ -872,7 +875,7 @@ var public_corpus_default = {
             ]
           },
           {
-            name: "career_timeline_1990_2027_16_landmark_dist/",
+            name: "career_timeline_1990_2027_16_landmark_distin/",
             type: "subfolder",
             meta: "Career Timeline (1990\u20132027) & 16 Landmark Distinctions",
             url: "https://www.linkedin.com/in/johanvanantwerp",
@@ -920,7 +923,7 @@ var public_corpus_default = {
         orb_id: "markets",
         children: [
           {
-            name: "industrial_mining_energy_aerospace_automot/",
+            name: "industrial_mining_energy_aerospace_automotiv/",
             type: "subfolder",
             meta: "Industrial, Mining, Energy, Aerospace & Automotive (5 Sectors)",
             url: "https://www.ionity.co.za",
@@ -960,7 +963,7 @@ var public_corpus_default = {
             ]
           },
           {
-            name: "medical_defence_cyber_guarding_legal_tax_g/",
+            name: "medical_defence_cyber_guarding_legal_tax_gov/",
             type: "subfolder",
             meta: "Medical, Defence/Cyber, Guarding, Legal/Tax & Government (5 Sectors)",
             url: "https://taxpilot.co.za",
@@ -1000,7 +1003,7 @@ var public_corpus_default = {
             ]
           },
           {
-            name: "fintech_education_agritech_6_global_delive/",
+            name: "fintech_education_agritech_6_global_delivery/",
             type: "subfolder",
             meta: "Fintech, Education, AgriTech & 6 Global Delivery Corridors",
             url: "https://www.ionity.world",
@@ -1276,7 +1279,7 @@ var public_corpus_default = {
       {
         name: "03_social_media_and_profiles/",
         type: "folder",
-        meta: "Social Media & Profiles (34) (5 sub-folders)",
+        meta: "Social Media & Profiles (40) (5 sub-folders)",
         orb_id: "socials",
         children: [
           {
@@ -1560,7 +1563,7 @@ var public_corpus_default = {
         orb_id: "templates",
         children: [
           {
-            name: "official_ionity_aedi_antwerp_designs_logos/",
+            name: "official_ionity_aedi_antwerp_designs_logos_1/",
             type: "subfolder",
             meta: "Official Ionity, AEDI & Antwerp Designs Logos (10+ Marks)",
             url: "https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/",
@@ -1600,7 +1603,7 @@ var public_corpus_default = {
             ]
           },
           {
-            name: "official_word_templates_docx_architecture_/",
+            name: "official_word_templates_docx_architecture_st/",
             type: "subfolder",
             meta: "Official Word Templates (.DOCX) & Architecture Standards (.PDF)",
             url: "https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/06-documents/template-2026-offical-v1-1-1.docx",
@@ -1640,7 +1643,7 @@ var public_corpus_default = {
             ]
           },
           {
-            name: "design_tokens_css_scss_json_ts_yaml_citati/",
+            name: "design_tokens_css_scss_json_ts_yaml_citation/",
             type: "subfolder",
             meta: "Design Tokens (CSS/SCSS/JSON/TS/YAML) & CITATION.cff",
             url: "https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/08-brand-system/ionity-tokens.css",
@@ -1672,7 +1675,7 @@ var public_corpus_default = {
         orb_id: "governance",
         children: [
           {
-            name: "policy_986_aed_license_aed_900_990_haas_eu/",
+            name: "policy_986_aed_license_aed_900_990_haas_eula/",
             type: "subfolder",
             meta: "Policy 986 AED, License AED 900 / 990 & HaaS EULA",
             url: "https://index.ionity.co.za/policy-986",
@@ -1720,7 +1723,7 @@ var public_corpus_default = {
             ]
           },
           {
-            name: "open_source_creative_commons_rtp_nft_signi/",
+            name: "open_source_creative_commons_rtp_nft_signing/",
             type: "subfolder",
             meta: "Open-Source, Creative Commons, RTP-NFT & Signing Rules",
             url: "https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/06-documents/license-ionity-global.txt",
@@ -1776,7 +1779,7 @@ var public_corpus_default = {
             ]
           },
           {
-            name: "10_step_pddp_12_aedi_ai_principles_wipo_ai/",
+            name: "10_step_pddp_12_aedi_ai_principles_wipo_aiii/",
             type: "subfolder",
             meta: "10-Step PDDP, 12 AEDI AI Principles & WIPO AIII Focus",
             url: "https://orcid.org/0009-0005-7181-0347",
@@ -1816,7 +1819,7 @@ var public_corpus_default = {
         orb_id: "sovereign_ai",
         children: [
           {
-            name: "hosts_1_4_sovereign_cluster_491_491_securi/",
+            name: "hosts_1_4_sovereign_cluster_491_491_security/",
             type: "subfolder",
             meta: "Hosts 1\u20134 Sovereign Cluster (491/491 Security Tests)",
             url: "https://mcp-mem.ionity.co.za",
@@ -1856,7 +1859,7 @@ var public_corpus_default = {
             ]
           },
           {
-            name: "enterprise_mcp_servers_6_stage_aedi_traini/",
+            name: "enterprise_mcp_servers_6_stage_aedi_training/",
             type: "subfolder",
             meta: "Enterprise MCP Servers & 6-Stage AEDI Training Pipeline",
             url: "https://mcp-mem.ionity.co.za",
@@ -1896,7 +1899,7 @@ var public_corpus_default = {
         orb_id: "hardware",
         children: [
           {
-            name: "edge_ai_motherboards_energy_pcbs_micro_col/",
+            name: "edge_ai_motherboards_energy_pcbs_micro_coloc/",
             type: "subfolder",
             meta: "Edge AI Motherboards, Energy PCBs & Micro-Colocation",
             url: "https://github.com/Ionity-Global/Ionity-EDGE-VIEW",
@@ -1936,7 +1939,7 @@ var public_corpus_default = {
             ]
           },
           {
-            name: "camera_free_csi_mmwave_radar_lidar_medical/",
+            name: "camera_free_csi_mmwave_radar_lidar_medical_3/",
             type: "subfolder",
             meta: "Camera-Free CSI/mmWave Radar, LiDAR, Medical & 3D CAD",
             url: "https://github.com/Antwerp-Ecosystem-Designs-Ionity/AEDI-CSI--RuView-",
@@ -1984,7 +1987,7 @@ var public_corpus_default = {
         orb_id: "software",
         children: [
           {
-            name: "cloud_saas_clinical_pwas_operations_suites/",
+            name: "cloud_saas_clinical_pwas_operations_suites_1/",
             type: "subfolder",
             meta: "Cloud SaaS, Clinical PWAs & Operations Suites (11)",
             url: "https://taxpilot.co.za",
@@ -2024,7 +2027,7 @@ var public_corpus_default = {
             ]
           },
           {
-            name: "endpoint_security_desktop_utilities_offlin/",
+            name: "endpoint_security_desktop_utilities_offline_/",
             type: "subfolder",
             meta: "Endpoint Security, Desktop Utilities & Offline Mobile Apps (14)",
             url: "https://github.com/AntwerpDesignsIonity/FANZi",
@@ -2344,7 +2347,7 @@ var public_corpus_default = {
         orb_id: "games",
         children: [
           {
-            name: "original_games_world_of_warcraft_addon_sui/",
+            name: "original_games_world_of_warcraft_addon_suite/",
             type: "subfolder",
             meta: "Original Games & World of Warcraft Addon Suite",
             url: "https://ionity.fun",
@@ -2376,7 +2379,7 @@ var public_corpus_default = {
             ]
           },
           {
-            name: "5_authored_books_philosophical_treatises_2/",
+            name: "5_authored_books_philosophical_treatises_201/",
             type: "subfolder",
             meta: "5 Authored Books & Philosophical Treatises (2019\u20132026)",
             url: "https://orcid.org/0009-0005-7181-0347",
@@ -2416,7 +2419,7 @@ var public_corpus_default = {
         orb_id: "rag_api",
         children: [
           {
-            name: "machine_readable_ai_discovery_llms_txt_llm/",
+            name: "machine_readable_ai_discovery_llms_txt_llms_/",
             type: "subfolder",
             meta: "Machine-Readable AI Discovery (/llms.txt, /llms-full.txt, /ai.txt)",
             url: "https://index.ionity.co.za/llms.txt",
@@ -2440,7 +2443,7 @@ var public_corpus_default = {
             ]
           },
           {
-            name: "structured_json_feeds_api_rag_api_tree_api/",
+            name: "structured_json_feeds_api_rag_api_tree_api_m/",
             type: "subfolder",
             meta: "Structured JSON Feeds (/api/rag, /api/tree, /api/markets, /api/licenses)",
             url: "https://index.ionity.co.za/api/rag?q=markets+licenses+logos",
@@ -2464,10 +2467,506 @@ var public_corpus_default = {
             ]
           }
         ]
+      },
+      {
+        name: "12_security_cyber_defense_and_zero_trust/",
+        type: "folder",
+        meta: "Security, Zero-Trust & Cyber Defense (18 Systems) (6 sub-folders)",
+        orb_id: "security",
+        children: [
+          {
+            name: "01_dns_perimeter_threat_shield_defense/",
+            type: "subfolder",
+            meta: "01 \xB7 DNS, Perimeter & Threat-Shield Defense",
+            url: "https://github.com/AntwerpDesignsIonity/ssh-log-cli",
+            children: [
+              {
+                name: "MCP-SERVER-BLACKHOLE.node",
+                type: "file",
+                label: "MCP-SERVER-BLACKHOLE",
+                meta: "On-Premises / Sovereign Edge \xB7 491/491 Automated Security Tests Passed \xB7 IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900",
+                url: null,
+                clickable: false
+              },
+              {
+                name: "INOT-MCP3-FilerShield.node",
+                type: "file",
+                label: "INOT-MCP3-FilerShield",
+                meta: "Quarantine-First Storage & Ransomware Defense \xB7 IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900",
+                url: null,
+                clickable: false
+              },
+              {
+                name: "Suricata_IDS_IPS_SSH_Audit_Telemetry_Cloudflare_Edge_Defense.link",
+                type: "file",
+                label: "Suricata IDS/IPS, SSH Audit Telemetry & Cloudflare Edge Defense",
+                meta: "Network Intrusion Detection & Edge WAF/DDoS Hardening \xB7 Public open-source forks + private production rule configurations (Policy 986 AED).",
+                url: "https://github.com/AntwerpDesignsIonity/ssh-log-cli",
+                clickable: true
+              }
+            ]
+          },
+          {
+            name: "02_passive_air_gapped_hardware_isolation_app/",
+            type: "subfolder",
+            meta: "02 \xB7 Passive Air-Gapped & Hardware Isolation Appliances",
+            url: "https://index.ionity.co.za/policy-986",
+            children: [
+              {
+                name: "Project_NETZER.node",
+                type: "file",
+                label: "Project NETZER",
+                meta: "Zero-Inline Attack Surface \xB7 Out-of-Band Private-APN Telemetry \xB7 IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900",
+                url: null,
+                clickable: false
+              },
+              {
+                name: "Ionity_Gate_Flame_ESP32-MCP_Privacy_Appliance.node",
+                type: "file",
+                label: "Ionity Gate^Flame & ESP32-MCP Privacy Appliance",
+                meta: "Custom-Machined Hardware Privacy & Passive DNS Guardian \xB7 IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900",
+                url: null,
+                clickable: false
+              },
+              {
+                name: "Cerberus-4_Multi-MCU_Gateway_Physical_USB_Security_Key.node",
+                type: "file",
+                label: "Cerberus-4 Multi-MCU Gateway & Physical USB Security Key",
+                meta: "Hardware-Isolated Multi-Controller & Physical Token Gating \xB7 IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900",
+                url: null,
+                clickable: false
+              }
+            ]
+          },
+          {
+            name: "03_endpoint_mobile_vpn_sovereign_browser_sec/",
+            type: "subfolder",
+            meta: "03 \xB7 Endpoint, Mobile, VPN & Sovereign Browser Security",
+            url: "https://dome.ionity.co.za",
+            children: [
+              {
+                name: "DOME_Guard_DOME_VPN_Endpoint_Security_Suite.link",
+                type: "file",
+                label: "DOME Guard + DOME VPN Endpoint Security Suite",
+                meta: "Quarantine-First Developer-Safe AV/EDR & Encrypted VPN \xB7 IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900",
+                url: "https://dome.ionity.co.za",
+                clickable: true
+              },
+              {
+                name: "Ionity_Shield.node",
+                type: "file",
+                label: "Ionity Shield",
+                meta: "On-Device Mobile DNS Firewall & Encrypted Tunnel Relay \xB7 IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900",
+                url: null,
+                clickable: false
+              },
+              {
+                name: "IONITY_Global_Framework_Sovereign_Browser_Ionity_SSO.link",
+                type: "file",
+                label: "IONITY Global Framework Sovereign Browser & Ionity SSO",
+                meta: "Zero-Cookie Browser Shell & Federated Identity Gateway \xB7 IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900",
+                url: "https://sso.ionity.co.za",
+                clickable: true
+              }
+            ]
+          },
+          {
+            name: "04_cryptography_code_signing_tamper_evident_/",
+            type: "subfolder",
+            meta: "04 \xB7 Cryptography, Code Signing & Tamper-Evident Provenance",
+            url: "https://index.ionity.co.za/policy-986",
+            children: [
+              {
+                name: "Cryptonic_AES-256-GCM_Encryption_Document_Lock_Suite.node",
+                type: "file",
+                label: "Cryptonic AES-256-GCM Encryption & Document Lock Suite",
+                meta: "Authenticated Desktop File & Office Document Encryption \xB7 IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900",
+                url: null,
+                clickable: false
+              },
+              {
+                name: "Signed_Atomic_OTA.link",
+                type: "file",
+                label: "Signed Atomic OTA",
+                meta: "End-to-End Supply-Chain & Firmware Integrity \xB7 Public verification keys published in Policy 986 AED; private signing keys offline/hardware-isolated.",
+                url: "https://index.ionity.co.za/policy-986",
+                clickable: true
+              },
+              {
+                name: "AiD_Steganographic_Sigil_StripIT_Metadata_Sanitizer.node",
+                type: "file",
+                label: "AiD Steganographic Sigil & StripIT Metadata Sanitizer",
+                meta: "Digital Asset Attribution & Pre-Release Privacy Scrubbing \xB7 IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900",
+                url: null,
+                clickable: false
+              }
+            ]
+          },
+          {
+            name: "05_enterprise_cloud_security_audits_regulato/",
+            type: "subfolder",
+            meta: "05 \xB7 Enterprise Cloud Security Audits & Regulatory Compliance",
+            url: "https://www.ionity.co.za",
+            children: [
+              {
+                name: "IA-MCP_v4_Enterprise_Cloud_IAM_Tenant_Security_Auditor.node",
+                type: "file",
+                label: "IA-MCP v4 Enterprise Cloud, IAM & Tenant Security Auditor",
+                meta: "Evidence-First Multi-Cloud & Governance Assessment \xB7 IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900",
+                url: null,
+                clickable: false
+              },
+              {
+                name: "Ionity_WebAudit_Edge_Micro-Audit.link",
+                type: "file",
+                label: "Ionity WebAudit & Edge Micro-Audit",
+                meta: "Automated External Attack-Surface & TLS/Header Diagnostics \xB7 IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900",
+                url: "https://www.ionity.co.za",
+                clickable: true
+              },
+              {
+                name: "POPIA_FICA_14-Control_Coldline_WORM_Vaults_KYB_Verification.link",
+                type: "file",
+                label: "POPIA / FICA 14-Control Coldline WORM Vaults & KYB Verification",
+                meta: "Sovereign South African Data Residency (africa-south1) \xB7 IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900",
+                url: "https://sally.ionity.co.za",
+                clickable: true
+              }
+            ]
+          },
+          {
+            name: "06_camera_free_physical_security_guarding_ci/",
+            type: "subfolder",
+            meta: "06 \xB7 Camera-Free Physical Security, Guarding & Civic Safety",
+            url: "https://github.com/Antwerp-Ecosystem-Designs-Ionity/AEDI-CSI--RuView-",
+            children: [
+              {
+                name: "Camera-Free_RF_Intrusion_Presence_Radar.link",
+                type: "file",
+                label: "Camera-Free RF Intrusion & Presence Radar",
+                meta: "100% Zero-Camera Visual Privacy by Design \xB7 Public RuView research repo + proprietary field calibration & firmware (Policy 986 AED).",
+                url: "https://github.com/Antwerp-Ecosystem-Designs-Ionity/AEDI-CSI--RuView-",
+                clickable: true
+              },
+              {
+                name: "Ndaka_Command_Physical_Guarding_Suite.node",
+                type: "file",
+                label: "Ndaka Command Physical Guarding Suite",
+                meta: "Tamper-Evident Physical Security Operations \xB7 IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900",
+                url: null,
+                clickable: false
+              },
+              {
+                name: "Flora_Biometric_Safety_Vault_Pathfinder_CACH_OUT.link",
+                type: "file",
+                label: "Flora Biometric Safety Vault, Pathfinder & CACH OUT",
+                meta: "Personal Safety, Forensic Evidence Capture & Consent Geolocation \xB7 IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900",
+                url: "https://github.com/Ionity-Global/pathfinder-android",
+                clickable: true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        name: "13_alltime_visual_gallery_2018_2026/",
+        type: "folder",
+        meta: "All-Time Visual Gallery (291 Images \xB7 2018\u20132026) (6 sub-folders)",
+        orb_id: "gallery",
+        children: [
+          {
+            name: "01_johan_w_van_antwerp_portraits_origins_9_i/",
+            type: "subfolder",
+            meta: "01 \xB7 Johan W. van Antwerp Portraits & Origins (9 Images)",
+            url: "https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/05-team/johan-wilhelm-van-antwerp/",
+            children: [
+              {
+                name: "Official_Executive_Master_Port.link",
+                type: "file",
+                label: "Official Executive Master Port",
+                meta: "2026 \xB7 ionity-assets Official",
+                url: "https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/05-team/johan-wilhelm-van-antwerp/johan-portrait-master.png",
+                clickable: true
+              },
+              {
+                name: "Johan_Wilhelm_van_Antwerp_51.link",
+                type: "file",
+                label: "Johan Wilhelm van Antwerp \u2014 51",
+                meta: "2026 \xB7 ionity-assets Official",
+                url: "https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/05-team/johan-wilhelm-van-antwerp/johan-portrait-2048.png",
+                clickable: true
+              },
+              {
+                name: "Johan_Origin_Retro_8-Bit_Mak.link",
+                type: "file",
+                label: "Johan Origin Retro 8-Bit / Mak",
+                meta: "2025\u20132026 \xB7 ionity-assets Official",
+                url: "https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/05-team/johan-wilhelm-van-antwerp/johan-origin-retro.png",
+                clickable: true
+              },
+              {
+                name: "Buy_Me_a_Coffee_Creator_Portra.link",
+                type: "file",
+                label: "Buy Me a Coffee Creator Portra",
+                meta: "2026 \xB7 Buy Me a Coffee",
+                url: "https://cdn.buymeacoffee.com/uploads/profile_pictures/2026/10/oJJoYMIZFLhlqUQP.jpg@300w_0e.webp",
+                clickable: true
+              },
+              {
+                name: "Buy_Me_a_Coffee_Official_Wide.link",
+                type: "file",
+                label: "Buy Me a Coffee Official Wide ",
+                meta: "2025 \xB7 Buy Me a Coffee",
+                url: "https://cdn.buymeacoffee.com/uploads/cover_images/2025/12/r4oshMSF7wt5aUxuBh5kcTbzlr84olcuXgsCvJET.jpg@1920w_0e_90q.webp",
+                clickable: true
+              }
+            ]
+          },
+          {
+            name: "02_antwerp_designs_70_peopleperhour_cad_robo/",
+            type: "subfolder",
+            meta: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works (70 Images)",
+            url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+            children: [
+              {
+                name: "Antwerp_Designs_Portfolio_01.link",
+                type: "file",
+                label: "Antwerp Designs Portfolio #01 ",
+                meta: "2018\u20132025 \xB7 PeoplePerHour Portfolio (van Antwerp Design)",
+                url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/7a394d562f46e90f15fca68d6aa8b1ee.png",
+                clickable: true
+              },
+              {
+                name: "Antwerp_Designs_Portfolio_02.link",
+                type: "file",
+                label: "Antwerp Designs Portfolio #02 ",
+                meta: "2018\u20132025 \xB7 PeoplePerHour Portfolio (van Antwerp Design)",
+                url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/62f0db7f0a52806027ddab3a7dc926c9.png",
+                clickable: true
+              },
+              {
+                name: "Antwerp_Designs_Portfolio_03.link",
+                type: "file",
+                label: "Antwerp Designs Portfolio #03 ",
+                meta: "2018\u20132025 \xB7 PeoplePerHour Portfolio (van Antwerp Design)",
+                url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/a45decd2bb355ef7e67ebd7871cea80f.png",
+                clickable: true
+              },
+              {
+                name: "Antwerp_Designs_Portfolio_04.link",
+                type: "file",
+                label: "Antwerp Designs Portfolio #04 ",
+                meta: "2018\u20132025 \xB7 PeoplePerHour Portfolio (van Antwerp Design)",
+                url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/beb09eada72b085d6a11e13dbc13a66a.jpg",
+                clickable: true
+              },
+              {
+                name: "Antwerp_Designs_Portfolio_05.link",
+                type: "file",
+                label: "Antwerp Designs Portfolio #05 ",
+                meta: "2018\u20132025 \xB7 PeoplePerHour Portfolio (van Antwerp Design)",
+                url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/3aee2c2db431004d2bd065857de82913.jpeg",
+                clickable: true
+              }
+            ]
+          },
+          {
+            name: "03_hardware_edge_ai_nodes_4k_engineering_art/",
+            type: "subfolder",
+            meta: "03 \xB7 Hardware, Edge AI Nodes & 4K Engineering Art (9 Images)",
+            url: "https://www.ionity.co.za",
+            children: [
+              {
+                name: "AI-M_Edge_Motherboard_Sensin.link",
+                type: "file",
+                label: "AI-M Edge Motherboard & Sensin",
+                meta: "2026 \xB7 Ionity & Antwerp Hardware Vault",
+                url: "https://ionity-global-pty-ltd.github.io/ionity-assets/media/images/aedi-ionity-offical-werbsite/assets/v2/img/hero-aim-board.webp",
+                clickable: true
+              },
+              {
+                name: "AEDI_Edge_Node_Hardware_Poster.link",
+                type: "file",
+                label: "AEDI Edge Node Hardware Poster",
+                meta: "2026 \xB7 Ionity & Antwerp Hardware Vault",
+                url: "https://ionity.co.za/assets/img/aedi-edge-node-poster.webp",
+                clickable: true
+              },
+              {
+                name: "AEDI_Real-Time_Telemetry_CMM.link",
+                type: "file",
+                label: "AEDI Real-Time Telemetry & CMM",
+                meta: "2026 \xB7 Ionity & Antwerp Hardware Vault",
+                url: "https://ionity-global-pty-ltd.github.io/ionity-assets/media/images/aedi-ionity-offical-werbsite/assets/v2/img/hero-dashboard.webp",
+                clickable: true
+              },
+              {
+                name: "Antwerp_Designs_IoT_Product.link",
+                type: "file",
+                label: "Antwerp Designs IoT & Product ",
+                meta: "2025 \xB7 Ionity & Antwerp Hardware Vault",
+                url: "https://cdn.buymeacoffee.com/uploads/gallery/9524570/2025-12-10/IoT_Johan_Wilhelm_van_Antwerp_.t3IonityAntwerpdesignsCenturion_South_Africa._Product_design_servicesionity.worldengineering.__31312312312.png",
+                clickable: true
+              },
+              {
+                name: "Antwerp_Designs_IoT_Product.link",
+                type: "file",
+                label: "Antwerp Designs IoT & Product ",
+                meta: "2025 \xB7 Ionity & Antwerp Hardware Vault",
+                url: "https://cdn.buymeacoffee.com/uploads/gallery/9524570/2025-12-10/IoT_Johan_Wilhelm_van_Antwerp_.t3IonityAntwerpdesignsCenturion_South_Africa._Product_design_servicesionity.worldengineering.123123123123145.png",
+                clickable: true
+              }
+            ]
+          },
+          {
+            name: "04_official_brand_crests_motion_team_cards_1/",
+            type: "subfolder",
+            meta: "04 \xB7 Official Brand Crests, Motion & Team Cards (10 Images)",
+            url: "https://ionity-global-pty-ltd.github.io/ionity-assets/",
+            children: [
+              {
+                name: "Unified_Heritage_Crest_AEDi.link",
+                type: "file",
+                label: "Unified Heritage Crest: AEDi \xB7",
+                meta: "2018\u20132026 \xB7 ionity-assets Business Pack",
+                url: "https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/aedi-antwerp-designs-ionity-global.png",
+                clickable: true
+              },
+              {
+                name: "Ionity_Global_Pty_Ltd_Offici.link",
+                type: "file",
+                label: "Ionity Global (Pty) Ltd Offici",
+                meta: "2026 \xB7 ionity-assets Business Pack",
+                url: "https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-global-pty-ltd-transparent-1000.png",
+                clickable: true
+              },
+              {
+                name: "Ionity_Ecosystems_Eagle_Crest.link",
+                type: "file",
+                label: "Ionity Ecosystems Eagle Crest ",
+                meta: "2026 \xB7 ionity-assets Business Pack",
+                url: "https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/02-marks/ionity-ecosystems-eagle.png",
+                clickable: true
+              },
+              {
+                name: "AEDi_Edge_Intelligence_Officia.link",
+                type: "file",
+                label: "AEDi Edge Intelligence Officia",
+                meta: "2026 \xB7 ionity-assets Business Pack",
+                url: "https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/02-marks/aedi-edge-intelligence.png",
+                clickable: true
+              },
+              {
+                name: "Ionity_Official_Colour_System.link",
+                type: "file",
+                label: "Ionity Official Colour System ",
+                meta: "2026 \xB7 ionity-assets Business Pack",
+                url: "https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/08-brand-system/ionity-colour-system.png",
+                clickable: true
+              }
+            ]
+          },
+          {
+            name: "05_games_wow_addons_apps_video_frames_10_ima/",
+            type: "subfolder",
+            meta: "05 \xB7 Games, WoW Addons, Apps & Video Frames (10 Images)",
+            url: "https://www.curseforge.com/wow/addons/wrc-record-combat-ionity",
+            children: [
+              {
+                name: "WRC_Record_Combat_-_Ionity_Cu.link",
+                type: "file",
+                label: "WRC Record Combat - Ionity (Cu",
+                meta: "2026 \xB7 Public App / Media Channels",
+                url: "https://media.forgecdn.net/avatars/thumbnails/2206/431/256/256/639302823384917557.webp",
+                clickable: true
+              },
+              {
+                name: "Ionity_Party_Halo_-_Wisp_Curs.link",
+                type: "file",
+                label: "Ionity Party Halo - Wisp (Curs",
+                meta: "2026 \xB7 Public App / Media Channels",
+                url: "https://media.forgecdn.net/avatars/thumbnails/2177/774/256/256/639295085256729557.png",
+                clickable: true
+              },
+              {
+                name: "IO-MAN_Arcade_Intro_Artwork_i.link",
+                type: "file",
+                label: "IO-MAN Arcade Intro Artwork (i",
+                meta: "2026 \xB7 Public App / Media Channels",
+                url: "https://ionity-global-pty-ltd.github.io/ionity-assets/media/images/io-man/previews/IOMAN41_intro_logo.png",
+                clickable: true
+              },
+              {
+                name: "IO-MAN_Boot_Screen_Emblem.link",
+                type: "file",
+                label: "IO-MAN Boot Screen Emblem",
+                meta: "2026 \xB7 Public App / Media Channels",
+                url: "https://ionity-global-pty-ltd.github.io/ionity-assets/media/images/io-man/previews/IOMAN41_boot_logo.png",
+                clickable: true
+              },
+              {
+                name: "The_Valley_Unreal_Engine_5_MM.link",
+                type: "file",
+                label: "The Valley (Unreal Engine 5 MM",
+                meta: "2026 \xB7 Public App / Media Channels",
+                url: "https://ionity-global-pty-ltd.github.io/ionity-assets/media/images/ig-the-valley-releases/client/IonityLogo.png",
+                clickable: true
+              }
+            ]
+          },
+          {
+            name: "06_gravatar_identity_hub_all_183_chronologic/",
+            type: "subfolder",
+            meta: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads (183 Images)",
+            url: "https://gravatar.com/ionity",
+            children: [
+              {
+                name: "Gravatar_Vault_Image_001_Jo.link",
+                type: "file",
+                label: "Gravatar Vault Image #001 \u2014 Jo",
+                meta: "2026 \xB7 Gravatar Verified Hub (ID 266596975)",
+                url: "https://2.gravatar.com/userimage/266596975/3915ed0ce6166fc86859358e99174309?size=full",
+                clickable: true
+              },
+              {
+                name: "Gravatar_Vault_Image_002_Jo.link",
+                type: "file",
+                label: "Gravatar Vault Image #002 \u2014 Jo",
+                meta: "2026 \xB7 Gravatar Verified Hub (ID 266596975)",
+                url: "https://1.gravatar.com/userimage/266596975/b7b4ac8c7ef19334a6deb39b90443f4a?size=full",
+                clickable: true
+              },
+              {
+                name: "Gravatar_Vault_Image_003_Jo.link",
+                type: "file",
+                label: "Gravatar Vault Image #003 \u2014 Jo",
+                meta: "2026 \xB7 Gravatar Verified Hub (ID 266596975)",
+                url: "https://1.gravatar.com/userimage/266596975/e769176711ddff127e80bbb696008569?size=full",
+                clickable: true
+              },
+              {
+                name: "Gravatar_Vault_Image_004_Jo.link",
+                type: "file",
+                label: "Gravatar Vault Image #004 \u2014 Jo",
+                meta: "2026 \xB7 Gravatar Verified Hub (ID 266596975)",
+                url: "https://1.gravatar.com/userimage/266596975/ac0a319289af866492e48e3b990e7c75?size=full",
+                clickable: true
+              },
+              {
+                name: "Gravatar_Vault_Image_005_Jo.link",
+                type: "file",
+                label: "Gravatar Vault Image #005 \u2014 Jo",
+                meta: "2026 \xB7 Gravatar Verified Hub (ID 266596975)",
+                url: "https://0.gravatar.com/userimage/266596975/ac9ab65a7f7604bfaf714b264f152aa3?size=full",
+                clickable: true
+              }
+            ]
+          }
+        ]
       }
     ]
   },
-  folder_path_visual: "index.ionity.co.za/  [IONITY PUBLIC RAG & 3D ECOSYSTEM INDEX v1.3.0 \xB7 POLICY 986 AED v7.3.1]\n\u251C\u2500\u2500 00_identity_and_credentials/  # Johan W. van Antwerp & Corporate Lineage (3 sub-folders)\n\u2502   \u251C\u2500\u2500 biography_statutory_ids_disambiguations/  (Biography, Statutory IDs & Disambiguations)\n\u2502   \u251C\u2500\u2500 qualifications_trade_mastery_6_pillar_stac/  (Qualifications, Trade Mastery & 6-Pillar Stack)\n\u2502   \u2514\u2500\u2500 career_timeline_1990_2027_16_landmark_dist/  (Career Timeline (1990\u20132027) & 16 Landmark Distinctions)\n\u251C\u2500\u2500 01_markets_and_global_corridors/  # Markets Entered (13 Sectors) & Global Corridors (6) (3 sub-folders)\n\u2502   \u251C\u2500\u2500 industrial_mining_energy_aerospace_automot/  (Industrial, Mining, Energy, Aerospace & Automotive (5 Sectors))\n\u2502   \u251C\u2500\u2500 medical_defence_cyber_guarding_legal_tax_g/  (Medical, Defence/Cyber, Guarding, Legal/Tax & Government (5 Sectors))\n\u2502   \u2514\u2500\u2500 fintech_education_agritech_6_global_delive/  (Fintech, Education, AgriTech & 6 Global Delivery Corridors)\n\u251C\u2500\u2500 02_websites_and_cloud_apps/  # Websites & Cloud Portals (37) (4 sub-folders)\n\u2502   \u251C\u2500\u2500 core_corporate_identity/  (Core Corporate & Identity)\n\u2502   \u251C\u2500\u2500 cloud_saas_product_portals/  (Cloud SaaS & Product Portals)\n\u2502   \u251C\u2500\u2500 games_interactive_specialized_domains/  (Games, Interactive & Specialized Domains)\n\u2502   \u2514\u2500\u2500 antwerp_designs_craft_heritage_2018/  (Antwerp Designs & Craft Heritage (2018+))\n\u251C\u2500\u2500 03_social_media_and_profiles/  # Social Media & Profiles (34) (5 sub-folders)\n\u2502   \u251C\u2500\u2500 executive_identity_research/  (Executive, Identity & Research)\n\u2502   \u251C\u2500\u2500 github_developer_ecosystem/  (GitHub & Developer Ecosystem)\n\u2502   \u251C\u2500\u2500 social_media_microblogging/  (Social Media & Microblogging)\n\u2502   \u251C\u2500\u2500 video_streaming_gaming/  (Video, Streaming & Gaming)\n\u2502   \u2514\u2500\u2500 freelance_patronage_public_vaults/  (Freelance, Patronage & Public Vaults)\n\u251C\u2500\u2500 04_official_logos_templates_and_brand/  # Official Logos, Templates & Brand System (3 sub-folders)\n\u2502   \u251C\u2500\u2500 official_ionity_aedi_antwerp_designs_logos/  (Official Ionity, AEDI & Antwerp Designs Logos (10+ Marks))\n\u2502   \u251C\u2500\u2500 official_word_templates_docx_architecture_/  (Official Word Templates (.DOCX) & Architecture Standards (.PDF))\n\u2502   \u2514\u2500\u2500 design_tokens_css_scss_json_ts_yaml_citati/  (Design Tokens (CSS/SCSS/JSON/TS/YAML) & CITATION.cff)\n\u251C\u2500\u2500 05_all_licenses_policy986_and_compliance/  # All Licenses (12), Policy 986 AED & Standards (3 sub-folders)\n\u2502   \u251C\u2500\u2500 policy_986_aed_license_aed_900_990_haas_eu/  (Policy 986 AED, License AED 900 / 990 & HaaS EULA)\n\u2502   \u251C\u2500\u2500 open_source_creative_commons_rtp_nft_signi/  (Open-Source, Creative Commons, RTP-NFT & Signing Rules)\n\u2502   \u2514\u2500\u2500 10_step_pddp_12_aedi_ai_principles_wipo_ai/  (10-Step PDDP, 12 AEDI AI Principles & WIPO AIII Focus)\n\u251C\u2500\u2500 06_sovereign_4host_ai_and_mcp_stack/  # Sovereign 4-Host AI Stack & Custom MCP Servers (2 sub-folders)\n\u2502   \u251C\u2500\u2500 hosts_1_4_sovereign_cluster_491_491_securi/  (Hosts 1\u20134 Sovereign Cluster (491/491 Security Tests))\n\u2502   \u2514\u2500\u2500 enterprise_mcp_servers_6_stage_aedi_traini/  (Enterprise MCP Servers & 6-Stage AEDI Training Pipeline)\n\u251C\u2500\u2500 07_hardware_pcb_sensing_and_cad_fleet/  # Hardware, PCB, Sensing & CAD Fleet (20 Systems) (2 sub-folders)\n\u2502   \u251C\u2500\u2500 edge_ai_motherboards_energy_pcbs_micro_col/  (Edge AI Motherboards, Energy PCBs & Micro-Colocation)\n\u2502   \u2514\u2500\u2500 camera_free_csi_mmwave_radar_lidar_medical/  (Camera-Free CSI/mmWave Radar, LiDAR, Medical & 3D CAD)\n\u251C\u2500\u2500 08_enterprise_saas_security_and_mobile/  # Enterprise SaaS, Security, Desktop & Mobile (25 Suites) (2 sub-folders)\n\u2502   \u251C\u2500\u2500 cloud_saas_clinical_pwas_operations_suites/  (Cloud SaaS, Clinical PWAs & Operations Suites (11))\n\u2502   \u2514\u2500\u2500 endpoint_security_desktop_utilities_offlin/  (Endpoint Security, Desktop Utilities & Offline Mobile Apps (14))\n\u251C\u2500\u2500 10_github_415_repositories_and_11_gists/  # GitHub Atlas (415 Repos & 11 Gists) (6 sub-folders)\n\u2502   \u251C\u2500\u2500 antwerpdesignsionity_242_repos/  (AntwerpDesignsIonity (242 Repos))\n\u2502   \u251C\u2500\u2500 ionity_global_pty_ltd_67_repos/  (Ionity-Global-Pty-Ltd (67 Repos))\n\u2502   \u251C\u2500\u2500 antwerp_ecosystem_designs_ionity_53_repos/  (Antwerp-Ecosystem-Designs-Ionity (53 Repos))\n\u2502   \u251C\u2500\u2500 ionity_global_51_repos/  (Ionity-Global (51 Repos))\n\u2502   \u251C\u2500\u2500 shout_it_now_south_africa_2_repos/  (Shout-It-Now-South-Africa (2 Repos))\n\u2502   \u2514\u2500\u2500 github_gists_11_total_7_public_4_secret/  (GitHub Gists (11 Total: 7 Public + 4 Secret))\n\u251C\u2500\u2500 09_games_wow_addons_and_books/  # Games, WoW Addons, 5 Books & Media (2 sub-folders)\n\u2502   \u251C\u2500\u2500 original_games_world_of_warcraft_addon_sui/  (Original Games & World of Warcraft Addon Suite)\n\u2502   \u2514\u2500\u2500 5_authored_books_philosophical_treatises_2/  (5 Authored Books & Philosophical Treatises (2019\u20132026))\n\u2514\u2500\u2500 11_public_ai_rag_endpoints/  # Public AI RAG API, Folder Tree & Telemetry (2 sub-folders)\n    \u251C\u2500\u2500 machine_readable_ai_discovery_llms_txt_llm/  (Machine-Readable AI Discovery (/llms.txt, /llms-full.txt, /ai.txt))\n    \u2514\u2500\u2500 structured_json_feeds_api_rag_api_tree_api/  (Structured JSON Feeds (/api/rag, /api/tree, /api/markets, /api/licenses))",
+  folder_path_visual: "index.ionity.co.za/  [IONITY PUBLIC RAG, SECURITY & ALL-TIME GALLERY INDEX v1.4.0 \xB7 POLICY 986 AED v7.3.1]\n\u251C\u2500\u2500 00_identity_and_credentials/  # Johan W. van Antwerp & Corporate Lineage (3 sub-folders)\n\u2502   \u251C\u2500\u2500 biography_statutory_ids_disambiguations/  (Biography, Statutory IDs & Disambiguations)\n\u2502   \u251C\u2500\u2500 qualifications_trade_mastery_6_pillar_stack/  (Qualifications, Trade Mastery & 6-Pillar Stack)\n\u2502   \u2514\u2500\u2500 career_timeline_1990_2027_16_landmark_distin/  (Career Timeline (1990\u20132027) & 16 Landmark Distinctions)\n\u251C\u2500\u2500 01_markets_and_global_corridors/  # Markets Entered (13 Sectors) & Global Corridors (6) (3 sub-folders)\n\u2502   \u251C\u2500\u2500 industrial_mining_energy_aerospace_automotiv/  (Industrial, Mining, Energy, Aerospace & Automotive (5 Sectors))\n\u2502   \u251C\u2500\u2500 medical_defence_cyber_guarding_legal_tax_gov/  (Medical, Defence/Cyber, Guarding, Legal/Tax & Government (5 Sectors))\n\u2502   \u2514\u2500\u2500 fintech_education_agritech_6_global_delivery/  (Fintech, Education, AgriTech & 6 Global Delivery Corridors)\n\u251C\u2500\u2500 02_websites_and_cloud_apps/  # Websites & Cloud Portals (37) (4 sub-folders)\n\u2502   \u251C\u2500\u2500 core_corporate_identity/  (Core Corporate & Identity)\n\u2502   \u251C\u2500\u2500 cloud_saas_product_portals/  (Cloud SaaS & Product Portals)\n\u2502   \u251C\u2500\u2500 games_interactive_specialized_domains/  (Games, Interactive & Specialized Domains)\n\u2502   \u2514\u2500\u2500 antwerp_designs_craft_heritage_2018/  (Antwerp Designs & Craft Heritage (2018+))\n\u251C\u2500\u2500 03_social_media_and_profiles/  # Social Media & Profiles (40) (5 sub-folders)\n\u2502   \u251C\u2500\u2500 executive_identity_research/  (Executive, Identity & Research)\n\u2502   \u251C\u2500\u2500 github_developer_ecosystem/  (GitHub & Developer Ecosystem)\n\u2502   \u251C\u2500\u2500 social_media_microblogging/  (Social Media & Microblogging)\n\u2502   \u251C\u2500\u2500 video_streaming_gaming/  (Video, Streaming & Gaming)\n\u2502   \u2514\u2500\u2500 freelance_patronage_public_vaults/  (Freelance, Patronage & Public Vaults)\n\u251C\u2500\u2500 04_official_logos_templates_and_brand/  # Official Logos, Templates & Brand System (3 sub-folders)\n\u2502   \u251C\u2500\u2500 official_ionity_aedi_antwerp_designs_logos_1/  (Official Ionity, AEDI & Antwerp Designs Logos (10+ Marks))\n\u2502   \u251C\u2500\u2500 official_word_templates_docx_architecture_st/  (Official Word Templates (.DOCX) & Architecture Standards (.PDF))\n\u2502   \u2514\u2500\u2500 design_tokens_css_scss_json_ts_yaml_citation/  (Design Tokens (CSS/SCSS/JSON/TS/YAML) & CITATION.cff)\n\u251C\u2500\u2500 05_all_licenses_policy986_and_compliance/  # All Licenses (12), Policy 986 AED & Standards (3 sub-folders)\n\u2502   \u251C\u2500\u2500 policy_986_aed_license_aed_900_990_haas_eula/  (Policy 986 AED, License AED 900 / 990 & HaaS EULA)\n\u2502   \u251C\u2500\u2500 open_source_creative_commons_rtp_nft_signing/  (Open-Source, Creative Commons, RTP-NFT & Signing Rules)\n\u2502   \u2514\u2500\u2500 10_step_pddp_12_aedi_ai_principles_wipo_aiii/  (10-Step PDDP, 12 AEDI AI Principles & WIPO AIII Focus)\n\u251C\u2500\u2500 06_sovereign_4host_ai_and_mcp_stack/  # Sovereign 4-Host AI Stack & Custom MCP Servers (2 sub-folders)\n\u2502   \u251C\u2500\u2500 hosts_1_4_sovereign_cluster_491_491_security/  (Hosts 1\u20134 Sovereign Cluster (491/491 Security Tests))\n\u2502   \u2514\u2500\u2500 enterprise_mcp_servers_6_stage_aedi_training/  (Enterprise MCP Servers & 6-Stage AEDI Training Pipeline)\n\u251C\u2500\u2500 07_hardware_pcb_sensing_and_cad_fleet/  # Hardware, PCB, Sensing & CAD Fleet (20 Systems) (2 sub-folders)\n\u2502   \u251C\u2500\u2500 edge_ai_motherboards_energy_pcbs_micro_coloc/  (Edge AI Motherboards, Energy PCBs & Micro-Colocation)\n\u2502   \u2514\u2500\u2500 camera_free_csi_mmwave_radar_lidar_medical_3/  (Camera-Free CSI/mmWave Radar, LiDAR, Medical & 3D CAD)\n\u251C\u2500\u2500 08_enterprise_saas_security_and_mobile/  # Enterprise SaaS, Security, Desktop & Mobile (25 Suites) (2 sub-folders)\n\u2502   \u251C\u2500\u2500 cloud_saas_clinical_pwas_operations_suites_1/  (Cloud SaaS, Clinical PWAs & Operations Suites (11))\n\u2502   \u2514\u2500\u2500 endpoint_security_desktop_utilities_offline_/  (Endpoint Security, Desktop Utilities & Offline Mobile Apps (14))\n\u251C\u2500\u2500 10_github_415_repositories_and_11_gists/  # GitHub Atlas (415 Repos & 11 Gists) (6 sub-folders)\n\u2502   \u251C\u2500\u2500 antwerpdesignsionity_242_repos/  (AntwerpDesignsIonity (242 Repos))\n\u2502   \u251C\u2500\u2500 ionity_global_pty_ltd_67_repos/  (Ionity-Global-Pty-Ltd (67 Repos))\n\u2502   \u251C\u2500\u2500 antwerp_ecosystem_designs_ionity_53_repos/  (Antwerp-Ecosystem-Designs-Ionity (53 Repos))\n\u2502   \u251C\u2500\u2500 ionity_global_51_repos/  (Ionity-Global (51 Repos))\n\u2502   \u251C\u2500\u2500 shout_it_now_south_africa_2_repos/  (Shout-It-Now-South-Africa (2 Repos))\n\u2502   \u2514\u2500\u2500 github_gists_11_total_7_public_4_secret/  (GitHub Gists (11 Total: 7 Public + 4 Secret))\n\u251C\u2500\u2500 09_games_wow_addons_and_books/  # Games, WoW Addons, 5 Books & Media (2 sub-folders)\n\u2502   \u251C\u2500\u2500 original_games_world_of_warcraft_addon_suite/  (Original Games & World of Warcraft Addon Suite)\n\u2502   \u2514\u2500\u2500 5_authored_books_philosophical_treatises_201/  (5 Authored Books & Philosophical Treatises (2019\u20132026))\n\u251C\u2500\u2500 11_public_ai_rag_endpoints/  # Public AI RAG API, Folder Tree & Telemetry (2 sub-folders)\n\u2502   \u251C\u2500\u2500 machine_readable_ai_discovery_llms_txt_llms_/  (Machine-Readable AI Discovery (/llms.txt, /llms-full.txt, /ai.txt))\n\u2502   \u2514\u2500\u2500 structured_json_feeds_api_rag_api_tree_api_m/  (Structured JSON Feeds (/api/rag, /api/tree, /api/markets, /api/licenses))\n\u251C\u2500\u2500 12_security_cyber_defense_and_zero_trust/  # Security, Zero-Trust & Cyber Defense (18 Systems) (6 sub-folders)\n\u2502   \u251C\u2500\u2500 01_dns_perimeter_threat_shield_defense/  (01 \xB7 DNS, Perimeter & Threat-Shield Defense)\n\u2502   \u251C\u2500\u2500 02_passive_air_gapped_hardware_isolation_app/  (02 \xB7 Passive Air-Gapped & Hardware Isolation Appliances)\n\u2502   \u251C\u2500\u2500 03_endpoint_mobile_vpn_sovereign_browser_sec/  (03 \xB7 Endpoint, Mobile, VPN & Sovereign Browser Security)\n\u2502   \u251C\u2500\u2500 04_cryptography_code_signing_tamper_evident_/  (04 \xB7 Cryptography, Code Signing & Tamper-Evident Provenance)\n\u2502   \u251C\u2500\u2500 05_enterprise_cloud_security_audits_regulato/  (05 \xB7 Enterprise Cloud Security Audits & Regulatory Compliance)\n\u2502   \u2514\u2500\u2500 06_camera_free_physical_security_guarding_ci/  (06 \xB7 Camera-Free Physical Security, Guarding & Civic Safety)\n\u2514\u2500\u2500 13_alltime_visual_gallery_2018_2026/  # All-Time Visual Gallery (291 Images \xB7 2018\u20132026) (6 sub-folders)\n    \u251C\u2500\u2500 01_johan_w_van_antwerp_portraits_origins_9_i/  (01 \xB7 Johan W. van Antwerp Portraits & Origins (9 Images))\n    \u251C\u2500\u2500 02_antwerp_designs_70_peopleperhour_cad_robo/  (02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works (70 Images))\n    \u251C\u2500\u2500 03_hardware_edge_ai_nodes_4k_engineering_art/  (03 \xB7 Hardware, Edge AI Nodes & 4K Engineering Art (9 Images))\n    \u251C\u2500\u2500 04_official_brand_crests_motion_team_cards_1/  (04 \xB7 Official Brand Crests, Motion & Team Cards (10 Images))\n    \u251C\u2500\u2500 05_games_wow_addons_apps_video_frames_10_ima/  (05 \xB7 Games, WoW Addons, Apps & Video Frames (10 Images))\n    \u2514\u2500\u2500 06_gravatar_identity_hub_all_183_chronologic/  (06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads (183 Images))",
   orb_nodes: [
     {
       id: "identity",
@@ -2491,7 +2990,9 @@ var public_corpus_default = {
         "socials",
         "templates",
         "github",
-        "games"
+        "games",
+        "security",
+        "gallery"
       ],
       summary: "Central hub: Johan Wilhelm van Antwerp (Founder, Sole Director & Section 26(D) Artisan Systems Architect), corporate lineage (Antwerp Designs 2018 \u2192 AEDI 2024 \u2192 Ionity Global 2026), qualifications, 65+ timeline milestones, and 16 career distinctions.",
       segments: [
@@ -3036,8 +3537,8 @@ var public_corpus_default = {
     {
       id: "socials",
       folder: "/03_social_media_and_profiles",
-      name: "Social Media & Profiles (34)",
-      short_label: "Socials & Profiles (34)",
+      name: "Social Media & Profiles (40)",
+      short_label: "Socials & Profiles (40)",
       color: "#7b6ef0",
       pos: [
         52,
@@ -3496,9 +3997,9 @@ var public_corpus_default = {
       short_label: "All Licenses & Policy 986 (12)",
       color: "#d97706",
       pos: [
-        -36,
+        -26,
         6,
-        -48
+        -54
       ],
       radius: 4.5,
       action_tab: "legal",
@@ -4537,6 +5038,645 @@ var public_corpus_default = {
           ]
         }
       ]
+    },
+    {
+      id: "security",
+      folder: "/12_security_cyber_defense_and_zero_trust",
+      name: "Security, Zero-Trust & Cyber Defense (18 Systems)",
+      short_label: "Security & Zero-Trust (18)",
+      color: "#ef4444",
+      pos: [
+        -42,
+        8,
+        -32
+      ],
+      radius: 4.6,
+      action_tab: "security",
+      related_orbs: [
+        "identity",
+        "sovereign_ai",
+        "hardware",
+        "software",
+        "governance",
+        "markets"
+      ],
+      summary: "Complete 18-system sovereign security portfolio across 6 defense layers (DNS Blackhole, 4-Zone ClamAV Filer, Passive NETZER/Gate^Flame/Cerberus-4 hardware, DOME Guard/VPN, Ionity Shield, AES-256 Cryptonic, Signed OTA/SBOMs, Cloud Audits & Camera-Free Radar) \u2014 presented strictly without exposing proprietary IP.",
+      segments: [
+        {
+          id: "seg:sec_0",
+          title: "01 \xB7 DNS, Perimeter & Threat-Shield Defense",
+          url: "https://github.com/AntwerpDesignsIonity/ssh-log-cli",
+          tags: [
+            "security",
+            "zero-trust",
+            "cyber",
+            "dnssec",
+            "vpn",
+            "encryption",
+            "audit"
+          ],
+          bullets: [
+            "MCP-SERVER-BLACKHOLE (Host 4 Sovereign DNS Threat-Shield) [On-Premises / Sovereign Edge \xB7 491/491 Automated Security Tests Passed]: Sovereign DNS threat-shield enforcing 91,060+ active DNSSEC rules, Shannon-entropy zero-day Domain Generation Algorithm (DGA) detection, malicious domain sinkholing, and real-time operator telemetry without third-party DNS leakage. (DNSSEC, Zero-Trust DNS, NIST CSF 2.0, CIS Controls v8.1)",
+            "INOT-MCP3-FilerShield (4-Zone Encrypted Anti-Malware Filer) [Quarantine-First Storage & Ransomware Defense]: Four-zone isolated file ingestion & anti-malware pipeline featuring automated ClamAV threat scanning, ransomware canary tripwires, tamper-evident quarantine, and encrypted sovereign storage. (ClamAV Multi-Zone, AES-256 Vaulting, ISO/IEC 27001)",
+            "Suricata IDS/IPS, SSH Audit Telemetry & Cloudflare Edge Defense [Network Intrusion Detection & Edge WAF/DDoS Hardening]: Deep-packet network intrusion monitoring paired with Rust SSH session audit tooling and Cloudflare DNSSEC, Bot Fight, and Zero-Trust edge routing across production domains. (Suricata C, Rust ssh-log-cli, Cloudflare DNSSEC / WAF)"
+          ],
+          sub_nodes: [
+            {
+              id: "leaf:SEC-01",
+              label: "MCP-SERVER-BLACKHOLE",
+              detail: "On-Premises / Sovereign Edge \xB7 491/491 Automated Security Tests Passed \xB7 IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900",
+              url: null
+            },
+            {
+              id: "leaf:SEC-02",
+              label: "INOT-MCP3-FilerShield",
+              detail: "Quarantine-First Storage & Ransomware Defense \xB7 IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900",
+              url: null
+            },
+            {
+              id: "leaf:SEC-03",
+              label: "Suricata IDS/IPS, SSH Audit Telemetry & Cloudflare Edge Defense",
+              detail: "Network Intrusion Detection & Edge WAF/DDoS Hardening \xB7 Public open-source forks + private production rule configurations (Policy 986 AED).",
+              url: "https://github.com/AntwerpDesignsIonity/ssh-log-cli"
+            }
+          ]
+        },
+        {
+          id: "seg:sec_1",
+          title: "02 \xB7 Passive Air-Gapped & Hardware Isolation Appliances",
+          url: "https://index.ionity.co.za/policy-986",
+          tags: [
+            "security",
+            "zero-trust",
+            "cyber",
+            "dnssec",
+            "vpn",
+            "encryption",
+            "audit"
+          ],
+          bullets: [
+            "Project NETZER (v4.0 Passive Read-Only Network Guardian) [Zero-Inline Attack Surface \xB7 Out-of-Band Private-APN Telemetry]: Three-tier passive hardware listener architecture observing anomalies without sitting inline as a single point of failure, reporting over isolated cellular paths into a closed monitoring DOME. (Read-Only Passive Tap, Cellular Out-of-Band, Zero LAN Exposure)",
+            "Ionity Gate^Flame & ESP32-MCP Privacy Appliance [Custom-Machined Hardware Privacy & Passive DNS Guardian]: Dedicated silver-enclosure edge privacy and DNS guardian appliance engineered deliberately without 5G/unverified baseband modules to eliminate remote cellular backdoor vectors. (RF Attack-Surface Reduction, Hardware Thermal Verification)",
+            "Cerberus-4 Multi-MCU Gateway & Physical USB Security Key [Hardware-Isolated Multi-Controller & Physical Token Gating]: Multi-layered security gateway pairing hardware-isolated microcontroller channels with a central compute core, alongside custom ESP32-S3 physical USB keys gating privileged AI/agent operations. (Hardware UART Isolation, Physical Token Auth)"
+          ],
+          sub_nodes: [
+            {
+              id: "leaf:SEC-04",
+              label: "Project NETZER",
+              detail: "Zero-Inline Attack Surface \xB7 Out-of-Band Private-APN Telemetry \xB7 IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900",
+              url: null
+            },
+            {
+              id: "leaf:SEC-05",
+              label: "Ionity Gate^Flame & ESP32-MCP Privacy Appliance",
+              detail: "Custom-Machined Hardware Privacy & Passive DNS Guardian \xB7 IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900",
+              url: null
+            },
+            {
+              id: "leaf:SEC-06",
+              label: "Cerberus-4 Multi-MCU Gateway & Physical USB Security Key",
+              detail: "Hardware-Isolated Multi-Controller & Physical Token Gating \xB7 IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900",
+              url: null
+            }
+          ]
+        },
+        {
+          id: "seg:sec_2",
+          title: "03 \xB7 Endpoint, Mobile, VPN & Sovereign Browser Security",
+          url: "https://dome.ionity.co.za",
+          tags: [
+            "security",
+            "zero-trust",
+            "cyber",
+            "dnssec",
+            "vpn",
+            "encryption",
+            "audit"
+          ],
+          bullets: [
+            "DOME Guard + DOME VPN Endpoint Security Suite [Quarantine-First Developer-Safe AV/EDR & Encrypted VPN]: Endpoint protection and system-healer suite built to quarantine threats cleanly without destroying legitimate engineering toolchains, bundled with encrypted flat-rate VPN tunneling. (OpenVPN, Quarantine-First EDR, Registry Integrity)",
+            "Ionity Shield (v1.1.0-AEDI Android Security APK) & WireGuard Mesh [On-Device Mobile DNS Firewall & Encrypted Tunnel Relay]: Lightweight (~13 MB) triple-wall Android security suite combining a local zero-cloud DNS threat firewall, Web3 phishing/domain guard, and WireGuard/OpenVPN industrial edge tunneling. (Android VpnService, WireGuard, Web3 IPFS/ENS Guard)",
+            "IONITY Global Framework Sovereign Browser & Ionity SSO [Zero-Cookie Browser Shell & Federated Identity Gateway]: Sovereign desktop browser shell with native tracker/ad blocking telemetry and session isolation, integrated with Ionity Global's centralized SSO authentication portal. (SAML 2.0, Workspace OAuth, Zero-Cookie Isolation)"
+          ],
+          sub_nodes: [
+            {
+              id: "leaf:SEC-07",
+              label: "DOME Guard + DOME VPN Endpoint Security Suite",
+              detail: "Quarantine-First Developer-Safe AV/EDR & Encrypted VPN \xB7 IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900",
+              url: "https://dome.ionity.co.za"
+            },
+            {
+              id: "leaf:SEC-08",
+              label: "Ionity Shield",
+              detail: "On-Device Mobile DNS Firewall & Encrypted Tunnel Relay \xB7 IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900",
+              url: null
+            },
+            {
+              id: "leaf:SEC-09",
+              label: "IONITY Global Framework Sovereign Browser & Ionity SSO",
+              detail: "Zero-Cookie Browser Shell & Federated Identity Gateway \xB7 IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900",
+              url: "https://sso.ionity.co.za"
+            }
+          ]
+        },
+        {
+          id: "seg:sec_3",
+          title: "04 \xB7 Cryptography, Code Signing & Tamper-Evident Provenance",
+          url: "https://index.ionity.co.za/policy-986",
+          tags: [
+            "security",
+            "zero-trust",
+            "cyber",
+            "dnssec",
+            "vpn",
+            "encryption",
+            "audit"
+          ],
+          bullets: [
+            "Cryptonic AES-256-GCM Encryption & Document Lock Suite [Authenticated Desktop File & Office Document Encryption]: Desktop cryptographic vault for authenticated AES-256-GCM file encryption and Microsoft Office document locking/unlocking with 100% local offline security assistance. (AES-256-GCM, Offline Local AI, GPL-3.0)",
+            "Signed Atomic OTA (CL/CI-IO-OTA), SBOMs & Multi-Root Signing [End-to-End Supply-Chain & Firmware Integrity]: Cryptographically signed firmware updates (rejecting unsigned builds with automatic rollback), hash-chained forensic event logs, C2PA SVG manifests, OpenPGP (9B16E0F4E6ED961BB), Microsoft Store (ionity.xyz) & SignPath trust. (RSA / ECC-ED25519, OpenPGP, SSH SHA-256, C2PA, SBOM)",
+            "AiD Steganographic Sigil & StripIT Metadata Sanitizer [Digital Asset Attribution & Pre-Release Privacy Scrubbing]: Browser-verifiable steganographic authorship watermarking paired with StripIT automated removal of sensitive EXIF/geolocation/author metadata prior to public release. (ION-PDD-AID-2026-001, WIPO AIII Provenance)"
+          ],
+          sub_nodes: [
+            {
+              id: "leaf:SEC-10",
+              label: "Cryptonic AES-256-GCM Encryption & Document Lock Suite",
+              detail: "Authenticated Desktop File & Office Document Encryption \xB7 IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900",
+              url: null
+            },
+            {
+              id: "leaf:SEC-11",
+              label: "Signed Atomic OTA",
+              detail: "End-to-End Supply-Chain & Firmware Integrity \xB7 Public verification keys published in Policy 986 AED; private signing keys offline/hardware-isolated.",
+              url: "https://index.ionity.co.za/policy-986"
+            },
+            {
+              id: "leaf:SEC-12",
+              label: "AiD Steganographic Sigil & StripIT Metadata Sanitizer",
+              detail: "Digital Asset Attribution & Pre-Release Privacy Scrubbing \xB7 IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900",
+              url: null
+            }
+          ]
+        },
+        {
+          id: "seg:sec_4",
+          title: "05 \xB7 Enterprise Cloud Security Audits & Regulatory Compliance",
+          url: "https://www.ionity.co.za",
+          tags: [
+            "security",
+            "zero-trust",
+            "cyber",
+            "dnssec",
+            "vpn",
+            "encryption",
+            "audit"
+          ],
+          bullets: [
+            "IA-MCP v4 Enterprise Cloud, IAM & Tenant Security Auditor [Evidence-First Multi-Cloud & Governance Assessment]: Standalone audit engine evaluating cloud tenants (AWS, Azure, M365, GCP), IAM/MFA hygiene, storage exposure, network segmentation, and annual penetration-testing readiness. (ISO/IEC 27001, NIST CSF 2.0, CIS v8.1, COBIT 2019, King IV)",
+            "Ionity WebAudit & Edge Micro-Audit [Automated External Attack-Surface & TLS/Header Diagnostics]: Automated web-estate security posture scanner producing board-ready remediation scorecards across SSL/TLS, DNSSEC, security headers, and exposed endpoints. (OWASP Headers, TLS/DNSSEC, ECTA / POPIA)",
+            "POPIA / FICA 14-Control Coldline WORM Vaults & KYB Verification [Sovereign South African Data Residency (africa-south1)]: Fourteen-control POPIA/FICA compliance pipeline featuring immutable Coldline WORM document retention in Johannesburg (africa-south1) and automated CIPC/KYB entity verification. (POPIA Act 4 of 2013, FICA, GDPR, WORM Immutable Audit)"
+          ],
+          sub_nodes: [
+            {
+              id: "leaf:SEC-13",
+              label: "IA-MCP v4 Enterprise Cloud, IAM & Tenant Security Auditor",
+              detail: "Evidence-First Multi-Cloud & Governance Assessment \xB7 IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900",
+              url: null
+            },
+            {
+              id: "leaf:SEC-14",
+              label: "Ionity WebAudit & Edge Micro-Audit",
+              detail: "Automated External Attack-Surface & TLS/Header Diagnostics \xB7 IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900",
+              url: "https://www.ionity.co.za"
+            },
+            {
+              id: "leaf:SEC-15",
+              label: "POPIA / FICA 14-Control Coldline WORM Vaults & KYB Verification",
+              detail: "Sovereign South African Data Residency (africa-south1) \xB7 IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900",
+              url: "https://sally.ionity.co.za"
+            }
+          ]
+        },
+        {
+          id: "seg:sec_5",
+          title: "06 \xB7 Camera-Free Physical Security, Guarding & Civic Safety",
+          url: "https://github.com/Antwerp-Ecosystem-Designs-Ionity/AEDI-CSI--RuView-",
+          tags: [
+            "security",
+            "zero-trust",
+            "cyber",
+            "dnssec",
+            "vpn",
+            "encryption",
+            "audit"
+          ],
+          bullets: [
+            "Camera-Free RF Intrusion & Presence Radar (CSI + 24/60 GHz mmWave) [100% Zero-Camera Visual Privacy by Design]: Detects human presence, posture, gait, falls, and perimeter movement through RF channel state and mmWave radar with zero optical cameras\u2014eliminating surveillance footage leaks. (Wi-Fi CSI DensePose, 24 GHz / 60 GHz mmWave, POPIA Privacy)",
+            "Ndaka Command Physical Guarding Suite (GuardPost & PatrolProof) [Tamper-Evident Physical Security Operations]: Integrated guarding operations stack uniting biometric post sign-in, cryptographic NFC checkpoint verification, digital occurrence books, and Sentinel radar alerts. (Biometric Attendance, NFC Patrol Proof, Digital OB)",
+            "Flora Biometric Safety Vault, Pathfinder & CACH OUT [Personal Safety, Forensic Evidence Capture & Consent Geolocation]: Civic and workforce protection apps including Flora's biometric hidden vault with safe-word forensic recording, Pathfinder's strictly consent-bound work-hours safety check-ins, and CACH OUT peer alerts. (Biometric Vault, EviSafe Forensic Audio/GPS, Work-Hours Consent)"
+          ],
+          sub_nodes: [
+            {
+              id: "leaf:SEC-16",
+              label: "Camera-Free RF Intrusion & Presence Radar",
+              detail: "100% Zero-Camera Visual Privacy by Design \xB7 Public RuView research repo + proprietary field calibration & firmware (Policy 986 AED).",
+              url: "https://github.com/Antwerp-Ecosystem-Designs-Ionity/AEDI-CSI--RuView-"
+            },
+            {
+              id: "leaf:SEC-17",
+              label: "Ndaka Command Physical Guarding Suite",
+              detail: "Tamper-Evident Physical Security Operations \xB7 IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900",
+              url: null
+            },
+            {
+              id: "leaf:SEC-18",
+              label: "Flora Biometric Safety Vault, Pathfinder & CACH OUT",
+              detail: "Personal Safety, Forensic Evidence Capture & Consent Geolocation \xB7 IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900",
+              url: "https://github.com/Ionity-Global/pathfinder-android"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "gallery",
+      folder: "/13_alltime_visual_gallery_2018_2026",
+      name: "All-Time Visual Gallery (291 Images \xB7 2018\u20132026)",
+      short_label: "Visual Gallery (291)",
+      color: "#ec4899",
+      pos: [
+        42,
+        8,
+        12
+      ],
+      radius: 4.5,
+      action_tab: "gallery",
+      related_orbs: [
+        "identity",
+        "templates",
+        "socials",
+        "hardware",
+        "games"
+      ],
+      summary: "Complete 291-image visual archive spanning 2018\u20132026: Johan W. van Antwerp portraits, all 70 scraped PeoplePerHour 'van Antwerp Design' CAD/IoT/robotics renders, hardware PCBs, official crests, games/WoW addons, and all 183 Gravatar gallery uploads.",
+      segments: [
+        {
+          id: "seg:gal_0",
+          title: "01 \xB7 Johan W. van Antwerp Portraits & Origins (9 Images)",
+          url: "https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/05-team/johan-wilhelm-van-antwerp/",
+          filter_collection: "01 \xB7 Johan W. van Antwerp Portraits & Origins",
+          tags: [
+            "gallery",
+            "images",
+            "photos",
+            "antwerp-designs",
+            "peopleperhour",
+            "gravatar",
+            "cad"
+          ],
+          bullets: [
+            "Official Executive Master Portrait \u2014 Johan Wilhelm van Antwerp (2026 \xB7 ionity-assets Official): https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/05-team/johan-wilhelm-van-antwerp/johan-portrait-master.png",
+            "Johan Wilhelm van Antwerp \u2014 512px Studio Square Portrait (2026 \xB7 ionity-assets Official): https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/05-team/johan-wilhelm-van-antwerp/johan-portrait-2048.png",
+            "Johan Origin Retro 8-Bit / Maker Illustration (2025\u20132026 \xB7 ionity-assets Official): https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/05-team/johan-wilhelm-van-antwerp/johan-origin-retro.png",
+            "Buy Me a Coffee Creator Portrait (Johan Wilhelm van Antwerp \u0190\\.t*/3) (2026 \xB7 Buy Me a Coffee): https://cdn.buymeacoffee.com/uploads/profile_pictures/2026/10/oJJoYMIZFLhlqUQP.jpg@300w_0e.webp",
+            "Buy Me a Coffee Official Wide Banner (2025 \xB7 Buy Me a Coffee): https://cdn.buymeacoffee.com/uploads/cover_images/2025/12/r4oshMSF7wt5aUxuBh5kcTbzlr84olcuXgsCvJET.jpg@1920w_0e_90q.webp",
+            "Hi \u2014 Johan Wilhelm van Antwerp (Antwerp Designs Centurion Plate) (2025 \xB7 Buy Me a Coffee Gallery): https://cdn.buymeacoffee.com/uploads/gallery/9524570/2025-12-10/Hi_Johan_Wilhelm_van_Antwerp_.t3IonityAntwerpdesignsCenturion_South_Africa.png",
+            "Official Author Stamp & Signature Plate (Ionity Global) (2026 \xB7 ionity-assets Official): https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/05-team/johan-wilhelm-van-antwerp/johan-signature-ionity.png",
+            "PeoplePerHour 'van Antwerp Design' Official Profile Banner (2019\u20132025 \xB7 PeoplePerHour (Rank 5)): https://dw3i9sxi97owk.cloudfront.net/uploads/036a7465b96948300d25d6c511239b5f.png",
+            "PeoplePerHour 'van Antwerp Design' Cover Header (2019\u20132025 \xB7 PeoplePerHour (Rank 5)): https://dw3i9sxi97owk.cloudfront.net/uploads/covers/7a7d786458d05d20a44abf57aaa8744e.png"
+          ],
+          sub_nodes: [
+            {
+              id: "leaf:gal:jwva-01",
+              label: "Official Executive Master Port",
+              detail: "2026 \xB7 ionity-assets Official",
+              url: "https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/05-team/johan-wilhelm-van-antwerp/johan-portrait-master.png"
+            },
+            {
+              id: "leaf:gal:jwva-02",
+              label: "Johan Wilhelm van Antwerp \u2014 51",
+              detail: "2026 \xB7 ionity-assets Official",
+              url: "https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/05-team/johan-wilhelm-van-antwerp/johan-portrait-2048.png"
+            },
+            {
+              id: "leaf:gal:jwva-03",
+              label: "Johan Origin Retro 8-Bit / Mak",
+              detail: "2025\u20132026 \xB7 ionity-assets Official",
+              url: "https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/05-team/johan-wilhelm-van-antwerp/johan-origin-retro.png"
+            },
+            {
+              id: "leaf:gal:jwva-04",
+              label: "Buy Me a Coffee Creator Portra",
+              detail: "2026 \xB7 Buy Me a Coffee",
+              url: "https://cdn.buymeacoffee.com/uploads/profile_pictures/2026/10/oJJoYMIZFLhlqUQP.jpg@300w_0e.webp"
+            },
+            {
+              id: "leaf:gal:jwva-05",
+              label: "Buy Me a Coffee Official Wide ",
+              detail: "2025 \xB7 Buy Me a Coffee",
+              url: "https://cdn.buymeacoffee.com/uploads/cover_images/2025/12/r4oshMSF7wt5aUxuBh5kcTbzlr84olcuXgsCvJET.jpg@1920w_0e_90q.webp"
+            }
+          ]
+        },
+        {
+          id: "seg:gal_1",
+          title: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works (70 Images)",
+          url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+          filter_collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+          tags: [
+            "gallery",
+            "images",
+            "photos",
+            "antwerp-designs",
+            "peopleperhour",
+            "gravatar",
+            "cad"
+          ],
+          bullets: [
+            "Antwerp Designs Portfolio #01 \u2014 CAD/CAM, Product Design & IoT (1134\xD7565) (2018\u20132025 \xB7 PeoplePerHour Portfolio (van Antwerp Design)): https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/7a394d562f46e90f15fca68d6aa8b1ee.png",
+            "Antwerp Designs Portfolio #02 \u2014 CAD/CAM, Product Design & IoT (1060\xD71500) (2018\u20132025 \xB7 PeoplePerHour Portfolio (van Antwerp Design)): https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/62f0db7f0a52806027ddab3a7dc926c9.png",
+            "Antwerp Designs Portfolio #03 \u2014 CAD/CAM, Product Design & IoT (232\xD7232) (2018\u20132025 \xB7 PeoplePerHour Portfolio (van Antwerp Design)): https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/a45decd2bb355ef7e67ebd7871cea80f.png",
+            "Antwerp Designs Portfolio #04 \u2014 CAD/CAM, Product Design & IoT (1024\xD7682) (2018\u20132025 \xB7 PeoplePerHour Portfolio (van Antwerp Design)): https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/beb09eada72b085d6a11e13dbc13a66a.jpg",
+            "Antwerp Designs Portfolio #05 \u2014 CAD/CAM, Product Design & IoT (548\xD7256) (2018\u20132025 \xB7 PeoplePerHour Portfolio (van Antwerp Design)): https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/3aee2c2db431004d2bd065857de82913.jpeg",
+            "Antwerp Designs Portfolio #06 \u2014 CAD/CAM, Product Design & IoT (1800\xD71800) (2018\u20132025 \xB7 PeoplePerHour Portfolio (van Antwerp Design)): https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/38a9966133244fb157e75d0659d711df.png",
+            "Antwerp Designs Portfolio #07 \u2014 CAD/CAM, Product Design & IoT (256\xD7256) (2018\u20132025 \xB7 PeoplePerHour Portfolio (van Antwerp Design)): https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/a0a9a96a039241da96a9e158ca919b94.jpeg",
+            "Antwerp Designs Portfolio #08 \u2014 CAD/CAM, Product Design & IoT (600\xD7400) (2018\u20132025 \xB7 PeoplePerHour Portfolio (van Antwerp Design)): https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/44264b019cb537e434f6af7c88ff94df.png",
+            "Antwerp Designs Portfolio #09 \u2014 CAD/CAM, Product Design & IoT (1400\xD7800) (2018\u20132025 \xB7 PeoplePerHour Portfolio (van Antwerp Design)): https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/473bb86f6892c52b0ee1883e2db5901e.png",
+            "Antwerp Designs Portfolio #10 \u2014 CAD/CAM, Product Design & IoT (3000\xD72000) (2018\u20132025 \xB7 PeoplePerHour Portfolio (van Antwerp Design)): https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/ea69eafe6be83dafb19493c5ac84213d.png",
+            "Antwerp Designs Portfolio #11 \u2014 CAD/CAM, Product Design & IoT (231\xD7218) (2018\u20132025 \xB7 PeoplePerHour Portfolio (van Antwerp Design)): https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/1c79041783ccbdd8b12a381b4d74a5c2.png",
+            "Antwerp Designs Portfolio #12 \u2014 CAD/CAM, Product Design & IoT (601\xD7391) (2018\u20132025 \xB7 PeoplePerHour Portfolio (van Antwerp Design)): https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/4dd8f0205e4228ebf9e1b87319241574.png"
+          ],
+          sub_nodes: [
+            {
+              id: "leaf:gal:pph-01",
+              label: "Antwerp Designs Portfolio #01 ",
+              detail: "2018\u20132025 \xB7 PeoplePerHour Portfolio (van Antwerp Design)",
+              url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/7a394d562f46e90f15fca68d6aa8b1ee.png"
+            },
+            {
+              id: "leaf:gal:pph-02",
+              label: "Antwerp Designs Portfolio #02 ",
+              detail: "2018\u20132025 \xB7 PeoplePerHour Portfolio (van Antwerp Design)",
+              url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/62f0db7f0a52806027ddab3a7dc926c9.png"
+            },
+            {
+              id: "leaf:gal:pph-03",
+              label: "Antwerp Designs Portfolio #03 ",
+              detail: "2018\u20132025 \xB7 PeoplePerHour Portfolio (van Antwerp Design)",
+              url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/a45decd2bb355ef7e67ebd7871cea80f.png"
+            },
+            {
+              id: "leaf:gal:pph-04",
+              label: "Antwerp Designs Portfolio #04 ",
+              detail: "2018\u20132025 \xB7 PeoplePerHour Portfolio (van Antwerp Design)",
+              url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/beb09eada72b085d6a11e13dbc13a66a.jpg"
+            },
+            {
+              id: "leaf:gal:pph-05",
+              label: "Antwerp Designs Portfolio #05 ",
+              detail: "2018\u20132025 \xB7 PeoplePerHour Portfolio (van Antwerp Design)",
+              url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/3aee2c2db431004d2bd065857de82913.jpeg"
+            }
+          ]
+        },
+        {
+          id: "seg:gal_2",
+          title: "03 \xB7 Hardware, Edge AI Nodes & 4K Engineering Art (9 Images)",
+          url: "https://www.ionity.co.za",
+          filter_collection: "03 \xB7 Hardware, Edge AI Nodes & 4K Engineering Art",
+          tags: [
+            "gallery",
+            "images",
+            "photos",
+            "antwerp-designs",
+            "peopleperhour",
+            "gravatar",
+            "cad"
+          ],
+          bullets: [
+            "AI-M Edge Motherboard & Sensing Architecture Hero (2026 \xB7 Ionity & Antwerp Hardware Vault): https://ionity-global-pty-ltd.github.io/ionity-assets/media/images/aedi-ionity-offical-werbsite/assets/v2/img/hero-aim-board.webp",
+            "AEDI Edge Node Hardware Poster (ionity.co.za v19.3) (2026 \xB7 Ionity & Antwerp Hardware Vault): https://ionity.co.za/assets/img/aedi-edge-node-poster.webp",
+            "AEDI Real-Time Telemetry & CMMS Dashboard Hero (2026 \xB7 Ionity & Antwerp Hardware Vault): https://ionity-global-pty-ltd.github.io/ionity-assets/media/images/aedi-ionity-offical-werbsite/assets/v2/img/hero-dashboard.webp",
+            "Antwerp Designs IoT & Product Engineering Showcase Plate #1 (2025 \xB7 Ionity & Antwerp Hardware Vault): https://cdn.buymeacoffee.com/uploads/gallery/9524570/2025-12-10/IoT_Johan_Wilhelm_van_Antwerp_.t3IonityAntwerpdesignsCenturion_South_Africa._Product_design_servicesionity.worldengineering.__31312312312.png",
+            "Antwerp Designs IoT & Product Engineering Showcase Plate #2 (2025 \xB7 Ionity & Antwerp Hardware Vault): https://cdn.buymeacoffee.com/uploads/gallery/9524570/2025-12-10/IoT_Johan_Wilhelm_van_Antwerp_.t3IonityAntwerpdesignsCenturion_South_Africa._Product_design_servicesionity.worldengineering.123123123123145.png",
+            "Antwerp Ecosystems Designs Ionity 4K Visual Plate (2026 \xB7 Ionity & Antwerp Hardware Vault): https://raw.githubusercontent.com/Ionity-Global/ASSETS-IONITY-2026-/main/Antwerp_Ecosystems_Designs_Ionity_4K_20261010092423.jpg",
+            "AEDi \xB7 Antwerp Designs \xB7 Ionity Global 4K Wallpaper #1 (2026 \xB7 Ionity & Antwerp Hardware Vault): https://ionity-global-pty-ltd.github.io/ionity-assets/4k%20Walls/AEDi-AntwerpDesigns-Ionityglobal.png_4K_202608190500.jpeg",
+            "AEDi \xB7 Antwerp Designs \xB7 Ionity Global 4K Wallpaper #2 (2026 \xB7 Ionity & Antwerp Hardware Vault): https://ionity-global-pty-ltd.github.io/ionity-assets/4k%20Walls/AEDi-AntwerpDesigns-Ionityglobal.png_4K_202608190507.jpeg",
+            "Nobify 24 GHz mmWave & CSI Presence Sensor Mark (2026 \xB7 Ionity & Antwerp Hardware Vault): https://ionity-global-pty-ltd.github.io/ionity-assets/brand/product-marks/nobify-logo.png"
+          ],
+          sub_nodes: [
+            {
+              id: "leaf:gal:hw-01",
+              label: "AI-M Edge Motherboard & Sensin",
+              detail: "2026 \xB7 Ionity & Antwerp Hardware Vault",
+              url: "https://ionity-global-pty-ltd.github.io/ionity-assets/media/images/aedi-ionity-offical-werbsite/assets/v2/img/hero-aim-board.webp"
+            },
+            {
+              id: "leaf:gal:hw-02",
+              label: "AEDI Edge Node Hardware Poster",
+              detail: "2026 \xB7 Ionity & Antwerp Hardware Vault",
+              url: "https://ionity.co.za/assets/img/aedi-edge-node-poster.webp"
+            },
+            {
+              id: "leaf:gal:hw-03",
+              label: "AEDI Real-Time Telemetry & CMM",
+              detail: "2026 \xB7 Ionity & Antwerp Hardware Vault",
+              url: "https://ionity-global-pty-ltd.github.io/ionity-assets/media/images/aedi-ionity-offical-werbsite/assets/v2/img/hero-dashboard.webp"
+            },
+            {
+              id: "leaf:gal:hw-04",
+              label: "Antwerp Designs IoT & Product ",
+              detail: "2025 \xB7 Ionity & Antwerp Hardware Vault",
+              url: "https://cdn.buymeacoffee.com/uploads/gallery/9524570/2025-12-10/IoT_Johan_Wilhelm_van_Antwerp_.t3IonityAntwerpdesignsCenturion_South_Africa._Product_design_servicesionity.worldengineering.__31312312312.png"
+            },
+            {
+              id: "leaf:gal:hw-05",
+              label: "Antwerp Designs IoT & Product ",
+              detail: "2025 \xB7 Ionity & Antwerp Hardware Vault",
+              url: "https://cdn.buymeacoffee.com/uploads/gallery/9524570/2025-12-10/IoT_Johan_Wilhelm_van_Antwerp_.t3IonityAntwerpdesignsCenturion_South_Africa._Product_design_servicesionity.worldengineering.123123123123145.png"
+            }
+          ]
+        },
+        {
+          id: "seg:gal_3",
+          title: "04 \xB7 Official Brand Crests, Motion & Team Cards (10 Images)",
+          url: "https://ionity-global-pty-ltd.github.io/ionity-assets/",
+          filter_collection: "04 \xB7 Official Brand Crests, Motion & Team Cards",
+          tags: [
+            "gallery",
+            "images",
+            "photos",
+            "antwerp-designs",
+            "peopleperhour",
+            "gravatar",
+            "cad"
+          ],
+          bullets: [
+            "Unified Heritage Crest: AEDi \xB7 Antwerp Designs \xB7 Ionity Global (2018\u20132026 \xB7 ionity-assets Business Pack): https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/aedi-antwerp-designs-ionity-global.png",
+            "Ionity Global (Pty) Ltd Official Transparent Crest (1000px) (2026 \xB7 ionity-assets Business Pack): https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-global-pty-ltd-transparent-1000.png",
+            "Ionity Ecosystems Eagle Crest (ionity.world) (2026 \xB7 ionity-assets Business Pack): https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/02-marks/ionity-ecosystems-eagle.png",
+            "AEDi Edge Intelligence Official Mark (2026 \xB7 ionity-assets Business Pack): https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/02-marks/aedi-edge-intelligence.png",
+            "Ionity Official Colour System Specification Plate (2026 \xB7 ionity-assets Business Pack): https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/08-brand-system/ionity-colour-system.png",
+            "Ionity Global Electric Animated Business Card (2026 \xB7 ionity-assets Business Pack): https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/07-motion/ionity-business-card-electric-640.gif",
+            "Ionity Intro Transparent Motion Emblem (2026 \xB7 ionity-assets Business Pack): https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/07-motion/ionity-intro-animation-transparent-640.gif",
+            "Robin Mary du Toit \u2014 Ionity Global Official Business Card (2026 \xB7 ionity-assets Business Pack): https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/05-team/robin-mary-du-toit/robin-du-toit-business-card-2752.png",
+            "Ian Jaco Raven \u2014 Industrial Engineer & WIPO Co-Rep Business Card (2026 \xB7 ionity-assets Business Pack): https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/05-team/ian-jaco-raven/ian-jaco-raven-business-card-2752.png",
+            "William Njabulo Kodua \u2014 Ionity Global Official Business Card (2026 \xB7 ionity-assets Business Pack): https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/05-team/william-njabulo-kodua/william-kodua-business-card.png"
+          ],
+          sub_nodes: [
+            {
+              id: "leaf:gal:br-01",
+              label: "Unified Heritage Crest: AEDi \xB7",
+              detail: "2018\u20132026 \xB7 ionity-assets Business Pack",
+              url: "https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/aedi-antwerp-designs-ionity-global.png"
+            },
+            {
+              id: "leaf:gal:br-02",
+              label: "Ionity Global (Pty) Ltd Offici",
+              detail: "2026 \xB7 ionity-assets Business Pack",
+              url: "https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-global-pty-ltd-transparent-1000.png"
+            },
+            {
+              id: "leaf:gal:br-03",
+              label: "Ionity Ecosystems Eagle Crest ",
+              detail: "2026 \xB7 ionity-assets Business Pack",
+              url: "https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/02-marks/ionity-ecosystems-eagle.png"
+            },
+            {
+              id: "leaf:gal:br-04",
+              label: "AEDi Edge Intelligence Officia",
+              detail: "2026 \xB7 ionity-assets Business Pack",
+              url: "https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/02-marks/aedi-edge-intelligence.png"
+            },
+            {
+              id: "leaf:gal:br-05",
+              label: "Ionity Official Colour System ",
+              detail: "2026 \xB7 ionity-assets Business Pack",
+              url: "https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/08-brand-system/ionity-colour-system.png"
+            }
+          ]
+        },
+        {
+          id: "seg:gal_4",
+          title: "05 \xB7 Games, WoW Addons, Apps & Video Frames (10 Images)",
+          url: "https://www.curseforge.com/wow/addons/wrc-record-combat-ionity",
+          filter_collection: "05 \xB7 Games, WoW Addons, Apps & Video Frames",
+          tags: [
+            "gallery",
+            "images",
+            "photos",
+            "antwerp-designs",
+            "peopleperhour",
+            "gravatar",
+            "cad"
+          ],
+          bullets: [
+            "WRC Record Combat - Ionity (CurseForge WoW Addon Emblem) (2026 \xB7 Public App / Media Channels): https://media.forgecdn.net/avatars/thumbnails/2206/431/256/256/639302823384917557.webp",
+            "Ionity Party Halo - Wisp (CurseForge WoW Addon Emblem) (2026 \xB7 Public App / Media Channels): https://media.forgecdn.net/avatars/thumbnails/2177/774/256/256/639295085256729557.png",
+            "IO-MAN Arcade Intro Artwork (ionity.fun) (2026 \xB7 Public App / Media Channels): https://ionity-global-pty-ltd.github.io/ionity-assets/media/images/io-man/previews/IOMAN41_intro_logo.png",
+            "IO-MAN Boot Screen Emblem (2026 \xB7 Public App / Media Channels): https://ionity-global-pty-ltd.github.io/ionity-assets/media/images/io-man/previews/IOMAN41_boot_logo.png",
+            "The Valley (Unreal Engine 5 MMORPG) Client Crest (2026 \xB7 Public App / Media Channels): https://ionity-global-pty-ltd.github.io/ionity-assets/media/images/ig-the-valley-releases/client/IonityLogo.png",
+            "FANZi by Ionity \u2014 Microsoft Store App Tile (300\xD7300) (2026 \xB7 Public App / Media Channels): https://ionity-global-pty-ltd.github.io/ionity-assets/media/images/fanzi-by-ionity/packaging/msstore/store-art/StoreLogo-300x300.png",
+            "MojaMind Clinical PWA Official Emblem (2026 \xB7 Public App / Media Channels): https://ionity-global-pty-ltd.github.io/ionity-assets/brand/logos/mojamind-logo-360.webp",
+            "YouTube Featured Showcase Video Frame (@Ionityglobal) (2026 \xB7 Public App / Media Channels): https://i.ytimg.com/vi/7kp34dicsXI/hqdefault.jpg",
+            "YouTube 2025 Personal & Tribute Broadcast Frame (2025 \xB7 Public App / Media Channels): https://i.ytimg.com/vi/w8N5MWXQyH8/hqdefault.jpg",
+            "Buy Me a Coffee Golden Tier Emblem (2025 \xB7 Public App / Media Channels): https://cdn.buymeacoffee.com/uploads/membership_level/2025/12/T0ISUvrfxT1HqNBLbWGbt2IDeo3Mf0ovAoxuN8bp.png@800w_0e.webp"
+          ],
+          sub_nodes: [
+            {
+              id: "leaf:gal:gm-01",
+              label: "WRC Record Combat - Ionity (Cu",
+              detail: "2026 \xB7 Public App / Media Channels",
+              url: "https://media.forgecdn.net/avatars/thumbnails/2206/431/256/256/639302823384917557.webp"
+            },
+            {
+              id: "leaf:gal:gm-02",
+              label: "Ionity Party Halo - Wisp (Curs",
+              detail: "2026 \xB7 Public App / Media Channels",
+              url: "https://media.forgecdn.net/avatars/thumbnails/2177/774/256/256/639295085256729557.png"
+            },
+            {
+              id: "leaf:gal:gm-03",
+              label: "IO-MAN Arcade Intro Artwork (i",
+              detail: "2026 \xB7 Public App / Media Channels",
+              url: "https://ionity-global-pty-ltd.github.io/ionity-assets/media/images/io-man/previews/IOMAN41_intro_logo.png"
+            },
+            {
+              id: "leaf:gal:gm-04",
+              label: "IO-MAN Boot Screen Emblem",
+              detail: "2026 \xB7 Public App / Media Channels",
+              url: "https://ionity-global-pty-ltd.github.io/ionity-assets/media/images/io-man/previews/IOMAN41_boot_logo.png"
+            },
+            {
+              id: "leaf:gal:gm-05",
+              label: "The Valley (Unreal Engine 5 MM",
+              detail: "2026 \xB7 Public App / Media Channels",
+              url: "https://ionity-global-pty-ltd.github.io/ionity-assets/media/images/ig-the-valley-releases/client/IonityLogo.png"
+            }
+          ]
+        },
+        {
+          id: "seg:gal_5",
+          title: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads (183 Images)",
+          url: "https://gravatar.com/ionity",
+          filter_collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+          tags: [
+            "gallery",
+            "images",
+            "photos",
+            "antwerp-designs",
+            "peopleperhour",
+            "gravatar",
+            "cad"
+          ],
+          bullets: [
+            "Gravatar Vault Image #001 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-12-09) (2026 \xB7 Gravatar Verified Hub (ID 266596975)): https://2.gravatar.com/userimage/266596975/3915ed0ce6166fc86859358e99174309?size=full",
+            "Gravatar Vault Image #002 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-09-07) (2026 \xB7 Gravatar Verified Hub (ID 266596975)): https://1.gravatar.com/userimage/266596975/b7b4ac8c7ef19334a6deb39b90443f4a?size=full",
+            "Gravatar Vault Image #003 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-09-07) (2026 \xB7 Gravatar Verified Hub (ID 266596975)): https://1.gravatar.com/userimage/266596975/e769176711ddff127e80bbb696008569?size=full",
+            "Gravatar Vault Image #004 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-09-07) (2026 \xB7 Gravatar Verified Hub (ID 266596975)): https://1.gravatar.com/userimage/266596975/ac0a319289af866492e48e3b990e7c75?size=full",
+            "Gravatar Vault Image #005 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-09-07) (2026 \xB7 Gravatar Verified Hub (ID 266596975)): https://0.gravatar.com/userimage/266596975/ac9ab65a7f7604bfaf714b264f152aa3?size=full",
+            "Gravatar Vault Image #006 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-09-07) (2026 \xB7 Gravatar Verified Hub (ID 266596975)): https://0.gravatar.com/userimage/266596975/8196ddde7e8184b549e25167d314b723?size=full",
+            "Gravatar Vault Image #007 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-09-07) (2026 \xB7 Gravatar Verified Hub (ID 266596975)): https://2.gravatar.com/userimage/266596975/da240e983772ec0496cba7d1611616ac?size=full",
+            "Gravatar Vault Image #008 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-09-07) (2026 \xB7 Gravatar Verified Hub (ID 266596975)): https://1.gravatar.com/userimage/266596975/be201501f1d0394dceb73969c16cfc27?size=full",
+            "Gravatar Vault Image #009 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-09-07) (2026 \xB7 Gravatar Verified Hub (ID 266596975)): https://0.gravatar.com/userimage/266596975/743dba358c898180b7b2ffd1b49149a5?size=full",
+            "Gravatar Vault Image #010 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-09-07) (2026 \xB7 Gravatar Verified Hub (ID 266596975)): https://1.gravatar.com/userimage/266596975/86753270edcfa04c3f306042dea0cc04?size=full",
+            "Gravatar Vault Image #011 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-09-07) (2026 \xB7 Gravatar Verified Hub (ID 266596975)): https://2.gravatar.com/userimage/266596975/6dce0bc3f799a144bca021000677891d?size=full",
+            "Gravatar Vault Image #012 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-09-07) (2026 \xB7 Gravatar Verified Hub (ID 266596975)): https://1.gravatar.com/userimage/266596975/9b4b92cb322a86bc0e5d0c49f9aa91d1?size=full"
+          ],
+          sub_nodes: [
+            {
+              id: "leaf:gal:grav-001",
+              label: "Gravatar Vault Image #001 \u2014 Jo",
+              detail: "2026 \xB7 Gravatar Verified Hub (ID 266596975)",
+              url: "https://2.gravatar.com/userimage/266596975/3915ed0ce6166fc86859358e99174309?size=full"
+            },
+            {
+              id: "leaf:gal:grav-002",
+              label: "Gravatar Vault Image #002 \u2014 Jo",
+              detail: "2026 \xB7 Gravatar Verified Hub (ID 266596975)",
+              url: "https://1.gravatar.com/userimage/266596975/b7b4ac8c7ef19334a6deb39b90443f4a?size=full"
+            },
+            {
+              id: "leaf:gal:grav-003",
+              label: "Gravatar Vault Image #003 \u2014 Jo",
+              detail: "2026 \xB7 Gravatar Verified Hub (ID 266596975)",
+              url: "https://1.gravatar.com/userimage/266596975/e769176711ddff127e80bbb696008569?size=full"
+            },
+            {
+              id: "leaf:gal:grav-004",
+              label: "Gravatar Vault Image #004 \u2014 Jo",
+              detail: "2026 \xB7 Gravatar Verified Hub (ID 266596975)",
+              url: "https://1.gravatar.com/userimage/266596975/ac0a319289af866492e48e3b990e7c75?size=full"
+            },
+            {
+              id: "leaf:gal:grav-005",
+              label: "Gravatar Vault Image #005 \u2014 Jo",
+              detail: "2026 \xB7 Gravatar Verified Hub (ID 266596975)",
+              url: "https://0.gravatar.com/userimage/266596975/ac9ab65a7f7604bfaf714b264f152aa3?size=full"
+            }
+          ]
+        }
+      ]
     }
   ],
   sites_directory: [
@@ -5109,6 +6249,54 @@ var public_corpus_default = {
       handle: "Metadata || Pol 986 AED || NFT-Plant",
       url: "https://drive.google.com/drive/folders/1HHZ8KMY7GEeeY-rhkBgMMW2iXIW3IkmB",
       desc: "Public shared Policy 986 AED v7.3.1, License AED 900 & EULA folder."
+    },
+    {
+      code: "SM35",
+      group: "Developer, AI & Open-Source",
+      platform: "Hugging Face",
+      handle: "@AntwerpDesignsIonity",
+      url: "https://huggingface.co/spaces/AntwerpDesignsIonity/README",
+      desc: "Public Hugging Face AI & Policy 986 AED organization space."
+    },
+    {
+      code: "SM36",
+      group: "Developer, AI & Open-Source",
+      platform: "Google Play Store (Iam)",
+      handle: "io.ionity.iam",
+      url: "https://play.google.com/store/apps/details?id=io.ionity.iam",
+      desc: "Published Android app: Iam \u2014 Offline Bible + On-Device AI by Ionity Global (Pty) Ltd."
+    },
+    {
+      code: "SM37",
+      group: "Developer, AI & Open-Source",
+      platform: "GitHub (Antwerp-Design Heritage)",
+      handle: "@Antwerp-Design",
+      url: "https://github.com/Antwerp-Design",
+      desc: "Foundational Antwerp-Design product design & IoT GitHub profile."
+    },
+    {
+      code: "SM38",
+      group: "Social Networks & Microblogs",
+      platform: "Facebook (Johan Van Antwerp)",
+      handle: "johan.Wilhelm.van.Antwerp",
+      url: "https://www.facebook.com/johan.Wilhelm.van.Antwerp/",
+      desc: "Public personal creator page (553+ followers \xB7 'There is but one Earth')."
+    },
+    {
+      code: "SM39",
+      group: "Social Networks & Microblogs",
+      platform: "Threads (Full Name Handle)",
+      handle: "@johan_wilhelm_van_antwerp",
+      url: "https://www.threads.com/@johan_wilhelm_van_antwerp",
+      desc: "Public Threads photography & maker updates channel."
+    },
+    {
+      code: "SM40",
+      group: "Academic, Credentials & Registries",
+      platform: "Ionity Official Links Wiki",
+      handle: "ASSETS-IONITY-2026",
+      url: "https://ionity-global.github.io/ASSETS-IONITY-2026-/wiki/Official-Links.html",
+      desc: "Published canonical identity & links verification wiki."
     }
   ],
   all_gists: [
@@ -27611,14 +28799,4185 @@ var public_corpus_default = {
         "Summary: A simple app to monitor the system usage",
         "GitHub URL: https://github.com/AntwerpDesignsIonity/CPU-monitoring-webAPP"
       ]
+    },
+    {
+      id: "social:SM35",
+      node_id: "socials",
+      folder: "/03_social_media_and_profiles",
+      category: "Social / Profile \xB7 Developer, AI & Open-Source",
+      title: "Hugging Face (@AntwerpDesignsIonity)",
+      url: "https://huggingface.co/spaces/AntwerpDesignsIonity/README",
+      clickable: true,
+      tags: [
+        "social",
+        "profile",
+        "hugging face"
+      ],
+      bullets: [
+        "Hugging Face (@AntwerpDesignsIonity): https://huggingface.co/spaces/AntwerpDesignsIonity/README",
+        "Public Hugging Face AI & Policy 986 AED organization space."
+      ]
+    },
+    {
+      id: "social:SM36",
+      node_id: "socials",
+      folder: "/03_social_media_and_profiles",
+      category: "Social / Profile \xB7 Developer, AI & Open-Source",
+      title: "Google Play Store (Iam) (io.ionity.iam)",
+      url: "https://play.google.com/store/apps/details?id=io.ionity.iam",
+      clickable: true,
+      tags: [
+        "social",
+        "profile",
+        "google play store (iam)"
+      ],
+      bullets: [
+        "Google Play Store (Iam) (io.ionity.iam): https://play.google.com/store/apps/details?id=io.ionity.iam",
+        "Published Android app: Iam \u2014 Offline Bible + On-Device AI by Ionity Global (Pty) Ltd."
+      ]
+    },
+    {
+      id: "social:SM37",
+      node_id: "socials",
+      folder: "/03_social_media_and_profiles",
+      category: "Social / Profile \xB7 Developer, AI & Open-Source",
+      title: "GitHub (Antwerp-Design Heritage) (@Antwerp-Design)",
+      url: "https://github.com/Antwerp-Design",
+      clickable: true,
+      tags: [
+        "social",
+        "profile",
+        "github (antwerp-design heritage)"
+      ],
+      bullets: [
+        "GitHub (Antwerp-Design Heritage) (@Antwerp-Design): https://github.com/Antwerp-Design",
+        "Foundational Antwerp-Design product design & IoT GitHub profile."
+      ]
+    },
+    {
+      id: "social:SM38",
+      node_id: "socials",
+      folder: "/03_social_media_and_profiles",
+      category: "Social / Profile \xB7 Social Networks & Microblogs",
+      title: "Facebook (Johan Van Antwerp) (johan.Wilhelm.van.Antwerp)",
+      url: "https://www.facebook.com/johan.Wilhelm.van.Antwerp/",
+      clickable: true,
+      tags: [
+        "social",
+        "profile",
+        "facebook (johan van antwerp)"
+      ],
+      bullets: [
+        "Facebook (Johan Van Antwerp) (johan.Wilhelm.van.Antwerp): https://www.facebook.com/johan.Wilhelm.van.Antwerp/",
+        "Public personal creator page (553+ followers \xB7 'There is but one Earth')."
+      ]
+    },
+    {
+      id: "social:SM39",
+      node_id: "socials",
+      folder: "/03_social_media_and_profiles",
+      category: "Social / Profile \xB7 Social Networks & Microblogs",
+      title: "Threads (Full Name Handle) (@johan_wilhelm_van_antwerp)",
+      url: "https://www.threads.com/@johan_wilhelm_van_antwerp",
+      clickable: true,
+      tags: [
+        "social",
+        "profile",
+        "threads (full name handle)"
+      ],
+      bullets: [
+        "Threads (Full Name Handle) (@johan_wilhelm_van_antwerp): https://www.threads.com/@johan_wilhelm_van_antwerp",
+        "Public Threads photography & maker updates channel."
+      ]
+    },
+    {
+      id: "social:SM40",
+      node_id: "socials",
+      folder: "/03_social_media_and_profiles",
+      category: "Social / Profile \xB7 Academic, Credentials & Registries",
+      title: "Ionity Official Links Wiki (ASSETS-IONITY-2026)",
+      url: "https://ionity-global.github.io/ASSETS-IONITY-2026-/wiki/Official-Links.html",
+      clickable: true,
+      tags: [
+        "social",
+        "profile",
+        "ionity official links wiki"
+      ],
+      bullets: [
+        "Ionity Official Links Wiki (ASSETS-IONITY-2026): https://ionity-global.github.io/ASSETS-IONITY-2026-/wiki/Official-Links.html",
+        "Published canonical identity & links verification wiki."
+      ]
+    },
+    {
+      id: "sec:SEC-01",
+      node_id: "security",
+      folder: "/12_security_cyber_defense_and_zero_trust",
+      category: "Security & Zero-Trust \xB7 01 \xB7 DNS, Perimeter & Threat-Shield Defense",
+      title: "MCP-SERVER-BLACKHOLE (Host 4 Sovereign DNS Threat-Shield)",
+      url: null,
+      clickable: false,
+      tags: [
+        "security",
+        "cyber",
+        "zero-trust",
+        "privacy",
+        "sec-01",
+        "dnssec",
+        "zero-trust dns",
+        "nist csf 2.0",
+        "cis controls v8.1"
+      ],
+      bullets: [
+        "Posture: On-Premises / Sovereign Edge \xB7 491/491 Automated Security Tests Passed | Standards: DNSSEC, Zero-Trust DNS, NIST CSF 2.0, CIS Controls v8.1",
+        "Sovereign DNS threat-shield enforcing 91,060+ active DNSSEC rules, Shannon-entropy zero-day Domain Generation Algorithm (DGA) detection, malicious domain sinkholing, and real-time operator telemetry without third-party DNS leakage.",
+        "IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900"
+      ]
+    },
+    {
+      id: "sec:SEC-02",
+      node_id: "security",
+      folder: "/12_security_cyber_defense_and_zero_trust",
+      category: "Security & Zero-Trust \xB7 01 \xB7 DNS, Perimeter & Threat-Shield Defense",
+      title: "INOT-MCP3-FilerShield (4-Zone Encrypted Anti-Malware Filer)",
+      url: null,
+      clickable: false,
+      tags: [
+        "security",
+        "cyber",
+        "zero-trust",
+        "privacy",
+        "sec-02",
+        "clamav multi-zone",
+        "aes-256 vaulting",
+        "iso/iec 27001"
+      ],
+      bullets: [
+        "Posture: Quarantine-First Storage & Ransomware Defense | Standards: ClamAV Multi-Zone, AES-256 Vaulting, ISO/IEC 27001",
+        "Four-zone isolated file ingestion & anti-malware pipeline featuring automated ClamAV threat scanning, ransomware canary tripwires, tamper-evident quarantine, and encrypted sovereign storage.",
+        "IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900"
+      ]
+    },
+    {
+      id: "sec:SEC-03",
+      node_id: "security",
+      folder: "/12_security_cyber_defense_and_zero_trust",
+      category: "Security & Zero-Trust \xB7 01 \xB7 DNS, Perimeter & Threat-Shield Defense",
+      title: "Suricata IDS/IPS, SSH Audit Telemetry & Cloudflare Edge Defense",
+      url: "https://github.com/AntwerpDesignsIonity/ssh-log-cli",
+      clickable: true,
+      tags: [
+        "security",
+        "cyber",
+        "zero-trust",
+        "privacy",
+        "sec-03",
+        "suricata c",
+        "rust ssh-log-cli",
+        "cloudflare dnssec / waf"
+      ],
+      bullets: [
+        "Posture: Network Intrusion Detection & Edge WAF/DDoS Hardening | Standards: Suricata C, Rust ssh-log-cli, Cloudflare DNSSEC / WAF",
+        "Deep-packet network intrusion monitoring paired with Rust SSH session audit tooling and Cloudflare DNSSEC, Bot Fight, and Zero-Trust edge routing across production domains.",
+        "Public open-source forks + private production rule configurations (Policy 986 AED)."
+      ]
+    },
+    {
+      id: "sec:SEC-04",
+      node_id: "security",
+      folder: "/12_security_cyber_defense_and_zero_trust",
+      category: "Security & Zero-Trust \xB7 02 \xB7 Passive Air-Gapped & Hardware Isolation Appliances",
+      title: "Project NETZER (v4.0 Passive Read-Only Network Guardian)",
+      url: null,
+      clickable: false,
+      tags: [
+        "security",
+        "cyber",
+        "zero-trust",
+        "privacy",
+        "sec-04",
+        "read-only passive tap",
+        "cellular out-of-band",
+        "zero lan exposure"
+      ],
+      bullets: [
+        "Posture: Zero-Inline Attack Surface \xB7 Out-of-Band Private-APN Telemetry | Standards: Read-Only Passive Tap, Cellular Out-of-Band, Zero LAN Exposure",
+        "Three-tier passive hardware listener architecture observing anomalies without sitting inline as a single point of failure, reporting over isolated cellular paths into a closed monitoring DOME.",
+        "IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900"
+      ]
+    },
+    {
+      id: "sec:SEC-05",
+      node_id: "security",
+      folder: "/12_security_cyber_defense_and_zero_trust",
+      category: "Security & Zero-Trust \xB7 02 \xB7 Passive Air-Gapped & Hardware Isolation Appliances",
+      title: "Ionity Gate^Flame & ESP32-MCP Privacy Appliance",
+      url: null,
+      clickable: false,
+      tags: [
+        "security",
+        "cyber",
+        "zero-trust",
+        "privacy",
+        "sec-05",
+        "rf attack-surface reduction",
+        "hardware thermal verification"
+      ],
+      bullets: [
+        "Posture: Custom-Machined Hardware Privacy & Passive DNS Guardian | Standards: RF Attack-Surface Reduction, Hardware Thermal Verification",
+        "Dedicated silver-enclosure edge privacy and DNS guardian appliance engineered deliberately without 5G/unverified baseband modules to eliminate remote cellular backdoor vectors.",
+        "IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900"
+      ]
+    },
+    {
+      id: "sec:SEC-06",
+      node_id: "security",
+      folder: "/12_security_cyber_defense_and_zero_trust",
+      category: "Security & Zero-Trust \xB7 02 \xB7 Passive Air-Gapped & Hardware Isolation Appliances",
+      title: "Cerberus-4 Multi-MCU Gateway & Physical USB Security Key",
+      url: null,
+      clickable: false,
+      tags: [
+        "security",
+        "cyber",
+        "zero-trust",
+        "privacy",
+        "sec-06",
+        "hardware uart isolation",
+        "physical token auth"
+      ],
+      bullets: [
+        "Posture: Hardware-Isolated Multi-Controller & Physical Token Gating | Standards: Hardware UART Isolation, Physical Token Auth",
+        "Multi-layered security gateway pairing hardware-isolated microcontroller channels with a central compute core, alongside custom ESP32-S3 physical USB keys gating privileged AI/agent operations.",
+        "IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900"
+      ]
+    },
+    {
+      id: "sec:SEC-07",
+      node_id: "security",
+      folder: "/12_security_cyber_defense_and_zero_trust",
+      category: "Security & Zero-Trust \xB7 03 \xB7 Endpoint, Mobile, VPN & Sovereign Browser Security",
+      title: "DOME Guard + DOME VPN Endpoint Security Suite",
+      url: "https://dome.ionity.co.za",
+      clickable: true,
+      tags: [
+        "security",
+        "cyber",
+        "zero-trust",
+        "privacy",
+        "sec-07",
+        "openvpn",
+        "quarantine-first edr",
+        "registry integrity"
+      ],
+      bullets: [
+        "Posture: Quarantine-First Developer-Safe AV/EDR & Encrypted VPN | Standards: OpenVPN, Quarantine-First EDR, Registry Integrity",
+        "Endpoint protection and system-healer suite built to quarantine threats cleanly without destroying legitimate engineering toolchains, bundled with encrypted flat-rate VPN tunneling.",
+        "IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900"
+      ]
+    },
+    {
+      id: "sec:SEC-08",
+      node_id: "security",
+      folder: "/12_security_cyber_defense_and_zero_trust",
+      category: "Security & Zero-Trust \xB7 03 \xB7 Endpoint, Mobile, VPN & Sovereign Browser Security",
+      title: "Ionity Shield (v1.1.0-AEDI Android Security APK) & WireGuard Mesh",
+      url: null,
+      clickable: false,
+      tags: [
+        "security",
+        "cyber",
+        "zero-trust",
+        "privacy",
+        "sec-08",
+        "android vpnservice",
+        "wireguard",
+        "web3 ipfs/ens guard"
+      ],
+      bullets: [
+        "Posture: On-Device Mobile DNS Firewall & Encrypted Tunnel Relay | Standards: Android VpnService, WireGuard, Web3 IPFS/ENS Guard",
+        "Lightweight (~13 MB) triple-wall Android security suite combining a local zero-cloud DNS threat firewall, Web3 phishing/domain guard, and WireGuard/OpenVPN industrial edge tunneling.",
+        "IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900"
+      ]
+    },
+    {
+      id: "sec:SEC-09",
+      node_id: "security",
+      folder: "/12_security_cyber_defense_and_zero_trust",
+      category: "Security & Zero-Trust \xB7 03 \xB7 Endpoint, Mobile, VPN & Sovereign Browser Security",
+      title: "IONITY Global Framework Sovereign Browser & Ionity SSO",
+      url: "https://sso.ionity.co.za",
+      clickable: true,
+      tags: [
+        "security",
+        "cyber",
+        "zero-trust",
+        "privacy",
+        "sec-09",
+        "saml 2.0",
+        "workspace oauth",
+        "zero-cookie isolation"
+      ],
+      bullets: [
+        "Posture: Zero-Cookie Browser Shell & Federated Identity Gateway | Standards: SAML 2.0, Workspace OAuth, Zero-Cookie Isolation",
+        "Sovereign desktop browser shell with native tracker/ad blocking telemetry and session isolation, integrated with Ionity Global's centralized SSO authentication portal.",
+        "IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900"
+      ]
+    },
+    {
+      id: "sec:SEC-10",
+      node_id: "security",
+      folder: "/12_security_cyber_defense_and_zero_trust",
+      category: "Security & Zero-Trust \xB7 04 \xB7 Cryptography, Code Signing & Tamper-Evident Provenance",
+      title: "Cryptonic AES-256-GCM Encryption & Document Lock Suite",
+      url: null,
+      clickable: false,
+      tags: [
+        "security",
+        "cyber",
+        "zero-trust",
+        "privacy",
+        "sec-10",
+        "aes-256-gcm",
+        "offline local ai",
+        "gpl-3.0"
+      ],
+      bullets: [
+        "Posture: Authenticated Desktop File & Office Document Encryption | Standards: AES-256-GCM, Offline Local AI, GPL-3.0",
+        "Desktop cryptographic vault for authenticated AES-256-GCM file encryption and Microsoft Office document locking/unlocking with 100% local offline security assistance.",
+        "IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900"
+      ]
+    },
+    {
+      id: "sec:SEC-11",
+      node_id: "security",
+      folder: "/12_security_cyber_defense_and_zero_trust",
+      category: "Security & Zero-Trust \xB7 04 \xB7 Cryptography, Code Signing & Tamper-Evident Provenance",
+      title: "Signed Atomic OTA (CL/CI-IO-OTA), SBOMs & Multi-Root Signing",
+      url: "https://index.ionity.co.za/policy-986",
+      clickable: true,
+      tags: [
+        "security",
+        "cyber",
+        "zero-trust",
+        "privacy",
+        "sec-11",
+        "rsa / ecc-ed25519",
+        "openpgp",
+        "ssh sha-256",
+        "c2pa",
+        "sbom"
+      ],
+      bullets: [
+        "Posture: End-to-End Supply-Chain & Firmware Integrity | Standards: RSA / ECC-ED25519, OpenPGP, SSH SHA-256, C2PA, SBOM",
+        "Cryptographically signed firmware updates (rejecting unsigned builds with automatic rollback), hash-chained forensic event logs, C2PA SVG manifests, OpenPGP (9B16E0F4E6ED961BB), Microsoft Store (ionity.xyz) & SignPath trust.",
+        "Public verification keys published in Policy 986 AED; private signing keys offline/hardware-isolated."
+      ]
+    },
+    {
+      id: "sec:SEC-12",
+      node_id: "security",
+      folder: "/12_security_cyber_defense_and_zero_trust",
+      category: "Security & Zero-Trust \xB7 04 \xB7 Cryptography, Code Signing & Tamper-Evident Provenance",
+      title: "AiD Steganographic Sigil & StripIT Metadata Sanitizer",
+      url: null,
+      clickable: false,
+      tags: [
+        "security",
+        "cyber",
+        "zero-trust",
+        "privacy",
+        "sec-12",
+        "ion-pdd-aid-2026-001",
+        "wipo aiii provenance"
+      ],
+      bullets: [
+        "Posture: Digital Asset Attribution & Pre-Release Privacy Scrubbing | Standards: ION-PDD-AID-2026-001, WIPO AIII Provenance",
+        "Browser-verifiable steganographic authorship watermarking paired with StripIT automated removal of sensitive EXIF/geolocation/author metadata prior to public release.",
+        "IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900"
+      ]
+    },
+    {
+      id: "sec:SEC-13",
+      node_id: "security",
+      folder: "/12_security_cyber_defense_and_zero_trust",
+      category: "Security & Zero-Trust \xB7 05 \xB7 Enterprise Cloud Security Audits & Regulatory Compliance",
+      title: "IA-MCP v4 Enterprise Cloud, IAM & Tenant Security Auditor",
+      url: null,
+      clickable: false,
+      tags: [
+        "security",
+        "cyber",
+        "zero-trust",
+        "privacy",
+        "sec-13",
+        "iso/iec 27001",
+        "nist csf 2.0",
+        "cis v8.1",
+        "cobit 2019",
+        "king iv"
+      ],
+      bullets: [
+        "Posture: Evidence-First Multi-Cloud & Governance Assessment | Standards: ISO/IEC 27001, NIST CSF 2.0, CIS v8.1, COBIT 2019, King IV",
+        "Standalone audit engine evaluating cloud tenants (AWS, Azure, M365, GCP), IAM/MFA hygiene, storage exposure, network segmentation, and annual penetration-testing readiness.",
+        "IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900"
+      ]
+    },
+    {
+      id: "sec:SEC-14",
+      node_id: "security",
+      folder: "/12_security_cyber_defense_and_zero_trust",
+      category: "Security & Zero-Trust \xB7 05 \xB7 Enterprise Cloud Security Audits & Regulatory Compliance",
+      title: "Ionity WebAudit & Edge Micro-Audit",
+      url: "https://www.ionity.co.za",
+      clickable: true,
+      tags: [
+        "security",
+        "cyber",
+        "zero-trust",
+        "privacy",
+        "sec-14",
+        "owasp headers",
+        "tls/dnssec",
+        "ecta / popia"
+      ],
+      bullets: [
+        "Posture: Automated External Attack-Surface & TLS/Header Diagnostics | Standards: OWASP Headers, TLS/DNSSEC, ECTA / POPIA",
+        "Automated web-estate security posture scanner producing board-ready remediation scorecards across SSL/TLS, DNSSEC, security headers, and exposed endpoints.",
+        "IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900"
+      ]
+    },
+    {
+      id: "sec:SEC-15",
+      node_id: "security",
+      folder: "/12_security_cyber_defense_and_zero_trust",
+      category: "Security & Zero-Trust \xB7 05 \xB7 Enterprise Cloud Security Audits & Regulatory Compliance",
+      title: "POPIA / FICA 14-Control Coldline WORM Vaults & KYB Verification",
+      url: "https://sally.ionity.co.za",
+      clickable: true,
+      tags: [
+        "security",
+        "cyber",
+        "zero-trust",
+        "privacy",
+        "sec-15",
+        "popia act 4 of 2013",
+        "fica",
+        "gdpr",
+        "worm immutable audit"
+      ],
+      bullets: [
+        "Posture: Sovereign South African Data Residency (africa-south1) | Standards: POPIA Act 4 of 2013, FICA, GDPR, WORM Immutable Audit",
+        "Fourteen-control POPIA/FICA compliance pipeline featuring immutable Coldline WORM document retention in Johannesburg (africa-south1) and automated CIPC/KYB entity verification.",
+        "IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900"
+      ]
+    },
+    {
+      id: "sec:SEC-16",
+      node_id: "security",
+      folder: "/12_security_cyber_defense_and_zero_trust",
+      category: "Security & Zero-Trust \xB7 06 \xB7 Camera-Free Physical Security, Guarding & Civic Safety",
+      title: "Camera-Free RF Intrusion & Presence Radar (CSI + 24/60 GHz mmWave)",
+      url: "https://github.com/Antwerp-Ecosystem-Designs-Ionity/AEDI-CSI--RuView-",
+      clickable: true,
+      tags: [
+        "security",
+        "cyber",
+        "zero-trust",
+        "privacy",
+        "sec-16",
+        "wi-fi csi densepose",
+        "24 ghz / 60 ghz mmwave",
+        "popia privacy"
+      ],
+      bullets: [
+        "Posture: 100% Zero-Camera Visual Privacy by Design | Standards: Wi-Fi CSI DensePose, 24 GHz / 60 GHz mmWave, POPIA Privacy",
+        "Detects human presence, posture, gait, falls, and perimeter movement through RF channel state and mmWave radar with zero optical cameras\u2014eliminating surveillance footage leaks.",
+        "Public RuView research repo + proprietary field calibration & firmware (Policy 986 AED)."
+      ]
+    },
+    {
+      id: "sec:SEC-17",
+      node_id: "security",
+      folder: "/12_security_cyber_defense_and_zero_trust",
+      category: "Security & Zero-Trust \xB7 06 \xB7 Camera-Free Physical Security, Guarding & Civic Safety",
+      title: "Ndaka Command Physical Guarding Suite (GuardPost & PatrolProof)",
+      url: null,
+      clickable: false,
+      tags: [
+        "security",
+        "cyber",
+        "zero-trust",
+        "privacy",
+        "sec-17",
+        "biometric attendance",
+        "nfc patrol proof",
+        "digital ob"
+      ],
+      bullets: [
+        "Posture: Tamper-Evident Physical Security Operations | Standards: Biometric Attendance, NFC Patrol Proof, Digital OB",
+        "Integrated guarding operations stack uniting biometric post sign-in, cryptographic NFC checkpoint verification, digital occurrence books, and Sentinel radar alerts.",
+        "IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900"
+      ]
+    },
+    {
+      id: "sec:SEC-18",
+      node_id: "security",
+      folder: "/12_security_cyber_defense_and_zero_trust",
+      category: "Security & Zero-Trust \xB7 06 \xB7 Camera-Free Physical Security, Guarding & Civic Safety",
+      title: "Flora Biometric Safety Vault, Pathfinder & CACH OUT",
+      url: "https://github.com/Ionity-Global/pathfinder-android",
+      clickable: true,
+      tags: [
+        "security",
+        "cyber",
+        "zero-trust",
+        "privacy",
+        "sec-18",
+        "biometric vault",
+        "evisafe forensic audio/gps",
+        "work-hours consent"
+      ],
+      bullets: [
+        "Posture: Personal Safety, Forensic Evidence Capture & Consent Geolocation | Standards: Biometric Vault, EviSafe Forensic Audio/GPS, Work-Hours Consent",
+        "Civic and workforce protection apps including Flora's biometric hidden vault with safe-word forensic recording, Pathfinder's strictly consent-bound work-hours safety check-ins, and CACH OUT peer alerts.",
+        "IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900"
+      ]
+    },
+    {
+      id: "gal:seg:gal_0",
+      node_id: "gallery",
+      folder: "/13_alltime_visual_gallery_2018_2026",
+      category: "All-Time Visual Gallery (2018\u20132026)",
+      title: "01 \xB7 Johan W. van Antwerp Portraits & Origins (9 Images)",
+      url: "https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/05-team/johan-wilhelm-van-antwerp/",
+      clickable: true,
+      tags: [
+        "gallery",
+        "images",
+        "photos",
+        "antwerp-designs",
+        "peopleperhour",
+        "gravatar",
+        "cad"
+      ],
+      bullets: [
+        "Official Executive Master Portrait \u2014 Johan Wilhelm van Antwerp (2026 \xB7 ionity-assets Official): https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/05-team/johan-wilhelm-van-antwerp/johan-portrait-master.png",
+        "Johan Wilhelm van Antwerp \u2014 512px Studio Square Portrait (2026 \xB7 ionity-assets Official): https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/05-team/johan-wilhelm-van-antwerp/johan-portrait-2048.png",
+        "Johan Origin Retro 8-Bit / Maker Illustration (2025\u20132026 \xB7 ionity-assets Official): https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/05-team/johan-wilhelm-van-antwerp/johan-origin-retro.png",
+        "Buy Me a Coffee Creator Portrait (Johan Wilhelm van Antwerp \u0190\\.t*/3) (2026 \xB7 Buy Me a Coffee): https://cdn.buymeacoffee.com/uploads/profile_pictures/2026/10/oJJoYMIZFLhlqUQP.jpg@300w_0e.webp",
+        "Buy Me a Coffee Official Wide Banner (2025 \xB7 Buy Me a Coffee): https://cdn.buymeacoffee.com/uploads/cover_images/2025/12/r4oshMSF7wt5aUxuBh5kcTbzlr84olcuXgsCvJET.jpg@1920w_0e_90q.webp",
+        "Hi \u2014 Johan Wilhelm van Antwerp (Antwerp Designs Centurion Plate) (2025 \xB7 Buy Me a Coffee Gallery): https://cdn.buymeacoffee.com/uploads/gallery/9524570/2025-12-10/Hi_Johan_Wilhelm_van_Antwerp_.t3IonityAntwerpdesignsCenturion_South_Africa.png",
+        "Official Author Stamp & Signature Plate (Ionity Global) (2026 \xB7 ionity-assets Official): https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/05-team/johan-wilhelm-van-antwerp/johan-signature-ionity.png",
+        "PeoplePerHour 'van Antwerp Design' Official Profile Banner (2019\u20132025 \xB7 PeoplePerHour (Rank 5)): https://dw3i9sxi97owk.cloudfront.net/uploads/036a7465b96948300d25d6c511239b5f.png"
+      ]
+    },
+    {
+      id: "gal:seg:gal_1",
+      node_id: "gallery",
+      folder: "/13_alltime_visual_gallery_2018_2026",
+      category: "All-Time Visual Gallery (2018\u20132026)",
+      title: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works (70 Images)",
+      url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      clickable: true,
+      tags: [
+        "gallery",
+        "images",
+        "photos",
+        "antwerp-designs",
+        "peopleperhour",
+        "gravatar",
+        "cad"
+      ],
+      bullets: [
+        "Antwerp Designs Portfolio #01 \u2014 CAD/CAM, Product Design & IoT (1134\xD7565) (2018\u20132025 \xB7 PeoplePerHour Portfolio (van Antwerp Design)): https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/7a394d562f46e90f15fca68d6aa8b1ee.png",
+        "Antwerp Designs Portfolio #02 \u2014 CAD/CAM, Product Design & IoT (1060\xD71500) (2018\u20132025 \xB7 PeoplePerHour Portfolio (van Antwerp Design)): https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/62f0db7f0a52806027ddab3a7dc926c9.png",
+        "Antwerp Designs Portfolio #03 \u2014 CAD/CAM, Product Design & IoT (232\xD7232) (2018\u20132025 \xB7 PeoplePerHour Portfolio (van Antwerp Design)): https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/a45decd2bb355ef7e67ebd7871cea80f.png",
+        "Antwerp Designs Portfolio #04 \u2014 CAD/CAM, Product Design & IoT (1024\xD7682) (2018\u20132025 \xB7 PeoplePerHour Portfolio (van Antwerp Design)): https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/beb09eada72b085d6a11e13dbc13a66a.jpg",
+        "Antwerp Designs Portfolio #05 \u2014 CAD/CAM, Product Design & IoT (548\xD7256) (2018\u20132025 \xB7 PeoplePerHour Portfolio (van Antwerp Design)): https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/3aee2c2db431004d2bd065857de82913.jpeg",
+        "Antwerp Designs Portfolio #06 \u2014 CAD/CAM, Product Design & IoT (1800\xD71800) (2018\u20132025 \xB7 PeoplePerHour Portfolio (van Antwerp Design)): https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/38a9966133244fb157e75d0659d711df.png",
+        "Antwerp Designs Portfolio #07 \u2014 CAD/CAM, Product Design & IoT (256\xD7256) (2018\u20132025 \xB7 PeoplePerHour Portfolio (van Antwerp Design)): https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/a0a9a96a039241da96a9e158ca919b94.jpeg",
+        "Antwerp Designs Portfolio #08 \u2014 CAD/CAM, Product Design & IoT (600\xD7400) (2018\u20132025 \xB7 PeoplePerHour Portfolio (van Antwerp Design)): https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/44264b019cb537e434f6af7c88ff94df.png"
+      ]
+    },
+    {
+      id: "gal:seg:gal_2",
+      node_id: "gallery",
+      folder: "/13_alltime_visual_gallery_2018_2026",
+      category: "All-Time Visual Gallery (2018\u20132026)",
+      title: "03 \xB7 Hardware, Edge AI Nodes & 4K Engineering Art (9 Images)",
+      url: "https://www.ionity.co.za",
+      clickable: true,
+      tags: [
+        "gallery",
+        "images",
+        "photos",
+        "antwerp-designs",
+        "peopleperhour",
+        "gravatar",
+        "cad"
+      ],
+      bullets: [
+        "AI-M Edge Motherboard & Sensing Architecture Hero (2026 \xB7 Ionity & Antwerp Hardware Vault): https://ionity-global-pty-ltd.github.io/ionity-assets/media/images/aedi-ionity-offical-werbsite/assets/v2/img/hero-aim-board.webp",
+        "AEDI Edge Node Hardware Poster (ionity.co.za v19.3) (2026 \xB7 Ionity & Antwerp Hardware Vault): https://ionity.co.za/assets/img/aedi-edge-node-poster.webp",
+        "AEDI Real-Time Telemetry & CMMS Dashboard Hero (2026 \xB7 Ionity & Antwerp Hardware Vault): https://ionity-global-pty-ltd.github.io/ionity-assets/media/images/aedi-ionity-offical-werbsite/assets/v2/img/hero-dashboard.webp",
+        "Antwerp Designs IoT & Product Engineering Showcase Plate #1 (2025 \xB7 Ionity & Antwerp Hardware Vault): https://cdn.buymeacoffee.com/uploads/gallery/9524570/2025-12-10/IoT_Johan_Wilhelm_van_Antwerp_.t3IonityAntwerpdesignsCenturion_South_Africa._Product_design_servicesionity.worldengineering.__31312312312.png",
+        "Antwerp Designs IoT & Product Engineering Showcase Plate #2 (2025 \xB7 Ionity & Antwerp Hardware Vault): https://cdn.buymeacoffee.com/uploads/gallery/9524570/2025-12-10/IoT_Johan_Wilhelm_van_Antwerp_.t3IonityAntwerpdesignsCenturion_South_Africa._Product_design_servicesionity.worldengineering.123123123123145.png",
+        "Antwerp Ecosystems Designs Ionity 4K Visual Plate (2026 \xB7 Ionity & Antwerp Hardware Vault): https://raw.githubusercontent.com/Ionity-Global/ASSETS-IONITY-2026-/main/Antwerp_Ecosystems_Designs_Ionity_4K_20261010092423.jpg",
+        "AEDi \xB7 Antwerp Designs \xB7 Ionity Global 4K Wallpaper #1 (2026 \xB7 Ionity & Antwerp Hardware Vault): https://ionity-global-pty-ltd.github.io/ionity-assets/4k%20Walls/AEDi-AntwerpDesigns-Ionityglobal.png_4K_202608190500.jpeg",
+        "AEDi \xB7 Antwerp Designs \xB7 Ionity Global 4K Wallpaper #2 (2026 \xB7 Ionity & Antwerp Hardware Vault): https://ionity-global-pty-ltd.github.io/ionity-assets/4k%20Walls/AEDi-AntwerpDesigns-Ionityglobal.png_4K_202608190507.jpeg"
+      ]
+    },
+    {
+      id: "gal:seg:gal_3",
+      node_id: "gallery",
+      folder: "/13_alltime_visual_gallery_2018_2026",
+      category: "All-Time Visual Gallery (2018\u20132026)",
+      title: "04 \xB7 Official Brand Crests, Motion & Team Cards (10 Images)",
+      url: "https://ionity-global-pty-ltd.github.io/ionity-assets/",
+      clickable: true,
+      tags: [
+        "gallery",
+        "images",
+        "photos",
+        "antwerp-designs",
+        "peopleperhour",
+        "gravatar",
+        "cad"
+      ],
+      bullets: [
+        "Unified Heritage Crest: AEDi \xB7 Antwerp Designs \xB7 Ionity Global (2018\u20132026 \xB7 ionity-assets Business Pack): https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/aedi-antwerp-designs-ionity-global.png",
+        "Ionity Global (Pty) Ltd Official Transparent Crest (1000px) (2026 \xB7 ionity-assets Business Pack): https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-global-pty-ltd-transparent-1000.png",
+        "Ionity Ecosystems Eagle Crest (ionity.world) (2026 \xB7 ionity-assets Business Pack): https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/02-marks/ionity-ecosystems-eagle.png",
+        "AEDi Edge Intelligence Official Mark (2026 \xB7 ionity-assets Business Pack): https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/02-marks/aedi-edge-intelligence.png",
+        "Ionity Official Colour System Specification Plate (2026 \xB7 ionity-assets Business Pack): https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/08-brand-system/ionity-colour-system.png",
+        "Ionity Global Electric Animated Business Card (2026 \xB7 ionity-assets Business Pack): https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/07-motion/ionity-business-card-electric-640.gif",
+        "Ionity Intro Transparent Motion Emblem (2026 \xB7 ionity-assets Business Pack): https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/07-motion/ionity-intro-animation-transparent-640.gif",
+        "Robin Mary du Toit \u2014 Ionity Global Official Business Card (2026 \xB7 ionity-assets Business Pack): https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/05-team/robin-mary-du-toit/robin-du-toit-business-card-2752.png"
+      ]
+    },
+    {
+      id: "gal:seg:gal_4",
+      node_id: "gallery",
+      folder: "/13_alltime_visual_gallery_2018_2026",
+      category: "All-Time Visual Gallery (2018\u20132026)",
+      title: "05 \xB7 Games, WoW Addons, Apps & Video Frames (10 Images)",
+      url: "https://www.curseforge.com/wow/addons/wrc-record-combat-ionity",
+      clickable: true,
+      tags: [
+        "gallery",
+        "images",
+        "photos",
+        "antwerp-designs",
+        "peopleperhour",
+        "gravatar",
+        "cad"
+      ],
+      bullets: [
+        "WRC Record Combat - Ionity (CurseForge WoW Addon Emblem) (2026 \xB7 Public App / Media Channels): https://media.forgecdn.net/avatars/thumbnails/2206/431/256/256/639302823384917557.webp",
+        "Ionity Party Halo - Wisp (CurseForge WoW Addon Emblem) (2026 \xB7 Public App / Media Channels): https://media.forgecdn.net/avatars/thumbnails/2177/774/256/256/639295085256729557.png",
+        "IO-MAN Arcade Intro Artwork (ionity.fun) (2026 \xB7 Public App / Media Channels): https://ionity-global-pty-ltd.github.io/ionity-assets/media/images/io-man/previews/IOMAN41_intro_logo.png",
+        "IO-MAN Boot Screen Emblem (2026 \xB7 Public App / Media Channels): https://ionity-global-pty-ltd.github.io/ionity-assets/media/images/io-man/previews/IOMAN41_boot_logo.png",
+        "The Valley (Unreal Engine 5 MMORPG) Client Crest (2026 \xB7 Public App / Media Channels): https://ionity-global-pty-ltd.github.io/ionity-assets/media/images/ig-the-valley-releases/client/IonityLogo.png",
+        "FANZi by Ionity \u2014 Microsoft Store App Tile (300\xD7300) (2026 \xB7 Public App / Media Channels): https://ionity-global-pty-ltd.github.io/ionity-assets/media/images/fanzi-by-ionity/packaging/msstore/store-art/StoreLogo-300x300.png",
+        "MojaMind Clinical PWA Official Emblem (2026 \xB7 Public App / Media Channels): https://ionity-global-pty-ltd.github.io/ionity-assets/brand/logos/mojamind-logo-360.webp",
+        "YouTube Featured Showcase Video Frame (@Ionityglobal) (2026 \xB7 Public App / Media Channels): https://i.ytimg.com/vi/7kp34dicsXI/hqdefault.jpg"
+      ]
+    },
+    {
+      id: "gal:seg:gal_5",
+      node_id: "gallery",
+      folder: "/13_alltime_visual_gallery_2018_2026",
+      category: "All-Time Visual Gallery (2018\u20132026)",
+      title: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads (183 Images)",
+      url: "https://gravatar.com/ionity",
+      clickable: true,
+      tags: [
+        "gallery",
+        "images",
+        "photos",
+        "antwerp-designs",
+        "peopleperhour",
+        "gravatar",
+        "cad"
+      ],
+      bullets: [
+        "Gravatar Vault Image #001 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-12-09) (2026 \xB7 Gravatar Verified Hub (ID 266596975)): https://2.gravatar.com/userimage/266596975/3915ed0ce6166fc86859358e99174309?size=full",
+        "Gravatar Vault Image #002 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-09-07) (2026 \xB7 Gravatar Verified Hub (ID 266596975)): https://1.gravatar.com/userimage/266596975/b7b4ac8c7ef19334a6deb39b90443f4a?size=full",
+        "Gravatar Vault Image #003 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-09-07) (2026 \xB7 Gravatar Verified Hub (ID 266596975)): https://1.gravatar.com/userimage/266596975/e769176711ddff127e80bbb696008569?size=full",
+        "Gravatar Vault Image #004 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-09-07) (2026 \xB7 Gravatar Verified Hub (ID 266596975)): https://1.gravatar.com/userimage/266596975/ac0a319289af866492e48e3b990e7c75?size=full",
+        "Gravatar Vault Image #005 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-09-07) (2026 \xB7 Gravatar Verified Hub (ID 266596975)): https://0.gravatar.com/userimage/266596975/ac9ab65a7f7604bfaf714b264f152aa3?size=full",
+        "Gravatar Vault Image #006 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-09-07) (2026 \xB7 Gravatar Verified Hub (ID 266596975)): https://0.gravatar.com/userimage/266596975/8196ddde7e8184b549e25167d314b723?size=full",
+        "Gravatar Vault Image #007 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-09-07) (2026 \xB7 Gravatar Verified Hub (ID 266596975)): https://2.gravatar.com/userimage/266596975/da240e983772ec0496cba7d1611616ac?size=full",
+        "Gravatar Vault Image #008 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-09-07) (2026 \xB7 Gravatar Verified Hub (ID 266596975)): https://1.gravatar.com/userimage/266596975/be201501f1d0394dceb73969c16cfc27?size=full"
+      ]
+    }
+  ],
+  security_directory: [
+    {
+      code: "SEC-01",
+      domain: "01 \xB7 DNS, Perimeter & Threat-Shield Defense",
+      name: "MCP-SERVER-BLACKHOLE (Host 4 Sovereign DNS Threat-Shield)",
+      posture: "On-Premises / Sovereign Edge \xB7 491/491 Automated Security Tests Passed",
+      standards: [
+        "DNSSEC",
+        "Zero-Trust DNS",
+        "NIST CSF 2.0",
+        "CIS Controls v8.1"
+      ],
+      live_url: null,
+      summary: "Sovereign DNS threat-shield enforcing 91,060+ active DNSSEC rules, Shannon-entropy zero-day Domain Generation Algorithm (DGA) detection, malicious domain sinkholing, and real-time operator telemetry without third-party DNS leakage.",
+      ip_note: "IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900"
+    },
+    {
+      code: "SEC-02",
+      domain: "01 \xB7 DNS, Perimeter & Threat-Shield Defense",
+      name: "INOT-MCP3-FilerShield (4-Zone Encrypted Anti-Malware Filer)",
+      posture: "Quarantine-First Storage & Ransomware Defense",
+      standards: [
+        "ClamAV Multi-Zone",
+        "AES-256 Vaulting",
+        "ISO/IEC 27001"
+      ],
+      live_url: null,
+      summary: "Four-zone isolated file ingestion & anti-malware pipeline featuring automated ClamAV threat scanning, ransomware canary tripwires, tamper-evident quarantine, and encrypted sovereign storage.",
+      ip_note: "IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900"
+    },
+    {
+      code: "SEC-03",
+      domain: "01 \xB7 DNS, Perimeter & Threat-Shield Defense",
+      name: "Suricata IDS/IPS, SSH Audit Telemetry & Cloudflare Edge Defense",
+      posture: "Network Intrusion Detection & Edge WAF/DDoS Hardening",
+      standards: [
+        "Suricata C",
+        "Rust ssh-log-cli",
+        "Cloudflare DNSSEC / WAF"
+      ],
+      live_url: "https://github.com/AntwerpDesignsIonity/ssh-log-cli",
+      summary: "Deep-packet network intrusion monitoring paired with Rust SSH session audit tooling and Cloudflare DNSSEC, Bot Fight, and Zero-Trust edge routing across production domains.",
+      ip_note: "Public open-source forks + private production rule configurations (Policy 986 AED)."
+    },
+    {
+      code: "SEC-04",
+      domain: "02 \xB7 Passive Air-Gapped & Hardware Isolation Appliances",
+      name: "Project NETZER (v4.0 Passive Read-Only Network Guardian)",
+      posture: "Zero-Inline Attack Surface \xB7 Out-of-Band Private-APN Telemetry",
+      standards: [
+        "Read-Only Passive Tap",
+        "Cellular Out-of-Band",
+        "Zero LAN Exposure"
+      ],
+      live_url: null,
+      summary: "Three-tier passive hardware listener architecture observing anomalies without sitting inline as a single point of failure, reporting over isolated cellular paths into a closed monitoring DOME.",
+      ip_note: "IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900"
+    },
+    {
+      code: "SEC-05",
+      domain: "02 \xB7 Passive Air-Gapped & Hardware Isolation Appliances",
+      name: "Ionity Gate^Flame & ESP32-MCP Privacy Appliance",
+      posture: "Custom-Machined Hardware Privacy & Passive DNS Guardian",
+      standards: [
+        "RF Attack-Surface Reduction",
+        "Hardware Thermal Verification"
+      ],
+      live_url: null,
+      summary: "Dedicated silver-enclosure edge privacy and DNS guardian appliance engineered deliberately without 5G/unverified baseband modules to eliminate remote cellular backdoor vectors.",
+      ip_note: "IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900"
+    },
+    {
+      code: "SEC-06",
+      domain: "02 \xB7 Passive Air-Gapped & Hardware Isolation Appliances",
+      name: "Cerberus-4 Multi-MCU Gateway & Physical USB Security Key",
+      posture: "Hardware-Isolated Multi-Controller & Physical Token Gating",
+      standards: [
+        "Hardware UART Isolation",
+        "Physical Token Auth"
+      ],
+      live_url: null,
+      summary: "Multi-layered security gateway pairing hardware-isolated microcontroller channels with a central compute core, alongside custom ESP32-S3 physical USB keys gating privileged AI/agent operations.",
+      ip_note: "IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900"
+    },
+    {
+      code: "SEC-07",
+      domain: "03 \xB7 Endpoint, Mobile, VPN & Sovereign Browser Security",
+      name: "DOME Guard + DOME VPN Endpoint Security Suite",
+      posture: "Quarantine-First Developer-Safe AV/EDR & Encrypted VPN",
+      standards: [
+        "OpenVPN",
+        "Quarantine-First EDR",
+        "Registry Integrity"
+      ],
+      live_url: "https://dome.ionity.co.za",
+      summary: "Endpoint protection and system-healer suite built to quarantine threats cleanly without destroying legitimate engineering toolchains, bundled with encrypted flat-rate VPN tunneling.",
+      ip_note: "IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900"
+    },
+    {
+      code: "SEC-08",
+      domain: "03 \xB7 Endpoint, Mobile, VPN & Sovereign Browser Security",
+      name: "Ionity Shield (v1.1.0-AEDI Android Security APK) & WireGuard Mesh",
+      posture: "On-Device Mobile DNS Firewall & Encrypted Tunnel Relay",
+      standards: [
+        "Android VpnService",
+        "WireGuard",
+        "Web3 IPFS/ENS Guard"
+      ],
+      live_url: null,
+      summary: "Lightweight (~13 MB) triple-wall Android security suite combining a local zero-cloud DNS threat firewall, Web3 phishing/domain guard, and WireGuard/OpenVPN industrial edge tunneling.",
+      ip_note: "IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900"
+    },
+    {
+      code: "SEC-09",
+      domain: "03 \xB7 Endpoint, Mobile, VPN & Sovereign Browser Security",
+      name: "IONITY Global Framework Sovereign Browser & Ionity SSO",
+      posture: "Zero-Cookie Browser Shell & Federated Identity Gateway",
+      standards: [
+        "SAML 2.0",
+        "Workspace OAuth",
+        "Zero-Cookie Isolation"
+      ],
+      live_url: "https://sso.ionity.co.za",
+      summary: "Sovereign desktop browser shell with native tracker/ad blocking telemetry and session isolation, integrated with Ionity Global's centralized SSO authentication portal.",
+      ip_note: "IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900"
+    },
+    {
+      code: "SEC-10",
+      domain: "04 \xB7 Cryptography, Code Signing & Tamper-Evident Provenance",
+      name: "Cryptonic AES-256-GCM Encryption & Document Lock Suite",
+      posture: "Authenticated Desktop File & Office Document Encryption",
+      standards: [
+        "AES-256-GCM",
+        "Offline Local AI",
+        "GPL-3.0"
+      ],
+      live_url: null,
+      summary: "Desktop cryptographic vault for authenticated AES-256-GCM file encryption and Microsoft Office document locking/unlocking with 100% local offline security assistance.",
+      ip_note: "IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900"
+    },
+    {
+      code: "SEC-11",
+      domain: "04 \xB7 Cryptography, Code Signing & Tamper-Evident Provenance",
+      name: "Signed Atomic OTA (CL/CI-IO-OTA), SBOMs & Multi-Root Signing",
+      posture: "End-to-End Supply-Chain & Firmware Integrity",
+      standards: [
+        "RSA / ECC-ED25519",
+        "OpenPGP",
+        "SSH SHA-256",
+        "C2PA",
+        "SBOM"
+      ],
+      live_url: "https://index.ionity.co.za/policy-986",
+      summary: "Cryptographically signed firmware updates (rejecting unsigned builds with automatic rollback), hash-chained forensic event logs, C2PA SVG manifests, OpenPGP (9B16E0F4E6ED961BB), Microsoft Store (ionity.xyz) & SignPath trust.",
+      ip_note: "Public verification keys published in Policy 986 AED; private signing keys offline/hardware-isolated."
+    },
+    {
+      code: "SEC-12",
+      domain: "04 \xB7 Cryptography, Code Signing & Tamper-Evident Provenance",
+      name: "AiD Steganographic Sigil & StripIT Metadata Sanitizer",
+      posture: "Digital Asset Attribution & Pre-Release Privacy Scrubbing",
+      standards: [
+        "ION-PDD-AID-2026-001",
+        "WIPO AIII Provenance"
+      ],
+      live_url: null,
+      summary: "Browser-verifiable steganographic authorship watermarking paired with StripIT automated removal of sensitive EXIF/geolocation/author metadata prior to public release.",
+      ip_note: "IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900"
+    },
+    {
+      code: "SEC-13",
+      domain: "05 \xB7 Enterprise Cloud Security Audits & Regulatory Compliance",
+      name: "IA-MCP v4 Enterprise Cloud, IAM & Tenant Security Auditor",
+      posture: "Evidence-First Multi-Cloud & Governance Assessment",
+      standards: [
+        "ISO/IEC 27001",
+        "NIST CSF 2.0",
+        "CIS v8.1",
+        "COBIT 2019",
+        "King IV"
+      ],
+      live_url: null,
+      summary: "Standalone audit engine evaluating cloud tenants (AWS, Azure, M365, GCP), IAM/MFA hygiene, storage exposure, network segmentation, and annual penetration-testing readiness.",
+      ip_note: "IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900"
+    },
+    {
+      code: "SEC-14",
+      domain: "05 \xB7 Enterprise Cloud Security Audits & Regulatory Compliance",
+      name: "Ionity WebAudit & Edge Micro-Audit",
+      posture: "Automated External Attack-Surface & TLS/Header Diagnostics",
+      standards: [
+        "OWASP Headers",
+        "TLS/DNSSEC",
+        "ECTA / POPIA"
+      ],
+      live_url: "https://www.ionity.co.za",
+      summary: "Automated web-estate security posture scanner producing board-ready remediation scorecards across SSL/TLS, DNSSEC, security headers, and exposed endpoints.",
+      ip_note: "IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900"
+    },
+    {
+      code: "SEC-15",
+      domain: "05 \xB7 Enterprise Cloud Security Audits & Regulatory Compliance",
+      name: "POPIA / FICA 14-Control Coldline WORM Vaults & KYB Verification",
+      posture: "Sovereign South African Data Residency (africa-south1)",
+      standards: [
+        "POPIA Act 4 of 2013",
+        "FICA",
+        "GDPR",
+        "WORM Immutable Audit"
+      ],
+      live_url: "https://sally.ionity.co.za",
+      summary: "Fourteen-control POPIA/FICA compliance pipeline featuring immutable Coldline WORM document retention in Johannesburg (africa-south1) and automated CIPC/KYB entity verification.",
+      ip_note: "IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900"
+    },
+    {
+      code: "SEC-16",
+      domain: "06 \xB7 Camera-Free Physical Security, Guarding & Civic Safety",
+      name: "Camera-Free RF Intrusion & Presence Radar (CSI + 24/60 GHz mmWave)",
+      posture: "100% Zero-Camera Visual Privacy by Design",
+      standards: [
+        "Wi-Fi CSI DensePose",
+        "24 GHz / 60 GHz mmWave",
+        "POPIA Privacy"
+      ],
+      live_url: "https://github.com/Antwerp-Ecosystem-Designs-Ionity/AEDI-CSI--RuView-",
+      summary: "Detects human presence, posture, gait, falls, and perimeter movement through RF channel state and mmWave radar with zero optical cameras\u2014eliminating surveillance footage leaks.",
+      ip_note: "Public RuView research repo + proprietary field calibration & firmware (Policy 986 AED)."
+    },
+    {
+      code: "SEC-17",
+      domain: "06 \xB7 Camera-Free Physical Security, Guarding & Civic Safety",
+      name: "Ndaka Command Physical Guarding Suite (GuardPost & PatrolProof)",
+      posture: "Tamper-Evident Physical Security Operations",
+      standards: [
+        "Biometric Attendance",
+        "NFC Patrol Proof",
+        "Digital OB"
+      ],
+      live_url: null,
+      summary: "Integrated guarding operations stack uniting biometric post sign-in, cryptographic NFC checkpoint verification, digital occurrence books, and Sentinel radar alerts.",
+      ip_note: "IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900"
+    },
+    {
+      code: "SEC-18",
+      domain: "06 \xB7 Camera-Free Physical Security, Guarding & Civic Safety",
+      name: "Flora Biometric Safety Vault, Pathfinder & CACH OUT",
+      posture: "Personal Safety, Forensic Evidence Capture & Consent Geolocation",
+      standards: [
+        "Biometric Vault",
+        "EviSafe Forensic Audio/GPS",
+        "Work-Hours Consent"
+      ],
+      live_url: "https://github.com/Ionity-Global/pathfinder-android",
+      summary: "Civic and workforce protection apps including Flora's biometric hidden vault with safe-word forensic recording, Pathfinder's strictly consent-bound work-hours safety check-ins, and CACH OUT peer alerts.",
+      ip_note: "IP-Safe Public Capability \xB7 Internals Protected under Policy 986 AED & License AED 900"
+    }
+  ],
+  gallery_directory: [
+    {
+      id: "gal:jwva-01",
+      collection: "01 \xB7 Johan W. van Antwerp Portraits & Origins",
+      era: "2026",
+      title: "Official Executive Master Portrait \u2014 Johan Wilhelm van Antwerp",
+      thumb_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/05-team/johan-wilhelm-van-antwerp/johan-portrait-400.jpg",
+      full_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/05-team/johan-wilhelm-van-antwerp/johan-portrait-master.png",
+      source_label: "ionity-assets Official",
+      source_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/05-team/johan-wilhelm-van-antwerp/",
+      dims: "2048\xD72048"
+    },
+    {
+      id: "gal:jwva-02",
+      collection: "01 \xB7 Johan W. van Antwerp Portraits & Origins",
+      era: "2026",
+      title: "Johan Wilhelm van Antwerp \u2014 512px Studio Square Portrait",
+      thumb_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/05-team/johan-wilhelm-van-antwerp/johan-portrait-512.png",
+      full_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/05-team/johan-wilhelm-van-antwerp/johan-portrait-2048.png",
+      source_label: "ionity-assets Official",
+      source_url: "https://www.ionity.co.za",
+      dims: "2048\xD72048"
+    },
+    {
+      id: "gal:jwva-03",
+      collection: "01 \xB7 Johan W. van Antwerp Portraits & Origins",
+      era: "2025\u20132026",
+      title: "Johan Origin Retro 8-Bit / Maker Illustration",
+      thumb_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/05-team/johan-wilhelm-van-antwerp/johan-origin-retro.png",
+      full_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/05-team/johan-wilhelm-van-antwerp/johan-origin-retro.png",
+      source_label: "ionity-assets Official",
+      source_url: "https://gravatar.com/ionity",
+      dims: "Retro Art"
+    },
+    {
+      id: "gal:jwva-04",
+      collection: "01 \xB7 Johan W. van Antwerp Portraits & Origins",
+      era: "2026",
+      title: "Buy Me a Coffee Creator Portrait (Johan Wilhelm van Antwerp \u0190\\.t*/3)",
+      thumb_url: "https://cdn.buymeacoffee.com/uploads/profile_pictures/2026/10/oJJoYMIZFLhlqUQP.jpg@300w_0e.webp",
+      full_url: "https://cdn.buymeacoffee.com/uploads/profile_pictures/2026/10/oJJoYMIZFLhlqUQP.jpg@300w_0e.webp",
+      source_label: "Buy Me a Coffee",
+      source_url: "https://buymeacoffee.com/ionity",
+      dims: "300\xD7300"
+    },
+    {
+      id: "gal:jwva-05",
+      collection: "01 \xB7 Johan W. van Antwerp Portraits & Origins",
+      era: "2025",
+      title: "Buy Me a Coffee Official Wide Banner",
+      thumb_url: "https://cdn.buymeacoffee.com/uploads/cover_images/2025/12/r4oshMSF7wt5aUxuBh5kcTbzlr84olcuXgsCvJET.jpg@768w_0e_90q.webp",
+      full_url: "https://cdn.buymeacoffee.com/uploads/cover_images/2025/12/r4oshMSF7wt5aUxuBh5kcTbzlr84olcuXgsCvJET.jpg@1920w_0e_90q.webp",
+      source_label: "Buy Me a Coffee",
+      source_url: "https://buymeacoffee.com/ionity",
+      dims: "1920w"
+    },
+    {
+      id: "gal:jwva-06",
+      collection: "01 \xB7 Johan W. van Antwerp Portraits & Origins",
+      era: "2025",
+      title: "Hi \u2014 Johan Wilhelm van Antwerp (Antwerp Designs Centurion Plate)",
+      thumb_url: "https://cdn.buymeacoffee.com/uploads/gallery/9524570/2025-12-10/Hi_Johan_Wilhelm_van_Antwerp_.t3IonityAntwerpdesignsCenturion_South_Africa.png",
+      full_url: "https://cdn.buymeacoffee.com/uploads/gallery/9524570/2025-12-10/Hi_Johan_Wilhelm_van_Antwerp_.t3IonityAntwerpdesignsCenturion_South_Africa.png",
+      source_label: "Buy Me a Coffee Gallery",
+      source_url: "https://buymeacoffee.com/ionity/gallery",
+      dims: "Full PNG"
+    },
+    {
+      id: "gal:jwva-07",
+      collection: "01 \xB7 Johan W. van Antwerp Portraits & Origins",
+      era: "2026",
+      title: "Official Author Stamp & Signature Plate (Ionity Global)",
+      thumb_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/05-team/johan-wilhelm-van-antwerp/johan-signature-ionity.png",
+      full_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/05-team/johan-wilhelm-van-antwerp/johan-signature-ionity.png",
+      source_label: "ionity-assets Official",
+      source_url: "https://orcid.org/0009-0005-7181-0347",
+      dims: "Signature"
+    },
+    {
+      id: "gal:jwva-08",
+      collection: "01 \xB7 Johan W. van Antwerp Portraits & Origins",
+      era: "2019\u20132025",
+      title: "PeoplePerHour 'van Antwerp Design' Official Profile Banner",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/036a7465b96948300d25d6c511239b5f_150x150.png",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/036a7465b96948300d25d6c511239b5f.png",
+      source_label: "PeoplePerHour (Rank 5)",
+      source_url: "http://pph.me/johanvanantwerp",
+      dims: "1296\xD7660"
+    },
+    {
+      id: "gal:jwva-09",
+      collection: "01 \xB7 Johan W. van Antwerp Portraits & Origins",
+      era: "2019\u20132025",
+      title: "PeoplePerHour 'van Antwerp Design' Cover Header",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/covers/7a7d786458d05d20a44abf57aaa8744e.png",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/covers/7a7d786458d05d20a44abf57aaa8744e.png",
+      source_label: "PeoplePerHour (Rank 5)",
+      source_url: "http://pph.me/johanvanantwerp",
+      dims: "Cover"
+    },
+    {
+      id: "gal:pph-01",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #01 \u2014 CAD/CAM, Product Design & IoT (1134\xD7565)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/7a394d562f46e90f15fca68d6aa8b1ee_120x100.png",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/7a394d562f46e90f15fca68d6aa8b1ee.png",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "1134\xD7565"
+    },
+    {
+      id: "gal:pph-02",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #02 \u2014 CAD/CAM, Product Design & IoT (1060\xD71500)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/62f0db7f0a52806027ddab3a7dc926c9_120x100.png",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/62f0db7f0a52806027ddab3a7dc926c9.png",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "1060\xD71500"
+    },
+    {
+      id: "gal:pph-03",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #03 \u2014 CAD/CAM, Product Design & IoT (232\xD7232)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/a45decd2bb355ef7e67ebd7871cea80f_120x100.png",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/a45decd2bb355ef7e67ebd7871cea80f.png",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "232\xD7232"
+    },
+    {
+      id: "gal:pph-04",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #04 \u2014 CAD/CAM, Product Design & IoT (1024\xD7682)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/beb09eada72b085d6a11e13dbc13a66a_120x100.jpg",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/beb09eada72b085d6a11e13dbc13a66a.jpg",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "1024\xD7682"
+    },
+    {
+      id: "gal:pph-05",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #05 \u2014 CAD/CAM, Product Design & IoT (548\xD7256)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/3aee2c2db431004d2bd065857de82913_120x100.jpeg",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/3aee2c2db431004d2bd065857de82913.jpeg",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "548\xD7256"
+    },
+    {
+      id: "gal:pph-06",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #06 \u2014 CAD/CAM, Product Design & IoT (1800\xD71800)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/38a9966133244fb157e75d0659d711df_120x100.png",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/38a9966133244fb157e75d0659d711df.png",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "1800\xD71800"
+    },
+    {
+      id: "gal:pph-07",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #07 \u2014 CAD/CAM, Product Design & IoT (256\xD7256)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/a0a9a96a039241da96a9e158ca919b94_120x100.jpeg",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/a0a9a96a039241da96a9e158ca919b94.jpeg",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "256\xD7256"
+    },
+    {
+      id: "gal:pph-08",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #08 \u2014 CAD/CAM, Product Design & IoT (600\xD7400)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/44264b019cb537e434f6af7c88ff94df_120x100.png",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/44264b019cb537e434f6af7c88ff94df.png",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "600\xD7400"
+    },
+    {
+      id: "gal:pph-09",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #09 \u2014 CAD/CAM, Product Design & IoT (1400\xD7800)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/473bb86f6892c52b0ee1883e2db5901e_120x100.png",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/473bb86f6892c52b0ee1883e2db5901e.png",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "1400\xD7800"
+    },
+    {
+      id: "gal:pph-10",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #10 \u2014 CAD/CAM, Product Design & IoT (3000\xD72000)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/ea69eafe6be83dafb19493c5ac84213d_120x100.png",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/ea69eafe6be83dafb19493c5ac84213d.png",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "3000\xD72000"
+    },
+    {
+      id: "gal:pph-11",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #11 \u2014 CAD/CAM, Product Design & IoT (231\xD7218)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/1c79041783ccbdd8b12a381b4d74a5c2_120x100.png",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/1c79041783ccbdd8b12a381b4d74a5c2.png",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "231\xD7218"
+    },
+    {
+      id: "gal:pph-12",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #12 \u2014 CAD/CAM, Product Design & IoT (601\xD7391)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/4dd8f0205e4228ebf9e1b87319241574_120x100.png",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/4dd8f0205e4228ebf9e1b87319241574.png",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "601\xD7391"
+    },
+    {
+      id: "gal:pph-13",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #13 \u2014 CAD/CAM, Product Design & IoT (1920\xD7733)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/608b70573214f97373c1718e8ba23016_120x100.png",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/608b70573214f97373c1718e8ba23016.png",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "1920\xD7733"
+    },
+    {
+      id: "gal:pph-14",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #14 \u2014 CAD/CAM, Product Design & IoT (4000\xD72000)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/9ff9b1131f113076165501b37e9d8a88_120x100.png",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/9ff9b1131f113076165501b37e9d8a88.png",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "4000\xD72000"
+    },
+    {
+      id: "gal:pph-15",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #15 \u2014 CAD/CAM, Product Design & IoT (1920\xD7733)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/bf2bea0bf13c20619504e540f514bc2d_120x100.png",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/bf2bea0bf13c20619504e540f514bc2d.png",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "1920\xD7733"
+    },
+    {
+      id: "gal:pph-16",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #16 \u2014 CAD/CAM, Product Design & IoT (4000\xD72000)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/a3f07d83ad2b6ebaf2bcdfc6e3c9db37_120x100.png",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/a3f07d83ad2b6ebaf2bcdfc6e3c9db37.png",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "4000\xD72000"
+    },
+    {
+      id: "gal:pph-17",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #17 \u2014 CAD/CAM, Product Design & IoT (4000\xD72000)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/03ec9dca6c96a65ccccd214ef92d3e46_120x100.png",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/03ec9dca6c96a65ccccd214ef92d3e46.png",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "4000\xD72000"
+    },
+    {
+      id: "gal:pph-18",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #18 \u2014 CAD/CAM, Product Design & IoT (4000\xD72000)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/c12645f9e30a06401d6869b79ac9f220_120x100.png",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/c12645f9e30a06401d6869b79ac9f220.png",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "4000\xD72000"
+    },
+    {
+      id: "gal:pph-19",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #19 \u2014 CAD/CAM, Product Design & IoT (1800\xD71800)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/db201f8d4d0a8cd87a127a3634cc2dfd_120x100.png",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/db201f8d4d0a8cd87a127a3634cc2dfd.png",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "1800\xD71800"
+    },
+    {
+      id: "gal:pph-20",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #20 \u2014 CAD/CAM, Product Design & IoT (4000\xD72000)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/c8b54f8d64f7cc97ae5443232967cf27_120x100.png",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/c8b54f8d64f7cc97ae5443232967cf27.png",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "4000\xD72000"
+    },
+    {
+      id: "gal:pph-21",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #21 \u2014 CAD/CAM, Product Design & IoT (1800\xD71800)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/8d999a256027e3b18fea3f945d02fbdc_120x100.png",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/8d999a256027e3b18fea3f945d02fbdc.png",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "1800\xD71800"
+    },
+    {
+      id: "gal:pph-22",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #22 \u2014 CAD/CAM, Product Design & IoT (4000\xD72000)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/8f68cf074f84ed2c0d23094e57ed3cc1_120x100.png",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/8f68cf074f84ed2c0d23094e57ed3cc1.png",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "4000\xD72000"
+    },
+    {
+      id: "gal:pph-23",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #23 \u2014 CAD/CAM, Product Design & IoT (438\xD7420)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/21cf02514082f9f58e8e3be95ab5a915_120x100.png",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/21cf02514082f9f58e8e3be95ab5a915.png",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "438\xD7420"
+    },
+    {
+      id: "gal:pph-24",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #24 \u2014 CAD/CAM, Product Design & IoT (2400\xD72400)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/03eec78cff2fb98f43db1b33911ab532_120x100.png",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/03eec78cff2fb98f43db1b33911ab532.png",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "2400\xD72400"
+    },
+    {
+      id: "gal:pph-25",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #25 \u2014 CAD/CAM, Product Design & IoT (1700\xD71700)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/1bfa6e1f5d6d83bcaacd5eb68ebdb57a_120x100.PNG",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/1bfa6e1f5d6d83bcaacd5eb68ebdb57a.PNG",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "1700\xD71700"
+    },
+    {
+      id: "gal:pph-26",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #26 \u2014 CAD/CAM, Product Design & IoT (1700\xD71700)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/7acd95ee4d96e90cec4fefc10dbe931e_120x100.png",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/7acd95ee4d96e90cec4fefc10dbe931e.png",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "1700\xD71700"
+    },
+    {
+      id: "gal:pph-27",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #27 \u2014 CAD/CAM, Product Design & IoT (1134\xD7517)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/c8be57f32b51e638ad75411027599678_120x100.png",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/c8be57f32b51e638ad75411027599678.png",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "1134\xD7517"
+    },
+    {
+      id: "gal:pph-28",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #28 \u2014 CAD/CAM, Product Design & IoT (1700\xD71700)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/1dbcba22995e248eb74b538fc19fa251_120x100.PNG",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/1dbcba22995e248eb74b538fc19fa251.PNG",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "1700\xD71700"
+    },
+    {
+      id: "gal:pph-29",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #29 \u2014 CAD/CAM, Product Design & IoT (4000\xD72000)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/e85f1d2a04fef0df9aeaf80de6f7e108_120x100.png",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/e85f1d2a04fef0df9aeaf80de6f7e108.png",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "4000\xD72000"
+    },
+    {
+      id: "gal:pph-30",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #30 \u2014 CAD/CAM, Product Design & IoT (958\xD7504)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/3435a26e67847b3f6b750d1346c6fc8f_120x100.png",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/3435a26e67847b3f6b750d1346c6fc8f.png",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "958\xD7504"
+    },
+    {
+      id: "gal:pph-31",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #31 \u2014 CAD/CAM, Product Design & IoT (407\xD7447)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/6aca416811b2d53f24a4172c380674fb_120x100.png",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/6aca416811b2d53f24a4172c380674fb.png",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "407\xD7447"
+    },
+    {
+      id: "gal:pph-32",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #32 \u2014 CAD/CAM, Product Design & IoT (876\xD7485)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/2cabd3c73659cf026e498356022e3544_120x100.png",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/2cabd3c73659cf026e498356022e3544.png",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "876\xD7485"
+    },
+    {
+      id: "gal:pph-33",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #33 \u2014 CAD/CAM, Product Design & IoT (2896\xD71448)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/257346dc315edce4d36f127e85e68d88_120x100.jpg",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/257346dc315edce4d36f127e85e68d88.jpg",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "2896\xD71448"
+    },
+    {
+      id: "gal:pph-34",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #34 \u2014 CAD/CAM, Product Design & IoT (1800\xD71800)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/e6ad5626d075741d300a04e87a523ca9_120x100.png",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/e6ad5626d075741d300a04e87a523ca9.png",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "1800\xD71800"
+    },
+    {
+      id: "gal:pph-35",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #35 \u2014 CAD/CAM, Product Design & IoT (1200\xD7546)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/4ca3867cfa9d95bcbcf28a2d6d89ff3b_120x100.png",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/4ca3867cfa9d95bcbcf28a2d6d89ff3b.png",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "1200\xD7546"
+    },
+    {
+      id: "gal:pph-36",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #36 \u2014 CAD/CAM, Product Design & IoT (526\xD71125)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/a68e860e94c0d8f659b7598f60b6313b_120x100.jpg",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/a68e860e94c0d8f659b7598f60b6313b.jpg",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "526\xD71125"
+    },
+    {
+      id: "gal:pph-37",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #37 \u2014 CAD/CAM, Product Design & IoT (300\xD7208)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/89111f34897f6b58c9e201de504b97c6_120x100.jpg",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/89111f34897f6b58c9e201de504b97c6.jpg",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "300\xD7208"
+    },
+    {
+      id: "gal:pph-38",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #38 \u2014 CAD/CAM, Product Design & IoT (1152\xD7648)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/6f56edd6902d9486183e9fd78c32a707_120x100.png",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/6f56edd6902d9486183e9fd78c32a707.png",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "1152\xD7648"
+    },
+    {
+      id: "gal:pph-39",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #39 \u2014 CAD/CAM, Product Design & IoT (670\xD7572)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/5fac24d70745e5d8dce7f6ec845f2bff_120x100.png",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/5fac24d70745e5d8dce7f6ec845f2bff.png",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "670\xD7572"
+    },
+    {
+      id: "gal:pph-40",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #40 \u2014 CAD/CAM, Product Design & IoT (750\xD7459)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/494653cdffdfb7d03a78012ea1f77e03_120x100.jpg",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/494653cdffdfb7d03a78012ea1f77e03.jpg",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "750\xD7459"
+    },
+    {
+      id: "gal:pph-41",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #41 \u2014 CAD/CAM, Product Design & IoT (1920\xD71080)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/ebb007de828160fbfcb3ebaaf614dbef_120x100.png",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/ebb007de828160fbfcb3ebaaf614dbef.png",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "1920\xD71080"
+    },
+    {
+      id: "gal:pph-42",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #42 \u2014 CAD/CAM, Product Design & IoT (1024\xD71024)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/57b34aba7d98672b4329fbefe217719b_120x100.png",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/57b34aba7d98672b4329fbefe217719b.png",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "1024\xD71024"
+    },
+    {
+      id: "gal:pph-43",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #43 \u2014 CAD/CAM, Product Design & IoT (300\xD7208)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/0c93d131284b56c650e1f8bc698a879f_120x100.jpg",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/0c93d131284b56c650e1f8bc698a879f.jpg",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "300\xD7208"
+    },
+    {
+      id: "gal:pph-44",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #44 \u2014 CAD/CAM, Product Design & IoT (CAD/IoT)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/de234d802fa2d4df38d20f102fcb1cea.mp4",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/de234d802fa2d4df38d20f102fcb1cea.mp4",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "CAD/IoT"
+    },
+    {
+      id: "gal:pph-45",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #45 \u2014 CAD/CAM, Product Design & IoT (CAD/IoT)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/d91f72deee7da1af457e08548ebaca1c.mp4",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/d91f72deee7da1af457e08548ebaca1c.mp4",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "CAD/IoT"
+    },
+    {
+      id: "gal:pph-46",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #46 \u2014 CAD/CAM, Product Design & IoT (280\xD7591)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/18f7098fa38091f74e77ece6580b09ee_120x100.jpg",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/18f7098fa38091f74e77ece6580b09ee.jpg",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "280\xD7591"
+    },
+    {
+      id: "gal:pph-47",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #47 \u2014 CAD/CAM, Product Design & IoT (206\xD7206)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/0e3d3b8d7d6052b631426cf5228edf46_120x100.jpg",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/0e3d3b8d7d6052b631426cf5228edf46.jpg",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "206\xD7206"
+    },
+    {
+      id: "gal:pph-48",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #48 \u2014 CAD/CAM, Product Design & IoT (280\xD7591)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/434150310ff466fa9b790737825871a2_120x100.jpg",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/434150310ff466fa9b790737825871a2.jpg",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "280\xD7591"
+    },
+    {
+      id: "gal:pph-49",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #49 \u2014 CAD/CAM, Product Design & IoT (864\xD71184)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/fb5543b575d094d9542719ff62a938a4_120x100.png",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/fb5543b575d094d9542719ff62a938a4.png",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "864\xD71184"
+    },
+    {
+      id: "gal:pph-50",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #50 \u2014 CAD/CAM, Product Design & IoT (1024\xD71024)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/fae064cbac13e399b3ba80fb672be77d_120x100.png",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/fae064cbac13e399b3ba80fb672be77d.png",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "1024\xD71024"
+    },
+    {
+      id: "gal:pph-51",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #51 \u2014 CAD/CAM, Product Design & IoT (CAD/IoT)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/a16377e1449438644406ca54f3b74dfc.mp4",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/a16377e1449438644406ca54f3b74dfc.mp4",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "CAD/IoT"
+    },
+    {
+      id: "gal:pph-52",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #52 \u2014 CAD/CAM, Product Design & IoT (CAD/IoT)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/814ad9f420a844be07e0f9abe956ace8.mp4",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/814ad9f420a844be07e0f9abe956ace8.mp4",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "CAD/IoT"
+    },
+    {
+      id: "gal:pph-53",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #53 \u2014 CAD/CAM, Product Design & IoT (CAD/IoT)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/4a14dc74b0cbfde0b4ec5a68f4dc9801.mp4",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/4a14dc74b0cbfde0b4ec5a68f4dc9801.mp4",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "CAD/IoT"
+    },
+    {
+      id: "gal:pph-54",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #54 \u2014 CAD/CAM, Product Design & IoT (342\xD7256)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/19cca9e385fe9fbe704b706f3767f47f_120x100.jpeg",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/19cca9e385fe9fbe704b706f3767f47f.jpeg",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "342\xD7256"
+    },
+    {
+      id: "gal:pph-55",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #55 \u2014 CAD/CAM, Product Design & IoT (496\xD7600)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/c4a30ffa0a3614a35d32209caae944d1_120x100.png",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/c4a30ffa0a3614a35d32209caae944d1.png",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "496\xD7600"
+    },
+    {
+      id: "gal:pph-56",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #56 \u2014 CAD/CAM, Product Design & IoT (388\xD7256)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/921f6da26357cd05c6ea0d94c26acc10_120x100.png",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/921f6da26357cd05c6ea0d94c26acc10.png",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "388\xD7256"
+    },
+    {
+      id: "gal:pph-57",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #57 \u2014 CAD/CAM, Product Design & IoT (1024\xD71024)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/b99a7ecbde08b5d76c81b74f54df93dd_120x100.png",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/b99a7ecbde08b5d76c81b74f54df93dd.png",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "1024\xD71024"
+    },
+    {
+      id: "gal:pph-58",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #58 \u2014 CAD/CAM, Product Design & IoT (1024\xD71024)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/68da9488fa185d31f25eb2a5a5bf41b9_120x100.png",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/68da9488fa185d31f25eb2a5a5bf41b9.png",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "1024\xD71024"
+    },
+    {
+      id: "gal:pph-59",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #59 \u2014 CAD/CAM, Product Design & IoT (285\xD7238)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/bbd9e0ee76c86d591132d209056c9c0c_120x100.png",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/bbd9e0ee76c86d591132d209056c9c0c.png",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "285\xD7238"
+    },
+    {
+      id: "gal:pph-60",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #60 \u2014 CAD/CAM, Product Design & IoT (141\xD7142)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/a71b34212a5f8038342c4106a149872d_120x100.jpg",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/a71b34212a5f8038342c4106a149872d.jpg",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "141\xD7142"
+    },
+    {
+      id: "gal:pph-61",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #61 \u2014 CAD/CAM, Product Design & IoT (141\xD7118)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/5728c47930e84e4988b213cc54072548_120x100.png",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/5728c47930e84e4988b213cc54072548.png",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "141\xD7118"
+    },
+    {
+      id: "gal:pph-62",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #62 \u2014 CAD/CAM, Product Design & IoT (141\xD7176)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/40c07a1184dd6a0d8c820ecc2fcc14d5_120x100.png",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/40c07a1184dd6a0d8c820ecc2fcc14d5.png",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "141\xD7176"
+    },
+    {
+      id: "gal:pph-63",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #63 \u2014 CAD/CAM, Product Design & IoT (141\xD7101)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/7f47be7bec9cf641de2a02c2690b33d1_120x100.jpg",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/7f47be7bec9cf641de2a02c2690b33d1.jpg",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "141\xD7101"
+    },
+    {
+      id: "gal:pph-64",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #64 \u2014 CAD/CAM, Product Design & IoT (141\xD7141)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/ce15adabf25781ec92a705be7d0424a1_120x100.jpg",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/ce15adabf25781ec92a705be7d0424a1.jpg",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "141\xD7141"
+    },
+    {
+      id: "gal:pph-65",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #65 \u2014 CAD/CAM, Product Design & IoT (141\xD7101)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/8acf7d7bdb610d0496eae9ff5711775c_120x100.png",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/8acf7d7bdb610d0496eae9ff5711775c.png",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "141\xD7101"
+    },
+    {
+      id: "gal:pph-66",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #66 \u2014 CAD/CAM, Product Design & IoT (141\xD7118)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/caa986ed180f1df706c9637dec42a608_120x100.png",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/caa986ed180f1df706c9637dec42a608.png",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "141\xD7118"
+    },
+    {
+      id: "gal:pph-67",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #67 \u2014 CAD/CAM, Product Design & IoT (141\xD7176)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/059b99f407aa6c0c4e0402ba3afa863b_120x100.jpg",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/059b99f407aa6c0c4e0402ba3afa863b.jpg",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "141\xD7176"
+    },
+    {
+      id: "gal:pph-68",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #68 \u2014 CAD/CAM, Product Design & IoT (141\xD7101)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/b0376d0b1d671c87491cca08c0435d55_120x100.jpg",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/b0376d0b1d671c87491cca08c0435d55.jpg",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "141\xD7101"
+    },
+    {
+      id: "gal:pph-69",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #69 \u2014 CAD/CAM, Product Design & IoT (141\xD7141)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/fef644950bcdcc330afc4c1bb5dce061_120x100.png",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/fef644950bcdcc330afc4c1bb5dce061.png",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "141\xD7141"
+    },
+    {
+      id: "gal:pph-70",
+      collection: "02 \xB7 Antwerp Designs \u2014 70 PeoplePerHour CAD, Robotics & IoT Works",
+      era: "2018\u20132025",
+      title: "Antwerp Designs Portfolio #70 \u2014 CAD/CAM, Product Design & IoT (141\xD7101)",
+      thumb_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/thumbs/a42533c3b64e918c3a20fdd266ce4e51_120x100.png",
+      full_url: "https://dw3i9sxi97owk.cloudfront.net/uploads/portfolioItems/a42533c3b64e918c3a20fdd266ce4e51.png",
+      source_label: "PeoplePerHour Portfolio (van Antwerp Design)",
+      source_url: "https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-solutionist-15-years-engineering-ywqawzn#portfolio",
+      dims: "141\xD7101"
+    },
+    {
+      id: "gal:hw-01",
+      collection: "03 \xB7 Hardware, Edge AI Nodes & 4K Engineering Art",
+      era: "2026",
+      title: "AI-M Edge Motherboard & Sensing Architecture Hero",
+      thumb_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/media/images/aedi-ionity-offical-werbsite/assets/v2/img/hero-aim-board.webp",
+      full_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/media/images/aedi-ionity-offical-werbsite/assets/v2/img/hero-aim-board.webp",
+      source_label: "Ionity & Antwerp Hardware Vault",
+      source_url: "https://www.ionity.co.za",
+      dims: "WebP HD"
+    },
+    {
+      id: "gal:hw-02",
+      collection: "03 \xB7 Hardware, Edge AI Nodes & 4K Engineering Art",
+      era: "2026",
+      title: "AEDI Edge Node Hardware Poster (ionity.co.za v19.3)",
+      thumb_url: "https://ionity.co.za/assets/img/aedi-edge-node-poster.webp",
+      full_url: "https://ionity.co.za/assets/img/aedi-edge-node-poster.webp",
+      source_label: "Ionity & Antwerp Hardware Vault",
+      source_url: "https://www.ionity.co.za",
+      dims: "WebP HD"
+    },
+    {
+      id: "gal:hw-03",
+      collection: "03 \xB7 Hardware, Edge AI Nodes & 4K Engineering Art",
+      era: "2026",
+      title: "AEDI Real-Time Telemetry & CMMS Dashboard Hero",
+      thumb_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/media/images/aedi-ionity-offical-werbsite/assets/v2/img/hero-dashboard.webp",
+      full_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/media/images/aedi-ionity-offical-werbsite/assets/v2/img/hero-dashboard.webp",
+      source_label: "Ionity & Antwerp Hardware Vault",
+      source_url: "https://www.ionity.co.za",
+      dims: "WebP HD"
+    },
+    {
+      id: "gal:hw-04",
+      collection: "03 \xB7 Hardware, Edge AI Nodes & 4K Engineering Art",
+      era: "2025",
+      title: "Antwerp Designs IoT & Product Engineering Showcase Plate #1",
+      thumb_url: "https://cdn.buymeacoffee.com/uploads/gallery/9524570/2025-12-10/IoT_Johan_Wilhelm_van_Antwerp_.t3IonityAntwerpdesignsCenturion_South_Africa._Product_design_servicesionity.worldengineering.__31312312312.png",
+      full_url: "https://cdn.buymeacoffee.com/uploads/gallery/9524570/2025-12-10/IoT_Johan_Wilhelm_van_Antwerp_.t3IonityAntwerpdesignsCenturion_South_Africa._Product_design_servicesionity.worldengineering.__31312312312.png",
+      source_label: "Ionity & Antwerp Hardware Vault",
+      source_url: "https://buymeacoffee.com/ionity/gallery",
+      dims: "Full PNG"
+    },
+    {
+      id: "gal:hw-05",
+      collection: "03 \xB7 Hardware, Edge AI Nodes & 4K Engineering Art",
+      era: "2025",
+      title: "Antwerp Designs IoT & Product Engineering Showcase Plate #2",
+      thumb_url: "https://cdn.buymeacoffee.com/uploads/gallery/9524570/2025-12-10/IoT_Johan_Wilhelm_van_Antwerp_.t3IonityAntwerpdesignsCenturion_South_Africa._Product_design_servicesionity.worldengineering.123123123123145.png",
+      full_url: "https://cdn.buymeacoffee.com/uploads/gallery/9524570/2025-12-10/IoT_Johan_Wilhelm_van_Antwerp_.t3IonityAntwerpdesignsCenturion_South_Africa._Product_design_servicesionity.worldengineering.123123123123145.png",
+      source_label: "Ionity & Antwerp Hardware Vault",
+      source_url: "https://buymeacoffee.com/ionity/gallery",
+      dims: "Full PNG"
+    },
+    {
+      id: "gal:hw-06",
+      collection: "03 \xB7 Hardware, Edge AI Nodes & 4K Engineering Art",
+      era: "2026",
+      title: "Antwerp Ecosystems Designs Ionity 4K Visual Plate",
+      thumb_url: "https://raw.githubusercontent.com/Ionity-Global/ASSETS-IONITY-2026-/main/Antwerp_Ecosystems_Designs_Ionity_4K_20261010092423.jpg",
+      full_url: "https://raw.githubusercontent.com/Ionity-Global/ASSETS-IONITY-2026-/main/Antwerp_Ecosystems_Designs_Ionity_4K_20261010092423.jpg",
+      source_label: "Ionity & Antwerp Hardware Vault",
+      source_url: "https://github.com/Ionity-Global/ASSETS-IONITY-2026-",
+      dims: "4K UHD"
+    },
+    {
+      id: "gal:hw-07",
+      collection: "03 \xB7 Hardware, Edge AI Nodes & 4K Engineering Art",
+      era: "2026",
+      title: "AEDi \xB7 Antwerp Designs \xB7 Ionity Global 4K Wallpaper #1",
+      thumb_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/4k%20Walls/AEDi-AntwerpDesigns-Ionityglobal.png_4K_202608190500.jpeg",
+      full_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/4k%20Walls/AEDi-AntwerpDesigns-Ionityglobal.png_4K_202608190500.jpeg",
+      source_label: "Ionity & Antwerp Hardware Vault",
+      source_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/",
+      dims: "4K UHD"
+    },
+    {
+      id: "gal:hw-08",
+      collection: "03 \xB7 Hardware, Edge AI Nodes & 4K Engineering Art",
+      era: "2026",
+      title: "AEDi \xB7 Antwerp Designs \xB7 Ionity Global 4K Wallpaper #2",
+      thumb_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/4k%20Walls/AEDi-AntwerpDesigns-Ionityglobal.png_4K_202608190507.jpeg",
+      full_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/4k%20Walls/AEDi-AntwerpDesigns-Ionityglobal.png_4K_202608190507.jpeg",
+      source_label: "Ionity & Antwerp Hardware Vault",
+      source_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/",
+      dims: "4K UHD"
+    },
+    {
+      id: "gal:hw-09",
+      collection: "03 \xB7 Hardware, Edge AI Nodes & 4K Engineering Art",
+      era: "2026",
+      title: "Nobify 24 GHz mmWave & CSI Presence Sensor Mark",
+      thumb_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/brand/product-marks/nobify-logo.png",
+      full_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/brand/product-marks/nobify-logo.png",
+      source_label: "Ionity & Antwerp Hardware Vault",
+      source_url: "https://www.ionity.co.za",
+      dims: "Product Mark"
+    },
+    {
+      id: "gal:br-01",
+      collection: "04 \xB7 Official Brand Crests, Motion & Team Cards",
+      era: "2018\u20132026",
+      title: "Unified Heritage Crest: AEDi \xB7 Antwerp Designs \xB7 Ionity Global",
+      thumb_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/aedi-antwerp-designs-ionity-global.png",
+      full_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/aedi-antwerp-designs-ionity-global.png",
+      source_label: "ionity-assets Business Pack",
+      source_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/",
+      dims: "Heritage Crest"
+    },
+    {
+      id: "gal:br-02",
+      collection: "04 \xB7 Official Brand Crests, Motion & Team Cards",
+      era: "2026",
+      title: "Ionity Global (Pty) Ltd Official Transparent Crest (1000px)",
+      thumb_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-global-pty-ltd-transparent-1000.png",
+      full_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-global-pty-ltd-transparent-1000.png",
+      source_label: "ionity-assets Business Pack",
+      source_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/",
+      dims: "1000px PNG"
+    },
+    {
+      id: "gal:br-03",
+      collection: "04 \xB7 Official Brand Crests, Motion & Team Cards",
+      era: "2026",
+      title: "Ionity Ecosystems Eagle Crest (ionity.world)",
+      thumb_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/02-marks/ionity-ecosystems-eagle.png",
+      full_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/02-marks/ionity-ecosystems-eagle.png",
+      source_label: "ionity-assets Business Pack",
+      source_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/",
+      dims: "Eagle Crest"
+    },
+    {
+      id: "gal:br-04",
+      collection: "04 \xB7 Official Brand Crests, Motion & Team Cards",
+      era: "2026",
+      title: "AEDi Edge Intelligence Official Mark",
+      thumb_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/02-marks/aedi-edge-intelligence.png",
+      full_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/02-marks/aedi-edge-intelligence.png",
+      source_label: "ionity-assets Business Pack",
+      source_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/",
+      dims: "Official Mark"
+    },
+    {
+      id: "gal:br-05",
+      collection: "04 \xB7 Official Brand Crests, Motion & Team Cards",
+      era: "2026",
+      title: "Ionity Official Colour System Specification Plate",
+      thumb_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/08-brand-system/ionity-colour-system.png",
+      full_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/08-brand-system/ionity-colour-system.png",
+      source_label: "ionity-assets Business Pack",
+      source_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/",
+      dims: "Design System"
+    },
+    {
+      id: "gal:br-06",
+      collection: "04 \xB7 Official Brand Crests, Motion & Team Cards",
+      era: "2026",
+      title: "Ionity Global Electric Animated Business Card",
+      thumb_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/07-motion/ionity-business-card-electric-640.gif",
+      full_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/07-motion/ionity-business-card-electric-640.gif",
+      source_label: "ionity-assets Business Pack",
+      source_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/",
+      dims: "Animated GIF"
+    },
+    {
+      id: "gal:br-07",
+      collection: "04 \xB7 Official Brand Crests, Motion & Team Cards",
+      era: "2026",
+      title: "Ionity Intro Transparent Motion Emblem",
+      thumb_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/07-motion/ionity-intro-animation-transparent-640.gif",
+      full_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/07-motion/ionity-intro-animation-transparent-640.gif",
+      source_label: "ionity-assets Business Pack",
+      source_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/",
+      dims: "Animated GIF"
+    },
+    {
+      id: "gal:br-08",
+      collection: "04 \xB7 Official Brand Crests, Motion & Team Cards",
+      era: "2026",
+      title: "Robin Mary du Toit \u2014 Ionity Global Official Business Card",
+      thumb_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/05-team/robin-mary-du-toit/robin-du-toit-business-card-2752.png",
+      full_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/05-team/robin-mary-du-toit/robin-du-toit-business-card-2752.png",
+      source_label: "ionity-assets Business Pack",
+      source_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/",
+      dims: "Team Card"
+    },
+    {
+      id: "gal:br-09",
+      collection: "04 \xB7 Official Brand Crests, Motion & Team Cards",
+      era: "2026",
+      title: "Ian Jaco Raven \u2014 Industrial Engineer & WIPO Co-Rep Business Card",
+      thumb_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/05-team/ian-jaco-raven/ian-jaco-raven-business-card-2752.png",
+      full_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/05-team/ian-jaco-raven/ian-jaco-raven-business-card-2752.png",
+      source_label: "ionity-assets Business Pack",
+      source_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/",
+      dims: "Team Card"
+    },
+    {
+      id: "gal:br-10",
+      collection: "04 \xB7 Official Brand Crests, Motion & Team Cards",
+      era: "2026",
+      title: "William Njabulo Kodua \u2014 Ionity Global Official Business Card",
+      thumb_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/05-team/william-njabulo-kodua/william-kodua-business-card.png",
+      full_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/05-team/william-njabulo-kodua/william-kodua-business-card.png",
+      source_label: "ionity-assets Business Pack",
+      source_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/",
+      dims: "Team Card"
+    },
+    {
+      id: "gal:gm-01",
+      collection: "05 \xB7 Games, WoW Addons, Apps & Video Frames",
+      era: "2026",
+      title: "WRC Record Combat - Ionity (CurseForge WoW Addon Emblem)",
+      thumb_url: "https://media.forgecdn.net/avatars/thumbnails/2206/431/256/256/639302823384917557.webp",
+      full_url: "https://media.forgecdn.net/avatars/thumbnails/2206/431/256/256/639302823384917557.webp",
+      source_label: "Public App / Media Channels",
+      source_url: "https://www.curseforge.com/wow/addons/wrc-record-combat-ionity",
+      dims: "CurseForge"
+    },
+    {
+      id: "gal:gm-02",
+      collection: "05 \xB7 Games, WoW Addons, Apps & Video Frames",
+      era: "2026",
+      title: "Ionity Party Halo - Wisp (CurseForge WoW Addon Emblem)",
+      thumb_url: "https://media.forgecdn.net/avatars/thumbnails/2177/774/256/256/639295085256729557.png",
+      full_url: "https://media.forgecdn.net/avatars/thumbnails/2177/774/256/256/639295085256729557.png",
+      source_label: "Public App / Media Channels",
+      source_url: "https://www.curseforge.com/wow/addons/ionity-party-halo",
+      dims: "CurseForge"
+    },
+    {
+      id: "gal:gm-03",
+      collection: "05 \xB7 Games, WoW Addons, Apps & Video Frames",
+      era: "2026",
+      title: "IO-MAN Arcade Intro Artwork (ionity.fun)",
+      thumb_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/media/images/io-man/previews/IOMAN41_intro_logo.png",
+      full_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/media/images/io-man/previews/IOMAN41_intro_logo.png",
+      source_label: "Public App / Media Channels",
+      source_url: "https://ionity.fun",
+      dims: "Game Art"
+    },
+    {
+      id: "gal:gm-04",
+      collection: "05 \xB7 Games, WoW Addons, Apps & Video Frames",
+      era: "2026",
+      title: "IO-MAN Boot Screen Emblem",
+      thumb_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/media/images/io-man/previews/IOMAN41_boot_logo.png",
+      full_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/media/images/io-man/previews/IOMAN41_boot_logo.png",
+      source_label: "Public App / Media Channels",
+      source_url: "https://ionity.fun",
+      dims: "Game Art"
+    },
+    {
+      id: "gal:gm-05",
+      collection: "05 \xB7 Games, WoW Addons, Apps & Video Frames",
+      era: "2026",
+      title: "The Valley (Unreal Engine 5 MMORPG) Client Crest",
+      thumb_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/media/images/ig-the-valley-releases/client/IonityLogo.png",
+      full_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/media/images/ig-the-valley-releases/client/IonityLogo.png",
+      source_label: "Public App / Media Channels",
+      source_url: "https://github.com/Ionity-Global/the-valley-releases",
+      dims: "UE5 MMORPG"
+    },
+    {
+      id: "gal:gm-06",
+      collection: "05 \xB7 Games, WoW Addons, Apps & Video Frames",
+      era: "2026",
+      title: "FANZi by Ionity \u2014 Microsoft Store App Tile (300\xD7300)",
+      thumb_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/media/images/fanzi-by-ionity/packaging/msstore/store-art/StoreLogo-300x300.png",
+      full_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/media/images/fanzi-by-ionity/packaging/msstore/store-art/StoreLogo-300x300.png",
+      source_label: "Public App / Media Channels",
+      source_url: "https://fanzi.ionity.co.za",
+      dims: "MS Store"
+    },
+    {
+      id: "gal:gm-07",
+      collection: "05 \xB7 Games, WoW Addons, Apps & Video Frames",
+      era: "2026",
+      title: "MojaMind Clinical PWA Official Emblem",
+      thumb_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/brand/logos/mojamind-logo-360.webp",
+      full_url: "https://ionity-global-pty-ltd.github.io/ionity-assets/brand/logos/mojamind-logo-360.webp",
+      source_label: "Public App / Media Channels",
+      source_url: "https://mojamind-qa.web.app",
+      dims: "Clinical PWA"
+    },
+    {
+      id: "gal:gm-08",
+      collection: "05 \xB7 Games, WoW Addons, Apps & Video Frames",
+      era: "2026",
+      title: "YouTube Featured Showcase Video Frame (@Ionityglobal)",
+      thumb_url: "https://i.ytimg.com/vi/7kp34dicsXI/hqdefault.jpg",
+      full_url: "https://i.ytimg.com/vi/7kp34dicsXI/hqdefault.jpg",
+      source_label: "Public App / Media Channels",
+      source_url: "https://www.youtube.com/watch?v=7kp34dicsXI",
+      dims: "YouTube"
+    },
+    {
+      id: "gal:gm-09",
+      collection: "05 \xB7 Games, WoW Addons, Apps & Video Frames",
+      era: "2025",
+      title: "YouTube 2025 Personal & Tribute Broadcast Frame",
+      thumb_url: "https://i.ytimg.com/vi/w8N5MWXQyH8/hqdefault.jpg",
+      full_url: "https://i.ytimg.com/vi/w8N5MWXQyH8/hqdefault.jpg",
+      source_label: "Public App / Media Channels",
+      source_url: "https://www.youtube.com/watch?v=w8N5MWXQyH8",
+      dims: "YouTube"
+    },
+    {
+      id: "gal:gm-10",
+      collection: "05 \xB7 Games, WoW Addons, Apps & Video Frames",
+      era: "2025",
+      title: "Buy Me a Coffee Golden Tier Emblem",
+      thumb_url: "https://cdn.buymeacoffee.com/uploads/membership_level/2025/12/T0ISUvrfxT1HqNBLbWGbt2IDeo3Mf0ovAoxuN8bp.png@800w_0e.webp",
+      full_url: "https://cdn.buymeacoffee.com/uploads/membership_level/2025/12/T0ISUvrfxT1HqNBLbWGbt2IDeo3Mf0ovAoxuN8bp.png@800w_0e.webp",
+      source_label: "Public App / Media Channels",
+      source_url: "https://buymeacoffee.com/ionity",
+      dims: "Patronage Art"
+    },
+    {
+      id: "gal:grav-001",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2026",
+      title: "Gravatar Vault Image #001 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-12-09)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/3915ed0ce6166fc86859358e99174309?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/3915ed0ce6166fc86859358e99174309?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2026-12-09"
+    },
+    {
+      id: "gal:grav-002",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2026",
+      title: "Gravatar Vault Image #002 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-09-07)",
+      thumb_url: "https://1.gravatar.com/userimage/266596975/b7b4ac8c7ef19334a6deb39b90443f4a?size=360",
+      full_url: "https://1.gravatar.com/userimage/266596975/b7b4ac8c7ef19334a6deb39b90443f4a?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2026-09-07"
+    },
+    {
+      id: "gal:grav-003",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2026",
+      title: "Gravatar Vault Image #003 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-09-07)",
+      thumb_url: "https://1.gravatar.com/userimage/266596975/e769176711ddff127e80bbb696008569?size=360",
+      full_url: "https://1.gravatar.com/userimage/266596975/e769176711ddff127e80bbb696008569?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2026-09-07"
+    },
+    {
+      id: "gal:grav-004",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2026",
+      title: "Gravatar Vault Image #004 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-09-07)",
+      thumb_url: "https://1.gravatar.com/userimage/266596975/ac0a319289af866492e48e3b990e7c75?size=360",
+      full_url: "https://1.gravatar.com/userimage/266596975/ac0a319289af866492e48e3b990e7c75?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2026-09-07"
+    },
+    {
+      id: "gal:grav-005",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2026",
+      title: "Gravatar Vault Image #005 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-09-07)",
+      thumb_url: "https://0.gravatar.com/userimage/266596975/ac9ab65a7f7604bfaf714b264f152aa3?size=360",
+      full_url: "https://0.gravatar.com/userimage/266596975/ac9ab65a7f7604bfaf714b264f152aa3?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2026-09-07"
+    },
+    {
+      id: "gal:grav-006",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2026",
+      title: "Gravatar Vault Image #006 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-09-07)",
+      thumb_url: "https://0.gravatar.com/userimage/266596975/8196ddde7e8184b549e25167d314b723?size=360",
+      full_url: "https://0.gravatar.com/userimage/266596975/8196ddde7e8184b549e25167d314b723?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2026-09-07"
+    },
+    {
+      id: "gal:grav-007",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2026",
+      title: "Gravatar Vault Image #007 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-09-07)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/da240e983772ec0496cba7d1611616ac?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/da240e983772ec0496cba7d1611616ac?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2026-09-07"
+    },
+    {
+      id: "gal:grav-008",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2026",
+      title: "Gravatar Vault Image #008 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-09-07)",
+      thumb_url: "https://1.gravatar.com/userimage/266596975/be201501f1d0394dceb73969c16cfc27?size=360",
+      full_url: "https://1.gravatar.com/userimage/266596975/be201501f1d0394dceb73969c16cfc27?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2026-09-07"
+    },
+    {
+      id: "gal:grav-009",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2026",
+      title: "Gravatar Vault Image #009 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-09-07)",
+      thumb_url: "https://0.gravatar.com/userimage/266596975/743dba358c898180b7b2ffd1b49149a5?size=360",
+      full_url: "https://0.gravatar.com/userimage/266596975/743dba358c898180b7b2ffd1b49149a5?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2026-09-07"
+    },
+    {
+      id: "gal:grav-010",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2026",
+      title: "Gravatar Vault Image #010 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-09-07)",
+      thumb_url: "https://1.gravatar.com/userimage/266596975/86753270edcfa04c3f306042dea0cc04?size=360",
+      full_url: "https://1.gravatar.com/userimage/266596975/86753270edcfa04c3f306042dea0cc04?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2026-09-07"
+    },
+    {
+      id: "gal:grav-011",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2026",
+      title: "Gravatar Vault Image #011 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-09-07)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/6dce0bc3f799a144bca021000677891d?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/6dce0bc3f799a144bca021000677891d?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2026-09-07"
+    },
+    {
+      id: "gal:grav-012",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2026",
+      title: "Gravatar Vault Image #012 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-09-07)",
+      thumb_url: "https://1.gravatar.com/userimage/266596975/9b4b92cb322a86bc0e5d0c49f9aa91d1?size=360",
+      full_url: "https://1.gravatar.com/userimage/266596975/9b4b92cb322a86bc0e5d0c49f9aa91d1?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2026-09-07"
+    },
+    {
+      id: "gal:grav-013",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2026",
+      title: "Gravatar Vault Image #013 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-09-07)",
+      thumb_url: "https://0.gravatar.com/userimage/266596975/1a81ba0ec6818faa1abb37193c481e3d?size=360",
+      full_url: "https://0.gravatar.com/userimage/266596975/1a81ba0ec6818faa1abb37193c481e3d?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2026-09-07"
+    },
+    {
+      id: "gal:grav-014",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2026",
+      title: "Gravatar Vault Image #014 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-09-07)",
+      thumb_url: "https://1.gravatar.com/userimage/266596975/acb8055b464af6bbb342fede6b944fae?size=360",
+      full_url: "https://1.gravatar.com/userimage/266596975/acb8055b464af6bbb342fede6b944fae?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2026-09-07"
+    },
+    {
+      id: "gal:grav-015",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2026",
+      title: "Gravatar Vault Image #015 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-09-07)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/6d2ea7caddea0f93c4d70b140982103f?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/6d2ea7caddea0f93c4d70b140982103f?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2026-09-07"
+    },
+    {
+      id: "gal:grav-016",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2026",
+      title: "Gravatar Vault Image #016 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-09-07)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/fee0c34866dbe670a4fe7d71722383f2?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/fee0c34866dbe670a4fe7d71722383f2?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2026-09-07"
+    },
+    {
+      id: "gal:grav-017",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2026",
+      title: "Gravatar Vault Image #017 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-09-07)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/48d2830ef23c352a76cc978461903b25?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/48d2830ef23c352a76cc978461903b25?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2026-09-07"
+    },
+    {
+      id: "gal:grav-018",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2026",
+      title: "Gravatar Vault Image #018 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-09-07)",
+      thumb_url: "https://1.gravatar.com/userimage/266596975/3be83c408cc0b5d7569d66b46e20b1db?size=360",
+      full_url: "https://1.gravatar.com/userimage/266596975/3be83c408cc0b5d7569d66b46e20b1db?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2026-09-07"
+    },
+    {
+      id: "gal:grav-019",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2026",
+      title: "Gravatar Vault Image #019 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-09-07)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/b3635cda8d30adcb07dcf5477be93df1?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/b3635cda8d30adcb07dcf5477be93df1?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2026-09-07"
+    },
+    {
+      id: "gal:grav-020",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2026",
+      title: "Gravatar Vault Image #020 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-07-24)",
+      thumb_url: "https://1.gravatar.com/userimage/266596975/70fb99be1c0cc911f4a14a4398a65584?size=360",
+      full_url: "https://1.gravatar.com/userimage/266596975/70fb99be1c0cc911f4a14a4398a65584?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2026-07-24"
+    },
+    {
+      id: "gal:grav-021",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2026",
+      title: "Gravatar Vault Image #021 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-06-29)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/a98c6f8519a42b2ee7016bf6cd300bf8?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/a98c6f8519a42b2ee7016bf6cd300bf8?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2026-06-29"
+    },
+    {
+      id: "gal:grav-022",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2026",
+      title: "Gravatar Vault Image #022 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-06-29)",
+      thumb_url: "https://0.gravatar.com/userimage/266596975/863f325fd6c57ae2b2ee9e127faea10a?size=360",
+      full_url: "https://0.gravatar.com/userimage/266596975/863f325fd6c57ae2b2ee9e127faea10a?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2026-06-29"
+    },
+    {
+      id: "gal:grav-023",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2026",
+      title: "Gravatar Vault Image #023 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-06-29)",
+      thumb_url: "https://1.gravatar.com/userimage/266596975/b0eeeab45565ef699b88bac1717e2e30?size=360",
+      full_url: "https://1.gravatar.com/userimage/266596975/b0eeeab45565ef699b88bac1717e2e30?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2026-06-29"
+    },
+    {
+      id: "gal:grav-024",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2026",
+      title: "Gravatar Vault Image #024 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-06-29)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/81fa5d0af991b12ceccdc9caa8c4cbf0?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/81fa5d0af991b12ceccdc9caa8c4cbf0?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2026-06-29"
+    },
+    {
+      id: "gal:grav-025",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2026",
+      title: "Gravatar Vault Image #025 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-06-29)",
+      thumb_url: "https://1.gravatar.com/userimage/266596975/aa7d6c974d2254b3d9b452d227a02b83?size=360",
+      full_url: "https://1.gravatar.com/userimage/266596975/aa7d6c974d2254b3d9b452d227a02b83?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2026-06-29"
+    },
+    {
+      id: "gal:grav-026",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2026",
+      title: "Gravatar Vault Image #026 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-06-29)",
+      thumb_url: "https://0.gravatar.com/userimage/266596975/09cb09827b0c8f5949fea7b1d6a8ab8c?size=360",
+      full_url: "https://0.gravatar.com/userimage/266596975/09cb09827b0c8f5949fea7b1d6a8ab8c?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2026-06-29"
+    },
+    {
+      id: "gal:grav-027",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2026",
+      title: "Gravatar Vault Image #027 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-06-29)",
+      thumb_url: "https://1.gravatar.com/userimage/266596975/4b9d7115f23c2eb65f8c006c710e9baa?size=360",
+      full_url: "https://1.gravatar.com/userimage/266596975/4b9d7115f23c2eb65f8c006c710e9baa?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2026-06-29"
+    },
+    {
+      id: "gal:grav-028",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2026",
+      title: "Gravatar Vault Image #028 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-06-29)",
+      thumb_url: "https://1.gravatar.com/userimage/266596975/4547db8d6ebc186682bac1077bcd0f21?size=360",
+      full_url: "https://1.gravatar.com/userimage/266596975/4547db8d6ebc186682bac1077bcd0f21?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2026-06-29"
+    },
+    {
+      id: "gal:grav-029",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2026",
+      title: "Gravatar Vault Image #029 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-06-29)",
+      thumb_url: "https://1.gravatar.com/userimage/266596975/f76af04c28580aa4a7c8cbf77832f5e9?size=360",
+      full_url: "https://1.gravatar.com/userimage/266596975/f76af04c28580aa4a7c8cbf77832f5e9?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2026-06-29"
+    },
+    {
+      id: "gal:grav-030",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2026",
+      title: "Gravatar Vault Image #030 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-06-29)",
+      thumb_url: "https://1.gravatar.com/userimage/266596975/42533112f620a1a0a2e6a66039027c14?size=360",
+      full_url: "https://1.gravatar.com/userimage/266596975/42533112f620a1a0a2e6a66039027c14?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2026-06-29"
+    },
+    {
+      id: "gal:grav-031",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2026",
+      title: "Gravatar Vault Image #031 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-06-29)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/edd698f06cca475016c9748a333573cc?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/edd698f06cca475016c9748a333573cc?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2026-06-29"
+    },
+    {
+      id: "gal:grav-032",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2026",
+      title: "Gravatar Vault Image #032 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-06-29)",
+      thumb_url: "https://0.gravatar.com/userimage/266596975/aaa1f188ae979a296db79084ba09a67d?size=360",
+      full_url: "https://0.gravatar.com/userimage/266596975/aaa1f188ae979a296db79084ba09a67d?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2026-06-29"
+    },
+    {
+      id: "gal:grav-033",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2026",
+      title: "Gravatar Vault Image #033 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-06-29)",
+      thumb_url: "https://0.gravatar.com/userimage/266596975/9da4116efcbfaa6e5d9b9cee252f799e?size=360",
+      full_url: "https://0.gravatar.com/userimage/266596975/9da4116efcbfaa6e5d9b9cee252f799e?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2026-06-29"
+    },
+    {
+      id: "gal:grav-034",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2026",
+      title: "Gravatar Vault Image #034 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-06-29)",
+      thumb_url: "https://0.gravatar.com/userimage/266596975/0dd0cf0205ff662ae0b4fcfc2ecf8901?size=360",
+      full_url: "https://0.gravatar.com/userimage/266596975/0dd0cf0205ff662ae0b4fcfc2ecf8901?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2026-06-29"
+    },
+    {
+      id: "gal:grav-035",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2026",
+      title: "Gravatar Vault Image #035 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-06-29)",
+      thumb_url: "https://1.gravatar.com/userimage/266596975/5d87f82b0475995853b13dbbbab8c0b9?size=360",
+      full_url: "https://1.gravatar.com/userimage/266596975/5d87f82b0475995853b13dbbbab8c0b9?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2026-06-29"
+    },
+    {
+      id: "gal:grav-036",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2026",
+      title: "Gravatar Vault Image #036 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-06-19)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/15b7eac99f0b242b36ea139a835f2077?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/15b7eac99f0b242b36ea139a835f2077?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2026-06-19"
+    },
+    {
+      id: "gal:grav-037",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2026",
+      title: "Gravatar Vault Image #037 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-06-19)",
+      thumb_url: "https://0.gravatar.com/userimage/266596975/7514e75697bd591f6c9df307c8bf3c0e?size=360",
+      full_url: "https://0.gravatar.com/userimage/266596975/7514e75697bd591f6c9df307c8bf3c0e?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2026-06-19"
+    },
+    {
+      id: "gal:grav-038",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2026",
+      title: "Gravatar Vault Image #038 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-04-07)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/4a1bc35c96e2c19e107285bf4e49dcb8?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/4a1bc35c96e2c19e107285bf4e49dcb8?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2026-04-07"
+    },
+    {
+      id: "gal:grav-039",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2026",
+      title: "Gravatar Vault Image #039 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-03-11)",
+      thumb_url: "https://0.gravatar.com/userimage/266596975/a08827d2ac08a4fce88bb61019cadeb7?size=360",
+      full_url: "https://0.gravatar.com/userimage/266596975/a08827d2ac08a4fce88bb61019cadeb7?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2026-03-11"
+    },
+    {
+      id: "gal:grav-040",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2026",
+      title: "Gravatar Vault Image #040 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-03-11)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/b3e1b9763c751242cf6317f23eeebe49?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/b3e1b9763c751242cf6317f23eeebe49?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2026-03-11"
+    },
+    {
+      id: "gal:grav-041",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2026",
+      title: "Gravatar Vault Image #041 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-03-11)",
+      thumb_url: "https://1.gravatar.com/userimage/266596975/ea6d4b10278565f63eaad0de7b57be27?size=360",
+      full_url: "https://1.gravatar.com/userimage/266596975/ea6d4b10278565f63eaad0de7b57be27?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2026-03-11"
+    },
+    {
+      id: "gal:grav-042",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2026",
+      title: "Gravatar Vault Image #042 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-03-11)",
+      thumb_url: "https://0.gravatar.com/userimage/266596975/99f0e0ae023cd5d1802b5933a4fb3be5?size=360",
+      full_url: "https://0.gravatar.com/userimage/266596975/99f0e0ae023cd5d1802b5933a4fb3be5?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2026-03-11"
+    },
+    {
+      id: "gal:grav-043",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2026",
+      title: "Gravatar Vault Image #043 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-03-11)",
+      thumb_url: "https://1.gravatar.com/userimage/266596975/813aa7e6b9bbbdb8917ddca135ea10d6?size=360",
+      full_url: "https://1.gravatar.com/userimage/266596975/813aa7e6b9bbbdb8917ddca135ea10d6?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2026-03-11"
+    },
+    {
+      id: "gal:grav-044",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2026",
+      title: "Gravatar Vault Image #044 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-03-11)",
+      thumb_url: "https://1.gravatar.com/userimage/266596975/ff464cfc7653d95e056be2c8b6345453?size=360",
+      full_url: "https://1.gravatar.com/userimage/266596975/ff464cfc7653d95e056be2c8b6345453?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2026-03-11"
+    },
+    {
+      id: "gal:grav-045",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2026",
+      title: "Gravatar Vault Image #045 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-03-11)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/b8869c143f50806d28a060ab70004ad8?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/b8869c143f50806d28a060ab70004ad8?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2026-03-11"
+    },
+    {
+      id: "gal:grav-046",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2026",
+      title: "Gravatar Vault Image #046 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-03-11)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/508809b8799d8295fae07b38cd7769e3?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/508809b8799d8295fae07b38cd7769e3?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2026-03-11"
+    },
+    {
+      id: "gal:grav-047",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2026",
+      title: "Gravatar Vault Image #047 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-03-11)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/4ecf47539eb6811375e48741910be037?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/4ecf47539eb6811375e48741910be037?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2026-03-11"
+    },
+    {
+      id: "gal:grav-048",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2026",
+      title: "Gravatar Vault Image #048 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-03-11)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/d960a11569498e42c03e869e0157d177?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/d960a11569498e42c03e869e0157d177?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2026-03-11"
+    },
+    {
+      id: "gal:grav-049",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2026",
+      title: "Gravatar Vault Image #049 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-03-11)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/efd64f640594dd69d32dba34b5ac5be9?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/efd64f640594dd69d32dba34b5ac5be9?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2026-03-11"
+    },
+    {
+      id: "gal:grav-050",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2026",
+      title: "Gravatar Vault Image #050 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-03-11)",
+      thumb_url: "https://1.gravatar.com/userimage/266596975/803df9f2f76ddfc16fbe5cc76fd70c34?size=360",
+      full_url: "https://1.gravatar.com/userimage/266596975/803df9f2f76ddfc16fbe5cc76fd70c34?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2026-03-11"
+    },
+    {
+      id: "gal:grav-051",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2026",
+      title: "Gravatar Vault Image #051 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-03-11)",
+      thumb_url: "https://0.gravatar.com/userimage/266596975/e9d18cd40ed3ba7650f57c01fecf1ffe?size=360",
+      full_url: "https://0.gravatar.com/userimage/266596975/e9d18cd40ed3ba7650f57c01fecf1ffe?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2026-03-11"
+    },
+    {
+      id: "gal:grav-052",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2026",
+      title: "Gravatar Vault Image #052 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-03-11)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/ddd7ecaed2d40630cfcafca9825b9aeb?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/ddd7ecaed2d40630cfcafca9825b9aeb?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2026-03-11"
+    },
+    {
+      id: "gal:grav-053",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2026",
+      title: "Gravatar Vault Image #053 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-03-11)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/4e6e7dde8a5e2bc8d8b649f0cc4a3fbd?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/4e6e7dde8a5e2bc8d8b649f0cc4a3fbd?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2026-03-11"
+    },
+    {
+      id: "gal:grav-054",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2026",
+      title: "Gravatar Vault Image #054 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-01-05)",
+      thumb_url: "https://1.gravatar.com/userimage/266596975/08eb5b94e5357c24976015a974e2141e?size=360",
+      full_url: "https://1.gravatar.com/userimage/266596975/08eb5b94e5357c24976015a974e2141e?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2026-01-05"
+    },
+    {
+      id: "gal:grav-055",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2026",
+      title: "Gravatar Vault Image #055 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-01-05)",
+      thumb_url: "https://1.gravatar.com/userimage/266596975/e536bc4396bb3066967e03b4516f6337?size=360",
+      full_url: "https://1.gravatar.com/userimage/266596975/e536bc4396bb3066967e03b4516f6337?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2026-01-05"
+    },
+    {
+      id: "gal:grav-056",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2026",
+      title: "Gravatar Vault Image #056 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2026-01-05)",
+      thumb_url: "https://1.gravatar.com/userimage/266596975/0d9ba00bebd770fe34cef011c21bea5d?size=360",
+      full_url: "https://1.gravatar.com/userimage/266596975/0d9ba00bebd770fe34cef011c21bea5d?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2026-01-05"
+    },
+    {
+      id: "gal:grav-057",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #057 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-12-13)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/fc304061afde35afbf9ea99a315a961a?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/fc304061afde35afbf9ea99a315a961a?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-12-13"
+    },
+    {
+      id: "gal:grav-058",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #058 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-12-13)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/f8f36573448c86d5fde7023b9c9812ed?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/f8f36573448c86d5fde7023b9c9812ed?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-12-13"
+    },
+    {
+      id: "gal:grav-059",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #059 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-12-13)",
+      thumb_url: "https://0.gravatar.com/userimage/266596975/6661c868a623fd0766037e3941d88b14?size=360",
+      full_url: "https://0.gravatar.com/userimage/266596975/6661c868a623fd0766037e3941d88b14?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-12-13"
+    },
+    {
+      id: "gal:grav-060",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #060 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-12-13)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/25309c830571dfaaf6eb3658930c6173?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/25309c830571dfaaf6eb3658930c6173?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-12-13"
+    },
+    {
+      id: "gal:grav-061",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #061 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-12-13)",
+      thumb_url: "https://1.gravatar.com/userimage/266596975/f61112fa7537e91e547f5930e77bb09d?size=360",
+      full_url: "https://1.gravatar.com/userimage/266596975/f61112fa7537e91e547f5930e77bb09d?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-12-13"
+    },
+    {
+      id: "gal:grav-062",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #062 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-12-13)",
+      thumb_url: "https://1.gravatar.com/userimage/266596975/ee9e287f90fdd5214be4e6093fd9448c?size=360",
+      full_url: "https://1.gravatar.com/userimage/266596975/ee9e287f90fdd5214be4e6093fd9448c?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-12-13"
+    },
+    {
+      id: "gal:grav-063",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #063 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-12-13)",
+      thumb_url: "https://1.gravatar.com/userimage/266596975/467ac780c082b147adf79b3fbda6cf1a?size=360",
+      full_url: "https://1.gravatar.com/userimage/266596975/467ac780c082b147adf79b3fbda6cf1a?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-12-13"
+    },
+    {
+      id: "gal:grav-064",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #064 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-12-13)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/036adbecdbb3ae405b34205083d6f17f?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/036adbecdbb3ae405b34205083d6f17f?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-12-13"
+    },
+    {
+      id: "gal:grav-065",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #065 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-12-13)",
+      thumb_url: "https://1.gravatar.com/userimage/266596975/09e1af9830489a4bcb3f09a77e2d1da2?size=360",
+      full_url: "https://1.gravatar.com/userimage/266596975/09e1af9830489a4bcb3f09a77e2d1da2?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-12-13"
+    },
+    {
+      id: "gal:grav-066",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #066 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-12-13)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/6c9b1fc77ec39952b64f1846392419bc?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/6c9b1fc77ec39952b64f1846392419bc?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-12-13"
+    },
+    {
+      id: "gal:grav-067",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #067 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-12-12)",
+      thumb_url: "https://1.gravatar.com/userimage/266596975/2fd6320f825a1cd7c92172c95f61d0e9?size=360",
+      full_url: "https://1.gravatar.com/userimage/266596975/2fd6320f825a1cd7c92172c95f61d0e9?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-12-12"
+    },
+    {
+      id: "gal:grav-068",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #068 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-12-12)",
+      thumb_url: "https://0.gravatar.com/userimage/266596975/e2799a9cb0127c250e2a8b88548b6bc7?size=360",
+      full_url: "https://0.gravatar.com/userimage/266596975/e2799a9cb0127c250e2a8b88548b6bc7?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-12-12"
+    },
+    {
+      id: "gal:grav-069",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #069 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-12-12)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/4980874d4975112234b11123c6368b82?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/4980874d4975112234b11123c6368b82?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-12-12"
+    },
+    {
+      id: "gal:grav-070",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #070 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-12-12)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/3a2f76c544646d8f8586ec43b2ee2f79?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/3a2f76c544646d8f8586ec43b2ee2f79?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-12-12"
+    },
+    {
+      id: "gal:grav-071",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #071 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-12-12)",
+      thumb_url: "https://0.gravatar.com/userimage/266596975/0e9da579ac5b67d27739c81852d197db?size=360",
+      full_url: "https://0.gravatar.com/userimage/266596975/0e9da579ac5b67d27739c81852d197db?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-12-12"
+    },
+    {
+      id: "gal:grav-072",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #072 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-12-12)",
+      thumb_url: "https://1.gravatar.com/userimage/266596975/1ae281afba4620e98eb33c8c99a5a595?size=360",
+      full_url: "https://1.gravatar.com/userimage/266596975/1ae281afba4620e98eb33c8c99a5a595?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-12-12"
+    },
+    {
+      id: "gal:grav-073",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #073 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-12-12)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/b0bee56c314bf7f4b7ccbd6a42ba1c00?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/b0bee56c314bf7f4b7ccbd6a42ba1c00?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-12-12"
+    },
+    {
+      id: "gal:grav-074",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #074 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-12-12)",
+      thumb_url: "https://0.gravatar.com/userimage/266596975/777ee008b4b19ebc04c769cdc5318db2?size=360",
+      full_url: "https://0.gravatar.com/userimage/266596975/777ee008b4b19ebc04c769cdc5318db2?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-12-12"
+    },
+    {
+      id: "gal:grav-075",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #075 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-12-12)",
+      thumb_url: "https://0.gravatar.com/userimage/266596975/44667cf3c22a3b4a77b030c3fc33fdcc?size=360",
+      full_url: "https://0.gravatar.com/userimage/266596975/44667cf3c22a3b4a77b030c3fc33fdcc?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-12-12"
+    },
+    {
+      id: "gal:grav-076",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #076 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-12-12)",
+      thumb_url: "https://1.gravatar.com/userimage/266596975/8f05547544f58a168379d5562af7832c?size=360",
+      full_url: "https://1.gravatar.com/userimage/266596975/8f05547544f58a168379d5562af7832c?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-12-12"
+    },
+    {
+      id: "gal:grav-077",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #077 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-12-12)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/b39be61d5bdebe92290effc75375238e?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/b39be61d5bdebe92290effc75375238e?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-12-12"
+    },
+    {
+      id: "gal:grav-078",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #078 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-12-12)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/e5a5ee32ab9419f9a7bd9b643e1c3009?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/e5a5ee32ab9419f9a7bd9b643e1c3009?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-12-12"
+    },
+    {
+      id: "gal:grav-079",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #079 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-12-12)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/fd2f7ecb0b5ea0e617929655ca67479c?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/fd2f7ecb0b5ea0e617929655ca67479c?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-12-12"
+    },
+    {
+      id: "gal:grav-080",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #080 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-12-12)",
+      thumb_url: "https://1.gravatar.com/userimage/266596975/bb1285525c797385f787159a930c5967?size=360",
+      full_url: "https://1.gravatar.com/userimage/266596975/bb1285525c797385f787159a930c5967?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-12-12"
+    },
+    {
+      id: "gal:grav-081",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #081 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-12-12)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/723b6e8c617140227158e9a9e8642778?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/723b6e8c617140227158e9a9e8642778?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-12-12"
+    },
+    {
+      id: "gal:grav-082",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #082 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-12-12)",
+      thumb_url: "https://1.gravatar.com/userimage/266596975/0858427a17410f04cc0d8474e20fd725?size=360",
+      full_url: "https://1.gravatar.com/userimage/266596975/0858427a17410f04cc0d8474e20fd725?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-12-12"
+    },
+    {
+      id: "gal:grav-083",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #083 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-12-12)",
+      thumb_url: "https://0.gravatar.com/userimage/266596975/d7a792eef122f9ae745441fa3938ff6c?size=360",
+      full_url: "https://0.gravatar.com/userimage/266596975/d7a792eef122f9ae745441fa3938ff6c?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-12-12"
+    },
+    {
+      id: "gal:grav-084",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #084 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-12-12)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/a4b55e91449a50155f2a919faf0f5676?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/a4b55e91449a50155f2a919faf0f5676?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-12-12"
+    },
+    {
+      id: "gal:grav-085",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #085 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-12-12)",
+      thumb_url: "https://0.gravatar.com/userimage/266596975/f87af71b76a5dac4541517d915592d91?size=360",
+      full_url: "https://0.gravatar.com/userimage/266596975/f87af71b76a5dac4541517d915592d91?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-12-12"
+    },
+    {
+      id: "gal:grav-086",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #086 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-12-10)",
+      thumb_url: "https://0.gravatar.com/userimage/266596975/e4d2ae396d2c23cc17ed73655d57f042?size=360",
+      full_url: "https://0.gravatar.com/userimage/266596975/e4d2ae396d2c23cc17ed73655d57f042?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-12-10"
+    },
+    {
+      id: "gal:grav-087",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #087 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-12-10)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/7f3d160b7524b08d01b3256f5762f41e?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/7f3d160b7524b08d01b3256f5762f41e?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-12-10"
+    },
+    {
+      id: "gal:grav-088",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #088 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-12-10)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/b7890e1116c45b3f0036659afea1c5d4?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/b7890e1116c45b3f0036659afea1c5d4?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-12-10"
+    },
+    {
+      id: "gal:grav-089",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #089 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-12-10)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/c9da509087df9d674827de21294f8902?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/c9da509087df9d674827de21294f8902?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-12-10"
+    },
+    {
+      id: "gal:grav-090",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #090 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-12-10)",
+      thumb_url: "https://1.gravatar.com/userimage/266596975/3a605538a584bc87713726199247dbff?size=360",
+      full_url: "https://1.gravatar.com/userimage/266596975/3a605538a584bc87713726199247dbff?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-12-10"
+    },
+    {
+      id: "gal:grav-091",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #091 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-12-10)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/37a8758840efed639cceb325005e07f8?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/37a8758840efed639cceb325005e07f8?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-12-10"
+    },
+    {
+      id: "gal:grav-092",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #092 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-12-10)",
+      thumb_url: "https://0.gravatar.com/userimage/266596975/7d76240ecef0bf97c12e4ff6bf065f77?size=360",
+      full_url: "https://0.gravatar.com/userimage/266596975/7d76240ecef0bf97c12e4ff6bf065f77?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-12-10"
+    },
+    {
+      id: "gal:grav-093",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #093 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-12-10)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/efb10de44cf6309817d9753ef20a200a?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/efb10de44cf6309817d9753ef20a200a?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-12-10"
+    },
+    {
+      id: "gal:grav-094",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #094 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-12-10)",
+      thumb_url: "https://1.gravatar.com/userimage/266596975/30f638ad71f432f6e0833917555866e0?size=360",
+      full_url: "https://1.gravatar.com/userimage/266596975/30f638ad71f432f6e0833917555866e0?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-12-10"
+    },
+    {
+      id: "gal:grav-095",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #095 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-12-10)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/f6e5cc2582c884764e8bddb423dc879f?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/f6e5cc2582c884764e8bddb423dc879f?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-12-10"
+    },
+    {
+      id: "gal:grav-096",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #096 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-12-10)",
+      thumb_url: "https://0.gravatar.com/userimage/266596975/738d036ba91ba6b5da53883de97e7386?size=360",
+      full_url: "https://0.gravatar.com/userimage/266596975/738d036ba91ba6b5da53883de97e7386?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-12-10"
+    },
+    {
+      id: "gal:grav-097",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #097 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-11-12)",
+      thumb_url: "https://1.gravatar.com/userimage/266596975/07647b1f3efb1c78fb13a8210199e7c5?size=360",
+      full_url: "https://1.gravatar.com/userimage/266596975/07647b1f3efb1c78fb13a8210199e7c5?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-11-12"
+    },
+    {
+      id: "gal:grav-098",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #098 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-11-12)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/7b0cc5e644c5768ffb13956ce1b1ae73?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/7b0cc5e644c5768ffb13956ce1b1ae73?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-11-12"
+    },
+    {
+      id: "gal:grav-099",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #099 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-11-12)",
+      thumb_url: "https://1.gravatar.com/userimage/266596975/96872c2ef2ab1a950cabbb1da9bc2f94?size=360",
+      full_url: "https://1.gravatar.com/userimage/266596975/96872c2ef2ab1a950cabbb1da9bc2f94?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-11-12"
+    },
+    {
+      id: "gal:grav-100",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #100 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-11-12)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/2e95849a9c5bb6c0ea4864cf64944c97?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/2e95849a9c5bb6c0ea4864cf64944c97?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-11-12"
+    },
+    {
+      id: "gal:grav-101",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #101 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-10-10)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/4a00525b8f6623c4be8c677c4f76e097?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/4a00525b8f6623c4be8c677c4f76e097?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-10-10"
+    },
+    {
+      id: "gal:grav-102",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #102 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-10-10)",
+      thumb_url: "https://0.gravatar.com/userimage/266596975/f37703a83de65ccdc41a4515d4abfa8b?size=360",
+      full_url: "https://0.gravatar.com/userimage/266596975/f37703a83de65ccdc41a4515d4abfa8b?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-10-10"
+    },
+    {
+      id: "gal:grav-103",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #103 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-10-10)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/609fdd7528809574fb9e635cacd4519f?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/609fdd7528809574fb9e635cacd4519f?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-10-10"
+    },
+    {
+      id: "gal:grav-104",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #104 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-09-04)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/dc08da7eecbf53955be1ce4ff2429368?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/dc08da7eecbf53955be1ce4ff2429368?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-09-04"
+    },
+    {
+      id: "gal:grav-105",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #105 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-09-04)",
+      thumb_url: "https://0.gravatar.com/userimage/266596975/c20b52477d9a376af4e6979464fd2055?size=360",
+      full_url: "https://0.gravatar.com/userimage/266596975/c20b52477d9a376af4e6979464fd2055?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-09-04"
+    },
+    {
+      id: "gal:grav-106",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #106 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-09-04)",
+      thumb_url: "https://1.gravatar.com/userimage/266596975/8ba83ea53bc1cd21543348eccfb7c850?size=360",
+      full_url: "https://1.gravatar.com/userimage/266596975/8ba83ea53bc1cd21543348eccfb7c850?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-09-04"
+    },
+    {
+      id: "gal:grav-107",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #107 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-09-04)",
+      thumb_url: "https://1.gravatar.com/userimage/266596975/7e9ef6071bfb05fbb9d6469fce928d5a?size=360",
+      full_url: "https://1.gravatar.com/userimage/266596975/7e9ef6071bfb05fbb9d6469fce928d5a?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-09-04"
+    },
+    {
+      id: "gal:grav-108",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #108 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-09-04)",
+      thumb_url: "https://0.gravatar.com/userimage/266596975/66938c89c4af5c3c5b4287957df2d003?size=360",
+      full_url: "https://0.gravatar.com/userimage/266596975/66938c89c4af5c3c5b4287957df2d003?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-09-04"
+    },
+    {
+      id: "gal:grav-109",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #109 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-09-04)",
+      thumb_url: "https://1.gravatar.com/userimage/266596975/a5f5595b6c40200963ccba6a6ca0cd39?size=360",
+      full_url: "https://1.gravatar.com/userimage/266596975/a5f5595b6c40200963ccba6a6ca0cd39?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-09-04"
+    },
+    {
+      id: "gal:grav-110",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #110 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-09-04)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/14fe070489e4551f2a18b313a2a4e445?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/14fe070489e4551f2a18b313a2a4e445?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-09-04"
+    },
+    {
+      id: "gal:grav-111",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #111 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-09-04)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/f4c12254e4dfcf89a607bc555fb77ea5?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/f4c12254e4dfcf89a607bc555fb77ea5?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-09-04"
+    },
+    {
+      id: "gal:grav-112",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #112 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-09-04)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/42000bdb49d680abaa0fc22e88429998?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/42000bdb49d680abaa0fc22e88429998?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-09-04"
+    },
+    {
+      id: "gal:grav-113",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #113 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-09-04)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/6e1e74bdf4c604fa9cda7d2aaa78e22e?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/6e1e74bdf4c604fa9cda7d2aaa78e22e?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-09-04"
+    },
+    {
+      id: "gal:grav-114",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #114 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-09-04)",
+      thumb_url: "https://1.gravatar.com/userimage/266596975/eea5049463c0cdec4e94d984bbbd9b2d?size=360",
+      full_url: "https://1.gravatar.com/userimage/266596975/eea5049463c0cdec4e94d984bbbd9b2d?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-09-04"
+    },
+    {
+      id: "gal:grav-115",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #115 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-09-04)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/2d1da6512f338d4f65cb17212b92c83b?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/2d1da6512f338d4f65cb17212b92c83b?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-09-04"
+    },
+    {
+      id: "gal:grav-116",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #116 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-09-04)",
+      thumb_url: "https://1.gravatar.com/userimage/266596975/f0d324ffdc113cf0fe3167ce97be12fa?size=360",
+      full_url: "https://1.gravatar.com/userimage/266596975/f0d324ffdc113cf0fe3167ce97be12fa?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-09-04"
+    },
+    {
+      id: "gal:grav-117",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #117 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-09-04)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/d01e71bb90fc5d7a7a5f98c5c62b7963?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/d01e71bb90fc5d7a7a5f98c5c62b7963?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-09-04"
+    },
+    {
+      id: "gal:grav-118",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #118 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-09-04)",
+      thumb_url: "https://0.gravatar.com/userimage/266596975/5c3110963adb05883ec320b7872c2739?size=360",
+      full_url: "https://0.gravatar.com/userimage/266596975/5c3110963adb05883ec320b7872c2739?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-09-04"
+    },
+    {
+      id: "gal:grav-119",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #119 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-09-04)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/5cac1d3d6f1655561f909754e497f8ea?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/5cac1d3d6f1655561f909754e497f8ea?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-09-04"
+    },
+    {
+      id: "gal:grav-120",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #120 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-09-04)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/8eeb76faf3100985fae9df4ac0a3ed54?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/8eeb76faf3100985fae9df4ac0a3ed54?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-09-04"
+    },
+    {
+      id: "gal:grav-121",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #121 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-09-04)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/64efcf4a7b7c4bd982ecac9a38c89d63?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/64efcf4a7b7c4bd982ecac9a38c89d63?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-09-04"
+    },
+    {
+      id: "gal:grav-122",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #122 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-09-04)",
+      thumb_url: "https://0.gravatar.com/userimage/266596975/ee10241c1d15abe133d4059fe9ff4cba?size=360",
+      full_url: "https://0.gravatar.com/userimage/266596975/ee10241c1d15abe133d4059fe9ff4cba?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-09-04"
+    },
+    {
+      id: "gal:grav-123",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #123 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-09-04)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/855c5cb9c9e3218b6a2be1d60d711b74?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/855c5cb9c9e3218b6a2be1d60d711b74?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-09-04"
+    },
+    {
+      id: "gal:grav-124",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #124 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-09-04)",
+      thumb_url: "https://0.gravatar.com/userimage/266596975/7dc0bfcb1bdef8f08d60a0cf66a43d88?size=360",
+      full_url: "https://0.gravatar.com/userimage/266596975/7dc0bfcb1bdef8f08d60a0cf66a43d88?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-09-04"
+    },
+    {
+      id: "gal:grav-125",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #125 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-09-04)",
+      thumb_url: "https://1.gravatar.com/userimage/266596975/a8d15806dc7ab3e9d2bec0847c78d816?size=360",
+      full_url: "https://1.gravatar.com/userimage/266596975/a8d15806dc7ab3e9d2bec0847c78d816?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-09-04"
+    },
+    {
+      id: "gal:grav-126",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #126 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-09-04)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/b6d8a66fe2cdd412cb08f8120da79847?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/b6d8a66fe2cdd412cb08f8120da79847?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-09-04"
+    },
+    {
+      id: "gal:grav-127",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #127 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-09-04)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/05c5ceba36f513541e3340567a5c9aab?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/05c5ceba36f513541e3340567a5c9aab?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-09-04"
+    },
+    {
+      id: "gal:grav-128",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #128 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-09-04)",
+      thumb_url: "https://0.gravatar.com/userimage/266596975/586a08217bc5a215f566c81f1ccd2931?size=360",
+      full_url: "https://0.gravatar.com/userimage/266596975/586a08217bc5a215f566c81f1ccd2931?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-09-04"
+    },
+    {
+      id: "gal:grav-129",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #129 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-09-04)",
+      thumb_url: "https://1.gravatar.com/userimage/266596975/e2c95c4cb214a7c2874594b5c6dba05e?size=360",
+      full_url: "https://1.gravatar.com/userimage/266596975/e2c95c4cb214a7c2874594b5c6dba05e?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-09-04"
+    },
+    {
+      id: "gal:grav-130",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #130 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-09-04)",
+      thumb_url: "https://1.gravatar.com/userimage/266596975/5ab053061bbd41ab4d360e9ccbb59082?size=360",
+      full_url: "https://1.gravatar.com/userimage/266596975/5ab053061bbd41ab4d360e9ccbb59082?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-09-04"
+    },
+    {
+      id: "gal:grav-131",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #131 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-09-04)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/02d793e046f006483a951828574b31e1?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/02d793e046f006483a951828574b31e1?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-09-04"
+    },
+    {
+      id: "gal:grav-132",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #132 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-09-04)",
+      thumb_url: "https://1.gravatar.com/userimage/266596975/1003f0405003af529ac63b62a8bf986a?size=360",
+      full_url: "https://1.gravatar.com/userimage/266596975/1003f0405003af529ac63b62a8bf986a?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-09-04"
+    },
+    {
+      id: "gal:grav-133",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #133 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-07-26)",
+      thumb_url: "https://1.gravatar.com/userimage/266596975/757839a599d2ee33fc618e6353047721?size=360",
+      full_url: "https://1.gravatar.com/userimage/266596975/757839a599d2ee33fc618e6353047721?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-07-26"
+    },
+    {
+      id: "gal:grav-134",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #134 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-07-26)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/270fdbd7798879ed63ea8e80485fb594?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/270fdbd7798879ed63ea8e80485fb594?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-07-26"
+    },
+    {
+      id: "gal:grav-135",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #135 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-07-26)",
+      thumb_url: "https://1.gravatar.com/userimage/266596975/674ca183266f753378de48c71766a39f?size=360",
+      full_url: "https://1.gravatar.com/userimage/266596975/674ca183266f753378de48c71766a39f?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-07-26"
+    },
+    {
+      id: "gal:grav-136",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #136 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-07-26)",
+      thumb_url: "https://0.gravatar.com/userimage/266596975/234147242d87b1d77393fd991672ec77?size=360",
+      full_url: "https://0.gravatar.com/userimage/266596975/234147242d87b1d77393fd991672ec77?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-07-26"
+    },
+    {
+      id: "gal:grav-137",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #137 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-07-26)",
+      thumb_url: "https://0.gravatar.com/userimage/266596975/66fe5a07ad7d080c3cd9d0ded9b77fd3?size=360",
+      full_url: "https://0.gravatar.com/userimage/266596975/66fe5a07ad7d080c3cd9d0ded9b77fd3?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-07-26"
+    },
+    {
+      id: "gal:grav-138",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #138 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-07-26)",
+      thumb_url: "https://1.gravatar.com/userimage/266596975/ba570170060f1e8c164bb1b27d097f1e?size=360",
+      full_url: "https://1.gravatar.com/userimage/266596975/ba570170060f1e8c164bb1b27d097f1e?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-07-26"
+    },
+    {
+      id: "gal:grav-139",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #139 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-07-26)",
+      thumb_url: "https://1.gravatar.com/userimage/266596975/55b71ca729aff4913cb3a696275a7eba?size=360",
+      full_url: "https://1.gravatar.com/userimage/266596975/55b71ca729aff4913cb3a696275a7eba?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-07-26"
+    },
+    {
+      id: "gal:grav-140",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #140 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-07-24)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/7c1b3a13958a6748ea00e81443ffa72c?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/7c1b3a13958a6748ea00e81443ffa72c?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-07-24"
+    },
+    {
+      id: "gal:grav-141",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #141 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-07-24)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/fef1b0cfa75a58cf9ae30af5b99ceec1?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/fef1b0cfa75a58cf9ae30af5b99ceec1?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-07-24"
+    },
+    {
+      id: "gal:grav-142",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #142 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-07-24)",
+      thumb_url: "https://1.gravatar.com/userimage/266596975/7ed5b82aa96af2fb8bb762e2b76c0fe6?size=360",
+      full_url: "https://1.gravatar.com/userimage/266596975/7ed5b82aa96af2fb8bb762e2b76c0fe6?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-07-24"
+    },
+    {
+      id: "gal:grav-143",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #143 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-07-24)",
+      thumb_url: "https://0.gravatar.com/userimage/266596975/de969e732a2e46d68a1f759db8039a47?size=360",
+      full_url: "https://0.gravatar.com/userimage/266596975/de969e732a2e46d68a1f759db8039a47?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-07-24"
+    },
+    {
+      id: "gal:grav-144",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #144 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-07-24)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/ccc30442d2abdc3fbda95c06b7f6bc6f?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/ccc30442d2abdc3fbda95c06b7f6bc6f?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-07-24"
+    },
+    {
+      id: "gal:grav-145",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #145 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-07-24)",
+      thumb_url: "https://0.gravatar.com/userimage/266596975/199c909c667ad3b0a93e007eb6bd5c71?size=360",
+      full_url: "https://0.gravatar.com/userimage/266596975/199c909c667ad3b0a93e007eb6bd5c71?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-07-24"
+    },
+    {
+      id: "gal:grav-146",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #146 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-07-24)",
+      thumb_url: "https://0.gravatar.com/userimage/266596975/7a4edb5e70923537e27d8e848252ce65?size=360",
+      full_url: "https://0.gravatar.com/userimage/266596975/7a4edb5e70923537e27d8e848252ce65?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-07-24"
+    },
+    {
+      id: "gal:grav-147",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #147 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-07-24)",
+      thumb_url: "https://0.gravatar.com/userimage/266596975/6644dfa671ad54bfedf7719aa3c1aab1?size=360",
+      full_url: "https://0.gravatar.com/userimage/266596975/6644dfa671ad54bfedf7719aa3c1aab1?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-07-24"
+    },
+    {
+      id: "gal:grav-148",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #148 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-07-24)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/49bb219fcd3acdee0050eb3652125234?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/49bb219fcd3acdee0050eb3652125234?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-07-24"
+    },
+    {
+      id: "gal:grav-149",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #149 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-07-24)",
+      thumb_url: "https://1.gravatar.com/userimage/266596975/d2a1e964f79968168e74066ebc8ac34c?size=360",
+      full_url: "https://1.gravatar.com/userimage/266596975/d2a1e964f79968168e74066ebc8ac34c?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-07-24"
+    },
+    {
+      id: "gal:grav-150",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #150 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-07-09)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/d8d33eca9c3154c14af884e25b29c0b6?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/d8d33eca9c3154c14af884e25b29c0b6?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-07-09"
+    },
+    {
+      id: "gal:grav-151",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #151 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-07-09)",
+      thumb_url: "https://1.gravatar.com/userimage/266596975/9638548c6c2c634f21b32e7b88b82387?size=360",
+      full_url: "https://1.gravatar.com/userimage/266596975/9638548c6c2c634f21b32e7b88b82387?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-07-09"
+    },
+    {
+      id: "gal:grav-152",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #152 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-07-09)",
+      thumb_url: "https://0.gravatar.com/userimage/266596975/921dc020c36fe78a91e95d35c40c1d7f?size=360",
+      full_url: "https://0.gravatar.com/userimage/266596975/921dc020c36fe78a91e95d35c40c1d7f?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-07-09"
+    },
+    {
+      id: "gal:grav-153",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #153 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-07-09)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/b2bfe0118b6ea5462412fee889a39fb2?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/b2bfe0118b6ea5462412fee889a39fb2?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-07-09"
+    },
+    {
+      id: "gal:grav-154",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #154 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-07-09)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/2784b87d9832dda970269e27d37322e8?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/2784b87d9832dda970269e27d37322e8?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-07-09"
+    },
+    {
+      id: "gal:grav-155",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #155 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-07-08)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/65b77c6ac7d5a6219ae8d0ab0ff188ff?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/65b77c6ac7d5a6219ae8d0ab0ff188ff?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-07-08"
+    },
+    {
+      id: "gal:grav-156",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #156 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-07-08)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/4aeec2c2c8f31f130aceddd60e5546c7?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/4aeec2c2c8f31f130aceddd60e5546c7?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-07-08"
+    },
+    {
+      id: "gal:grav-157",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #157 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-07-08)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/a901a4724eb26d9905e80fd9e6c90a79?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/a901a4724eb26d9905e80fd9e6c90a79?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-07-08"
+    },
+    {
+      id: "gal:grav-158",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #158 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-07-08)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/95d44e474940c5421dd9cc64c495e253?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/95d44e474940c5421dd9cc64c495e253?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-07-08"
+    },
+    {
+      id: "gal:grav-159",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #159 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-07-06)",
+      thumb_url: "https://1.gravatar.com/userimage/266596975/3dcaafa48cecd0496e6abca2ef3e15b3?size=360",
+      full_url: "https://1.gravatar.com/userimage/266596975/3dcaafa48cecd0496e6abca2ef3e15b3?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-07-06"
+    },
+    {
+      id: "gal:grav-160",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #160 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-07-06)",
+      thumb_url: "https://1.gravatar.com/userimage/266596975/7f97896278b04c73a51d27eefb4c69d4?size=360",
+      full_url: "https://1.gravatar.com/userimage/266596975/7f97896278b04c73a51d27eefb4c69d4?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-07-06"
+    },
+    {
+      id: "gal:grav-161",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #161 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-07-06)",
+      thumb_url: "https://0.gravatar.com/userimage/266596975/f2a7b4698c38865a1bbe347f8d8855b6?size=360",
+      full_url: "https://0.gravatar.com/userimage/266596975/f2a7b4698c38865a1bbe347f8d8855b6?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-07-06"
+    },
+    {
+      id: "gal:grav-162",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #162 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-07-06)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/a9a6bb59a5d45f75253a8a64928409ce?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/a9a6bb59a5d45f75253a8a64928409ce?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-07-06"
+    },
+    {
+      id: "gal:grav-163",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #163 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-07-06)",
+      thumb_url: "https://0.gravatar.com/userimage/266596975/226716c9cc02e024fa4331a8c4d7ee12?size=360",
+      full_url: "https://0.gravatar.com/userimage/266596975/226716c9cc02e024fa4331a8c4d7ee12?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-07-06"
+    },
+    {
+      id: "gal:grav-164",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #164 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-06-26)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/2662569d15e862c6baeceed25362698b?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/2662569d15e862c6baeceed25362698b?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-06-26"
+    },
+    {
+      id: "gal:grav-165",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #165 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-06-09)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/f679f28a5729a8e55fd0bd4c8b4eee5d?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/f679f28a5729a8e55fd0bd4c8b4eee5d?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-06-09"
+    },
+    {
+      id: "gal:grav-166",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #166 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-06-09)",
+      thumb_url: "https://0.gravatar.com/userimage/266596975/4af4d9523cacb29a6e9ff13ccbcec735?size=360",
+      full_url: "https://0.gravatar.com/userimage/266596975/4af4d9523cacb29a6e9ff13ccbcec735?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-06-09"
+    },
+    {
+      id: "gal:grav-167",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #167 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-06-09)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/2534a92fe7d7a3cb4ab3bff9ee4a5e0b?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/2534a92fe7d7a3cb4ab3bff9ee4a5e0b?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-06-09"
+    },
+    {
+      id: "gal:grav-168",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #168 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-06-04)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/9416dd3c105037048b8dd72ce3c3824c?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/9416dd3c105037048b8dd72ce3c3824c?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-06-04"
+    },
+    {
+      id: "gal:grav-169",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #169 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-06-03)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/0a63131a53f3d1754470cb76ffc52e45?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/0a63131a53f3d1754470cb76ffc52e45?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-06-03"
+    },
+    {
+      id: "gal:grav-170",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #170 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-06-03)",
+      thumb_url: "https://0.gravatar.com/userimage/266596975/72ff7fdc0b425a758863660761379eab?size=360",
+      full_url: "https://0.gravatar.com/userimage/266596975/72ff7fdc0b425a758863660761379eab?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-06-03"
+    },
+    {
+      id: "gal:grav-171",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #171 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-06-03)",
+      thumb_url: "https://0.gravatar.com/userimage/266596975/8cfa2e51ce49ab0f2dda966e6745e930?size=360",
+      full_url: "https://0.gravatar.com/userimage/266596975/8cfa2e51ce49ab0f2dda966e6745e930?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-06-03"
+    },
+    {
+      id: "gal:grav-172",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #172 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-06-03)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/5a939a1b9e1b1137a0fd4241c1725751?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/5a939a1b9e1b1137a0fd4241c1725751?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-06-03"
+    },
+    {
+      id: "gal:grav-173",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #173 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-06-03)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/927f79b1e003fd18d68cb83a45a9ea64?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/927f79b1e003fd18d68cb83a45a9ea64?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-06-03"
+    },
+    {
+      id: "gal:grav-174",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #174 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-06-03)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/603687e0794e2106008c29d8753da276?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/603687e0794e2106008c29d8753da276?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-06-03"
+    },
+    {
+      id: "gal:grav-175",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #175 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-06-03)",
+      thumb_url: "https://0.gravatar.com/userimage/266596975/ff55b5edc5ccef18f476e95338c87699?size=360",
+      full_url: "https://0.gravatar.com/userimage/266596975/ff55b5edc5ccef18f476e95338c87699?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-06-03"
+    },
+    {
+      id: "gal:grav-176",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #176 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-06-03)",
+      thumb_url: "https://1.gravatar.com/userimage/266596975/9b076e0d7474d93cf4cae8dc9de3c816?size=360",
+      full_url: "https://1.gravatar.com/userimage/266596975/9b076e0d7474d93cf4cae8dc9de3c816?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-06-03"
+    },
+    {
+      id: "gal:grav-177",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #177 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-06-03)",
+      thumb_url: "https://0.gravatar.com/userimage/266596975/cd41bb32a2ff407b68ddb59085c87973?size=360",
+      full_url: "https://0.gravatar.com/userimage/266596975/cd41bb32a2ff407b68ddb59085c87973?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-06-03"
+    },
+    {
+      id: "gal:grav-178",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #178 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-06-03)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/98ad58929ac644273d1b93e3df1b6a24?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/98ad58929ac644273d1b93e3df1b6a24?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-06-03"
+    },
+    {
+      id: "gal:grav-179",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #179 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-06-02)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/a9d3572ca65cd575ff422ee7ffe55dd2?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/a9d3572ca65cd575ff422ee7ffe55dd2?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-06-02"
+    },
+    {
+      id: "gal:grav-180",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #180 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-06-02)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/f38fc8d9d1cd47de68750b7a13b71708?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/f38fc8d9d1cd47de68750b7a13b71708?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-06-02"
+    },
+    {
+      id: "gal:grav-181",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #181 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-06-02)",
+      thumb_url: "https://2.gravatar.com/userimage/266596975/ad6bc45d3ce04f3c778dabdf650e076d?size=360",
+      full_url: "https://2.gravatar.com/userimage/266596975/ad6bc45d3ce04f3c778dabdf650e076d?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-06-02"
+    },
+    {
+      id: "gal:grav-182",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #182 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-06-01)",
+      thumb_url: "https://0.gravatar.com/userimage/266596975/a1b90231cda64cd3e7f3a80847c4caa7?size=360",
+      full_url: "https://0.gravatar.com/userimage/266596975/a1b90231cda64cd3e7f3a80847c4caa7?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-06-01"
+    },
+    {
+      id: "gal:grav-183",
+      collection: "06 \xB7 Gravatar Identity Hub \u2014 All 183 Chronological Gallery Uploads",
+      era: "2025",
+      title: "Gravatar Vault Image #183 \u2014 Johan W. van Antwerp / Antwerp Designs / Ionity (2025-05-24)",
+      thumb_url: "https://0.gravatar.com/userimage/266596975/c2aaac2156f7bae4f68308b0ba39df3e?size=360",
+      full_url: "https://0.gravatar.com/userimage/266596975/c2aaac2156f7bae4f68308b0ba39df3e?size=full",
+      source_label: "Gravatar Verified Hub (ID 266596975)",
+      source_url: "https://gravatar.com/ionity",
+      dims: "2025-05-24"
     }
   ]
 };
 
 // src/ui_bundle.js
-var INDEX_HTML = '<!doctype html>\n<html lang="en" data-theme="light">\n<head>\n  <meta charset="utf-8" />\n  <meta name="viewport" content="width=device-width, initial-scale=1" />\n  <title>Ionity Public RAG &amp; Ecosystem Index \xB7 Johan Wilhelm van Antwerp</title>\n  <meta name="description" content="Official Public RAG, Uniform Relations, Folder Structure, 13 Markets, 12 Licenses &amp; 3D Splitting-Orb Index for Johan Wilhelm van Antwerp &amp; Ionity Global (Pty) Ltd \u2014 Policy 986 AED v7.3.1." />\n  <meta property="og:title" content="Ionity Public RAG &amp; Ecosystem Index \xB7 Johan Wilhelm van Antwerp" />\n  <meta property="og:description" content="Official Logos \xB7 Uniform Relations \xB7 Folder Tree \xB7 13 Markets &amp; 6 Global Corridors \xB7 37 Websites \xB7 34 Socials \xB7 12 Licenses \xB7 415 GitHub Repos" />\n  <meta property="og:image" content="https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/04-social/ionity-global-logo-primary/ionity-global-logo-primary-og-facebook-linkedin-1200x630.png" />\n  <meta property="og:url" content="https://index.ionity.co.za/" />\n  <link rel="icon" type="image/svg+xml" href="/assets/official/ionity-favicon.svg" />\n  <link rel="alternate" type="text/plain" title="LLMs Index" href="/llms.txt" />\n  <link rel="alternate" type="text/plain" title="LLMs Full Corpus" href="/llms-full.txt" />\n  <script>\n    (function(){\n      try {\n        var t = localStorage.getItem(\'tp-theme\');\n        if (t === \'dark\' || t === \'light\') document.documentElement.setAttribute(\'data-theme\', t);\n      } catch(e){}\n    })();\n  <\/script>\n  <link rel="preconnect" href="https://fonts.googleapis.com" />\n  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />\n  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&family=Roboto+Mono:wght@400;500;600&display=swap" rel="stylesheet" />\n  <style>\n    /* TaxPilot / Ionity Official Design System Tokens */\n    :root, [data-theme="light"] {\n      --ionity-purple: #5746e3;\n      --ionity-purple-light: #7b6ef0;\n      --ionity-purple-soft: #f1effe;\n      --ionity-teal: #00b39c;\n      --ionity-teal-dark: #008f7d;\n      --ionity-teal-soft: #e6f8f5;\n      --ionity-blue: #1a58a6;\n      --ionity-amber: #b45309;\n      --ionity-amber-soft: #fef3c7;\n      --ionity-bg: #ffffff;\n      --ionity-surface-1: #f8f9fc;\n      --ionity-surface-2: #f1f3f9;\n      --ionity-glass: rgba(255, 255, 255, 0.92);\n      --ionity-border: #e2e6f0;\n      --ionity-border-strong: #cbd2e1;\n      --ionity-text: #141824;\n      --ionity-text-muted: #555e72;\n      --ionity-text-subtle: #848ea3;\n      --grad: linear-gradient(135deg, #5746e3 0%, #00b39c 100%);\n      --shadow-sm: 0 2px 8px rgba(20, 24, 36, 0.05);\n      --shadow-md: 0 10px 28px rgba(20, 24, 36, 0.09);\n      --shadow-lg: 0 20px 50px rgba(20, 24, 36, 0.16);\n      --private-bg: #f6f7fa;\n      --private-border: #d5dbe7;\n    }\n\n    [data-theme="dark"] {\n      --ionity-purple: #7b6ef0;\n      --ionity-purple-light: #9d93f7;\n      --ionity-purple-soft: rgba(123, 110, 240, 0.15);\n      --ionity-teal: #00d4b8;\n      --ionity-teal-dark: #00b39c;\n      --ionity-teal-soft: rgba(0, 212, 184, 0.13);\n      --ionity-blue: #5ea3ff;\n      --ionity-amber: #fbbf24;\n      --ionity-amber-soft: rgba(251, 191, 36, 0.14);\n      --ionity-bg: #0b0d12;\n      --ionity-surface-1: #131722;\n      --ionity-surface-2: #1a2030;\n      --ionity-glass: rgba(19, 23, 34, 0.90);\n      --ionity-border: #252d40;\n      --ionity-border-strong: #36415c;\n      --ionity-text: #f1f4fa;\n      --ionity-text-muted: #9da7bd;\n      --ionity-text-subtle: #6e7891;\n      --grad: linear-gradient(135deg, #6b5ce7 0%, #00d4b8 100%);\n      --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.35);\n      --shadow-md: 0 12px 32px rgba(0, 0, 0, 0.5);\n      --shadow-lg: 0 24px 60px rgba(0, 0, 0, 0.72);\n      --private-bg: #111520;\n      --private-border: #2a3347;\n    }\n\n    * { box-sizing: border-box; }\n    html, body {\n      margin: 0; padding: 0; height: 100%;\n      font-family: \'Roboto\', -apple-system, BlinkMacSystemFont, sans-serif;\n      background: var(--ionity-bg);\n      color: var(--ionity-text);\n      -webkit-font-smoothing: antialiased;\n    }\n\n    /* Official Theme-Aware Logo Visibility */\n    .logo-for-dark { display: none; }\n    .logo-for-light { display: block; }\n    [data-theme="dark"] .logo-for-dark { display: block; }\n    [data-theme="dark"] .logo-for-light { display: none; }\n\n    /* Top Header Navigation */\n    .tp-header {\n      position: sticky; top: 0; z-index: 60;\n      background: var(--ionity-glass);\n      backdrop-filter: blur(16px);\n      border-bottom: 1px solid var(--ionity-border);\n      padding: 8px 18px;\n      display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;\n    }\n    .tp-brand {\n      display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ionity-text);\n    }\n    .tp-brand-emblem {\n      width: 36px; height: 36px; border-radius: 9px; flex-shrink: 0;\n      box-shadow: var(--shadow-sm);\n    }\n    .tp-official-wordmark {\n      height: 28px; width: auto; object-fit: contain;\n    }\n    .tp-brand-sub {\n      font-family: \'Roboto Mono\', monospace; font-size: 10.5px; color: var(--ionity-text-muted);\n      line-height: 1.15;\n    }\n\n    .tp-tabs {\n      display: flex; align-items: center; gap: 4px; flex-wrap: wrap;\n    }\n    .tp-tab {\n      appearance: none; border: 1px solid transparent; background: transparent;\n      color: var(--ionity-text-muted); font: 500 12.5px/1 \'Roboto\', sans-serif;\n      padding: 7px 10px; border-radius: 8px; cursor: pointer;\n      display: inline-flex; align-items: center; gap: 5px; transition: all 0.16s ease;\n      white-space: nowrap;\n    }\n    .tp-tab:hover { background: var(--ionity-surface-2); color: var(--ionity-text); }\n    .tp-tab.active {\n      background: var(--ionity-purple-soft);\n      color: var(--ionity-purple);\n      border-color: rgba(87, 70, 227, 0.28);\n      font-weight: 700;\n    }\n\n    .tp-actions { display: flex; align-items: center; gap: 7px; }\n    .tp-search-input {\n      width: 195px; padding: 7px 11px; border-radius: 8px;\n      border: 1px solid var(--ionity-border); background: var(--ionity-surface-1);\n      color: var(--ionity-text); font: 400 12.5px/1.2 \'Roboto\', sans-serif;\n      outline: none; transition: border-color 0.16s, width 0.2s;\n    }\n    .tp-search-input:focus { border-color: var(--ionity-purple); width: 240px; }\n    .tp-icon-btn {\n      appearance: none; border: 1px solid var(--ionity-border);\n      background: var(--ionity-surface-1); color: var(--ionity-text);\n      padding: 7px 10px; border-radius: 8px; cursor: pointer;\n      font: 500 12px/1 \'Roboto\', sans-serif; display: inline-flex; align-items: center; gap: 5px;\n    }\n    .tp-icon-btn:hover { border-color: var(--ionity-purple); }\n\n    .tp-view { display: none; }\n    .tp-view.active { display: block; }\n\n    /* 3D Orb Network View */\n    .orb-stage {\n      position: relative;\n      height: calc(100vh - 58px);\n      min-height: 590px;\n      width: 100%;\n      overflow: hidden;\n      background: radial-gradient(circle at 46% 44%, var(--ionity-surface-1) 0%, var(--ionity-bg) 78%);\n    }\n    #orbCanvas { width: 100%; height: 100%; display: block; cursor: grab; }\n    #orbCanvas:active { cursor: grabbing; }\n\n    #orbLabelsLayer {\n      position: absolute; inset: 0; pointer-events: none; overflow: hidden; z-index: 12;\n    }\n    .orb-label {\n      position: absolute; transform: translate(-50%, -50%);\n      pointer-events: auto; cursor: pointer;\n      background: var(--ionity-glass);\n      backdrop-filter: blur(10px);\n      border: 1px solid var(--ionity-border);\n      border-radius: 999px;\n      padding: 5px 11px;\n      font-size: 11.5px; font-weight: 600; color: var(--ionity-text);\n      white-space: nowrap; box-shadow: var(--shadow-sm);\n      display: inline-flex; align-items: center; gap: 6px;\n      transition: transform 0.15s ease, border-color 0.15s ease;\n      user-select: none;\n    }\n    .orb-label:hover {\n      transform: translate(-50%, -53%) scale(1.04);\n      border-color: var(--ionity-purple);\n      box-shadow: var(--shadow-md);\n    }\n    .orb-label .dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }\n    .orb-label.is-primary { font-size: 12px; font-weight: 700; padding: 5px 12px; }\n    .orb-label.is-selected {\n      border-color: var(--ionity-purple);\n      box-shadow: 0 0 0 2px rgba(87, 70, 227, 0.25), var(--shadow-md);\n    }\n    .orb-label.is-related {\n      border-color: var(--ionity-teal);\n      box-shadow: 0 0 0 1.5px rgba(0, 179, 156, 0.30);\n    }\n    .orb-label.is-child {\n      font-size: 11px; font-weight: 600;\n      background: var(--ionity-surface-1);\n      border-color: var(--ionity-purple-light);\n      padding: 4px 10px;\n    }\n    .orb-label.is-leaf {\n      font-size: 10.5px; font-weight: 500;\n      background: var(--ionity-teal-soft);\n      color: var(--ionity-teal-dark);\n      border-color: var(--ionity-teal);\n      padding: 3px 9px;\n    }\n    .orb-split-hint {\n      font-family: \'Roboto Mono\', monospace; font-size: 9.5px;\n      color: var(--ionity-teal-dark); background: var(--ionity-teal-soft);\n      padding: 2px 5px; border-radius: 99px;\n    }\n\n    /* HUD Overlays on 3D Stage */\n    .orb-hud-top {\n      position: absolute; top: 14px; left: 14px; z-index: 20;\n      display: flex; flex-direction: column; gap: 7px; max-width: min(600px, calc(100vw - 32px));\n    }\n    .orb-breadcrumb-bar {\n      background: var(--ionity-glass); backdrop-filter: blur(14px);\n      border: 1px solid var(--ionity-border); border-radius: 12px;\n      padding: 9px 13px; box-shadow: var(--shadow-sm);\n      display: flex; align-items: center; gap: 9px; flex-wrap: wrap;\n    }\n    .orb-crumb { font-size: 12px; font-weight: 600; color: var(--ionity-text); }\n    .orb-help-note {\n      font-size: 11.5px; color: var(--ionity-text-muted);\n      background: var(--ionity-glass); backdrop-filter: blur(12px);\n      border: 1px solid var(--ionity-border); border-radius: 10px;\n      padding: 6px 11px; box-shadow: var(--shadow-sm);\n    }\n    .btn-collapse-split {\n      appearance: none; border: none; background: var(--grad); color: #fff;\n      font: 600 11.5px/1 \'Roboto\', sans-serif; padding: 6px 11px; border-radius: 8px;\n      cursor: pointer; display: none; align-items: center; gap: 5px;\n    }\n    .btn-collapse-split.visible { display: inline-flex; }\n\n    .orb-quick-strip {\n      position: absolute; bottom: 14px; left: 14px; z-index: 20;\n      display: flex; flex-wrap: wrap; gap: 5px;\n      max-width: min(780px, calc(100vw - 430px));\n    }\n    .orb-pill-btn {\n      appearance: none; border: 1px solid var(--ionity-border);\n      background: var(--ionity-glass); backdrop-filter: blur(12px);\n      color: var(--ionity-text); font: 500 11.5px/1 \'Roboto\', sans-serif;\n      padding: 6px 10px; border-radius: 999px; cursor: pointer;\n      display: inline-flex; align-items: center; gap: 5px;\n      box-shadow: var(--shadow-sm); transition: all 0.15s;\n    }\n    .orb-pill-btn:hover, .orb-pill-btn.active {\n      border-color: var(--ionity-purple);\n      background: var(--ionity-purple-soft);\n      color: var(--ionity-purple); font-weight: 700;\n    }\n    .orb-pill-dot { width: 7px; height: 7px; border-radius: 50%; }\n\n    /* Right Inspector Panel */\n    .orb-inspector {\n      position: absolute; top: 14px; right: 14px; bottom: 14px;\n      width: 410px; max-width: calc(100vw - 28px); z-index: 25;\n      background: var(--ionity-glass); backdrop-filter: blur(18px);\n      border: 1px solid var(--ionity-border); border-radius: 16px;\n      box-shadow: var(--shadow-md);\n      display: flex; flex-direction: column; overflow: hidden;\n    }\n    .orb-inspector::before { content: \'\'; display: block; height: 4px; background: var(--grad); flex-shrink: 0; }\n    .insp-head { padding: 14px 16px 11px; border-bottom: 1px solid var(--ionity-border); }\n    .insp-kicker {\n      font-family: \'Roboto Mono\', monospace; font-size: 10.5px; font-weight: 600;\n      color: var(--ionity-purple); letter-spacing: 0.03em;\n    }\n    .insp-title { margin: 4px 0 5px; font-size: 17px; font-weight: 800; line-height: 1.25; }\n    .insp-desc { margin: 0; font-size: 12.5px; color: var(--ionity-text-muted); line-height: 1.48; }\n    .insp-rel-pills { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 8px; }\n    .insp-rel-pill {\n      font-family: \'Roboto Mono\', monospace; font-size: 10px;\n      padding: 3px 7px; border-radius: 99px; cursor: pointer;\n      background: var(--ionity-teal-soft); color: var(--ionity-teal-dark);\n      border: 1px solid rgba(0, 179, 156, 0.25);\n    }\n    .insp-body {\n      padding: 12px 16px 18px; overflow-y: auto; flex: 1;\n      display: flex; flex-direction: column; gap: 11px;\n    }\n    .seg-card {\n      background: var(--ionity-surface-1);\n      border: 1px solid var(--ionity-border);\n      border-radius: 12px; padding: 11px 13px;\n    }\n    .seg-card.highlighted {\n      border-color: var(--ionity-purple);\n      box-shadow: 0 0 0 2px rgba(87, 70, 227, 0.18);\n    }\n    .seg-card-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 7px; }\n    .seg-card-title { font-weight: 700; font-size: 13.5px; color: var(--ionity-text); cursor: pointer; }\n    .seg-card-title:hover { color: var(--ionity-purple); }\n    .seg-open-link { font-family: \'Roboto Mono\', monospace; font-size: 11px; font-weight: 600; color: var(--ionity-purple); text-decoration: none; white-space: nowrap; }\n    .seg-bullets { margin: 0; padding-left: 16px; font-size: 12px; line-height: 1.52; color: var(--ionity-text-muted); }\n    .seg-bullets li { margin-bottom: 4px; word-break: break-word; }\n    .seg-bullets a { color: var(--ionity-purple); font-weight: 500; text-decoration: none; }\n    .seg-subchips { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 8px; padding-top: 7px; border-top: 1px dashed var(--ionity-border); }\n    .seg-subchip {\n      font-family: \'Roboto Mono\', monospace; font-size: 10.5px;\n      background: var(--ionity-bg); border: 1px solid var(--ionity-border);\n      padding: 3px 7px; border-radius: 6px; color: var(--ionity-text);\n      text-decoration: none;\n    }\n    a.seg-subchip:hover { border-color: var(--ionity-purple); color: var(--ionity-purple); }\n\n    /* Standard Containers & Grids */\n    .tp-container { max-width: 1340px; margin: 0 auto; padding: 26px 20px 80px; }\n    .tp-section-hero {\n      background: var(--ionity-surface-1); border: 1px solid var(--ionity-border);\n      border-radius: 16px; padding: 22px 26px; margin-bottom: 20px;\n      position: relative; overflow: hidden;\n      display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap;\n    }\n    .tp-section-hero::before { content: \'\'; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: var(--grad); }\n    .tp-section-hero h1 { margin: 5px 0 7px; font-size: 24px; font-weight: 800; }\n    .tp-section-hero p { margin: 0; color: var(--ionity-text-muted); font-size: 14px; line-height: 1.58; max-width: 880px; }\n    .tp-hero-crest { height: 64px; width: auto; border-radius: 10px; object-fit: contain; flex-shrink: 0; }\n    .tp-kicker {\n      display: inline-block; font-family: \'Roboto Mono\', monospace; font-size: 10.5px; font-weight: 600;\n      padding: 4px 10px; border-radius: 999px; background: var(--ionity-purple-soft); color: var(--ionity-purple);\n    }\n\n    .tp-filter-bar { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }\n    .tp-chip {\n      appearance: none; border: 1px solid var(--ionity-border);\n      background: var(--ionity-surface-1); color: var(--ionity-text-muted);\n      font: 500 12.5px/1 \'Roboto\', sans-serif; padding: 8px 13px; border-radius: 999px;\n      cursor: pointer; transition: all 0.15s;\n    }\n    .tp-chip:hover { color: var(--ionity-text); border-color: var(--ionity-border-strong); }\n    .tp-chip.active { background: var(--ionity-purple); color: #ffffff; border-color: var(--ionity-purple); font-weight: 600; }\n    .tp-select, .tp-inline-input {\n      padding: 8px 12px; border-radius: 9px; border: 1px solid var(--ionity-border);\n      background: var(--ionity-surface-1); color: var(--ionity-text);\n      font: 400 13px/1.2 \'Roboto\', sans-serif; outline: none;\n    }\n\n    .tp-group-heading {\n      margin: 26px 0 12px; font-size: 16px; font-weight: 800;\n      display: flex; align-items: center; gap: 8px; color: var(--ionity-text);\n      border-bottom: 1px solid var(--ionity-border); padding-bottom: 8px;\n    }\n    .tp-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(315px, 1fr)); gap: 14px; }\n\n    .tp-card {\n      display: flex; flex-direction: column; justify-content: space-between;\n      background: var(--ionity-bg); border: 1px solid var(--ionity-border);\n      border-radius: 14px; padding: 16px 18px; text-decoration: none; color: var(--ionity-text);\n      box-shadow: var(--shadow-sm); transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;\n      position: relative; overflow: hidden;\n    }\n    a.tp-card:hover { transform: translateY(-2px); border-color: var(--ionity-purple); box-shadow: var(--shadow-md); }\n    div.tp-card-private {\n      background: var(--private-bg);\n      border: 1px dashed var(--private-border);\n      cursor: not-allowed;\n      box-shadow: none;\n    }\n    .tp-card-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 8px; }\n    .tp-card-title { font-weight: 700; font-size: 15px; line-height: 1.3; word-break: break-word; }\n    .tp-badge {\n      font-family: \'Roboto Mono\', monospace; font-size: 10.5px; font-weight: 600;\n      padding: 3px 8px; border-radius: 999px; white-space: nowrap; flex-shrink: 0;\n      background: var(--ionity-teal-soft); color: var(--ionity-teal-dark);\n    }\n    .tp-badge-private {\n      background: var(--ionity-amber-soft); color: var(--ionity-amber);\n      display: inline-flex; align-items: center; gap: 4px;\n    }\n    .tp-badge-private img { width: 12px; height: 12px; }\n    .tp-card-desc { margin: 0 0 11px; font-size: 13px; color: var(--ionity-text-muted); line-height: 1.5; }\n    .tp-card-foot {\n      font-family: \'Roboto Mono\', monospace; font-size: 11px;\n      color: var(--ionity-purple); display: flex; align-items: center; justify-content: space-between; gap: 8px;\n      padding-top: 9px; border-top: 1px solid var(--ionity-border); word-break: break-word;\n    }\n    .tp-card-private .tp-card-foot { color: var(--ionity-text-subtle); }\n\n    /* Official Logo Preview Stage */\n    .logo-preview-stage {\n      height: 125px; border-radius: 10px; margin-bottom: 12px;\n      display: flex; align-items: center; justify-content: center; padding: 14px;\n      border: 1px solid var(--ionity-border); overflow: hidden;\n    }\n    .logo-preview-stage.bg-dark {\n      background: radial-gradient(circle at 50% 50%, #1a2236 0%, #0b0e17 100%);\n    }\n    .logo-preview-stage.bg-light {\n      background: linear-gradient(135deg, #ffffff 0%, #f1f4fa 100%);\n    }\n    .logo-preview-stage img { max-width: 100%; max-height: 96px; object-fit: contain; }\n\n    /* Interactive Folder Tree & Uniform Relations Table */\n    .folder-explorer-grid {\n      display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 16px; margin-bottom: 24px;\n    }\n    .tree-box, .ascii-box {\n      background: var(--ionity-surface-1); border: 1px solid var(--ionity-border);\n      border-radius: 14px; padding: 16px 18px; max-height: 540px; overflow: auto;\n    }\n    .ascii-pre {\n      margin: 0; font: 400 11.5px/1.5 \'Roboto Mono\', monospace;\n      color: var(--ionity-text); white-space: pre;\n    }\n    details.ft-node { margin-left: 14px; padding: 3px 0; }\n    details.ft-root { margin-left: 0; }\n    details.ft-node > summary {\n      cursor: pointer; font: 600 13px/1.45 \'Roboto Mono\', monospace;\n      color: var(--ionity-text); list-style: none; display: flex; align-items: center; gap: 7px;\n      padding: 3px 6px; border-radius: 6px;\n    }\n    details.ft-node > summary:hover { background: var(--ionity-surface-2); }\n    .ft-meta { font: 400 11.5px/1.3 \'Roboto\', sans-serif; color: var(--ionity-text-muted); margin-left: 6px; }\n    .ft-leaf {\n      margin-left: 28px; padding: 4px 8px; border-left: 2px solid var(--ionity-border);\n      font-size: 12.5px; display: flex; align-items: center; justify-content: space-between; gap: 8px;\n    }\n    .ft-leaf a { color: var(--ionity-purple); font-weight: 600; text-decoration: none; font-family: \'Roboto Mono\', monospace; font-size: 11px; }\n\n    .rel-table-wrap {\n      overflow-x: auto; border: 1px solid var(--ionity-border); border-radius: 14px; background: var(--ionity-bg);\n    }\n    table.rel-table { width: 100%; border-collapse: collapse; font-size: 12.5px; }\n    table.rel-table th {\n      text-align: left; padding: 11px 13px; background: var(--ionity-surface-2);\n      font-family: \'Roboto Mono\', monospace; font-size: 11px; text-transform: uppercase;\n      border-bottom: 1px solid var(--ionity-border); color: var(--ionity-text);\n    }\n    table.rel-table td {\n      padding: 10px 13px; border-bottom: 1px solid var(--ionity-border); vertical-align: top;\n    }\n    table.rel-table tr:hover td { background: var(--ionity-surface-1); }\n\n    .tp-notice-banner {\n      background: var(--ionity-amber-soft); border: 1px solid rgba(180, 83, 9, 0.28);\n      color: var(--ionity-text); border-radius: 12px; padding: 12px 16px;\n      font-size: 13px; line-height: 1.5; margin-bottom: 16px;\n      display: flex; align-items: center; gap: 10px;\n    }\n    .tp-btn-primary {\n      appearance: none; border: none; background: var(--grad); color: #ffffff;\n      font: 600 12.5px/1 \'Roboto\', sans-serif; padding: 9px 15px; border-radius: 9px;\n      cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 6px;\n    }\n    .tp-btn-secondary {\n      appearance: none; border: 1px solid var(--ionity-border-strong);\n      background: var(--ionity-surface-1); color: var(--ionity-text);\n      font: 600 12.5px/1 \'Roboto\', sans-serif; padding: 9px 14px; border-radius: 9px;\n      cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 6px;\n    }\n\n    /* Official RULES 991 & Policy 986 Global Footer */\n    .tp-footer {\n      border-top: 1px solid var(--ionity-border);\n      background: var(--ionity-surface-1);\n      padding: 22px 24px 56px; font-size: 12.5px; color: var(--ionity-text-muted);\n    }\n    .tp-footer-inner {\n      max-width: 1340px; margin: 0 auto;\n      display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;\n    }\n\n    .cookie-floating-pill {\n      position: fixed; bottom: 14px; right: 16px; z-index: 70;\n      appearance: none; border: 1px solid var(--ionity-border-strong);\n      background: var(--ionity-glass); backdrop-filter: blur(12px);\n      color: var(--ionity-text); font: 600 11.5px/1 \'Roboto\', sans-serif;\n      padding: 8px 12px; border-radius: 999px; cursor: pointer;\n      box-shadow: var(--shadow-sm);\n    }\n\n    /* Consent Modal */\n    .consent-backdrop {\n      position: fixed; inset: 0; z-index: 100;\n      background: rgba(12, 15, 24, 0.62); backdrop-filter: blur(6px);\n      display: none; align-items: center; justify-content: center; padding: 16px;\n    }\n    .consent-backdrop.open { display: flex; }\n    .consent-modal {\n      width: 100%; max-width: 670px; max-height: 90vh; overflow-y: auto;\n      background: var(--ionity-bg); border: 1px solid var(--ionity-border);\n      border-radius: 18px; padding: 24px 26px; box-shadow: var(--shadow-lg);\n      position: relative;\n    }\n    .consent-modal::before { content: \'\'; position: absolute; top: 0; left: 0; right: 0; height: 5px; background: var(--grad); }\n    .consent-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 14px 0; }\n    .consent-box { background: var(--ionity-surface-1); border: 1px solid var(--ionity-border); border-radius: 11px; padding: 11px 13px; font-size: 12.5px; }\n\n    @media (max-width: 1024px) {\n      .orb-inspector { top: auto; left: 10px; right: 10px; bottom: 10px; width: auto; height: 42vh; }\n      .orb-quick-strip { display: none; }\n      .folder-explorer-grid, .consent-grid { grid-template-columns: 1fr; }\n    }\n  </style>\n</head>\n<body>\n  <!-- TOP HEADER WITH OFFICIAL IONITY LOGOS (LIGHT & DARK AWARE) -->\n  <header class="tp-header">\n    <a class="tp-brand" href="#orb" onclick="switchTab(\'orb\');return false;">\n      <img class="tp-brand-emblem" src="/assets/official/ionity-favicon.svg" alt="Official Ionity Emblem" />\n      <img class="tp-official-wordmark logo-for-light" src="https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-logo-dark.png" onerror="this.src=\'/assets/official/ionity-logo-primary-clean.svg\'" alt="Ionity Global Official Logo" />\n      <img class="tp-official-wordmark logo-for-dark" src="https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-logo-white.png" onerror="this.src=\'/assets/official/ionity-today-logo.svg\'" alt="Ionity Global Official White Logo" />\n      <div>\n        <div class="tp-brand-sub">Johan W. van Antwerp \xB7 Policy 986 AED</div>\n      </div>\n    </a>\n\n    <nav class="tp-tabs" aria-label="Primary Sections">\n      <button class="tp-tab active" data-tab="orb" onclick="switchTab(\'orb\')">\u{1FA90} 3D Orb Network</button>\n      <button class="tp-tab" data-tab="tree" onclick="switchTab(\'tree\')">\u{1F4C1} Folder Tree &amp; Relations</button>\n      <button class="tp-tab" data-tab="markets" onclick="switchTab(\'markets\')">\u{1F30D} Markets (<span id="cntMarkets">13</span>)</button>\n      <button class="tp-tab" data-tab="sites" onclick="switchTab(\'sites\')">\u{1F310} Websites (<span id="cntSites">37</span>)</button>\n      <button class="tp-tab" data-tab="socials" onclick="switchTab(\'socials\')">\u{1F464} Socials (<span id="cntSocials">34</span>)</button>\n      <button class="tp-tab" data-tab="assets" onclick="switchTab(\'assets\')">\u{1F3A8} Official Logos &amp; Templates</button>\n      <button class="tp-tab" data-tab="repos" onclick="switchTab(\'repos\')">\u{1F4BB} GitHub (<span id="cntRepos">415</span>)</button>\n      <button class="tp-tab" data-tab="legal" onclick="switchTab(\'legal\')">\u2696\uFE0F All Licenses (<span id="cntLicenses">12</span>)</button>\n      <button class="tp-tab" data-tab="rag" onclick="switchTab(\'rag\')">\u{1F916} AI RAG API</button>\n    </nav>\n\n    <div class="tp-actions">\n      <input id="globalSearchInput" class="tp-search-input" type="search" placeholder="Search all 558 entries..." onkeydown="if(event.key===\'Enter\') runGlobalSearch(this.value)" />\n      <button class="tp-icon-btn" id="themeToggleBtn" onclick="toggleTheme()" title="Toggle TaxPilot Light / Dark Theme">\n        <span id="themeIcon">\u{1F319}</span> <span id="themeLabel">Dark</span>\n      </button>\n    </div>\n  </header>\n\n  <!-- =========================================================================\n       VIEW 1: REALISTIC 3D 3-LEVEL SPLITTING ORB NETWORK + UNIFORM RELATIONS\n       ========================================================================= -->\n  <section id="view-orb" class="tp-view active">\n    <div class="orb-stage">\n      <canvas id="orbCanvas"></canvas>\n      <div id="orbLabelsLayer"></div>\n\n      <div class="orb-hud-top">\n        <div class="orb-breadcrumb-bar">\n          <img src="/assets/official/ionity-favicon.svg" alt="" style="width:20px;height:20px;border-radius:5px;" />\n          <span class="orb-crumb" id="orbBreadcrumb">All 12 Ecosystem Orbs \xB7 Click an Orb to split into Sub-Orbs &amp; Sub-Items</span>\n          <button id="btnCollapseSplit" class="btn-collapse-split" onclick="collapseOrbSplit()">\u21BA Reset to All 12 Orbs</button>\n        </div>\n        <div class="orb-help-note">\n          <strong>3-Level Deep Split + Uniform Relations:</strong> Click any <strong>Primary Orb</strong> to split Sub-Orbs &amp; highlight cross-related Orbs; click a <strong>Sub-Orb</strong> to split even deeper into <strong>Sub-Item Leaf Orbs</strong>.\n        </div>\n      </div>\n\n      <div id="orbQuickStrip" class="orb-quick-strip"></div>\n\n      <aside class="orb-inspector" aria-live="polite">\n        <div class="insp-head">\n          <div class="insp-kicker" id="inspKicker">/00_identity_and_credentials</div>\n          <h2 class="insp-title" id="inspTitle">Johan W. van Antwerp &amp; Corporate Lineage</h2>\n          <p class="insp-desc" id="inspDesc"></p>\n          <div id="inspRelationsRow" class="insp-rel-pills"></div>\n          <div id="inspActionRow" style="margin-top:9px;display:none;"></div>\n        </div>\n        <div class="insp-body" id="inspBody"></div>\n      </aside>\n    </div>\n  </section>\n\n  <!-- =========================================================================\n       VIEW 2: INTERACTIVE FOLDER STRUCTURE (!FOLDERPATHVISUAL) & UNIFORM RELATIONS\n       ========================================================================= -->\n  <section id="view-tree" class="tp-view">\n    <div class="tp-container">\n      <div class="tp-section-hero">\n        <div>\n          <span class="tp-kicker">!FOLDERPATHVISUAL \xB7 UNIFORM ECOSYSTEM HIERARCHY</span>\n          <h1>Interactive Folder Structure &amp; Uniform Relations Matrix</h1>\n          <p>Browse the complete 12-folder hierarchical taxonomy (`Root \u2192 Category Folder \u2192 Sub-Folder \u2192 Sub-Item`) alongside the uniform relational mapping connecting Corporate Entities, 6 Engineering Pillars, Live Domains, GitHub Repositories, Governing Licenses, and Markets Entered.</p>\n        </div>\n        <img class="tp-hero-crest" src="https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/aedi-antwerp-designs-ionity-global.png" onerror="this.src=\'/assets/official/ionity-favicon.svg\'" alt="AEDi Antwerp Designs Ionity Global" />\n      </div>\n\n      <div class="tp-filter-bar">\n        <button class="tp-btn-secondary" onclick="toggleAllFolders(true)">\u2795 Expand All Folders</button>\n        <button class="tp-btn-secondary" onclick="toggleAllFolders(false)">\u2796 Collapse Sub-Folders</button>\n        <button class="tp-btn-primary" onclick="copyFolderAscii()">\u{1F4CB} Copy !FOLDERPATHVISUAL ASCII Tree</button>\n        <a class="tp-btn-secondary" href="/api/tree" target="_blank" rel="noopener">Open /api/tree JSON \u2197</a>\n        <a class="tp-btn-secondary" href="/api/relations" target="_blank" rel="noopener">Open /api/relations JSON \u2197</a>\n      </div>\n\n      <div class="folder-explorer-grid">\n        <div class="tree-box" id="interactiveFolderTree"></div>\n        <div class="ascii-box">\n          <div style="font-weight:700;font-size:13px;margin-bottom:8px;color:var(--ionity-purple);">!FOLDERPATHVISUAL \u2014 Canonical Directory Map</div>\n          <pre class="ascii-pre" id="asciiFolderPre"></pre>\n        </div>\n      </div>\n\n      <h3 class="tp-group-heading">Uniform Ecosystem Relations Matrix (Entity \u2794 Pillar \u2794 System \u2794 Domain \u2794 Repo \u2794 License \u2794 Market)</h3>\n      <div class="rel-table-wrap">\n        <table class="rel-table">\n          <thead>\n            <tr>\n              <th>Flagship System</th>\n              <th>Parent Entity</th>\n              <th>Engineering Pillar</th>\n              <th>Live Portal</th>\n              <th>GitHub Repository</th>\n              <th>Governing License</th>\n              <th>Market Entered</th>\n            </tr>\n          </thead>\n          <tbody id="uniformRelationsBody"></tbody>\n        </table>\n      </div>\n    </div>\n  </section>\n\n  <!-- =========================================================================\n       VIEW 3: MARKETS ENTERED (13 SECTORS + SUB-MARKETS) & 6 GLOBAL CORRIDORS\n       ========================================================================= -->\n  <section id="view-markets" class="tp-view">\n    <div class="tp-container">\n      <div class="tp-section-hero">\n        <div>\n          <span class="tp-kicker">13 INDUSTRY VERTICALS \xB7 6 GLOBAL CORRIDORS \xB7 SaaS / BaaS / PaaS / HaaS / DaaS</span>\n          <h1>Markets We Enter, Sub-Markets &amp; International Footprint</h1>\n          <p>Sixteen years of cross-sector delivery spanning underground mining, ~5\xB5m medical/aerospace EDM tooling, national digital health, defence/cyber security, camera-free smart spaces, LegalTech/SARS tax, solar/water utilities, industrial automation, logistics, fintech colocation, education, agriculture, and gaming.</p>\n        </div>\n        <img class="tp-hero-crest" src="/assets/official/ionity-favicon.svg" alt="Ionity Global" />\n      </div>\n\n      <div class="seg-card" style="margin-bottom:18px;">\n        <div class="seg-card-title" style="margin-bottom:6px;">7 Core Organizational Delivery Pillars &amp; 5 Commercial Models</div>\n        <div style="font-size:13px;color:var(--ionity-text-muted);line-height:1.6;">\n          <strong>7 Organizational Pillars:</strong> <code>01 HARDWARE</code> \xB7 <code>02 SOFTWARE</code> \xB7 <code>03 MONITOR</code> \xB7 <code>04 STARTUP</code> \xB7 <code>05 INSTALLATIONS</code> \xB7 <code>06 UPDATE REGULATIONS &amp; SYSTEMS</code> \xB7 <code>07 UPKEEP CONSISTENCY</code><br/>\n          <strong>5 Commercial Delivery Models:</strong> <code>SaaS</code> (Software-as-a-Service) \xB7 <code>BaaS</code> (Backend-as-a-Service) \xB7 <code>PaaS</code> (Platform-as-a-Service) \xB7 <code>HaaS</code> (Hardware-as-a-Service \u2014 Ionity-owned &amp; maintained field appliances) \xB7 <code>DaaS</code> (Data/Telemetry-as-a-Service)\n        </div>\n      </div>\n\n      <h3 class="tp-group-heading">13 Industry Sectors &amp; Sub-Markets Entered</h3>\n      <div id="marketsGrid" class="tp-grid"></div>\n\n      <h3 class="tp-group-heading">6 International Delivery &amp; Engineering Corridors</h3>\n      <div id="corridorsGrid" class="tp-grid"></div>\n    </div>\n  </section>\n\n  <!-- =========================================================================\n       VIEW 4: WEBSITES & CLOUD APPS (37)\n       ========================================================================= -->\n  <section id="view-sites" class="tp-view">\n    <div class="tp-container">\n      <div class="tp-section-hero">\n        <div>\n          <span class="tp-kicker">OFFICIAL DOMAINS &amp; CLOUD PLATFORMS</span>\n          <h1>Websites, Cloud SaaS Portals &amp; Heritage Domains (37)</h1>\n          <p>Every verified corporate website, cloud software portal, AI onboarding hub, browser game portal, and foundational Antwerp Designs heritage domain.</p>\n        </div>\n      </div>\n      <div id="sitesFilterBar" class="tp-filter-bar"></div>\n      <div id="sitesContainer"></div>\n    </div>\n  </section>\n\n  <!-- =========================================================================\n       VIEW 5: SOCIAL MEDIA, CREATOR & DEVELOPER PROFILES (34)\n       ========================================================================= -->\n  <section id="view-socials" class="tp-view">\n    <div class="tp-container">\n      <div class="tp-section-hero">\n        <div>\n          <span class="tp-kicker">VERIFIED PUBLIC IDENTITY LINKS</span>\n          <h1>Social Media, Video, Research &amp; Developer Profiles (34)</h1>\n          <p>Direct verified links across LinkedIn, GitHub (5 namespaces), ORCID, Gravatar, X, Threads, Bluesky, TikTok, Facebook, YouTube, Twitch, Vimeo, CurseForge, Stack Overflow, Credly, PeoplePerHour, Patreon, and Buy Me a Coffee.</p>\n        </div>\n      </div>\n      <div id="socialsFilterBar" class="tp-filter-bar"></div>\n      <div id="socialsContainer"></div>\n    </div>\n  </section>\n\n  <!-- =========================================================================\n       VIEW 6: OFFICIAL LOGOS, TEMPLATES (.DOCX), STANDARDS (.PDF) & BRAND KIT\n       ========================================================================= -->\n  <section id="view-assets" class="tp-view">\n    <div class="tp-container">\n      <div class="tp-section-hero">\n        <div>\n          <span class="tp-kicker">OFFICIAL LOGOS \xB7 WORD TEMPLATES \xB7 STANDARDS PDFS \xB7 DESIGN TOKENS</span>\n          <h1>Official Ionity Global, AEDi &amp; Antwerp Designs Logos &amp; Templates</h1>\n          <p>Authentic official vector (`.SVG`) and raster (`.PNG` / `.WEBP`) brand marks from `ionity-assets`, plus downloadable 2026 `.DOCX` working/meeting templates, `.PDF` cloud architecture standards, and CSS/JSON design tokens.</p>\n        </div>\n        <img class="tp-hero-crest" src="https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-global-pty-ltd-transparent-1000.png" onerror="this.src=\'/assets/official/ionity-favicon.svg\'" alt="Ionity Global Official Crest" />\n      </div>\n      <div id="assetsContainer"></div>\n    </div>\n  </section>\n\n  <!-- =========================================================================\n       VIEW 7: ALL 415 GITHUB REPOSITORIES + 11 GISTS (PRIVATE NON-CLICKABLE)\n       ========================================================================= -->\n  <section id="view-repos" class="tp-view">\n    <div class="tp-container">\n      <div class="tp-section-hero">\n        <div>\n          <span class="tp-kicker">5 GITHUB ORGANIZATIONS \xB7 25 LANGUAGES \xB7 UNIFORM PILLAR &amp; LICENSE TAGS</span>\n          <h1>GitHub Repositories (415 Total) &amp; GitHub Gists (11)</h1>\n          <p>Complete multi-organization code estate mapped uniformly by Engineering Pillar and Governing License. Public repositories (`242`) and Public Gists (`7`) are directly clickable; Private repositories (`173`) and Secret Gists (`4`) are non-clickable reference cards.</p>\n        </div>\n      </div>\n\n      <div class="tp-notice-banner">\n        <img src="/assets/icon-private-lock.svg" alt="Lock" style="width:20px;height:20px;flex-shrink:0;" />\n        <div>\n          <strong>Strict Private Repository Rule:</strong> All <strong>242 Public Repositories</strong> open on GitHub. All <strong>173 Private Repositories</strong> (and <strong>4 Secret Gists</strong>) have <code>url: null</code> and render as non-clickable reference cards under <strong>Policy 986 AED &amp; License AED 900 / AED 990 HARDLOCKED</strong>.\n        </div>\n      </div>\n\n      <div class="tp-filter-bar">\n        <button class="tp-chip active" data-vis="all" onclick="setRepoVis(\'all\')">All Repos (415)</button>\n        <button class="tp-chip" data-vis="public" onclick="setRepoVis(\'public\')">\u{1F513} Public Clickable (242)</button>\n        <button class="tp-chip" data-vis="private" onclick="setRepoVis(\'private\')">\u{1F512} Private Non-Clickable (173)</button>\n        <button class="tp-chip" data-vis="gists" onclick="setRepoVis(\'gists\')">\u{1F4DC} All Gists (11: 7 Pub + 4 Sec)</button>\n        <select id="repoOrgSelect" class="tp-select" onchange="renderReposDirectory()"></select>\n        <select id="repoLangSelect" class="tp-select" onchange="renderReposDirectory()"></select>\n        <input id="repoFilterInput" class="tp-inline-input" type="search" placeholder="Filter by repo, pillar, license..." oninput="renderReposDirectory()" />\n      </div>\n\n      <div id="reposStatsLine" style="font-family:\'Roboto Mono\',monospace;font-size:12px;color:var(--ionity-text-muted);margin-bottom:14px;"></div>\n      <div id="reposGrid" class="tp-grid"></div>\n    </div>\n  </section>\n\n  <!-- =========================================================================\n       VIEW 8: ALL 12 LICENSES, POLICY 986 AED, RULES 991 & DISAMBIGUATIONS\n       ========================================================================= -->\n  <section id="view-legal" class="tp-view">\n    <div class="tp-container">\n      <div class="tp-section-hero">\n        <div>\n          <span class="tp-kicker">COMPLETE 12-INSTRUMENT LICENSING, IP PROVENANCE &amp; COMPLIANCE SUITE</span>\n          <h1>All Official Licenses, Policy 986 AED (v7.3.1), EULA &amp; Treaties</h1>\n          <p>Every governing license across Antwerp Designs, AEDI, and Ionity Global (Pty) Ltd: Policy 986 AED, License AED 900 / AED 990 HARDLOCKED, Multi-Section Master License (Sections 0\u20139), HaaS EULA, AEDstamp/ORCHID, MIT, Apache-2.0, GPL-3.0, CC 4.0, RTP-NFT, RULES 991, ECTA s43 &amp; POPIA.</p>\n        </div>\n        <img class="tp-hero-crest" src="/assets/official/author-johan.svg" alt="Author Stamp" />\n      </div>\n\n      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px;">\n        <a class="tp-btn-primary" href="/policy-986" target="_blank">Standalone /policy-986 \u2197</a>\n        <a class="tp-btn-secondary" href="/terms" target="_blank">Standalone /terms (ECTA s43) \u2197</a>\n        <a class="tp-btn-secondary" href="/cookies" target="_blank">Standalone /cookies (POPIA) \u2197</a>\n        <a class="tp-btn-secondary" href="/api/licenses" target="_blank">/api/licenses JSON \u2197</a>\n        <button class="tp-btn-secondary" onclick="openConsentModal()">\u{1F36A} Open Cookie &amp; Tracker Settings</button>\n      </div>\n\n      <div id="licensesGrid" class="tp-grid"></div>\n\n      <h3 class="tp-group-heading">Mandatory Ionity 2026 NOTES &amp; Anti-Obfuscation Disambiguations (RULES 991)</h3>\n      <div class="seg-card">\n        <ul class="seg-bullets">\n          <li><strong>Entity &amp; Brand Disambiguation:</strong> Ionity Global (Pty) Ltd (<code>ionity.co.za</code> \xB7 <code>ionity.today</code> \xB7 <code>ionity.world</code>, Reg. <code>2026/276325/07</code>) and Antwerp Designs (Reg. <code>2018/649581/07</code>) are 100% independent of and unaffiliated with European EV-charging network IONITY GmbH (<code>ionity.com</code>).</li>\n          <li><strong>ORCID vs. Internal ORCHID:</strong> Academic researcher ID <code>ORCID 0009-0005-7181-0347</code> is distinct from Ionity\'s internal <code>ORCHID</code> (*Orchid of Antwerp*) AEDstamp enterprise license registry.</li>\n          <li><strong>AEDi Framework vs. AEDi.africa:</strong> In-house <code>AEDI / \xC6\u0110\xEF</code> (*Antwerp Ecosystems Designs Ionity*) is distinct from external grant partner <code>AEDi.africa</code>.</li>\n          <li><strong>AI-M Dual Hardware Tracks:</strong> <code>AI-M Track A</code> = Raspberry Pi 5 + Hailo-8/10H NPU vision cluster; <code>Ai-M Track B</code> (<code>AED103AIMPK26</code>) = 9-channel SCT-013 CT smart energy-metering PCB.</li>\n          <li><strong>Privacy &amp; Credential Hygiene:</strong> All passwords, API keys, raw national ID numbers, street numbers, private chat transcripts, and NDA client financials are strictly excluded under Policy 986 AED.</li>\n        </ul>\n      </div>\n    </div>\n  </section>\n\n  <!-- =========================================================================\n       VIEW 9: PUBLIC AI RAG API & SEARCH PLAYGROUND\n       ========================================================================= -->\n  <section id="view-rag" class="tp-view">\n    <div class="tp-container">\n      <div class="tp-section-hero">\n        <div>\n          <span class="tp-kicker">ZERO-AUTH ONLINE AI &amp; LLM GATEWAY (CORS *)</span>\n          <h1>Public AI RAG Search &amp; Machine-Readable Endpoints</h1>\n          <p>Pull verified identity, markets, all 12 licenses, folder structure, official logos, templates, 37 websites, 34 social profiles, and 415 repository records directly into any LLM or script over standard HTTPS.</p>\n        </div>\n      </div>\n\n      <div style="background:var(--ionity-surface-1);border:1px solid var(--ionity-border);border-radius:14px;padding:18px 20px;margin-bottom:22px;">\n        <div style="font-weight:700;margin-bottom:10px;">Live Public RAG Search Tester (<code>GET /api/rag?q=...</code> across 558 entries)</div>\n        <div style="display:flex;gap:8px;flex-wrap:wrap;">\n          <input id="ragQueryBox" class="tp-inline-input" style="flex:1;min-width:240px;" value="official logos licenses markets mining" onkeydown="if(event.key===\'Enter\') executeRagPlayground()" />\n          <button class="tp-btn-primary" onclick="executeRagPlayground()">Run RAG Query</button>\n          <a class="tp-btn-secondary" href="/llms.txt" target="_blank" rel="noopener">/llms.txt \u2197</a>\n          <a class="tp-btn-secondary" href="/llms-full.txt" target="_blank" rel="noopener">/llms-full.txt \u2197</a>\n        </div>\n        <div id="ragResultsBox" class="tp-grid" style="margin-top:16px;"></div>\n      </div>\n\n      <h3 class="tp-group-heading">Complete JSON &amp; Markdown API Endpoints</h3>\n      <div class="tp-grid">\n        <a class="tp-card" href="/llms.txt" target="_blank"><div><div class="tp-card-top"><span class="tp-card-title">/llms.txt</span><span class="tp-badge">Markdown</span></div><p class="tp-card-desc">Concise index with !FOLDERPATHVISUAL tree, 13 markets, 12 licenses, and official logos.</p></div><div class="tp-card-foot"><span>/llms.txt</span><span>\u2197</span></div></a>\n        <a class="tp-card" href="/llms-full.txt" target="_blank"><div><div class="tp-card-top"><span class="tp-card-title">/llms-full.txt</span><span class="tp-badge">Full RAG</span></div><p class="tp-card-desc">Complete single-shot Markdown corpus including all 37 sites, 34 socials, uniform relations, and 415 repos.</p></div><div class="tp-card-foot"><span>/llms-full.txt</span><span>\u2197</span></div></a>\n        <a class="tp-card" href="/api/tree" target="_blank"><div><div class="tp-card-top"><span class="tp-card-title">/api/tree</span><span class="tp-badge">Folder JSON</span></div><p class="tp-card-desc">Full 12-folder hierarchical directory tree + !FOLDERPATHVISUAL ASCII map.</p></div><div class="tp-card-foot"><span>/api/tree</span><span>\u2197</span></div></a>\n        <a class="tp-card" href="/api/markets" target="_blank"><div><div class="tp-card-top"><span class="tp-card-title">/api/markets</span><span class="tp-badge">13 + 6 JSON</span></div><p class="tp-card-desc">All 13 industry sectors, sub-markets, flagship systems, and 6 global corridors.</p></div><div class="tp-card-foot"><span>/api/markets</span><span>\u2197</span></div></a>\n        <a class="tp-card" href="/api/licenses" target="_blank"><div><div class="tp-card-top"><span class="tp-card-title">/api/licenses</span><span class="tp-badge">12 Licenses</span></div><p class="tp-card-desc">Policy 986 AED, License AED 900/990, Sections 0\u20139, EULA, MIT, Apache-2.0, GPL-3.0, CC 4.0 &amp; RTP-NFT.</p></div><div class="tp-card-foot"><span>/api/licenses</span><span>\u2197</span></div></a>\n        <a class="tp-card" href="/api/relations" target="_blank"><div><div class="tp-card-top"><span class="tp-card-title">/api/relations</span><span class="tp-badge">Uniform Map</span></div><p class="tp-card-desc">Uniform cross-reference matrix linking Entity, Pillar, Domain, Repo, License, and Market.</p></div><div class="tp-card-foot"><span>/api/relations</span><span>\u2197</span></div></a>\n        <a class="tp-card" href="/api/sites" target="_blank"><div><div class="tp-card-top"><span class="tp-card-title">/api/sites</span><span class="tp-badge">37 Sites</span></div><p class="tp-card-desc">All 37 official corporate websites, cloud SaaS apps, game hubs, and heritage domains.</p></div><div class="tp-card-foot"><span>/api/sites</span><span>\u2197</span></div></a>\n        <a class="tp-card" href="/api/socials" target="_blank"><div><div class="tp-card-top"><span class="tp-card-title">/api/socials</span><span class="tp-badge">34 Profiles</span></div><p class="tp-card-desc">All 34 verified social media, streaming, academic, and developer accounts.</p></div><div class="tp-card-foot"><span>/api/socials</span><span>\u2197</span></div></a>\n        <a class="tp-card" href="/api/repos" target="_blank"><div><div class="tp-card-top"><span class="tp-card-title">/api/repos</span><span class="tp-badge">415 Repos</span></div><p class="tp-card-desc">All 415 repositories (`242` clickable public + `173` non-clickable private) + 11 Gists.</p></div><div class="tp-card-foot"><span>/api/repos</span><span>\u2197</span></div></a>\n      </div>\n    </div>\n  </section>\n\n  <!-- OFFICIAL RULES 991 & POLICY 986 FOOTER -->\n  <footer class="tp-footer">\n    <div class="tp-footer-inner">\n      <div style="display:flex;align-items:center;gap:10px;">\n        <img src="/assets/official/ionity-favicon.svg" alt="Ionity" style="width:28px;height:28px;border-radius:7px;" />\n        <div>\n          <strong>\xA9 2018\u20132026 Antwerp Designs | Ionity Global (Pty) Ltd (Reg. 2026/276325/07) \u2014 All Rights Reserved \u2014 TM</strong><br/>\n          <span>POL 986 AED (v7.3.1) \xB7 License AED 900 / AED 990 \xB7 RULES 991 \xB7 ORCID <a href="https://orcid.org/0009-0005-7181-0347" target="_blank" style="color:var(--ionity-purple);">0009-0005-7181-0347</a> \xB7 Building Tomorrow, Today.</span>\n        </div>\n      </div>\n      <div style="display:flex;gap:12px;flex-wrap:wrap;">\n        <a href="https://www.ionity.co.za" target="_blank" style="color:var(--ionity-purple);">ionity.co.za</a>\n        <a href="https://www.ionity.today" target="_blank" style="color:var(--ionity-purple);">ionity.today</a>\n        <a href="https://www.ionity.world" target="_blank" style="color:var(--ionity-purple);">ionity.world</a>\n        <a href="/policy-986" style="color:var(--ionity-purple);">Policy 986 AED</a>\n        <a href="/terms" style="color:var(--ionity-purple);">Terms</a>\n        <a href="/cookies" style="color:var(--ionity-purple);">Cookies</a>\n      </div>\n    </div>\n  </footer>\n\n  <!-- PERSISTENT COOKIE / POLICY PILL -->\n  <button class="cookie-floating-pill" onclick="openConsentModal()">\n    \u{1F36A} Policy 986 \xB7 Licenses &amp; Cookies\n  </button>\n\n  <!-- ON-LANDING POLICY 986 AED + ALL LICENSES + TERMS + COOKIE TRACKER MODAL -->\n  <div id="consentBackdrop" class="consent-backdrop" role="dialog" aria-modal="true" aria-labelledby="consentTitle">\n    <div class="consent-modal">\n      <div style="display:flex;align-items:center;gap:12px;margin-bottom:10px;flex-wrap:wrap;">\n        <img src="/assets/official/ionity-favicon.svg" alt="Official Ionity Mark" style="width:38px;height:38px;border-radius:9px;" />\n        <img class="logo-for-light" src="https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-logo-dark.png" onerror="this.style.display=\'none\'" alt="Ionity" style="height:26px;width:auto;" />\n        <img class="logo-for-dark" src="https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-logo-white.png" onerror="this.style.display=\'none\'" alt="Ionity" style="height:26px;width:auto;" />\n        <span class="tp-kicker">POLICY 986 AED v7.3.1 \xB7 LICENSE AED 900 \xB7 ECTA s43 &amp; POPIA</span>\n      </div>\n      <h2 id="consentTitle" style="margin:4px 0 8px;font-size:20px;font-weight:800;">Official Ionity Global Public RAG &amp; Ecosystem Gateway</h2>\n      <p style="margin:0;font-size:13px;color:var(--ionity-text-muted);line-height:1.55;">\n        Governed by <a href="/policy-986" target="_blank" style="color:var(--ionity-purple);">Policy 986 AED (v7.3.1)</a>, <a href="#legal" onclick="saveConsent(\'all_v1\');switchTab(\'legal\');return false;" style="color:var(--ionity-purple);">License AED 900 / AED 990 &amp; All 12 Ecosystem Licenses</a>, and our <a href="/terms" target="_blank" style="color:var(--ionity-purple);">Terms &amp; Conditions</a>. All 173 private repositories are listed as non-clickable reference entries only.\n      </p>\n\n      <div class="consent-grid">\n        <div class="consent-box">\n          <strong>\u2705 Essential Governance &amp; Theme (Active)</strong>\n          <div style="color:var(--ionity-text-muted);margin-top:4px;">Stores your Policy 986 / Terms acknowledgment (<code>ionity_idx_consent</code>) and Light/Dark theme (<code>tp-theme</code>).</div>\n        </div>\n        <div class="consent-box">\n          <label style="display:flex;align-items:flex-start;gap:8px;cursor:pointer;">\n            <input id="chkTelemetryCookie" type="checkbox" checked style="margin-top:3px;" />\n            <span>\n              <strong>\u{1F4CA} First-Party Edge &amp; Click Tracker</strong>\n              <span style="display:block;color:var(--ionity-text-muted);margin-top:3px;">Sets <code>ionity_idx_cid</code> to log anonymized 3D orb splits, RAG queries, and outbound clicks in Cloudflare D1 (<a href="/cookies" target="_blank" style="color:var(--ionity-purple);">POPIA Cookie Policy</a>).</span>\n            </span>\n          </label>\n        </div>\n      </div>\n\n      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;">\n        <button class="tp-btn-primary" onclick="saveConsent(\'all_v1\')">Accept All &amp; Enter Index</button>\n        <button class="tp-btn-secondary" onclick="saveConsent(document.getElementById(\'chkTelemetryCookie\').checked ? \'custom_tracker_v1\' : \'essential_v1\')">Save Selected Preferences</button>\n        <button class="tp-btn-secondary" onclick="saveConsent(\'essential_v1\')">Essential Cookies Only</button>\n      </div>\n    </div>\n  </div>\n\n  <!-- EMBEDDED CORPUS HYDRATION SLOT -->\n  <script>\n    window.__CORPUS__ = window.__EMBEDDED_PUBLIC_CORPUS__ || null;\n  <\/script>\n\n  <script type="importmap">\n    {\n      "imports": {\n        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",\n        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"\n      }\n    }\n  <\/script>\n\n  <script type="module">\n    import * as THREE from "three";\n    import { OrbitControls } from "three/addons/controls/OrbitControls.js";\n    import { RoomEnvironment } from "three/addons/environments/RoomEnvironment.js";\n\n    let CORPUS = window.__CORPUS__;\n    if (!CORPUS) {\n      const res = await fetch("/api/catalog");\n      CORPUS = await res.json();\n    }\n\n    document.getElementById("cntMarkets").textContent = CORPUS.markets_directory.length;\n    document.getElementById("cntSites").textContent = CORPUS.sites_directory.length;\n    document.getElementById("cntSocials").textContent = CORPUS.socials_directory.length;\n    document.getElementById("cntRepos").textContent = CORPUS.all_repos.length;\n    document.getElementById("cntLicenses").textContent = CORPUS.licenses_directory.length;\n\n    function getCookie(name) {\n      const m = document.cookie.match(new RegExp("(^| )" + name + "=([^;]+)"));\n      return m ? decodeURIComponent(m[2]) : "";\n    }\n    function setCookie(name, val, days = 365) {\n      document.cookie = `${name}=${encodeURIComponent(val)}; Path=/; Max-Age=${days * 86400}; SameSite=Lax; Secure`;\n    }\n    function deleteCookie(name) {\n      document.cookie = `${name}=; Path=/; Max-Age=0; SameSite=Lax; Secure`;\n    }\n    function sendTrackerBeacon(eventType, target, meta = "") {\n      try {\n        const consent = getCookie("ionity_idx_consent") || localStorage.getItem("ionity_idx_consent") || "";\n        if (!consent || consent === "essential_v1") return;\n        let cid = getCookie("ionity_idx_cid") || localStorage.getItem("ionity_idx_cid");\n        if (!cid) {\n          cid = "cid_" + Math.random().toString(36).slice(2, 10) + Date.now().toString(36);\n          localStorage.setItem("ionity_idx_cid", cid);\n        }\n        fetch("/api/tracker/event", {\n          method: "POST",\n          headers: { "content-type": "application/json" },\n          body: JSON.stringify({ cid, consent, event_type: eventType, target, meta }),\n          keepalive: true\n        }).catch(() => {});\n      } catch (e) {}\n    }\n\n    window.openConsentModal = () => document.getElementById("consentBackdrop").classList.add("open");\n    window.saveConsent = function(level) {\n      setCookie("ionity_idx_consent", level, 365);\n      try { localStorage.setItem("ionity_idx_consent", level); } catch(e){}\n      if (level === "essential_v1") {\n        deleteCookie("ionity_idx_cid");\n        try { localStorage.removeItem("ionity_idx_cid"); } catch(e){}\n      } else {\n        sendTrackerBeacon("consent_accepted", "/", level);\n      }\n      document.getElementById("consentBackdrop").classList.remove("open");\n    };\n    if (!(getCookie("ionity_idx_consent") || localStorage.getItem("ionity_idx_consent"))) {\n      setTimeout(() => document.getElementById("consentBackdrop").classList.add("open"), 250);\n    }\n\n    function syncThemeUI() {\n      const cur = document.documentElement.getAttribute("data-theme") || "light";\n      document.getElementById("themeIcon").textContent = cur === "dark" ? "\u2600\uFE0F" : "\u{1F319}";\n      document.getElementById("themeLabel").textContent = cur === "dark" ? "Light" : "Dark";\n      if (window.__updateThreeTheme) window.__updateThreeTheme(cur);\n    }\n    window.toggleTheme = function() {\n      const cur = document.documentElement.getAttribute("data-theme") || "light";\n      const next = cur === "dark" ? "light" : "dark";\n      document.documentElement.setAttribute("data-theme", next);\n      try { localStorage.setItem("tp-theme", next); } catch(e){}\n      syncThemeUI();\n      sendTrackerBeacon("theme_toggle", next);\n    };\n\n    window.switchTab = function(tabId) {\n      document.querySelectorAll(".tp-tab").forEach(b => b.classList.toggle("active", b.dataset.tab === tabId));\n      document.querySelectorAll(".tp-view").forEach(v => v.classList.toggle("active", v.id === "view-" + tabId));\n      sendTrackerBeacon("tab_view", tabId);\n      if (tabId === "orb" && window.__resizeOrbScene) setTimeout(window.__resizeOrbScene, 30);\n    };\n\n    window.runGlobalSearch = function(q) {\n      const term = String(q || "").trim();\n      if (!term) return;\n      document.getElementById("ragQueryBox").value = term;\n      window.switchTab("rag");\n      window.executeRagPlayground();\n    };\n\n    document.addEventListener("click", (ev) => {\n      const a = ev.target.closest("a[href]");\n      if (a && a.href && a.href.startsWith("http")) {\n        sendTrackerBeacon("outbound_link", a.href, (a.textContent || "").trim().slice(0, 60));\n      }\n    });\n\n    function esc(s) {\n      return String(s == null ? "" : s)\n        .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");\n    }\n    function linkifyBullet(text) {\n      return esc(text).replace(/(https?:\\/\\/[^\\s|<)]+)/g, \'<a href="$1" target="_blank" rel="noopener">$1</a>\');\n    }\n\n    // -------------------------------------------------------------------------\n    // POPULATE FOLDER STRUCTURE (!FOLDERPATHVISUAL) & UNIFORM RELATIONS VIEW\n    // -------------------------------------------------------------------------\n    document.getElementById("asciiFolderPre").textContent = CORPUS.folder_path_visual || "";\n    window.copyFolderAscii = function() {\n      navigator.clipboard.writeText(CORPUS.folder_path_visual || "");\n    };\n    window.toggleAllFolders = function(openState) {\n      document.querySelectorAll("#interactiveFolderTree details").forEach(d => { d.open = openState; });\n    };\n\n    function renderFolderTree() {\n      const root = CORPUS.folder_tree;\n      const html = `<details class="ft-node ft-root" open>\n        <summary>\u{1F5C2}\uFE0F <strong>${esc(root.name)}</strong> <span class="ft-meta">${esc(root.meta)}</span></summary>\n        ${(root.children || []).map(cat => `\n          <details class="ft-node" open>\n            <summary>\u{1F4C1} <span>${esc(cat.name)}</span> <span class="ft-meta">\u2014 ${esc(cat.meta)}</span></summary>\n            ${(cat.children || []).map(sub => `\n              <details class="ft-node">\n                <summary>\u{1F4C2} <span>${esc(sub.name)}</span> <span class="ft-meta">(${esc(sub.meta)})</span></summary>\n                ${(sub.children || []).map(lf => `\n                  <div class="ft-leaf">\n                    <span>\u{1F4C4} <strong>${esc(lf.label)}</strong> <span style="color:var(--ionity-text-muted);">\u2014 ${esc(lf.meta)}</span></span>\n                    ${lf.clickable && lf.url ? `<a href="${esc(lf.url)}" target="_blank" rel="noopener">Open \u2197</a>` : `<span style="font-family:\'Roboto Mono\',monospace;font-size:10.5px;color:var(--ionity-text-subtle);">Node Ref</span>`}\n                  </div>\n                `).join("")}\n              </details>\n            `).join("")}\n          </details>\n        `).join("")}\n      </details>`;\n      document.getElementById("interactiveFolderTree").innerHTML = html;\n    }\n    renderFolderTree();\n\n    document.getElementById("uniformRelationsBody").innerHTML = (CORPUS.uniform_relations || []).map(r => `\n      <tr>\n        <td><strong>${esc(r.system)}</strong></td>\n        <td>${esc(r.entity)}</td>\n        <td><span class="tp-badge">${esc(r.pillar)}</span></td>\n        <td><a href="${esc(r.live_url)}" target="_blank" rel="noopener" style="color:var(--ionity-purple);font-family:\'Roboto Mono\',monospace;font-size:11.5px;">${esc(r.live_url)}</a></td>\n        <td>${r.repo_clickable && r.repo_url\n          ? `<a href="${esc(r.repo_url)}" target="_blank" rel="noopener" style="color:var(--ionity-teal-dark);font-family:\'Roboto Mono\',monospace;font-size:11.5px;">\u{1F513} ${esc(r.repo)} \u2197</a>`\n          : `<span style="color:var(--ionity-amber);font-family:\'Roboto Mono\',monospace;font-size:11.5px;">\u{1F512} ${esc(r.repo)}</span>`}</td>\n        <td style="font-family:\'Roboto Mono\',monospace;font-size:11px;">${esc(r.license)}</td>\n        <td>${esc(r.market)}</td>\n      </tr>\n    `).join("");\n\n    // -------------------------------------------------------------------------\n    // POPULATE MARKETS (13 SECTORS + SUB-MARKETS) & 6 GLOBAL CORRIDORS\n    // -------------------------------------------------------------------------\n    document.getElementById("marketsGrid").innerHTML = (CORPUS.markets_directory || []).map(m => `\n      <div class="tp-card">\n        <div>\n          <div class="tp-card-top">\n            <span class="tp-card-title">${esc(m.sector)}</span>\n            <span class="tp-badge">${esc(m.era)}</span>\n          </div>\n          <div style="font-family:\'Roboto Mono\',monospace;font-size:11px;color:var(--ionity-purple);margin-bottom:7px;">Regions: ${esc(m.regions.join(" \xB7 "))}</div>\n          <div style="font-size:12px;font-weight:700;margin-bottom:4px;">Sub-Markets &amp; Capabilities:</div>\n          <ul class="seg-bullets" style="margin-bottom:9px;">${m.sub_markets.map(sm => `<li>${esc(sm)}</li>`).join("")}</ul>\n          <div style="font-size:12px;color:var(--ionity-text-muted);"><strong>Deployed Systems:</strong> ${esc(m.flagship_systems.join(" \xB7 "))}</div>\n        </div>\n        <div class="tp-card-foot">\n          <span>Models: ${esc(m.delivery_models.join(" \xB7 "))}</span>\n          <span>${esc(m.code)}</span>\n        </div>\n      </div>\n    `).join("");\n\n    document.getElementById("corridorsGrid").innerHTML = (CORPUS.geographic_corridors || []).map(c => `\n      <div class="tp-card">\n        <div>\n          <div class="tp-card-top">\n            <span class="tp-card-title">${esc(c.region)}</span>\n            <span class="tp-badge">Global Corridor</span>\n          </div>\n          <div style="font-family:\'Roboto Mono\',monospace;font-size:11.5px;color:var(--ionity-purple);margin-bottom:7px;">${esc(c.locations)}</div>\n          <p class="tp-card-desc">${esc(c.focus)}</p>\n        </div>\n        <div class="tp-card-foot"><span>Ionity Global Delivery Footprint</span><span>Active</span></div>\n      </div>\n    `).join("");\n\n    // -------------------------------------------------------------------------\n    // POPULATE WEBSITES (37) & SOCIALS (34)\n    // -------------------------------------------------------------------------\n    let activeSiteGroup = "ALL";\n    function renderSitesView() {\n      const groups = ["ALL", ...new Set(CORPUS.sites_directory.map(s => s.group))];\n      document.getElementById("sitesFilterBar").innerHTML = groups.map(g =>\n        `<button class="tp-chip ${activeSiteGroup===g?\'active\':\'\'}" onclick="window.__setSiteGrp(\'${esc(g)}\')">${esc(g === \'ALL\' ? \'All Websites & Apps (\' + CORPUS.sites_directory.length + \')\' : g)}</button>`\n      ).join("");\n      const targetGroups = activeSiteGroup === "ALL" ? groups.slice(1) : [activeSiteGroup];\n      document.getElementById("sitesContainer").innerHTML = targetGroups.map(g => {\n        const items = CORPUS.sites_directory.filter(s => s.group === g);\n        return `<h3 class="tp-group-heading">${esc(g)} (${items.length})</h3>\n          <div class="tp-grid">${items.map(s => `\n            <a class="tp-card" href="${esc(s.url)}" target="_blank" rel="noopener">\n              <div>\n                <div class="tp-card-top"><span class="tp-card-title">${esc(s.name)}</span><span class="tp-badge">${esc(s.badge)}</span></div>\n                <p class="tp-card-desc">${esc(s.desc)}</p>\n              </div>\n              <div class="tp-card-foot"><span>${esc(s.url)}</span><span>Open \u2197</span></div>\n            </a>`).join("")}</div>`;\n      }).join("");\n    }\n    window.__setSiteGrp = (g) => { activeSiteGroup = g; renderSitesView(); };\n    renderSitesView();\n\n    let activeSocGroup = "ALL";\n    function renderSocialsView() {\n      const groups = ["ALL", ...new Set(CORPUS.socials_directory.map(s => s.group))];\n      document.getElementById("socialsFilterBar").innerHTML = groups.map(g =>\n        `<button class="tp-chip ${activeSocGroup===g?\'active\':\'\'}" onclick="window.__setSocGrp(\'${esc(g)}\')">${esc(g === \'ALL\' ? \'All Profiles (\' + CORPUS.socials_directory.length + \')\' : g)}</button>`\n      ).join("");\n      const targetGroups = activeSocGroup === "ALL" ? groups.slice(1) : [activeSocGroup];\n      document.getElementById("socialsContainer").innerHTML = targetGroups.map(g => {\n        const items = CORPUS.socials_directory.filter(s => s.group === g);\n        return `<h3 class="tp-group-heading">${esc(g)} (${items.length})</h3>\n          <div class="tp-grid">${items.map(s => `\n            <a class="tp-card" href="${esc(s.url)}" target="_blank" rel="noopener">\n              <div>\n                <div class="tp-card-top"><span class="tp-card-title">${esc(s.platform)}</span><span class="tp-badge">${esc(s.handle)}</span></div>\n                <p class="tp-card-desc">${esc(s.desc)}</p>\n              </div>\n              <div class="tp-card-foot"><span>${esc(s.url)}</span><span>Profile \u2197</span></div>\n            </a>`).join("")}</div>`;\n      }).join("");\n    }\n    window.__setSocGrp = (g) => { activeSocGroup = g; renderSocialsView(); };\n    renderSocialsView();\n\n    // -------------------------------------------------------------------------\n    // POPULATE OFFICIAL LOGOS GALLERY + TEMPLATES & STANDARDS\n    // -------------------------------------------------------------------------\n    function renderAssetsView() {\n      const logosHtml = `<h3 class="tp-group-heading">Official Ionity Global, AEDi &amp; Antwerp Designs Brand Marks (${CORPUS.official_logos.length})</h3>\n        <div class="tp-grid">${CORPUS.official_logos.map(lg => `\n          <div class="tp-card">\n            <div>\n              <div class="logo-preview-stage ${lg.bg === \'light\' ? \'bg-light\' : \'bg-dark\'}">\n                <img src="${esc(lg.preview_url)}" onerror="this.src=\'/assets/official/ionity-favicon.svg\'" alt="${esc(lg.name)}" />\n              </div>\n              <div class="tp-card-top">\n                <span class="tp-card-title">${esc(lg.name)}</span>\n              </div>\n              <p class="tp-card-desc"><strong>Entity:</strong> ${esc(lg.entity)}<br/><strong>License:</strong> ${esc(lg.license)}</p>\n            </div>\n            <div class="tp-card-foot">\n              <a href="${esc(lg.download_url)}" target="_blank" rel="noopener" style="color:var(--ionity-purple);text-decoration:none;font-weight:700;">Master Vector/File \u2197</a>\n              <a href="${esc(lg.png_url)}" target="_blank" rel="noopener" style="color:var(--ionity-teal-dark);text-decoration:none;font-weight:700;">PNG Render \u2197</a>\n            </div>\n          </div>\n        `).join("")}</div>`;\n\n      const tmplNode = CORPUS.orb_nodes.find(n => n.id === "templates");\n      const docsHtml = tmplNode.segments.slice(1).map(seg => `\n        <h3 class="tp-group-heading">${esc(seg.title)}</h3>\n        <div class="seg-card" style="margin-bottom:14px;">\n          <ul class="seg-bullets">${seg.bullets.map(b => `<li>${linkifyBullet(b)}</li>`).join("")}</ul>\n        </div>\n      `).join("");\n\n      document.getElementById("assetsContainer").innerHTML = logosHtml + docsHtml;\n    }\n    renderAssetsView();\n\n    // -------------------------------------------------------------------------\n    // POPULATE ALL 12 OFFICIAL LICENSES & POLICIES\n    // -------------------------------------------------------------------------\n    document.getElementById("licensesGrid").innerHTML = (CORPUS.licenses_directory || []).map(l => `\n      <div class="tp-card">\n        <div>\n          <div class="tp-card-top">\n            <span class="tp-card-title">${esc(l.name)}</span>\n            <span class="tp-badge">${esc(l.code)}</span>\n          </div>\n          <div style="font-family:\'Roboto Mono\',monospace;font-size:11px;color:var(--ionity-purple);margin-bottom:6px;">Ref: ${esc(l.ref_id)}</div>\n          <div style="font-size:12px;margin-bottom:6px;"><strong>Applies To:</strong> ${esc(l.applies_to)}</div>\n          <p class="tp-card-desc">${esc(l.summary)}</p>\n        </div>\n        <div class="tp-card-foot">\n          <a href="${esc(l.url)}" target="_blank" rel="noopener" style="color:var(--ionity-purple);text-decoration:none;font-weight:700;">Primary Document \u2197</a>\n          <a href="${esc(l.pdf_url)}" target="_blank" rel="noopener" style="color:var(--ionity-teal-dark);text-decoration:none;">Reference / PDF \u2197</a>\n        </div>\n      </div>\n    `).join("");\n\n    // -------------------------------------------------------------------------\n    // POPULATE 415 GITHUB REPOSITORIES + 11 GISTS (PRIVATE STRICTLY NON-CLICKABLE)\n    // -------------------------------------------------------------------------\n    let repoVisFilter = "all";\n    const orgsList = [...new Set(CORPUS.all_repos.map(r => r.org))];\n    const langsList = [...new Set(CORPUS.all_repos.map(r => r.lang))].sort();\n    document.getElementById("repoOrgSelect").innerHTML = `<option value="">All 5 GitHub Namespaces</option>` +\n      orgsList.map(o => `<option value="${esc(o)}">${esc(o)} (${CORPUS.all_repos.filter(r => r.org===o).length})</option>`).join("");\n    document.getElementById("repoLangSelect").innerHTML = `<option value="">All Languages</option>` +\n      langsList.map(l => `<option value="${esc(l)}">${esc(l)}</option>`).join("");\n\n    window.setRepoVis = function(vis) {\n      repoVisFilter = vis;\n      document.querySelectorAll("[data-vis]").forEach(b => b.classList.toggle("active", b.dataset.vis === vis));\n      window.renderReposDirectory();\n    };\n    window.jumpToOrgRepos = function(orgName) {\n      repoVisFilter = "all";\n      document.querySelectorAll("[data-vis]").forEach(b => b.classList.toggle("active", b.dataset.vis === "all"));\n      document.getElementById("repoOrgSelect").value = orgName || "";\n      window.switchTab("repos");\n      window.renderReposDirectory();\n    };\n\n    window.renderReposDirectory = function() {\n      const grid = document.getElementById("reposGrid");\n      const stats = document.getElementById("reposStatsLine");\n\n      if (repoVisFilter === "gists") {\n        const gists = CORPUS.all_gists || CORPUS.public_gists || [];\n        const pubG = gists.filter(g => g.clickable).length;\n        const secG = gists.length - pubG;\n        stats.textContent = `Showing all ${gists.length} GitHub Gists (${pubG} Public Clickable \xB7 ${secG} Secret Non-Clickable Reference)`;\n        grid.innerHTML = gists.map(g => {\n          if (!g.clickable) {\n            return `<div class="tp-card tp-card-private" aria-disabled="true">\n              <div>\n                <div class="tp-card-top">\n                  <span class="tp-card-title">${esc(g.title)}</span>\n                  <span class="tp-badge tp-badge-private"><img src="/assets/icon-private-lock.svg" alt="" /> Secret Gist</span>\n                </div>\n                <p class="tp-card-desc">Files: ${esc((g.files || []).join(", "))} \xB7 ${esc(g.license || "Policy 986 AED")}</p>\n              </div>\n              <div class="tp-card-foot"><span>${esc(g.updated || "")}</span><span>\u{1F512} Link Disabled</span></div>\n            </div>`;\n          }\n          return `<a class="tp-card" href="${esc(g.url)}" target="_blank" rel="noopener">\n            <div>\n              <div class="tp-card-top"><span class="tp-card-title">${esc(g.title)}</span><span class="tp-badge">\u{1F513} Public Gist</span></div>\n              <p class="tp-card-desc">Files: ${esc((g.files || []).join(", "))} \xB7 ${esc(g.license || "MIT / Policy 986")}</p>\n            </div>\n            <div class="tp-card-foot"><span>${esc(g.url)}</span><span>Open Gist \u2197</span></div>\n          </a>`;\n        }).join("");\n        return;\n      }\n\n      const orgVal = document.getElementById("repoOrgSelect").value;\n      const langVal = document.getElementById("repoLangSelect").value;\n      const qVal = (document.getElementById("repoFilterInput").value || "").trim().toLowerCase();\n\n      const filtered = CORPUS.all_repos.filter(r => {\n        if (repoVisFilter === "public" && r.private) return false;\n        if (repoVisFilter === "private" && !r.private) return false;\n        if (orgVal && r.org !== orgVal) return false;\n        if (langVal && r.lang !== langVal) return false;\n        if (qVal && !(r.name + " " + r.org + " " + r.desc + " " + r.lang + " " + r.pillar + " " + r.license).toLowerCase().includes(qVal)) return false;\n        return true;\n      });\n\n      const pubCnt = filtered.filter(r => !r.private).length;\n      const pvtCnt = filtered.filter(r => r.private).length;\n      stats.textContent = `Showing ${filtered.length} matching repositories (${pubCnt} Public Clickable \xB7 ${pvtCnt} Private Non-Clickable Reference)`;\n\n      grid.innerHTML = filtered.map(r => {\n        if (r.private) {\n          return `<div class="tp-card tp-card-private" aria-disabled="true" title="Private repository \u2014 link disabled under Policy 986 AED &amp; License AED 900">\n            <div>\n              <div class="tp-card-top">\n                <span class="tp-card-title">${esc(r.org)} / ${esc(r.name)}</span>\n                <span class="tp-badge tp-badge-private"><img src="/assets/icon-private-lock.svg" alt="" /> Private \xB7 No Link</span>\n              </div>\n              <div style="font-family:\'Roboto Mono\',monospace;font-size:10.5px;color:var(--ionity-text-subtle);margin-bottom:5px;">${esc(r.pillar)} \xB7 ${esc(r.lang)}</div>\n              <p class="tp-card-desc">${esc(r.desc)}</p>\n            </div>\n            <div class="tp-card-foot">\n              <span>${esc(r.license)}</span>\n              <span>\u{1F512} Non-Clickable (${esc(r.updated)})</span>\n            </div>\n          </div>`;\n        }\n        return `<a class="tp-card" href="${esc(r.url)}" target="_blank" rel="noopener">\n          <div>\n            <div class="tp-card-top">\n              <span class="tp-card-title">${esc(r.org)} / ${esc(r.name)}</span>\n              <span class="tp-badge">\u{1F513} Public \xB7 ${esc(r.lang)}</span>\n            </div>\n            <div style="font-family:\'Roboto Mono\',monospace;font-size:10.5px;color:var(--ionity-purple);margin-bottom:5px;">${esc(r.pillar)} \xB7 ${esc(r.license)}</div>\n            <p class="tp-card-desc">${esc(r.desc)}</p>\n          </div>\n          <div class="tp-card-foot">\n            <span>Updated ${esc(r.updated)}</span>\n            <span>Open on GitHub \u2197</span>\n          </div>\n        </a>`;\n      }).join("");\n    };\n    window.renderReposDirectory();\n\n    // -------------------------------------------------------------------------\n    // RAG PLAYGROUND\n    // -------------------------------------------------------------------------\n    window.executeRagPlayground = async function() {\n      const q = document.getElementById("ragQueryBox").value.trim();\n      const box = document.getElementById("ragResultsBox");\n      box.innerHTML = `<div style="font-size:13px;color:var(--ionity-text-muted);">Searching 558 RAG entries...</div>`;\n      sendTrackerBeacon("rag_search", q);\n      const res = await fetch(`/api/rag?q=${encodeURIComponent(q)}&limit=18`);\n      const data = await res.json();\n      if (!data.results || !data.results.length) {\n        box.innerHTML = `<div style="font-size:13px;color:var(--ionity-text-muted);">No matching entries found.</div>`;\n        return;\n      }\n      box.innerHTML = data.results.map(item => {\n        const isClickable = Boolean(item.clickable && item.url);\n        const body = `\n          <div>\n            <div class="tp-card-top">\n              <span class="tp-card-title">${esc(item.title)}</span>\n              <span class="tp-badge ${isClickable ? \'\' : \'tp-badge-private\'}">${isClickable ? \'Score \' + item.score : \'\u{1F512} Private Ref\'}</span>\n            </div>\n            <div style="font-family:\'Roboto Mono\',monospace;font-size:11px;color:var(--ionity-text-subtle);margin-bottom:6px;">${esc(item.category)}</div>\n            <ul class="seg-bullets">${(item.bullets || []).slice(0, 3).map(b => `<li>${linkifyBullet(b)}</li>`).join("")}</ul>\n          </div>\n          <div class="tp-card-foot">\n            <span>${isClickable ? esc(item.url) : \'\u{1F512} Private Repository \u2014 Link Disabled (Policy 986 AED)\'}</span>\n            <span>${isClickable ? \'\u2197\' : \'\'}</span>\n          </div>`;\n        return isClickable\n          ? `<a class="tp-card" href="${esc(item.url)}" target="_blank" rel="noopener">${body}</a>`\n          : `<div class="tp-card tp-card-private" aria-disabled="true">${body}</div>`;\n      }).join("");\n    };\n    window.executeRagPlayground();\n\n    // =========================================================================\n    // REALISTIC 3D 3-LEVEL SPLITTING ORB ENGINE + UNIFORM CROSS-RELATIONS\n    // =========================================================================\n    const canvas = document.getElementById("orbCanvas");\n    const stageEl = canvas.parentElement;\n    const labelsLayer = document.getElementById("orbLabelsLayer");\n\n    const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: "high-performance" });\n    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));\n    renderer.toneMapping = THREE.ACESFilmicToneMapping;\n    renderer.toneMappingExposure = 1.12;\n\n    const scene = new THREE.Scene();\n    const pmrem = new THREE.PMREMGenerator(renderer);\n    scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;\n\n    const camera = new THREE.PerspectiveCamera(44, 1, 0.5, 950);\n    camera.position.set(0, 46, 128);\n\n    const controls = new OrbitControls(camera, canvas);\n    controls.enableDamping = true;\n    controls.dampingFactor = 0.065;\n    controls.minDistance = 18;\n    controls.maxDistance = 240;\n    controls.maxPolarAngle = Math.PI * 0.63;\n\n    const ambientLight = new THREE.AmbientLight(0xffffff, 1.05);\n    scene.add(ambientLight);\n    const keyLight = new THREE.DirectionalLight(0xffffff, 1.85);\n    keyLight.position.set(45, 80, 60);\n    scene.add(keyLight);\n    const rimLight = new THREE.DirectionalLight(0x00d4b8, 1.15);\n    rimLight.position.set(-60, 30, -50);\n    scene.add(rimLight);\n    const corePointLight = new THREE.PointLight(0x7b6ef0, 2.2, 190, 1.4);\n    corePointLight.position.set(0, 6, 0);\n    scene.add(corePointLight);\n\n    function createGlowTexture(hexColor) {\n      const c = document.createElement("canvas");\n      c.width = 256; c.height = 256;\n      const ctx = c.getContext("2d");\n      const col = new THREE.Color(hexColor);\n      const r = Math.round(col.r * 255), g = Math.round(col.g * 255), b = Math.round(col.b * 255);\n      const grad = ctx.createRadialGradient(128, 128, 8, 128, 128, 126);\n      grad.addColorStop(0.0, `rgba(255,255,255,0.92)`);\n      grad.addColorStop(0.22, `rgba(${r},${g},${b},0.62)`);\n      grad.addColorStop(0.55, `rgba(${r},${g},${b},0.18)`);\n      grad.addColorStop(1.0, `rgba(${r},${g},${b},0.0)`);\n      ctx.fillStyle = grad; ctx.fillRect(0, 0, 256, 256);\n      return new THREE.CanvasTexture(c);\n    }\n\n    function createOrganicOrbDetailTexture() {\n      const c = document.createElement("canvas");\n      c.width = 512; c.height = 256;\n      const ctx = c.getContext("2d");\n      ctx.fillStyle = "#808080"; ctx.fillRect(0, 0, 512, 256);\n      for (let i = 0; i < 95; i++) {\n        const x = Math.random() * 512, y = Math.random() * 256, rad = 14 + Math.random() * 54;\n        const grd = ctx.createRadialGradient(x, y, 1, x, y, rad);\n        const v = i % 2 === 0 ? 215 : 65;\n        grd.addColorStop(0, `rgba(${v},${v},${v},0.18)`);\n        grd.addColorStop(1, `rgba(128,128,128,0)`);\n        ctx.fillStyle = grd; ctx.beginPath(); ctx.arc(x, y, rad, 0, Math.PI * 2); ctx.fill();\n      }\n      const tex = new THREE.CanvasTexture(c);\n      tex.wrapS = THREE.RepeatWrapping; tex.wrapT = THREE.ClampToEdgeWrapping;\n      return tex;\n    }\n    const orbDetailTex = createOrganicOrbDetailTexture();\n\n    // Concentric Polar Horizon Rings\n    const horizonGroup = new THREE.Group();\n    horizonGroup.position.y = -15;\n    [26, 52, 78, 106].forEach((rad, i) => {\n      const ringGeo = new THREE.RingGeometry(rad - 0.14, rad + 0.14, 160);\n      ringGeo.rotateX(-Math.PI / 2);\n      const ringMat = new THREE.MeshBasicMaterial({\n        color: i % 2 === 0 ? 0x5746e3 : 0x00b39c, transparent: true, opacity: 0.16, side: THREE.DoubleSide\n      });\n      horizonGroup.add(new THREE.Mesh(ringGeo, ringMat));\n    });\n    scene.add(horizonGroup);\n\n    // Ambient Dust Field\n    const dustCount = 280;\n    const dustPos = new Float32Array(dustCount * 3);\n    for (let i = 0; i < dustCount; i++) {\n      const r = 38 + Math.random() * 145;\n      const theta = Math.random() * Math.PI * 2;\n      const phi = (Math.random() - 0.35) * Math.PI * 0.65;\n      dustPos[i * 3] = r * Math.cos(phi) * Math.cos(theta);\n      dustPos[i * 3 + 1] = r * Math.sin(phi) + 8;\n      dustPos[i * 3 + 2] = r * Math.cos(phi) * Math.sin(theta);\n    }\n    const dustGeo = new THREE.BufferGeometry();\n    dustGeo.setAttribute("position", new THREE.BufferAttribute(dustPos, 3));\n    const dustMat = new THREE.PointsMaterial({\n      size: 1.35, map: createGlowTexture("#7b6ef0"), transparent: true, opacity: 0.52, depthWrite: false\n    });\n    const dustPoints = new THREE.Points(dustGeo, dustMat);\n    scene.add(dustPoints);\n\n    const sharedSphereGeo = new THREE.SphereGeometry(1, 64, 64);\n    const sharedCoreGeo = new THREE.SphereGeometry(0.48, 32, 32);\n    const sharedSparkGeo = new THREE.SphereGeometry(0.18, 20, 20);\n    const sharedRingGeo = new THREE.TorusGeometry(1.42, 0.022, 20, 128);\n\n    function buildRealisticOrb(hexColor, radius, withRing = true) {\n      const group = new THREE.Group();\n      const col = new THREE.Color(hexColor);\n      const shellMat = new THREE.MeshPhysicalMaterial({\n        color: col, emissive: col, emissiveIntensity: 0.22,\n        roughness: 0.07, metalness: 0.08, clearcoat: 1.0, clearcoatRoughness: 0.04,\n        reflectivity: 0.95, bumpMap: orbDetailTex, bumpScale: 0.04,\n        transparent: true, opacity: 0.88\n      });\n      const shellMesh = new THREE.Mesh(sharedSphereGeo, shellMat);\n      shellMesh.scale.setScalar(radius);\n      group.add(shellMesh);\n\n      const coreMat = new THREE.MeshStandardMaterial({ color: 0xffffff, emissive: col, emissiveIntensity: 1.35, roughness: 0.15 });\n      const coreMesh = new THREE.Mesh(sharedCoreGeo, coreMat);\n      coreMesh.scale.setScalar(radius);\n      group.add(coreMesh);\n\n      const sparkMesh = new THREE.Mesh(sharedSparkGeo, new THREE.MeshBasicMaterial({ color: 0xffffff }));\n      sparkMesh.scale.setScalar(radius);\n      group.add(sparkMesh);\n\n      const halo = new THREE.Sprite(new THREE.SpriteMaterial({\n        map: createGlowTexture(hexColor), transparent: true, opacity: 0.70, depthWrite: false\n      }));\n      halo.scale.setScalar(radius * 4.0);\n      group.add(halo);\n\n      let ringMesh = null;\n      if (withRing) {\n        ringMesh = new THREE.Mesh(sharedRingGeo, new THREE.MeshBasicMaterial({ color: col, transparent: true, opacity: 0.36 }));\n        ringMesh.scale.setScalar(radius);\n        ringMesh.rotation.x = Math.PI * 0.38;\n        ringMesh.rotation.y = Math.random() * Math.PI;\n        group.add(ringMesh);\n      }\n\n      group.userData = { shellMesh, coreMesh, halo, ringMesh, baseRadius: radius, hexColor };\n      return group;\n    }\n\n    const primaryOrbs = [];\n    const primaryById = {};\n    const pickableMeshes = [];\n    const pulseOrbs = [];\n    const pulseGeo = new THREE.SphereGeometry(0.36, 16, 16);\n    const centerPos = new THREE.Vector3(0, 0, 0);\n\n    CORPUS.orb_nodes.forEach((node, idx) => {\n      const pos = new THREE.Vector3(node.pos[0], node.pos[1], node.pos[2]);\n      const orbGroup = buildRealisticOrb(node.color, node.radius, true);\n      orbGroup.position.copy(pos);\n      orbGroup.userData.node = node;\n      orbGroup.userData.kind = "primary";\n      orbGroup.userData.basePos = pos.clone();\n      orbGroup.userData.phase = idx * 0.72;\n      scene.add(orbGroup);\n\n      orbGroup.userData.shellMesh.userData = { kind: "primary", node, orbGroup };\n      pickableMeshes.push(orbGroup.userData.shellMesh);\n\n      const lbl = document.createElement("div");\n      lbl.className = "orb-label is-primary";\n      const iconHtml = node.id === "identity"\n        ? `<img src="/assets/official/ionity-favicon.svg" alt="" style="width:16px;height:16px;border-radius:4px;" />`\n        : `<span class="dot" style="background:${node.color}"></span>`;\n      lbl.innerHTML = `${iconHtml}<span>${esc(node.short_label)}</span><span class="orb-split-hint">${node.segments.length}</span>`;\n      lbl.onclick = (e) => { e.stopPropagation(); focusAndSplitPrimaryOrb(node.id); };\n      labelsLayer.appendChild(lbl);\n      orbGroup.userData.labelEl = lbl;\n\n      primaryOrbs.push(orbGroup);\n      primaryById[node.id] = orbGroup;\n\n      if (node.id !== "identity") {\n        const mid = pos.clone().multiplyScalar(0.5);\n        mid.y += 9 + (idx % 3) * 3;\n        const curve = new THREE.QuadraticBezierCurve3(centerPos.clone(), mid, pos.clone());\n        const tubeGeo = new THREE.TubeGeometry(curve, 48, 0.10, 10, false);\n        const tubeMat = new THREE.MeshBasicMaterial({ color: new THREE.Color(node.color), transparent: true, opacity: 0.24 });\n        scene.add(new THREE.Mesh(tubeGeo, tubeMat));\n\n        const pMesh = new THREE.Mesh(pulseGeo, new THREE.MeshBasicMaterial({ color: new THREE.Color(node.color) }));\n        scene.add(pMesh);\n        pulseOrbs.push({ mesh: pMesh, curve, t: Math.random(), speed: 0.0020 + (idx % 4) * 0.0005 });\n      }\n    });\n\n    document.getElementById("orbQuickStrip").innerHTML = CORPUS.orb_nodes.map(n => `\n      <button class="orb-pill-btn" data-oid="${esc(n.id)}" onclick="window.__selectOrb(\'${esc(n.id)}\')">\n        <span class="orb-pill-dot" style="background:${esc(n.color)}"></span>\n        <span>${esc(n.short_label)}</span>\n      </button>\n    `).join("");\n\n    // 3-Level Split State (Primary -> Level 2 Sub-Orbs -> Level 3 Deep Leaf Orbs + Uniform Cross-Relation Lines!)\n    let activeSplitNodeId = null;\n    let activeChildOrbs = [];\n    let activeChildFilaments = [];\n    let activeLeafOrbs = [];\n    let activeLeafFilaments = [];\n    let activeCrossRelationLines = [];\n    let cameraTween = null;\n\n    function clearLeafOrbs() {\n      activeLeafOrbs.forEach(lo => {\n        scene.remove(lo);\n        if (lo.userData.labelEl) lo.userData.labelEl.remove();\n        const idx = pickableMeshes.indexOf(lo.userData.shellMesh);\n        if (idx >= 0) pickableMeshes.splice(idx, 1);\n      });\n      activeLeafFilaments.forEach(fl => { scene.remove(fl.mesh); fl.mesh.geometry.dispose(); });\n      activeLeafOrbs = [];\n      activeLeafFilaments = [];\n    }\n\n    function clearChildSplitOrbs() {\n      clearLeafOrbs();\n      activeChildOrbs.forEach(co => {\n        scene.remove(co);\n        if (co.userData.labelEl) co.userData.labelEl.remove();\n        const idx = pickableMeshes.indexOf(co.userData.shellMesh);\n        if (idx >= 0) pickableMeshes.splice(idx, 1);\n      });\n      activeChildFilaments.forEach(fl => { scene.remove(fl.mesh); fl.mesh.geometry.dispose(); });\n      activeCrossRelationLines.forEach(rl => { scene.remove(rl); rl.geometry.dispose(); });\n      activeChildOrbs = [];\n      activeChildFilaments = [];\n      activeCrossRelationLines = [];\n    }\n\n    function renderInspectorForNode(node, highlightedSegId = null) {\n      document.getElementById("inspKicker").textContent = `${node.folder} \xB7 ${node.segments.length} Sub-Orbs`;\n      document.getElementById("inspTitle").textContent = node.name;\n      document.getElementById("inspDesc").textContent = node.summary;\n\n      const relRow = document.getElementById("inspRelationsRow");\n      const relIds = node.related_orbs || [];\n      relRow.innerHTML = relIds.map(rid => {\n        const rn = CORPUS.orb_nodes.find(x => x.id === rid);\n        return rn ? `<span class="insp-rel-pill" onclick="window.__selectOrb(\'${esc(rn.id)}\')" title="Uniform Relation \u2014 Click to jump">\u21C4 ${esc(rn.short_label)}</span>` : "";\n      }).join("");\n\n      const actionRow = document.getElementById("inspActionRow");\n      if (node.action_tab) {\n        const labels = {\n          markets: `Open Full 13 Markets & 6 Global Corridors \u2192`,\n          sites: `Open All ${CORPUS.sites_directory.length} Websites & Cloud Portals \u2192`,\n          socials: `Open All ${CORPUS.socials_directory.length} Socials & Profiles \u2192`,\n          assets: `Open Official Logos Gallery & Templates \u2192`,\n          repos: `Open All ${CORPUS.all_repos.length} GitHub Repos (Public + Private) \u2192`,\n          legal: `Open All ${CORPUS.licenses_directory.length} Official Licenses & Policy 986 \u2192`,\n          rag: `Open Public AI RAG API & Tester \u2192`\n        };\n        actionRow.style.display = "block";\n        actionRow.innerHTML = `<button class="tp-btn-primary" style="width:100%;justify-content:center;" onclick="switchTab(\'${node.action_tab}\')">${esc(labels[node.action_tab] || \'Open Section\')}</button>`;\n      } else {\n        actionRow.style.display = "none";\n      }\n\n      document.getElementById("inspBody").innerHTML = node.segments.map((seg, sIdx) => {\n        const isHi = seg.id === highlightedSegId;\n        const subChips = (seg.sub_nodes || []).length\n          ? `<div class="seg-subchips">${seg.sub_nodes.map(sn =>\n              sn.url\n                ? `<a class="seg-subchip" href="${esc(sn.url)}" target="_blank" rel="noopener" title="${esc(sn.detail)}">\u{1F539} ${esc(sn.label)} \u2197</a>`\n                : `<span class="seg-subchip" title="${esc(sn.detail)}">\u{1F539} ${esc(sn.label)}</span>`\n            ).join("")}</div>`\n          : "";\n        const orgBtn = seg.filter_org\n          ? `<button class="tp-btn-secondary" style="margin-top:8px;padding:6px 10px;font-size:11px;width:100%;justify-content:center;" onclick="jumpToOrgRepos(\'${esc(seg.filter_org)}\')">Browse All ${esc(seg.filter_org)} Repos \u2192</button>`\n          : "";\n        return `<div class="seg-card ${isHi ? \'highlighted\' : \'\'}" id="card-${esc(seg.id)}">\n          <div class="seg-card-head">\n            <span class="seg-card-title" onclick="window.__splitSubSeg(${sIdx})" title="Click to split sub-items in 3D">\u25BE ${esc(seg.title)}</span>\n            ${seg.url ? `<a class="seg-open-link" href="${esc(seg.url)}" target="_blank" rel="noopener">Open \u2197</a>` : `<span style="font-family:\'Roboto Mono\',monospace;font-size:10px;color:var(--ionity-amber);">\u{1F512} Private Ref</span>`}\n          </div>\n          <ul class="seg-bullets">${seg.bullets.slice(0, 7).map(b => `<li>${linkifyBullet(b)}</li>`).join("")}</ul>\n          ${subChips}\n          ${orgBtn}\n        </div>`;\n      }).join("");\n\n      if (highlightedSegId) {\n        const targetEl = document.getElementById("card-" + highlightedSegId);\n        if (targetEl) targetEl.scrollIntoView({ behavior: "smooth", block: "nearest" });\n      }\n    }\n\n    function focusAndSplitPrimaryOrb(nodeId) {\n      const targetOrb = primaryById[nodeId];\n      if (!targetOrb) return;\n      const node = targetOrb.userData.node;\n      activeSplitNodeId = node.id;\n\n      clearChildSplitOrbs();\n      sendTrackerBeacon("orb_split_L2", node.id, node.name);\n\n      const relSet = new Set(node.related_orbs || []);\n      document.querySelectorAll(".orb-pill-btn").forEach(b => b.classList.toggle("active", b.dataset.oid === node.id));\n      primaryOrbs.forEach(o => {\n        const oid = o.userData.node.id;\n        o.userData.labelEl.classList.toggle("is-selected", oid === node.id);\n        o.userData.labelEl.classList.toggle("is-related", oid !== node.id && relSet.has(oid));\n      });\n\n      document.getElementById("orbBreadcrumb").textContent = `All 12 Orbs  \u203A  ${node.short_label} (Split into ${node.segments.length} Sub-Orbs \xB7 Click a Sub-Orb for Level-3 Sub-Items)`;\n      document.getElementById("btnCollapseSplit").classList.add("visible");\n\n      // Draw Uniform Cross-Relation Arcs to Related Primary Orbs!\n      (node.related_orbs || []).forEach(rid => {\n        const relOrb = primaryById[rid];\n        if (!relOrb) return;\n        const p0 = targetOrb.position.clone();\n        const p2 = relOrb.position.clone();\n        const mid = p0.clone().lerp(p2, 0.5);\n        mid.y += 14;\n        const pts = new THREE.QuadraticBezierCurve3(p0, mid, p2).getPoints(36);\n        const geo = new THREE.BufferGeometry().setFromPoints(pts);\n        const mat = new THREE.LineDashedMaterial({ color: 0x00b39c, dashSize: 1.6, gapSize: 1.1, transparent: true, opacity: 0.55 });\n        const line = new THREE.Line(geo, mat);\n        line.computeLineDistances();\n        scene.add(line);\n        activeCrossRelationLines.push(line);\n      });\n\n      // Spawn Level-2 Sub-Category Orbs\n      const parentOrigin = targetOrb.position.clone();\n      const segs = node.segments || [];\n      const orbitRad = Math.max(12.5, node.radius * 2.65);\n\n      segs.forEach((seg, idx) => {\n        const angle = (idx / segs.length) * Math.PI * 2 - Math.PI / 2;\n        const elev = (idx % 2 === 0 ? 1 : -1) * 2.6;\n        const targetPos = new THREE.Vector3(\n          parentOrigin.x + Math.cos(angle) * orbitRad,\n          parentOrigin.y + elev,\n          parentOrigin.z + Math.sin(angle) * orbitRad\n        );\n        const childColor = idx % 2 === 0 ? node.color : "#00b39c";\n        const childOrb = buildRealisticOrb(childColor, 1.6, false);\n        childOrb.position.copy(parentOrigin);\n        childOrb.scale.setScalar(0.05);\n        childOrb.userData.kind = "child";\n        childOrb.userData.parentNode = node;\n        childOrb.userData.segment = seg;\n        childOrb.userData.originPos = parentOrigin.clone();\n        childOrb.userData.targetPos = targetPos;\n        childOrb.userData.splitProgress = 0;\n        childOrb.userData.phase = idx * 1.1;\n        scene.add(childOrb);\n\n        childOrb.userData.shellMesh.userData = { kind: "child", parentNode: node, segment: seg, orbGroup: childOrb };\n        pickableMeshes.push(childOrb.userData.shellMesh);\n\n        const subCnt = (seg.sub_nodes || []).length;\n        const clbl = document.createElement("div");\n        clbl.className = "orb-label is-child";\n        clbl.innerHTML = `<span class="dot" style="background:${childColor}"></span><span>${esc(seg.title)}</span>${subCnt ? `<span class="orb-split-hint">+${subCnt}</span>` : ""}`;\n        clbl.onclick = (e) => { e.stopPropagation(); selectAndSplitLevel3SubOrb(node, seg, childOrb); };\n        labelsLayer.appendChild(clbl);\n        childOrb.userData.labelEl = clbl;\n        activeChildOrbs.push(childOrb);\n\n        const lineGeo = new THREE.BufferGeometry().setFromPoints([parentOrigin, parentOrigin.clone()]);\n        const lineMat = new THREE.LineBasicMaterial({ color: new THREE.Color(childColor), transparent: true, opacity: 0.68 });\n        const lineMesh = new THREE.Line(lineGeo, lineMat);\n        scene.add(lineMesh);\n        activeChildFilaments.push({ mesh: lineMesh, childOrb, parentOrb: targetOrb });\n      });\n\n      const offsetDir = parentOrigin.length() < 1\n        ? new THREE.Vector3(0, 19, 45)\n        : parentOrigin.clone().normalize().multiplyScalar(36).add(new THREE.Vector3(0, 16, 20));\n      cameraTween = {\n        fromPos: camera.position.clone(),\n        toPos: parentOrigin.clone().add(offsetDir),\n        fromTarget: controls.target.clone(),\n        toTarget: parentOrigin.clone(),\n        t: 0\n      };\n\n      renderInspectorForNode(node, null);\n    }\n\n    // LEVEL 3 DEEP SPLIT: Clicking a Level-2 Sub-Orb blooms its Level-3 Leaf Sub-Item Orbs!\n    function selectAndSplitLevel3SubOrb(node, seg, childOrb) {\n      clearLeafOrbs();\n      activeChildOrbs.forEach(c => c.userData.labelEl.classList.toggle("is-selected", c === childOrb));\n      document.getElementById("orbBreadcrumb").textContent = `All 12 Orbs  \u203A  ${node.short_label}  \u203A  ${seg.title}`;\n      renderInspectorForNode(node, seg.id);\n      sendTrackerBeacon("orb_split_L3", seg.id, seg.title);\n\n      const subNodes = seg.sub_nodes || [];\n      if (!subNodes.length) return;\n\n      const subOrigin = childOrb.userData.targetPos.clone();\n      const leafRad = 6.2;\n\n      subNodes.forEach((sn, idx) => {\n        const ang = (idx / subNodes.length) * Math.PI * 2;\n        const targetPos = new THREE.Vector3(\n          subOrigin.x + Math.cos(ang) * leafRad,\n          subOrigin.y + ((idx % 2 === 0 ? 1 : -1) * 1.6),\n          subOrigin.z + Math.sin(ang) * leafRad\n        );\n        const leafOrb = buildRealisticOrb("#00b39c", 0.82, false);\n        leafOrb.position.copy(subOrigin);\n        leafOrb.scale.setScalar(0.05);\n        leafOrb.userData.kind = "leaf";\n        leafOrb.userData.leafData = sn;\n        leafOrb.userData.originPos = subOrigin.clone();\n        leafOrb.userData.targetPos = targetPos;\n        leafOrb.userData.splitProgress = 0;\n        leafOrb.userData.phase = idx * 0.9;\n        scene.add(leafOrb);\n\n        leafOrb.userData.shellMesh.userData = { kind: "leaf", leafData: sn, orbGroup: leafOrb };\n        pickableMeshes.push(leafOrb.userData.shellMesh);\n\n        const llbl = document.createElement("div");\n        llbl.className = "orb-label is-leaf";\n        llbl.title = sn.detail || "";\n        llbl.innerHTML = `<span>${esc(sn.label)}</span>${sn.url ? `<span>\u2197</span>` : ""}`;\n        llbl.onclick = (e) => {\n          e.stopPropagation();\n          if (sn.url) window.open(sn.url, "_blank", "noopener");\n        };\n        labelsLayer.appendChild(llbl);\n        leafOrb.userData.labelEl = llbl;\n        activeLeafOrbs.push(leafOrb);\n\n        const lGeo = new THREE.BufferGeometry().setFromPoints([subOrigin, subOrigin.clone()]);\n        const lMat = new THREE.LineBasicMaterial({ color: 0x00b39c, transparent: true, opacity: 0.72 });\n        const lMesh = new THREE.Line(lGeo, lMat);\n        scene.add(lMesh);\n        activeLeafFilaments.push({ mesh: lMesh, leafOrb, parentSubOrb: childOrb });\n      });\n\n      cameraTween = {\n        fromPos: camera.position.clone(),\n        toPos: subOrigin.clone().add(new THREE.Vector3(0, 10, 24)),\n        fromTarget: controls.target.clone(),\n        toTarget: subOrigin.clone(),\n        t: 0\n      };\n    }\n\n    window.__splitSubSeg = function(sIdx) {\n      if (!activeSplitNodeId) focusAndSplitPrimaryOrb(CORPUS.orb_nodes[0].id);\n      const co = activeChildOrbs[sIdx];\n      if (co) selectAndSplitLevel3SubOrb(co.userData.parentNode, co.userData.segment, co);\n    };\n\n    window.collapseOrbSplit = function() {\n      activeSplitNodeId = null;\n      clearChildSplitOrbs();\n      document.querySelectorAll(".orb-pill-btn").forEach(b => b.classList.remove("active"));\n      primaryOrbs.forEach(o => {\n        o.userData.labelEl.classList.remove("is-selected");\n        o.userData.labelEl.classList.remove("is-related");\n      });\n      document.getElementById("orbBreadcrumb").textContent = "All 12 Ecosystem Orbs \xB7 Click an Orb to split into Sub-Orbs & Sub-Items";\n      document.getElementById("btnCollapseSplit").classList.remove("visible");\n      cameraTween = {\n        fromPos: camera.position.clone(),\n        toPos: new THREE.Vector3(0, 46, 128),\n        fromTarget: controls.target.clone(),\n        toTarget: new THREE.Vector3(0, 0, 0),\n        t: 0\n      };\n      renderInspectorForNode(CORPUS.orb_nodes[0], null);\n    };\n    window.__selectOrb = focusAndSplitPrimaryOrb;\n\n    renderInspectorForNode(CORPUS.orb_nodes[0], null);\n\n    const raycaster = new THREE.Raycaster();\n    const pointerDown = { x: 0, y: 0 };\n    canvas.addEventListener("pointerdown", (e) => { pointerDown.x = e.clientX; pointerDown.y = e.clientY; });\n    canvas.addEventListener("pointerup", (e) => {\n      if (Math.hypot(e.clientX - pointerDown.x, e.clientY - pointerDown.y) > 6) return;\n      const rect = canvas.getBoundingClientRect();\n      const mouse = new THREE.Vector2(\n        ((e.clientX - rect.left) / rect.width) * 2 - 1,\n        -((e.clientY - rect.top) / rect.height) * 2 + 1\n      );\n      raycaster.setFromCamera(mouse, camera);\n      const hits = raycaster.intersectObjects(pickableMeshes, false);\n      if (hits.length > 0) {\n        const ud = hits[0].object.userData;\n        if (ud.kind === "primary") focusAndSplitPrimaryOrb(ud.node.id);\n        else if (ud.kind === "child") selectAndSplitLevel3SubOrb(ud.parentNode, ud.segment, ud.orbGroup);\n        else if (ud.kind === "leaf" && ud.leafData?.url) window.open(ud.leafData.url, "_blank", "noopener");\n      }\n    });\n\n    window.__updateThreeTheme = function(theme) {\n      const isDark = theme === "dark";\n      ambientLight.intensity = isDark ? 0.65 : 1.15;\n      keyLight.intensity = isDark ? 1.5 : 1.9;\n      dustMat.opacity = isDark ? 0.72 : 0.35;\n    };\n    syncThemeUI();\n\n    function resizeScene() {\n      const w = stageEl.clientWidth || window.innerWidth;\n      const h = stageEl.clientHeight || (window.innerHeight - 58);\n      renderer.setSize(w, h, false);\n      camera.aspect = w / h;\n      camera.updateProjectionMatrix();\n    }\n    window.__resizeOrbScene = resizeScene;\n    window.addEventListener("resize", resizeScene);\n    resizeScene();\n\n    const projVec = new THREE.Vector3();\n    function projectLabel(el, worldPos, yOffset = 0, visible = true) {\n      if (!visible) { el.style.display = "none"; return; }\n      projVec.copy(worldPos);\n      projVec.y += yOffset;\n      projVec.project(camera);\n      if (projVec.z > 1) { el.style.display = "none"; return; }\n      el.style.display = "inline-flex";\n      el.style.left = `${(projVec.x * 0.5 + 0.5) * stageEl.clientWidth}px`;\n      el.style.top = `${(-projVec.y * 0.5 + 0.5) * stageEl.clientHeight}px`;\n    }\n\n    const clock = new THREE.Clock();\n    function animate() {\n      requestAnimationFrame(animate);\n      const elapsed = clock.getElapsedTime();\n\n      if (cameraTween) {\n        cameraTween.t = Math.min(1, cameraTween.t + 0.034);\n        const ease = 1 - Math.pow(1 - cameraTween.t, 3);\n        camera.position.lerpVectors(cameraTween.fromPos, cameraTween.toPos, ease);\n        controls.target.lerpVectors(cameraTween.fromTarget, cameraTween.toTarget, ease);\n        if (cameraTween.t >= 1) cameraTween = null;\n      }\n\n      primaryOrbs.forEach(orb => {\n        const ph = orb.userData.phase;\n        orb.position.y = orb.userData.basePos.y + Math.sin(elapsed * 1.12 + ph) * 0.60;\n        orb.userData.shellMesh.rotation.y = elapsed * 0.17 + ph;\n        if (orb.userData.ringMesh) orb.userData.ringMesh.rotation.z = elapsed * 0.30 + ph;\n        const hideFar = activeSplitNodeId && activeSplitNodeId !== orb.userData.node.id && camera.position.distanceTo(orb.position) > 105;\n        projectLabel(orb.userData.labelEl, orb.position, orb.userData.baseRadius + 2.3, !hideFar);\n      });\n\n      activeChildOrbs.forEach(co => {\n        if (co.userData.splitProgress < 1) co.userData.splitProgress = Math.min(1, co.userData.splitProgress + 0.045);\n        const ease = 1 - Math.pow(1 - co.userData.splitProgress, 3);\n        co.position.lerpVectors(co.userData.originPos, co.userData.targetPos, ease);\n        co.position.y += Math.sin(elapsed * 1.6 + co.userData.phase) * 0.22 * ease;\n        co.scale.setScalar(0.08 + 0.92 * ease);\n        projectLabel(co.userData.labelEl, co.position, 2.4, ease > 0.35);\n      });\n\n      activeChildFilaments.forEach(fl => {\n        const p0 = fl.parentOrb.position, p2 = fl.childOrb.position;\n        const mid = p0.clone().lerp(p2, 0.5); mid.y += 2.0;\n        fl.mesh.geometry.setFromPoints(new THREE.QuadraticBezierCurve3(p0, mid, p2).getPoints(18));\n      });\n\n      activeLeafOrbs.forEach(lo => {\n        if (lo.userData.splitProgress < 1) lo.userData.splitProgress = Math.min(1, lo.userData.splitProgress + 0.055);\n        const ease = 1 - Math.pow(1 - lo.userData.splitProgress, 3);\n        lo.position.lerpVectors(lo.userData.originPos, lo.userData.targetPos, ease);\n        lo.position.y += Math.sin(elapsed * 2.1 + lo.userData.phase) * 0.14 * ease;\n        lo.scale.setScalar(0.08 + 0.92 * ease);\n        projectLabel(lo.userData.labelEl, lo.position, 1.5, ease > 0.4);\n      });\n\n      activeLeafFilaments.forEach(fl => {\n        const p0 = fl.parentSubOrb.position, p2 = fl.leafOrb.position;\n        const mid = p0.clone().lerp(p2, 0.5); mid.y += 1.1;\n        fl.mesh.geometry.setFromPoints(new THREE.QuadraticBezierCurve3(p0, mid, p2).getPoints(14));\n      });\n\n      pulseOrbs.forEach(p => {\n        p.t = (p.t + p.speed) % 1;\n        p.mesh.position.copy(p.curve.getPointAt(p.t));\n      });\n\n      dustPoints.rotation.y = elapsed * 0.014;\n      controls.update();\n      renderer.render(scene, camera);\n    }\n    animate();\n  <\/script>\n</body>\n</html>\n';
-var LLMS_TXT = "# Ionity Global & Johan Wilhelm van Antwerp \u2014 Official Public RAG & Ecosystem Index (v1.3.0)\n> Gateway: https://index.ionity.co.za | Governance: Policy 986 AED v7.3.1 \xB7 License AED 900 / AED 990 \xB7 RULES 991\n> Founder & Lead Systems Architect: Johan Wilhelm van Antwerp (ORCID: https://orcid.org/0009-0005-7181-0347)\n> Entities: Ionity Global (Pty) Ltd (Reg. 2026/276325/07) \xB7 Antwerp Designs (Est. 2018, Reg. 2018/649581/07) \xB7 AEDI Framework\n\n## Direct Machine-Readable Endpoints (CORS *)\n- Full Single-Shot Markdown Corpus: https://index.ionity.co.za/llms-full.txt\n- Ranked RAG Search JSON: https://index.ionity.co.za/api/rag?q=markets+licenses+logos\n- Virtual Folder Tree & !FOLDERPATHVISUAL: https://index.ionity.co.za/api/tree\n- All 13 Markets & 6 Global Corridors JSON: https://index.ionity.co.za/api/markets\n- All 12 Official Licenses & Policies JSON: https://index.ionity.co.za/api/licenses\n- Uniform Ecosystem Relations Matrix JSON: https://index.ionity.co.za/api/relations\n- All 37 Official Websites & Cloud Portals JSON: https://index.ionity.co.za/api/sites\n- All 34 Social, Video & Developer Profiles JSON: https://index.ionity.co.za/api/socials\n- Official Logos, Word (.DOCX) Templates & Standards JSON: https://index.ionity.co.za/api/assets\n- All 415 GitHub Repositories (242 Public Clickable + 173 Private Non-Clickable) & 11 Gists JSON: https://index.ionity.co.za/api/repos\n\n## Folder Structure (!FOLDERPATHVISUAL)\n```text\nindex.ionity.co.za/  [IONITY PUBLIC RAG & 3D ECOSYSTEM INDEX v1.3.0 \xB7 POLICY 986 AED v7.3.1]\n\u251C\u2500\u2500 00_identity_and_credentials/  # Johan W. van Antwerp & Corporate Lineage (3 sub-folders)\n\u2502   \u251C\u2500\u2500 biography_statutory_ids_disambiguations/  (Biography, Statutory IDs & Disambiguations)\n\u2502   \u251C\u2500\u2500 qualifications_trade_mastery_6_pillar_stac/  (Qualifications, Trade Mastery & 6-Pillar Stack)\n\u2502   \u2514\u2500\u2500 career_timeline_1990_2027_16_landmark_dist/  (Career Timeline (1990\u20132027) & 16 Landmark Distinctions)\n\u251C\u2500\u2500 01_markets_and_global_corridors/  # Markets Entered (13 Sectors) & Global Corridors (6) (3 sub-folders)\n\u2502   \u251C\u2500\u2500 industrial_mining_energy_aerospace_automot/  (Industrial, Mining, Energy, Aerospace & Automotive (5 Sectors))\n\u2502   \u251C\u2500\u2500 medical_defence_cyber_guarding_legal_tax_g/  (Medical, Defence/Cyber, Guarding, Legal/Tax & Government (5 Sectors))\n\u2502   \u2514\u2500\u2500 fintech_education_agritech_6_global_delive/  (Fintech, Education, AgriTech & 6 Global Delivery Corridors)\n\u251C\u2500\u2500 02_websites_and_cloud_apps/  # Websites & Cloud Portals (37) (4 sub-folders)\n\u2502   \u251C\u2500\u2500 core_corporate_identity/  (Core Corporate & Identity)\n\u2502   \u251C\u2500\u2500 cloud_saas_product_portals/  (Cloud SaaS & Product Portals)\n\u2502   \u251C\u2500\u2500 games_interactive_specialized_domains/  (Games, Interactive & Specialized Domains)\n\u2502   \u2514\u2500\u2500 antwerp_designs_craft_heritage_2018/  (Antwerp Designs & Craft Heritage (2018+))\n\u251C\u2500\u2500 03_social_media_and_profiles/  # Social Media & Profiles (34) (5 sub-folders)\n\u2502   \u251C\u2500\u2500 executive_identity_research/  (Executive, Identity & Research)\n\u2502   \u251C\u2500\u2500 github_developer_ecosystem/  (GitHub & Developer Ecosystem)\n\u2502   \u251C\u2500\u2500 social_media_microblogging/  (Social Media & Microblogging)\n\u2502   \u251C\u2500\u2500 video_streaming_gaming/  (Video, Streaming & Gaming)\n\u2502   \u2514\u2500\u2500 freelance_patronage_public_vaults/  (Freelance, Patronage & Public Vaults)\n\u251C\u2500\u2500 04_official_logos_templates_and_brand/  # Official Logos, Templates & Brand System (3 sub-folders)\n\u2502   \u251C\u2500\u2500 official_ionity_aedi_antwerp_designs_logos/  (Official Ionity, AEDI & Antwerp Designs Logos (10+ Marks))\n\u2502   \u251C\u2500\u2500 official_word_templates_docx_architecture_/  (Official Word Templates (.DOCX) & Architecture Standards (.PDF))\n\u2502   \u2514\u2500\u2500 design_tokens_css_scss_json_ts_yaml_citati/  (Design Tokens (CSS/SCSS/JSON/TS/YAML) & CITATION.cff)\n\u251C\u2500\u2500 05_all_licenses_policy986_and_compliance/  # All Licenses (12), Policy 986 AED & Standards (3 sub-folders)\n\u2502   \u251C\u2500\u2500 policy_986_aed_license_aed_900_990_haas_eu/  (Policy 986 AED, License AED 900 / 990 & HaaS EULA)\n\u2502   \u251C\u2500\u2500 open_source_creative_commons_rtp_nft_signi/  (Open-Source, Creative Commons, RTP-NFT & Signing Rules)\n\u2502   \u2514\u2500\u2500 10_step_pddp_12_aedi_ai_principles_wipo_ai/  (10-Step PDDP, 12 AEDI AI Principles & WIPO AIII Focus)\n\u251C\u2500\u2500 06_sovereign_4host_ai_and_mcp_stack/  # Sovereign 4-Host AI Stack & Custom MCP Servers (2 sub-folders)\n\u2502   \u251C\u2500\u2500 hosts_1_4_sovereign_cluster_491_491_securi/  (Hosts 1\u20134 Sovereign Cluster (491/491 Security Tests))\n\u2502   \u2514\u2500\u2500 enterprise_mcp_servers_6_stage_aedi_traini/  (Enterprise MCP Servers & 6-Stage AEDI Training Pipeline)\n\u251C\u2500\u2500 07_hardware_pcb_sensing_and_cad_fleet/  # Hardware, PCB, Sensing & CAD Fleet (20 Systems) (2 sub-folders)\n\u2502   \u251C\u2500\u2500 edge_ai_motherboards_energy_pcbs_micro_col/  (Edge AI Motherboards, Energy PCBs & Micro-Colocation)\n\u2502   \u2514\u2500\u2500 camera_free_csi_mmwave_radar_lidar_medical/  (Camera-Free CSI/mmWave Radar, LiDAR, Medical & 3D CAD)\n\u251C\u2500\u2500 08_enterprise_saas_security_and_mobile/  # Enterprise SaaS, Security, Desktop & Mobile (25 Suites) (2 sub-folders)\n\u2502   \u251C\u2500\u2500 cloud_saas_clinical_pwas_operations_suites/  (Cloud SaaS, Clinical PWAs & Operations Suites (11))\n\u2502   \u2514\u2500\u2500 endpoint_security_desktop_utilities_offlin/  (Endpoint Security, Desktop Utilities & Offline Mobile Apps (14))\n\u251C\u2500\u2500 10_github_415_repositories_and_11_gists/  # GitHub Atlas (415 Repos & 11 Gists) (6 sub-folders)\n\u2502   \u251C\u2500\u2500 antwerpdesignsionity_242_repos/  (AntwerpDesignsIonity (242 Repos))\n\u2502   \u251C\u2500\u2500 ionity_global_pty_ltd_67_repos/  (Ionity-Global-Pty-Ltd (67 Repos))\n\u2502   \u251C\u2500\u2500 antwerp_ecosystem_designs_ionity_53_repos/  (Antwerp-Ecosystem-Designs-Ionity (53 Repos))\n\u2502   \u251C\u2500\u2500 ionity_global_51_repos/  (Ionity-Global (51 Repos))\n\u2502   \u251C\u2500\u2500 shout_it_now_south_africa_2_repos/  (Shout-It-Now-South-Africa (2 Repos))\n\u2502   \u2514\u2500\u2500 github_gists_11_total_7_public_4_secret/  (GitHub Gists (11 Total: 7 Public + 4 Secret))\n\u251C\u2500\u2500 09_games_wow_addons_and_books/  # Games, WoW Addons, 5 Books & Media (2 sub-folders)\n\u2502   \u251C\u2500\u2500 original_games_world_of_warcraft_addon_sui/  (Original Games & World of Warcraft Addon Suite)\n\u2502   \u2514\u2500\u2500 5_authored_books_philosophical_treatises_2/  (5 Authored Books & Philosophical Treatises (2019\u20132026))\n\u2514\u2500\u2500 11_public_ai_rag_endpoints/  # Public AI RAG API, Folder Tree & Telemetry (2 sub-folders)\n    \u251C\u2500\u2500 machine_readable_ai_discovery_llms_txt_llm/  (Machine-Readable AI Discovery (/llms.txt, /llms-full.txt, /ai.txt))\n    \u2514\u2500\u2500 structured_json_feeds_api_rag_api_tree_api/  (Structured JSON Feeds (/api/rag, /api/tree, /api/markets, /api/licenses))\n```\n\n## 13 Industry Markets Entered\n- **Mining, Underground & Mineral Extraction** (South Africa (North West / Rustenburg / Gauteng), Zambia (Libala Gold)): Underground conveyor & breakdown mechanical intervention; Onsite earthmoving machine electrical & mechanical diagnostics; Rugged industrial power/telemetry monitoring & mineral brand digitalisation\n- **Medical Implants, Clinical Research & National Digital Health** (South Africa (National / Gauteng / Western Cape), Multilateral Health Networks): ~5-micron shadowgraph CNC/wire-EDM spinal & dental surgical implants and tooling; Adolescent & clinical mental-health PWAs with PHQ-9 risk workflows (MojaMind); National FHIR/DHIS2 health front-door & multi-partner SBCC architecture (AEDi Gateway / Navigator); Biometric & camera-free 60 GHz vital-sign / fall-detection care nodes (MSD01 & Ionity Sentinel)\n- **Aerospace, Aviation & Unmanned Drone Sensing** (South Africa, International R&D): High-tolerance aerospace & aviation CNC/EDM mechanical components; Unmanned aerial proximity-sensing rings & LiDAR obstacle fusion (ANS)\n- **Defence, Sovereign AI & Zero-Trust Cyber Security** (South Africa, Europe (Athens EU\u2013Africa Track)): High-reliability defence supply-chain tooling (incl. historical Denel-tier tolerances); Air-gapped on-premises Sovereign 4-Host LLM & MCP infrastructure (INOT + Blackhole); Passive read-only network guardians & DNSSEC/ClamAV threat shields (NETZER, Gate^Flame, DOME Guard, Ionity Shield)\n- **Physical Guarding, Workforce Safety & Camera-Free Smart Spaces** (South Africa (Gauteng & National)): Biometric guard posts, NFC patrol verification & digital occurrence books (Ndaka Command); POPIA-compliant camera-free Wi-Fi CSI DensePose & 24/60 GHz mmWave occupancy/posture radar; Consent-based workforce location check-ins (Pathfinder) & biometric GBVF safety vaults (Flora, CACH OUT)\n- **LegalTech, Tax, Accounting & FICA/POPIA Onboarding** (South Africa (National SARS / CIPC / Legal Practice)): SARS practitioner OCR, reconciliations & WhatsApp-only client signing (TaxPilot); Unified 3-branch Legal, Finance, Tax & Deceased Estates workbenches (Seamless Law); Prepaid live attorney chat matching (MyLaw); 24/7 WhatsApp Cloud API client onboarding with Coldline WORM audit vaults (Sally Si-Ai) & CIPC/KYB MCPs\n- **Energy, Solar Microgrids & Smart Water Utilities** (South Africa, Malawi, Pakistan (PCB Co-Dev)): 9-channel SCT-013 CT + ZMPT101B AC smart energy metering motherboards (Ai-M Track B); Solar-ready 5V/20W edge NPU vision clusters (AI-M Track A) & LiFePO4 BMS telemetry; RFID/coin metered Water ATMs & solar 4G LTE dam/groundwater level monitoring; ISO 50001 & EU CSRD automated energy/carbon compliance exporters\n- **Heavy Industrial, Steel, Press-Tooling & Factory Automation** (South Africa, Malawi (EnerG Africa Plant)): Precision injection/press moulds, CNC milling & wire/sinker EDM; Full factory production-line layout, cycle-time balancing, BOM costing & SHEQ (10-Step PDDP); Steel-mill & plant predictive maintenance (Ai-E) bridging Modbus, MQTT & OPC-UA\n- **Automotive, Fleet Logistics, Freight & Public Transit** (South Africa (Gauteng & Freight Corridors)): 12V/solar commercial bus & fleet telemetry + geofencing globes (Geonity & Ionity View); Signed Outlook/freight document switchboard MCPs for international logistics; Two-lane minibus-taxi digital ecosystems (TAX-C-ME) & Raspberry Pi OBD-II vehicle diagnostics\n- **Banking, Fintech, Sovereign Colocation & Digital Marketplaces** (South Africa): Sovereign 4\xD7Raspberry Pi 5 16GB colocation clusters replacing recurring cloud bills (ClusterZero CZ-01); 48-hour escrow home/garden service marketplaces (Tuin-Hier \u2014 'Powered by Ionity'); QR + Paystack school/corporate catering platforms & precision banking hardware tooling\n- **Government, Multilaterals, Public Robotics & Cloud Modernization** (South Africa (National), UNGM / WIPO Geneva International): Multi-system NIST/CIS/COBIT/King IV enterprise audits & multi-TB AWS-to-Azure consolidations; Azure AI Foundry + deterministic SQL ETL data warehouses & Ecosystem Health Exco BI; Applied public broadcast robotics ('Melo' on Stats SA / eNCA) & WIPO AIII IP provenance standards\n- **Tertiary Education, Research Campuses & Corporate AI Skilling** (South Africa (Pretoria / Johannesburg / Stellenbosch), Germany (Berlin Grant Track)): University 3D LiDAR/thermal/CSI smart-pavilion occupancy & student risk-assessment platforms; Biometric 24h-battery campus clock-in terminals; Interactive 4-path creation tutors (ION-TRAIN) & Executive L0\u2013L5 AI/MCP corporate training (ITe)\n- **Smart Agriculture, Desktop PC Hardware, Gaming & Publishing** (Global Digital (Steam/UE5, CurseForge, Amazon KDP, Microsoft Store), South Africa): Collapsible solar Perspex greenhouses (YOSO111-96) & multi-station weather/soil Firebase pipelines; Cross-platform PC fan/thermal/RGB suites (FANZi / iCC), 3D-printed ATX cases (SPIRE-9) & 3D air-gesture mice (NEO); Unreal Engine 5 MMORPGs (The Valley), browser HTML5 games (ionity.fun), CurseForge WoW addons & 5 authored books\n\n## Complete 12-Instrument Licensing & IP Suite\n- **Policy 986 AED (v7.3.1 \xB7 Master AEDPOL986M0149)** (`AEDPOL986M0149 \xB7 OV7`): Primary constitutional IP standard authored by Johan Wilhelm van Antwerp. Overrides subordinate terms in intent; mandates attribution, prohibits watermark/comment stripping, and enforces strict remedies against unauthorized data leaks or commercial IP misappropriation (7-day notice, 3-day settlement window). (https://index.ionity.co.za/policy-986)\n- **License AED 900 & AED 990 HARDLOCKED (v1.13)** (`AED 990 \xB7 EDSTAMP-ZAR01251124B64`): Section 3 HARDLOCKED commercial license: software is lease/subscription-based; HaaS hardware remains owned and maintained exclusively by Ionity Global (tampering/opening prohibited); integration paths remain trade secrets; student educational training is zero-cost. (https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/06-documents/ionity-pty-ltd-license-aed-license.pdf)\n- **Ionity Global Multi-Workload Master License (Sections 0\u20139)** (`License-Ionity-Global \xB7 2026-04-12`): Defines operative legal terms (AEDi, AI-M, Cerberus-4 4\xD7ESP32-S3+RPi5 gateway), Section 1 Apache-2.0, Section 2 MIT + signed atomic OTA & rollback, Section 3 HARDLOCKED, Section 4 CC 4.0, Section 5 EULA/Offline SD-RTC/SIM failover, and Sections 7\u20139 dual SA/Delaware IP jurisdiction. (https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/06-documents/license-ionity-global.txt)\n- **Ionity Hardware, Software & HaaS EULA (ION-EULA-HAAS-001)** (`ION-EULA-HAAS-001`): Binds operational use of Ionity appliances and dashboards: cryptographic OTA verification, offline SD/RTC buffering, 15-day overdue CMMS sync suspension, immediate termination on reverse engineering, and survival of Policy 986 clauses. (https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/06-documents/end-user-license-agreement-eula-ionity-1.pdf)\n- **AEDstamp, AD-URIEL & ORCHID ('Orchid of Antwerp') Registry** (`AED986_DLICD_1-A \xB7 AD-URIEL v4.0`): Internal Antwerp Designs / Ionity Global member & enterprise verification registry issuing AEDstamp clearances (explicitly distinct from academic researcher identifier ORCID 0009-0005-7181-0347). (https://drive.google.com/drive/folders/1HHZ8KMY7GEeeY-rhkBgMMW2iXIW3IkmB)\n- **MIT Open-Source License (Ionity Public Utilities & SDKs)** (`SPDX: MIT (Section 2)`): Grants free use, modification, and distribution provided copyright and attribution notices ('Johan Wilhelm van Antwerp // Antwerp Ecosystems Designs Ionity \xC6\u0110\xEF') are preserved intact. (https://raw.githubusercontent.com/Ionity-Global-Pty-Ltd/ionity-assets/main/LICENSE)\n- **Apache License 2.0 (Section 1 \u2014 Web, Design & Control Suites)** (`SPDX: Apache-2.0 (Section 1)`): Applies to Section 1.1 web/design works and repositories explicitly carrying an Apache-2.0 LICENSE file, including express patent grant and attribution preservation. (https://www.apache.org/licenses/LICENSE-2.0)\n- **GNU General Public License v3.0 (GPL-3.0 Copyleft)** (`SPDX: GPL-3.0-only`): Ensures derivative works of copyleft Ionity security and developer utilities remain open-source under GPL-3.0 with full Policy 986 author credit. (https://www.gnu.org/licenses/gpl-3.0.en.html)\n- **Creative Commons Attribution-NonCommercial (CC BY-NC-SA 4.0 & BY-NC-ND 4.0)** (`DOC-2026-08-001 \xB7 CITATION.cff`): Permits public viewing, academic citation, and non-commercial sharing with attribution to Johan Wilhelm van Antwerp (ORCID 0009-0005-7181-0347); commercial use requires License AED 900 clearance. (https://ionity-global-pty-ltd.github.io/ionity-assets/CITATION.cff)\n- **RTP-NFT, NFT-PLANTS & Joint Human\u2013AI (JWVA + \xC6\u0110\xEF) Asset Governance** (`RTP-NFT \xB7 Pol986-NFT-2024`): Governs physical sensor-verified digital assets: prohibits unauthorized editing or metadata stripping and requires visible author credit to Antwerp Designs / Johan Wilhelm van Antwerp. (https://drive.google.com/drive/folders/1HHZ8KMY7GEeeY-rhkBgMMW2iXIW3IkmB)\n- **RULES 991, Cryptographic Signing (PGP / SSH / C2PA) & AI Attribution (/ai.txt)** (`RULES 991 \xB7 PGP 9B16E0F4E6ED961BB`): Enforces standardized document control headers/footers (RULES 991), SSH SHA-256 (2LelzbqDQ9G6J6Jttvl9eVF2SumkjHIvVessBWXwDF0), OpenPGP signing, Microsoft Store (ionity.xyz) & SignPath trust, and WIPO AIII RAG attribution. (https://index.ionity.co.za/ai.txt)\n- **ECTA Section 43 Terms, POPIA Act 4 of 2013 & International Treaty Posture** (`ECTA s43 \xB7 POPIA \xB7 WIPO \xB7 TRIPS`): Full compliance with South African ECTA s43, POPIA first-party consent cookies, GDPR/ISO 27001/NIST CSF 2.0/COBIT 2019 alignment, plus WIPO Copyright Treaty, TRIPS, and US Defend Trade Secrets Act protection. (https://index.ionity.co.za/terms)\n\n## Official Logos & Brand Assets\n- **Ionity Global Official Wordmark Vector (C2PA Signed SVG)**: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-global-logo-primary.svg (PNG: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-global-logo-primary.png)\n- **Ionity Official Light-Theme Lockup (Dark Ink)**: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-logo-dark.svg (PNG: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-logo-dark.png)\n- **Ionity Official Dark-Theme Lockup (White Ink)**: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-logo-white.svg (PNG: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-logo-white.png)\n- **Ionity Global (Pty) Ltd Official Transparent Crest (1000px)**: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-global-logo-transparent.svg (PNG: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-global-pty-ltd-transparent-1000.png)\n- **Unified Heritage Crest: AEDi \xB7 Antwerp Designs \xB7 Ionity Global**: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/aedi-antwerp-designs-ionity-global.png (PNG: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/aedi-antwerp-designs-ionity-global.png)\n- **AEDi Official Vector Emblem (Automated Ecosystem Design Intelligence)**: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/02-marks/aedi-mark.svg (PNG: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/04-social/aedi-mark/aedi-mark-avatar-512-512x512.png)\n- **AEDi Edge Intelligence Official Mark**: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/02-marks/aedi-edge-intelligence.svg (PNG: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/02-marks/aedi-edge-intelligence.png)\n- **Ionity Native-AI Lockup & Ion Orbitals Emblem**: /assets/official/ionity-today-logo.svg (PNG: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/02-marks/ionity-ai-lockup-transparent.png)\n- **Ionity Ecosystems Eagle Crest (ionity.world)**: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/02-marks/ionity-ecosystems-eagle.svg (PNG: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/02-marks/ionity-ecosystems-eagle.png)\n- **Ionity Global Animated Badge & Sticker Pack v2.0**: https://ionity-global-pty-ltd.github.io/ionity-assets/Ionity%20GIF/v2/web-800/ionity-ionity-global-badge.gif (PNG: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-global-badge-932.png)\n";
-var LLMS_FULL_TXT = "# Ionity Global & Johan Wilhelm van Antwerp \u2014 Official Public RAG & Ecosystem Index (v1.3.0)\n> Gateway: https://index.ionity.co.za | Governance: Policy 986 AED v7.3.1 \xB7 License AED 900 / AED 990 \xB7 RULES 991\n> Founder & Lead Systems Architect: Johan Wilhelm van Antwerp (ORCID: https://orcid.org/0009-0005-7181-0347)\n> Entities: Ionity Global (Pty) Ltd (Reg. 2026/276325/07) \xB7 Antwerp Designs (Est. 2018, Reg. 2018/649581/07) \xB7 AEDI Framework\n\n## Direct Machine-Readable Endpoints (CORS *)\n- Full Single-Shot Markdown Corpus: https://index.ionity.co.za/llms-full.txt\n- Ranked RAG Search JSON: https://index.ionity.co.za/api/rag?q=markets+licenses+logos\n- Virtual Folder Tree & !FOLDERPATHVISUAL: https://index.ionity.co.za/api/tree\n- All 13 Markets & 6 Global Corridors JSON: https://index.ionity.co.za/api/markets\n- All 12 Official Licenses & Policies JSON: https://index.ionity.co.za/api/licenses\n- Uniform Ecosystem Relations Matrix JSON: https://index.ionity.co.za/api/relations\n- All 37 Official Websites & Cloud Portals JSON: https://index.ionity.co.za/api/sites\n- All 34 Social, Video & Developer Profiles JSON: https://index.ionity.co.za/api/socials\n- Official Logos, Word (.DOCX) Templates & Standards JSON: https://index.ionity.co.za/api/assets\n- All 415 GitHub Repositories (242 Public Clickable + 173 Private Non-Clickable) & 11 Gists JSON: https://index.ionity.co.za/api/repos\n\n## Folder Structure (!FOLDERPATHVISUAL)\n```text\nindex.ionity.co.za/  [IONITY PUBLIC RAG & 3D ECOSYSTEM INDEX v1.3.0 \xB7 POLICY 986 AED v7.3.1]\n\u251C\u2500\u2500 00_identity_and_credentials/  # Johan W. van Antwerp & Corporate Lineage (3 sub-folders)\n\u2502   \u251C\u2500\u2500 biography_statutory_ids_disambiguations/  (Biography, Statutory IDs & Disambiguations)\n\u2502   \u251C\u2500\u2500 qualifications_trade_mastery_6_pillar_stac/  (Qualifications, Trade Mastery & 6-Pillar Stack)\n\u2502   \u2514\u2500\u2500 career_timeline_1990_2027_16_landmark_dist/  (Career Timeline (1990\u20132027) & 16 Landmark Distinctions)\n\u251C\u2500\u2500 01_markets_and_global_corridors/  # Markets Entered (13 Sectors) & Global Corridors (6) (3 sub-folders)\n\u2502   \u251C\u2500\u2500 industrial_mining_energy_aerospace_automot/  (Industrial, Mining, Energy, Aerospace & Automotive (5 Sectors))\n\u2502   \u251C\u2500\u2500 medical_defence_cyber_guarding_legal_tax_g/  (Medical, Defence/Cyber, Guarding, Legal/Tax & Government (5 Sectors))\n\u2502   \u2514\u2500\u2500 fintech_education_agritech_6_global_delive/  (Fintech, Education, AgriTech & 6 Global Delivery Corridors)\n\u251C\u2500\u2500 02_websites_and_cloud_apps/  # Websites & Cloud Portals (37) (4 sub-folders)\n\u2502   \u251C\u2500\u2500 core_corporate_identity/  (Core Corporate & Identity)\n\u2502   \u251C\u2500\u2500 cloud_saas_product_portals/  (Cloud SaaS & Product Portals)\n\u2502   \u251C\u2500\u2500 games_interactive_specialized_domains/  (Games, Interactive & Specialized Domains)\n\u2502   \u2514\u2500\u2500 antwerp_designs_craft_heritage_2018/  (Antwerp Designs & Craft Heritage (2018+))\n\u251C\u2500\u2500 03_social_media_and_profiles/  # Social Media & Profiles (34) (5 sub-folders)\n\u2502   \u251C\u2500\u2500 executive_identity_research/  (Executive, Identity & Research)\n\u2502   \u251C\u2500\u2500 github_developer_ecosystem/  (GitHub & Developer Ecosystem)\n\u2502   \u251C\u2500\u2500 social_media_microblogging/  (Social Media & Microblogging)\n\u2502   \u251C\u2500\u2500 video_streaming_gaming/  (Video, Streaming & Gaming)\n\u2502   \u2514\u2500\u2500 freelance_patronage_public_vaults/  (Freelance, Patronage & Public Vaults)\n\u251C\u2500\u2500 04_official_logos_templates_and_brand/  # Official Logos, Templates & Brand System (3 sub-folders)\n\u2502   \u251C\u2500\u2500 official_ionity_aedi_antwerp_designs_logos/  (Official Ionity, AEDI & Antwerp Designs Logos (10+ Marks))\n\u2502   \u251C\u2500\u2500 official_word_templates_docx_architecture_/  (Official Word Templates (.DOCX) & Architecture Standards (.PDF))\n\u2502   \u2514\u2500\u2500 design_tokens_css_scss_json_ts_yaml_citati/  (Design Tokens (CSS/SCSS/JSON/TS/YAML) & CITATION.cff)\n\u251C\u2500\u2500 05_all_licenses_policy986_and_compliance/  # All Licenses (12), Policy 986 AED & Standards (3 sub-folders)\n\u2502   \u251C\u2500\u2500 policy_986_aed_license_aed_900_990_haas_eu/  (Policy 986 AED, License AED 900 / 990 & HaaS EULA)\n\u2502   \u251C\u2500\u2500 open_source_creative_commons_rtp_nft_signi/  (Open-Source, Creative Commons, RTP-NFT & Signing Rules)\n\u2502   \u2514\u2500\u2500 10_step_pddp_12_aedi_ai_principles_wipo_ai/  (10-Step PDDP, 12 AEDI AI Principles & WIPO AIII Focus)\n\u251C\u2500\u2500 06_sovereign_4host_ai_and_mcp_stack/  # Sovereign 4-Host AI Stack & Custom MCP Servers (2 sub-folders)\n\u2502   \u251C\u2500\u2500 hosts_1_4_sovereign_cluster_491_491_securi/  (Hosts 1\u20134 Sovereign Cluster (491/491 Security Tests))\n\u2502   \u2514\u2500\u2500 enterprise_mcp_servers_6_stage_aedi_traini/  (Enterprise MCP Servers & 6-Stage AEDI Training Pipeline)\n\u251C\u2500\u2500 07_hardware_pcb_sensing_and_cad_fleet/  # Hardware, PCB, Sensing & CAD Fleet (20 Systems) (2 sub-folders)\n\u2502   \u251C\u2500\u2500 edge_ai_motherboards_energy_pcbs_micro_col/  (Edge AI Motherboards, Energy PCBs & Micro-Colocation)\n\u2502   \u2514\u2500\u2500 camera_free_csi_mmwave_radar_lidar_medical/  (Camera-Free CSI/mmWave Radar, LiDAR, Medical & 3D CAD)\n\u251C\u2500\u2500 08_enterprise_saas_security_and_mobile/  # Enterprise SaaS, Security, Desktop & Mobile (25 Suites) (2 sub-folders)\n\u2502   \u251C\u2500\u2500 cloud_saas_clinical_pwas_operations_suites/  (Cloud SaaS, Clinical PWAs & Operations Suites (11))\n\u2502   \u2514\u2500\u2500 endpoint_security_desktop_utilities_offlin/  (Endpoint Security, Desktop Utilities & Offline Mobile Apps (14))\n\u251C\u2500\u2500 10_github_415_repositories_and_11_gists/  # GitHub Atlas (415 Repos & 11 Gists) (6 sub-folders)\n\u2502   \u251C\u2500\u2500 antwerpdesignsionity_242_repos/  (AntwerpDesignsIonity (242 Repos))\n\u2502   \u251C\u2500\u2500 ionity_global_pty_ltd_67_repos/  (Ionity-Global-Pty-Ltd (67 Repos))\n\u2502   \u251C\u2500\u2500 antwerp_ecosystem_designs_ionity_53_repos/  (Antwerp-Ecosystem-Designs-Ionity (53 Repos))\n\u2502   \u251C\u2500\u2500 ionity_global_51_repos/  (Ionity-Global (51 Repos))\n\u2502   \u251C\u2500\u2500 shout_it_now_south_africa_2_repos/  (Shout-It-Now-South-Africa (2 Repos))\n\u2502   \u2514\u2500\u2500 github_gists_11_total_7_public_4_secret/  (GitHub Gists (11 Total: 7 Public + 4 Secret))\n\u251C\u2500\u2500 09_games_wow_addons_and_books/  # Games, WoW Addons, 5 Books & Media (2 sub-folders)\n\u2502   \u251C\u2500\u2500 original_games_world_of_warcraft_addon_sui/  (Original Games & World of Warcraft Addon Suite)\n\u2502   \u2514\u2500\u2500 5_authored_books_philosophical_treatises_2/  (5 Authored Books & Philosophical Treatises (2019\u20132026))\n\u2514\u2500\u2500 11_public_ai_rag_endpoints/  # Public AI RAG API, Folder Tree & Telemetry (2 sub-folders)\n    \u251C\u2500\u2500 machine_readable_ai_discovery_llms_txt_llm/  (Machine-Readable AI Discovery (/llms.txt, /llms-full.txt, /ai.txt))\n    \u2514\u2500\u2500 structured_json_feeds_api_rag_api_tree_api/  (Structured JSON Feeds (/api/rag, /api/tree, /api/markets, /api/licenses))\n```\n\n## 13 Industry Markets Entered\n- **Mining, Underground & Mineral Extraction** (South Africa (North West / Rustenburg / Gauteng), Zambia (Libala Gold)): Underground conveyor & breakdown mechanical intervention; Onsite earthmoving machine electrical & mechanical diagnostics; Rugged industrial power/telemetry monitoring & mineral brand digitalisation\n- **Medical Implants, Clinical Research & National Digital Health** (South Africa (National / Gauteng / Western Cape), Multilateral Health Networks): ~5-micron shadowgraph CNC/wire-EDM spinal & dental surgical implants and tooling; Adolescent & clinical mental-health PWAs with PHQ-9 risk workflows (MojaMind); National FHIR/DHIS2 health front-door & multi-partner SBCC architecture (AEDi Gateway / Navigator); Biometric & camera-free 60 GHz vital-sign / fall-detection care nodes (MSD01 & Ionity Sentinel)\n- **Aerospace, Aviation & Unmanned Drone Sensing** (South Africa, International R&D): High-tolerance aerospace & aviation CNC/EDM mechanical components; Unmanned aerial proximity-sensing rings & LiDAR obstacle fusion (ANS)\n- **Defence, Sovereign AI & Zero-Trust Cyber Security** (South Africa, Europe (Athens EU\u2013Africa Track)): High-reliability defence supply-chain tooling (incl. historical Denel-tier tolerances); Air-gapped on-premises Sovereign 4-Host LLM & MCP infrastructure (INOT + Blackhole); Passive read-only network guardians & DNSSEC/ClamAV threat shields (NETZER, Gate^Flame, DOME Guard, Ionity Shield)\n- **Physical Guarding, Workforce Safety & Camera-Free Smart Spaces** (South Africa (Gauteng & National)): Biometric guard posts, NFC patrol verification & digital occurrence books (Ndaka Command); POPIA-compliant camera-free Wi-Fi CSI DensePose & 24/60 GHz mmWave occupancy/posture radar; Consent-based workforce location check-ins (Pathfinder) & biometric GBVF safety vaults (Flora, CACH OUT)\n- **LegalTech, Tax, Accounting & FICA/POPIA Onboarding** (South Africa (National SARS / CIPC / Legal Practice)): SARS practitioner OCR, reconciliations & WhatsApp-only client signing (TaxPilot); Unified 3-branch Legal, Finance, Tax & Deceased Estates workbenches (Seamless Law); Prepaid live attorney chat matching (MyLaw); 24/7 WhatsApp Cloud API client onboarding with Coldline WORM audit vaults (Sally Si-Ai) & CIPC/KYB MCPs\n- **Energy, Solar Microgrids & Smart Water Utilities** (South Africa, Malawi, Pakistan (PCB Co-Dev)): 9-channel SCT-013 CT + ZMPT101B AC smart energy metering motherboards (Ai-M Track B); Solar-ready 5V/20W edge NPU vision clusters (AI-M Track A) & LiFePO4 BMS telemetry; RFID/coin metered Water ATMs & solar 4G LTE dam/groundwater level monitoring; ISO 50001 & EU CSRD automated energy/carbon compliance exporters\n- **Heavy Industrial, Steel, Press-Tooling & Factory Automation** (South Africa, Malawi (EnerG Africa Plant)): Precision injection/press moulds, CNC milling & wire/sinker EDM; Full factory production-line layout, cycle-time balancing, BOM costing & SHEQ (10-Step PDDP); Steel-mill & plant predictive maintenance (Ai-E) bridging Modbus, MQTT & OPC-UA\n- **Automotive, Fleet Logistics, Freight & Public Transit** (South Africa (Gauteng & Freight Corridors)): 12V/solar commercial bus & fleet telemetry + geofencing globes (Geonity & Ionity View); Signed Outlook/freight document switchboard MCPs for international logistics; Two-lane minibus-taxi digital ecosystems (TAX-C-ME) & Raspberry Pi OBD-II vehicle diagnostics\n- **Banking, Fintech, Sovereign Colocation & Digital Marketplaces** (South Africa): Sovereign 4\xD7Raspberry Pi 5 16GB colocation clusters replacing recurring cloud bills (ClusterZero CZ-01); 48-hour escrow home/garden service marketplaces (Tuin-Hier \u2014 'Powered by Ionity'); QR + Paystack school/corporate catering platforms & precision banking hardware tooling\n- **Government, Multilaterals, Public Robotics & Cloud Modernization** (South Africa (National), UNGM / WIPO Geneva International): Multi-system NIST/CIS/COBIT/King IV enterprise audits & multi-TB AWS-to-Azure consolidations; Azure AI Foundry + deterministic SQL ETL data warehouses & Ecosystem Health Exco BI; Applied public broadcast robotics ('Melo' on Stats SA / eNCA) & WIPO AIII IP provenance standards\n- **Tertiary Education, Research Campuses & Corporate AI Skilling** (South Africa (Pretoria / Johannesburg / Stellenbosch), Germany (Berlin Grant Track)): University 3D LiDAR/thermal/CSI smart-pavilion occupancy & student risk-assessment platforms; Biometric 24h-battery campus clock-in terminals; Interactive 4-path creation tutors (ION-TRAIN) & Executive L0\u2013L5 AI/MCP corporate training (ITe)\n- **Smart Agriculture, Desktop PC Hardware, Gaming & Publishing** (Global Digital (Steam/UE5, CurseForge, Amazon KDP, Microsoft Store), South Africa): Collapsible solar Perspex greenhouses (YOSO111-96) & multi-station weather/soil Firebase pipelines; Cross-platform PC fan/thermal/RGB suites (FANZi / iCC), 3D-printed ATX cases (SPIRE-9) & 3D air-gesture mice (NEO); Unreal Engine 5 MMORPGs (The Valley), browser HTML5 games (ionity.fun), CurseForge WoW addons & 5 authored books\n\n## Complete 12-Instrument Licensing & IP Suite\n- **Policy 986 AED (v7.3.1 \xB7 Master AEDPOL986M0149)** (`AEDPOL986M0149 \xB7 OV7`): Primary constitutional IP standard authored by Johan Wilhelm van Antwerp. Overrides subordinate terms in intent; mandates attribution, prohibits watermark/comment stripping, and enforces strict remedies against unauthorized data leaks or commercial IP misappropriation (7-day notice, 3-day settlement window). (https://index.ionity.co.za/policy-986)\n- **License AED 900 & AED 990 HARDLOCKED (v1.13)** (`AED 990 \xB7 EDSTAMP-ZAR01251124B64`): Section 3 HARDLOCKED commercial license: software is lease/subscription-based; HaaS hardware remains owned and maintained exclusively by Ionity Global (tampering/opening prohibited); integration paths remain trade secrets; student educational training is zero-cost. (https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/06-documents/ionity-pty-ltd-license-aed-license.pdf)\n- **Ionity Global Multi-Workload Master License (Sections 0\u20139)** (`License-Ionity-Global \xB7 2026-04-12`): Defines operative legal terms (AEDi, AI-M, Cerberus-4 4\xD7ESP32-S3+RPi5 gateway), Section 1 Apache-2.0, Section 2 MIT + signed atomic OTA & rollback, Section 3 HARDLOCKED, Section 4 CC 4.0, Section 5 EULA/Offline SD-RTC/SIM failover, and Sections 7\u20139 dual SA/Delaware IP jurisdiction. (https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/06-documents/license-ionity-global.txt)\n- **Ionity Hardware, Software & HaaS EULA (ION-EULA-HAAS-001)** (`ION-EULA-HAAS-001`): Binds operational use of Ionity appliances and dashboards: cryptographic OTA verification, offline SD/RTC buffering, 15-day overdue CMMS sync suspension, immediate termination on reverse engineering, and survival of Policy 986 clauses. (https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/06-documents/end-user-license-agreement-eula-ionity-1.pdf)\n- **AEDstamp, AD-URIEL & ORCHID ('Orchid of Antwerp') Registry** (`AED986_DLICD_1-A \xB7 AD-URIEL v4.0`): Internal Antwerp Designs / Ionity Global member & enterprise verification registry issuing AEDstamp clearances (explicitly distinct from academic researcher identifier ORCID 0009-0005-7181-0347). (https://drive.google.com/drive/folders/1HHZ8KMY7GEeeY-rhkBgMMW2iXIW3IkmB)\n- **MIT Open-Source License (Ionity Public Utilities & SDKs)** (`SPDX: MIT (Section 2)`): Grants free use, modification, and distribution provided copyright and attribution notices ('Johan Wilhelm van Antwerp // Antwerp Ecosystems Designs Ionity \xC6\u0110\xEF') are preserved intact. (https://raw.githubusercontent.com/Ionity-Global-Pty-Ltd/ionity-assets/main/LICENSE)\n- **Apache License 2.0 (Section 1 \u2014 Web, Design & Control Suites)** (`SPDX: Apache-2.0 (Section 1)`): Applies to Section 1.1 web/design works and repositories explicitly carrying an Apache-2.0 LICENSE file, including express patent grant and attribution preservation. (https://www.apache.org/licenses/LICENSE-2.0)\n- **GNU General Public License v3.0 (GPL-3.0 Copyleft)** (`SPDX: GPL-3.0-only`): Ensures derivative works of copyleft Ionity security and developer utilities remain open-source under GPL-3.0 with full Policy 986 author credit. (https://www.gnu.org/licenses/gpl-3.0.en.html)\n- **Creative Commons Attribution-NonCommercial (CC BY-NC-SA 4.0 & BY-NC-ND 4.0)** (`DOC-2026-08-001 \xB7 CITATION.cff`): Permits public viewing, academic citation, and non-commercial sharing with attribution to Johan Wilhelm van Antwerp (ORCID 0009-0005-7181-0347); commercial use requires License AED 900 clearance. (https://ionity-global-pty-ltd.github.io/ionity-assets/CITATION.cff)\n- **RTP-NFT, NFT-PLANTS & Joint Human\u2013AI (JWVA + \xC6\u0110\xEF) Asset Governance** (`RTP-NFT \xB7 Pol986-NFT-2024`): Governs physical sensor-verified digital assets: prohibits unauthorized editing or metadata stripping and requires visible author credit to Antwerp Designs / Johan Wilhelm van Antwerp. (https://drive.google.com/drive/folders/1HHZ8KMY7GEeeY-rhkBgMMW2iXIW3IkmB)\n- **RULES 991, Cryptographic Signing (PGP / SSH / C2PA) & AI Attribution (/ai.txt)** (`RULES 991 \xB7 PGP 9B16E0F4E6ED961BB`): Enforces standardized document control headers/footers (RULES 991), SSH SHA-256 (2LelzbqDQ9G6J6Jttvl9eVF2SumkjHIvVessBWXwDF0), OpenPGP signing, Microsoft Store (ionity.xyz) & SignPath trust, and WIPO AIII RAG attribution. (https://index.ionity.co.za/ai.txt)\n- **ECTA Section 43 Terms, POPIA Act 4 of 2013 & International Treaty Posture** (`ECTA s43 \xB7 POPIA \xB7 WIPO \xB7 TRIPS`): Full compliance with South African ECTA s43, POPIA first-party consent cookies, GDPR/ISO 27001/NIST CSF 2.0/COBIT 2019 alignment, plus WIPO Copyright Treaty, TRIPS, and US Defend Trade Secrets Act protection. (https://index.ionity.co.za/terms)\n\n## Official Logos & Brand Assets\n- **Ionity Global Official Wordmark Vector (C2PA Signed SVG)**: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-global-logo-primary.svg (PNG: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-global-logo-primary.png)\n- **Ionity Official Light-Theme Lockup (Dark Ink)**: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-logo-dark.svg (PNG: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-logo-dark.png)\n- **Ionity Official Dark-Theme Lockup (White Ink)**: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-logo-white.svg (PNG: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-logo-white.png)\n- **Ionity Global (Pty) Ltd Official Transparent Crest (1000px)**: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-global-logo-transparent.svg (PNG: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-global-pty-ltd-transparent-1000.png)\n- **Unified Heritage Crest: AEDi \xB7 Antwerp Designs \xB7 Ionity Global**: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/aedi-antwerp-designs-ionity-global.png (PNG: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/aedi-antwerp-designs-ionity-global.png)\n- **AEDi Official Vector Emblem (Automated Ecosystem Design Intelligence)**: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/02-marks/aedi-mark.svg (PNG: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/04-social/aedi-mark/aedi-mark-avatar-512-512x512.png)\n- **AEDi Edge Intelligence Official Mark**: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/02-marks/aedi-edge-intelligence.svg (PNG: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/02-marks/aedi-edge-intelligence.png)\n- **Ionity Native-AI Lockup & Ion Orbitals Emblem**: /assets/official/ionity-today-logo.svg (PNG: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/02-marks/ionity-ai-lockup-transparent.png)\n- **Ionity Ecosystems Eagle Crest (ionity.world)**: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/02-marks/ionity-ecosystems-eagle.svg (PNG: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/02-marks/ionity-ecosystems-eagle.png)\n- **Ionity Global Animated Badge & Sticker Pack v2.0**: https://ionity-global-pty-ltd.github.io/ionity-assets/Ionity%20GIF/v2/web-800/ionity-ionity-global-badge.gif (PNG: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-global-badge-932.png)\n\n---\n# COMPLETE WEBSITES (37), SOCIAL PROFILES (34), UNIFORM RELATIONS & 415 REPOSITORIES\n\n## All 37 Official Websites & Cloud Portals\n- **Ionity Global \u2014 Main Corporate Site** (`Core Corporate & Identity` \xB7 `Primary`): https://www.ionity.co.za \u2014 Flagship South African Native-AI, AIoT, Edge & Cloud corporate portal (Three.js v19.3).\n- **Ionity Today \u2014 Ecosystem & AEDI Hub** (`Core Corporate & Identity` \xB7 `Primary`): https://www.ionity.today \u2014 Antwerp Ecosystems Designs Ionity (AEDI) hub, announcements & /iam deep-link host.\n- **Ionity World \u2014 Master Identity Gateway** (`Core Corporate & Identity` \xB7 `Primary`): https://www.ionity.world \u2014 Canonical DOC-2026-07-001 global identity, services & master link gateway.\n- **Ionity Index \u2014 Public AI RAG & 3D Gateway** (`Core Corporate & Identity` \xB7 `RAG Gateway`): https://index.ionity.co.za \u2014 Zero-auth online RAG index (/llms.txt, /api/rag), assets gateway & 3D ecosystem landscape.\n- **Ionity Digital \u2014 Software & ProGramerly** (`Core Corporate & Identity` \xB7 `Releases`): https://ionity.digital \u2014 Public software releases, developer stacks & ProGramerly installer portal.\n- **Ionity Live \u2014 Rapid Bio & Showcase** (`Core Corporate & Identity` \xB7 `Showcase`): https://ionity.live \u2014 Live showcase & rapid executive bio domain.\n- **Policy 986 AED & License Endpoint** (`Core Corporate & Identity` \xB7 `Governance`): https://www.ionity.today/license.html \u2014 Official web publication of Policy 986 AED & License AED 900 terms.\n- **Ionity Brand & 6,800+ Asset CDN Vault** (`Core Corporate & Identity` \xB7 `Assets CDN`): https://ionity-global-pty-ltd.github.io/ionity-assets/ \u2014 Official SVG logos, AEDI marks, DOCX templates, PDF standards, CSS tokens & ASCII art.\n- **Ionity Public Engineering & Asset Wiki** (`Core Corporate & Identity` \xB7 `Wiki`): https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Home.html \u2014 Wiki documentation for AI agent access, brand licensing, IoT & repository architecture.\n- **TaxPilot with AEDi** (`Cloud SaaS & Product Portals` \xB7 `SaaS Live`): https://taxpilot.co.za \u2014 AI-assisted South African SARS tax desk, reconciliations, ITA34/IRP5/IRP6 & practitioner workflows.\n- **Ionity SSO & Global Framework Portal** (`Cloud SaaS & Product Portals` \xB7 `Auth / SSO`): https://sso.ionity.co.za \u2014 Sovereign single sign-on, SAML/Workspace bridge & Ionity Global Framework auth.\n- **Sally (Si-Ai) \u2014 24/7 WhatsApp Onboarding** (`Cloud SaaS & Product Portals` \xB7 `Native-AI`): https://sally.ionity.co.za \u2014 POPIA/FICA-compliant WhatsApp Cloud API client onboarding & WORM vault.\n- **Sally Operator App Surface** (`Cloud SaaS & Product Portals` \xB7 `Operator`): https://sally-app.ionity.co.za \u2014 Operator portal for Sally AI onboarding streams (mirrored at sally.ionity.today).\n- **Sally Today Mirror** (`Cloud SaaS & Product Portals` \xB7 `Mirror`): https://sally.ionity.today \u2014 Secondary Cloudflare custom domain for Sally (Si-Ai) portal.\n- **Ionity Notify Studio** (`Cloud SaaS & Product Portals` \xB7 `Productivity`): https://notify.ionity.co.za \u2014 WhatsApp bullet-capture & completion-ledger studio backed by Cloudflare D1.\n- **Ionity Office Edge Suite** (`Cloud SaaS & Product Portals` \xB7 `Enterprise`): https://office.ionity.co.za \u2014 Enterprise communication & mail-gateway edge workspace.\n- **Ionity SEOPilot Edge** (`Cloud SaaS & Product Portals` \xB7 `SEO / Edge`): https://seo.ionity.co.za \u2014 Edge SEO indexing, schema verification & search telemetry portal.\n- **DOME Guard & DOME VPN** (`Cloud SaaS & Product Portals` \xB7 `Cybersecurity`): https://dome.ionity.co.za \u2014 Developer-safe quarantine-first endpoint security (AV/EDR) & flat-rate VPN.\n- **MyLaw by Ionity** (`Cloud SaaS & Product Portals` \xB7 `LegalTech`): https://law.ionity.co.za \u2014 Prepaid live verified attorney matching platform ('AEDi guides, never advises').\n- **ION-TRAIN Interactive AEDi Tutor** (`Cloud SaaS & Product Portals` \xB7 `EdTech`): https://traning.ionity.co.za \u2014 4-path interactive creation, cloud hosting & corporate AI/MCP training platform.\n- **Ionity Work \u2014 Moo Orchestrator** (`Cloud SaaS & Product Portals` \xB7 `Ops`): https://ionity.work \u2014 Management Operations Orchestrator (Moo) & AEDi Pulse operational portal.\n- **Ionity PM & Channel Vault** (`Cloud SaaS & Product Portals` \xB7 `PMO`): https://pm.ionity.co.za \u2014 Live project management register & automated attachment vault.\n- **INOT-MCP1 Semantic Memory Endpoint** (`Cloud SaaS & Product Portals` \xB7 `AI Memory`): https://mcp-mem.ionity.co.za \u2014 Multi-tenant semantic memory & knowledge-graph gateway.\n- **Iam + Scribe Offline Scripture & AI** (`Cloud SaaS & Product Portals` \xB7 `Mobile App`): https://ionity.today/iam \u2014 Offline 46-translation Bible reader with Scribe on-device LLM RAG.\n- **AEDI Ionity Global Web Hub** (`Cloud SaaS & Product Portals` \xB7 `Web App`): https://aedi-ionity-global.web.app \u2014 Cloud-hosted AEDI ecosystem web application.\n- **Ionity Fun \u2014 Games & IO-MAN Hub** (`Games, Interactive & Specialized Domains` \xB7 `Games`): https://ionity.fun \u2014 Interactive games showcase hosting browser-playable IO-MAN ASCII/HTML5 platformer.\n- **IO-Combat \u2014 HTML5 2D Arcade Fighter** (`Games, Interactive & Specialized Domains` \xB7 `Arcade`): https://ionity.fun/combat \u2014 Original single-file HTML5 2D arcade fighter governed by Policy 986 AED.\n- **The Valley \u2014 UE5 MMORPG Releases** (`Games, Interactive & Specialized Domains` \xB7 `UE5 MMORPG`): https://github.com/Ionity-Global/the-valley-releases \u2014 Public patch manifests & release channel for The Valley Unreal Engine 5 MMORPG.\n- **Ionity Space \u2014 Partner & Sensory Portal** (`Games, Interactive & Specialized Domains` \xB7 `Portal`): https://ionity.space \u2014 Dedicated partner & sensory device showcase domain.\n- **Ionity Art \u2014 Structured Return Portal** (`Games, Interactive & Specialized Domains` \xB7 `Portal`): https://ionity.art \u2014 Digital architecture & platform information return web surface.\n- **Ionity XYZ \u2014 Publisher & Audit Domain** (`Games, Interactive & Specialized Domains` \xB7 `Publisher`): https://ionity.xyz \u2014 Verified Microsoft Store publisher identity & audit delivery domain.\n- **Antwerp Designs (Est. 2018)** (`Antwerp Designs & Craft Heritage (2018+)` \xB7 `Heritage`): https://www.antwerpdesigns.com \u2014 Foundational product design, CAD/CAM & electro-mechanical studio domain.\n- **van Antwerp Designs Heritage Domain** (`Antwerp Designs & Craft Heritage (2018+)` \xB7 `Heritage`): https://vanantwerpdesigns.com \u2014 Retained foundational craft heritage domain.\n- **Ionity Earth \u2014 Legacy Policy Hub** (`Antwerp Designs & Craft Heritage (2018+)` \xB7 `Archive`): https://ionityearth.com \u2014 Historical Policy 986 AED & ecosystem publication domain.\n- **Ionity Earth Shop \u2014 NFT-PLANT** (`Antwerp Designs & Craft Heritage (2018+)` \xB7 `Archive`): https://ionityearth.shop \u2014 Legacy technology & RTP-NFT / NFT-PLANT portal.\n- **Ionity Earth WordPress Archive** (`Antwerp Designs & Craft Heritage (2018+)` \xB7 `Blog`): https://ionityearth.wordpress.com \u2014 Historical engineering & brand blog archive.\n- **Early Antwerp Designs & Robotics Wix Archive** (`Antwerp Designs & Craft Heritage (2018+)` \xB7 `Archive`): https://johan3645.wixsite.com/antwerpdesignss \u2014 Historical 2018+ industrial design & robotics portfolio archive.\n\n## All 34 Verified Social, Video & Developer Profiles\n- **Gravatar Identity Hub** (`gravatar.com/ionity (ID 266596975)`): https://gravatar.com/ionity \u2014 Master cryptographic & social identity hub linking 15 verified accounts & 19 canonical links.\n- **LinkedIn (Personal)** (`@johanvanantwerp`): https://www.linkedin.com/in/johanvanantwerp \u2014 Primary executive, engineering & career profile of Johan Wilhelm van Antwerp.\n- **LinkedIn (Ionity Enterprise)** (`@ionity`): https://www.linkedin.com/in/ionity \u2014 Professional enterprise & technical authorship profile.\n- **ORCID Research Registry** (`0009-0005-7181-0347`): https://orcid.org/0009-0005-7181-0347 \u2014 Verified international researcher & standards authorship identifier.\n- **Credly Credential Wallet** (`antwerpdesigns`): https://www.credly.com/users/antwerpdesigns/ \u2014 Verified cloud, engineering & technical digital badges.\n- **GitHub Primary Persona** (`@AntwerpDesignsIonity`): https://github.com/AntwerpDesignsIonity \u2014 Primary personal & open-source engineering namespace (FANZi, Policy 986, RPi/ESP32 tools).\n- **GitHub Gists** (`gist.github.com/AntwerpDesignsIonity`): https://gist.github.com/AntwerpDesignsIonity \u2014 Public Linux/Raspberry Pi OS Bash utilities, benchmarks & master context Gists.\n- **GitHub Org \u2014 Ionity-Global** (`@Ionity-Global`): https://github.com/Ionity-Global \u2014 Official brand assets, flagship releases, PicoLink, EDGE-VIEW, WRC & The Valley.\n- **GitHub Org \u2014 Ionity-Global-Pty-Ltd** (`@Ionity-Global-Pty-Ltd`): https://github.com/Ionity-Global-Pty-Ltd \u2014 Corporate open-source releases, ionity-assets CDN, ProGramerly, iCC & IO-Combat.\n- **GitHub Org \u2014 AEDI** (`@Antwerp-Ecosystem-Designs-Ionity`): https://github.com/Antwerp-Ecosystem-Designs-Ionity \u2014 AEDI Wi-Fi CSI RuView DensePose, CompreFace & edge AI research repositories.\n- **GitHub Enterprise** (`enterprises/ionity-global`): https://github.com/enterprises/ionity-global \u2014 Ionity Global enterprise GitHub namespace.\n- **Stack Overflow** (`users/30675785/johan-wilhelm-van-antwerp`): https://stackoverflow.com/users/30675785/johan-wilhelm-van-antwerp \u2014 Gravatar-verified developer Q&A profile.\n- **X (Twitter)** (`@JohanAntwerp`): https://x.com/JohanAntwerp \u2014 Verified public microblogging, AIoT builds & release announcements.\n- **Threads (Meta)** (`@ampz007`): https://threads.net/ampz007 \u2014 Verified maker, product design & engineering updates.\n- **Bluesky Social** (`@antwerpdesigns.bsky.social`): https://bsky.app/profile/antwerpdesigns.bsky.social \u2014 Verified AT-Protocol federated social profile.\n- **TikTok** (`@johanvanantwerp`): https://tiktok.com/@johanvanantwerp \u2014 Verified short-form engineering & creator account.\n- **Facebook \u2014 Antwerp Design** (`vanantwerpdesign`): https://www.facebook.com/vanantwerpdesign/ \u2014 Foundational 2018+ Antwerp Design product engineering page.\n- **Facebook \u2014 Ionity Global** (`ionityglobal`): https://facebook.com/ionityglobal \u2014 Official Ionity Global (Pty) Ltd corporate Facebook page.\n- **Reddit** (`u/Complete-Dark2980`): https://www.reddit.com/user/Complete-Dark2980/ \u2014 Gravatar-verified Reddit community profile.\n- **Foursquare** (`user/1414177065`): https://app.foursquare.com/user/1414177065 \u2014 Gravatar-verified Foursquare location profile.\n- **YouTube Main Channel** (`@Ionityglobal`): https://www.youtube.com/@Ionityglobal \u2014 Official Ionity Global YouTube channel (UCQz2VHGFGhtdRVJU1CWGPMA).\n- **YouTube Africa & Playlists** (`@Ionity.Africa`): https://www.youtube.com/@Ionity.Africa/posts \u2014 Community posts & curated Fusion 360, 3D printing & guitar worship playlists.\n- **YouTube \u2014 Featured Showcase** (`watch?v=7kp34dicsXI`): https://www.youtube.com/watch?v=7kp34dicsXI \u2014 Featured Ionity Global technology & engineering video.\n- **YouTube \u2014 2025 Tribute** (`watch?v=w8N5MWXQyH8`): https://www.youtube.com/watch?v=w8N5MWXQyH8 \u2014 Personal 2025 tribute video featured across Gravatar & BuyMeACoffee.\n- **Twitch Live Stream** (`getampedwow`): https://twitch.tv/getampedwow \u2014 Verified gaming & World of Warcraft broadcast channel.\n- **Vimeo Showcase** (`user241548135`): https://vimeo.com/user241548135 \u2014 Verified Vimeo engineering video portfolio.\n- **CurseForge Addons** (`Johan_Wilhelm_van_Antwerp`): https://www.curseforge.com/members/johan_wilhelm_van_antwerp \u2014 Published World of Warcraft addons: WRC Record Combat & Ionity Party Halo - Wisp.\n- **PeoplePerHour (Rank 5)** (`pph.me/johanvanantwerp`): http://pph.me/johanvanantwerp \u2014 Top-endorsed Rank 5 CAD/CAM, Cloud & IoT specialist profile.\n- **PeoplePerHour (Full Portfolio)** (`van_antwerp_design`): https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-iot-product-specialist-cad-cam-ywqawzn \u2014 Full PeoplePerHour product design & CAD/CAM portfolio.\n- **GitHub Sponsors** (`sponsors/AntwerpDesignsIonity`): https://github.com/sponsors/AntwerpDesignsIonity \u2014 Official open-source sponsorship portal.\n- **Patreon** (`JohanWilhelmvanAntwerp`): https://www.patreon.com/JohanWilhelmvanAntwerp \u2014 Official creator patronage & R&D work-in-progress updates.\n- **Buy Me a Coffee** (`buymeacoffee.com/ionity`): https://buymeacoffee.com/ionity \u2014 Support open-source tools like FANZi & WoW addons.\n- **PayPal.me** (`paypal.me/ionityworld`): https://paypal.me/ionityworld \u2014 Direct digital coffee, tips & consultation rail (services@ionity.world).\n- **Policy 986 Shared Google Drive** (`Metadata || Pol 986 AED || NFT-Plant`): https://drive.google.com/drive/folders/1HHZ8KMY7GEeeY-rhkBgMMW2iXIW3IkmB \u2014 Public shared Policy 986 AED v7.3.1, License AED 900 & EULA folder.\n\n## Uniform Flagship Relations Matrix\n- **TaxPilot SARS Desk** | Entity: `Ionity Global (Pty) Ltd` | Pillar: `01 \xB7 Software & Native-AI` | Live: https://taxpilot.co.za | Repo: `Ionity-Global-Pty-Ltd/TaxPilot (Private \xB7 Locked)` | License: `License AED 900 \xB7 Policy 986 AED` | Market: `LegalTech, Tax & Accounting`\n- **Sally (Si-Ai) Onboarding** | Entity: `Ionity Global \xD7 AEDi` | Pillar: `01 \xB7 Software & Native-AI` | Live: https://sally.ionity.co.za | Repo: `AntwerpDesignsIonity/sally-whatsapp-ai-onboarding (Private \xB7 Locked)` | License: `License AED 900 \xB7 POPIA/FICA WORM` | Market: `LegalTech, Tax & Accounting`\n- **Seamless Law v0.5.4** | Entity: `Ionity Global (50/50 SPV Track)` | Pillar: `01 \xB7 Software & Native-AI` | Live: https://seamless-law.web.app | Repo: `Ionity-Global-Pty-Ltd/.Seamless_LAW (Private \xB7 Locked)` | License: `License AED 900 \xB7 Policy 986 AED` | Market: `LegalTech, Tax & Accounting`\n- **MyLaw Attorney Matching** | Entity: `Ionity Global (Pty) Ltd` | Pillar: `01 \xB7 Software & Native-AI` | Live: https://law.ionity.co.za | Repo: `Private Source (Locked)` | License: `License AED 900 \xB7 Policy 986 AED` | Market: `LegalTech, Tax & Accounting`\n- **MojaMind Clinical PWA** | Entity: `Ionity Global \xD7 Stellenbosch / SIN` | Pillar: `04 \xB7 Data & Multi-Cloud` | Live: https://mojamind-qa.web.app | Repo: `Shout-It-Now-South-Africa/MM-Live-CLIENTSIDE (Private \xB7 Locked)` | License: `License AED 900 \xB7 Policy 986 AED` | Market: `Medical & Digital Health`\n- **DOME Guard + DOME VPN** | Entity: `Ionity Global \xD7 AEDi Security` | Pillar: `05 \xB7 Zero-Trust & Crypto` | Live: https://dome.ionity.co.za | Repo: `Private Endpoint Suite (Locked)` | License: `ION-EULA-HAAS-001 \xB7 Policy 986 AED` | Market: `Defence & Cyber Security`\n- **Sovereign 4-Host AI Stack (INOT + Blackhole)** | Entity: `Ionity Global \xD7 AEDi` | Pillar: `05 \xB7 Zero-Trust & Crypto` | Live: https://mcp-mem.ionity.co.za | Repo: `AntwerpDesignsIonity/IONITY-Sovereign-Ecosystem (Private \xB7 Locked)` | License: `AED 990 HARDLOCKED \xB7 Policy 986 AED` | Market: `Defence & Sovereign AI`\n- **FANZi & Ionity Control Center (iCC)** | Entity: `Antwerp Designs \u2192 Ionity Global` | Pillar: `01 \xB7 Software & Native-AI` | Live: https://fanzi.ionity.co.za | Repo: `AntwerpDesignsIonity/FANZi (Public)` | License: `MIT / Apache-2.0 \xB7 Policy 986 AED` | Market: `Desktop Hardware & Gaming`\n- **ProGramerly Dev Installer (62+ Tools)** | Entity: `Ionity Global (Pty) Ltd` | Pillar: `01 \xB7 Software & Native-AI` | Live: https://ionity.digital | Repo: `Ionity-Global-Pty-Ltd/ProGramerly (Public)` | License: `MIT \xB7 Policy 986 AED` | Market: `Education & Developer Tooling`\n- **AEDI-CSI RuView Camera-Free Sensing** | Entity: `AEDI Research Org` | Pillar: `03 \xB7 Sensors & Field Buses` | Live: https://www.ionity.co.za | Repo: `Antwerp-Ecosystem-Designs-Ionity/AEDI-CSI--RuView- (Public)` | License: `MIT / Public Research \xB7 Policy 986 AED` | Market: `Physical Guarding & Smart Spaces`\n- **Ai-M Track A (Hailo NPU) & Track B (9-Ch CT PCB)** | Entity: `Ionity Global \xD7 Asmaan` | Pillar: `02 \xB7 Edge AI & Embedded` | Live: https://www.ionity.co.za | Repo: `AntwerpDesignsIonity/Ai-M-Artificial-Intelligence---Module- (Private \xB7 Locked)` | License: `ION-EULA-HAAS-001 \xB7 AED 990 HARDLOCKED` | Market: `Energy, Solar & Industrial`\n- **Ionity-EDGE-VIEW & PicoLink** | Entity: `Ionity Global` | Pillar: `02 \xB7 Edge AI & Embedded` | Live: https://www.ionity.today | Repo: `Ionity-Global/Ionity-EDGE-VIEW (Public)` | License: `MIT \xB7 Policy 986 AED` | Market: `Heavy Industrial & Embedded`\n- **Iam + Scribe Offline Bible AI** | Entity: `Ionity Global` | Pillar: `01 \xB7 Software & Native-AI` | Live: https://ionity.today/iam | Repo: `Private Mobile Repo (Locked)` | License: `License AED 900 \xB7 Policy 986 AED` | Market: `Civic, Cultural & Publishing`\n- **The Valley (UE5) \xB7 IO-MAN \xB7 WRC Addon** | Entity: `Ionity Global` | Pillar: `01 \xB7 Software & Native-AI` | Live: https://ionity.fun | Repo: `Ionity-Global/the-valley-releases (Public)` | License: `Policy 986 AED \xB7 CurseForge / MS Store` | Market: `Gaming & Interactive Media`\n- **Ionity Master Brand & 6,800+ Assets CDN** | Entity: `Ionity Global \xD7 Antwerp Designs` | Pillar: `06 \xB7 Brand & Standards` | Live: https://ionity-global-pty-ltd.github.io/ionity-assets/ | Repo: `Ionity-Global-Pty-Ltd/ionity-assets (Public)` | License: `CC BY-NC-SA 4.0 \xB7 Policy 986 AED v7.3.1` | Market: `All 13 Markets (Unified Brand)`\n\n## Complete 415 GitHub Repositories (242 Public Clickable + 173 Private Non-Clickable)\n- **[PUBLIC] Ionity-Global/opencode** (`Rust` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): The open source coding agent. \u2014 https://github.com/Ionity-Global/opencode\n- **[PUBLIC] AntwerpDesignsIonity/opencode** (`Rust` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): The open source coding agent. \u2014 https://github.com/AntwerpDesignsIonity/opencode\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Security-IONITY-Shield-Ionity-Global** (`Java` \xB7 `05 \xB7 Zero-Trust & Crypto` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Security \u2014 IONITY Shield v2.1 \u2014 Ionity Global (Pty) Ltd \xB7 AEDI. Sovereign Android Security, Triple-Wall DNS Firewall, DOME Guard Malware/Spyware/Stalkerware Scanner, Live Global Threat Definitions & Google OAuth2 Multi-Profile Suite. Policy 986 AED.\n- **[PUBLIC] Ionity-Global/ionity-assets-ionity-global-jwva** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `CC BY-NC-SA 4.0 \xB7 Policy 986 AED v7.3.1`): Ionity Assets | Digital Assets ionity Global \u2014 https://github.com/Ionity-Global/ionity-assets-ionity-global-jwva\n- **[PUBLIC] Ionity-Global-Pty-Ltd/ionity-assets** (`HTML` \xB7 `05 \xB7 Zero-Trust & Crypto` \xB7 `CC BY-NC-SA 4.0 \xB7 Policy 986 AED v7.3.1`): Official Ionity Global (Pty) Ltd / AEDI public digital asset, brand kit, org avatars, license, CSS theme, metadata & 60-repo ecosystem hub \u2014 Policy 986 AED \u2014 https://github.com/Ionity-Global-Pty-Ltd/ionity-assets\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global/jumbe-mail** (`TypeScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private Ionity-Global engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/IONITY-Notify** (`C#` \xB7 `04 \xB7 Data & Multi-Cloud` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Ionity Notify Studio by IONITY GLOBAL (Pty) Ltd \u2014 WhatsApp Bullet & Context-Reply Desktop To-Do Overlay, Smart Labels, Auto Icon-Back (\u{1F4CC}\u2713/\u{1F4AC}\u2713/\u26A1\u2713/\u2705\u2713), Cloudflare Edge Portal (notify.ionity.co.za) & Firebase Spark\n- **[PUBLIC] AntwerpDesignsIonity/IONITY-ENVIROMENT-REPO-DEFUALT-1** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): GG \u2014 https://github.com/AntwerpDesignsIonity/IONITY-ENVIROMENT-REPO-DEFUALT-1\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/sally-whatsapp-ai-onboarding** (`TypeScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Sally (Si-Ai) by Ionity Global (Pty) Ltd \u2014 24/7 WhatsApp AI Client Onboarding powered by AEDi, Multi-Framework Model Persistence, Semantic Folder RAG, 14-Control POPIA/FICA/ECTA Governance & Coldline WORM Vault (Policy 986 AED)\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/IONITY-Sovereign-Ecosystem** (`Python` \xB7 `05 \xB7 Zero-Trust & Crypto` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): IONITY Global Sovereign 4-Host Ecosystem Monorepo \u2014 Foldericated Host 1-4 Stack, Master Hub MCP, Threat-Shield & 4-Zone Filer, USB Security Key, ISO 27001 & Online/Offline AI Governance Telemetry\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/FANZi-by-Ionity** (`C#` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): FANZi by Ionity \u2014 Official PC Maintenance, AI Thermal Intelligence, Fan Control, NetLimiter & RGB Suite for Windows. Ionity Global (Pty) Ltd | All Rights Reserved | NOT OPEN SOURCE #OFFICAL\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/ionity-global-framework** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): IONITY Global Framework v4.0 \u2014 Sovereign Hyper-Speed Browser Shell, Zero-Cookie Engine, Ad/Tracker Telemetry, SSH2 PTY, VM Workspace, Linux & Mobile (Policy 986 AED)\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/IONITY-Agent-Core** (`Python` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): IONITY Unified Agent Core \u2014 Google ADK + Google Antigravity SDK + Gemini 4 + Official MCP v2 + # Slug Gate + Token-Metering Stream Filter Gate + Industrial/Mining OT Collector\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/MCP-SERVER-BLACKHOLE** (`Python` \xB7 `05 \xB7 Zero-Trust & Crypto` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): IONITY Host 4 (The Filer + Blackhole) \u2014 Unified Sovereign DNS Threat-Shield, 10-Page IONITY GUI, Encrypted Storage Filer + ClamAV/Canaries, Industrial/Mining OT Guard & 41 MCP Tools\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/jumbe-mail** (`TypeScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): WORKLOADS - SEPERATION FORK\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/ionity-sso** (`TypeScript` \xB7 `04 \xB7 Data & Multi-Cloud` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Ionity Global SSO Portal (sso.ionity.co.za), Cloudflare Worker, Firebase Firestore Bridge, and SAML Configs\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/INOT** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): INOT \u2014 Local Qwen4-35B-A3B (Strata CUDA 13) + OpenCode + AnythingLLM + Dual Raspberry Pi 5 (16 GB) MCP Memory Stack (Basic Memory & Dakera)\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/INOT-MCP3-FilerShield** (`Python` \xB7 `05 \xB7 Zero-Trust & Crypto` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): IONITY MCP3 (FILER MCP \u2014 Host 4 / Local Node 3) \u2014 Encrypted Storage Filer, Sovereign Network Anti-Malware & Anti-Spyware DNS Threat-Shield, Ransomware Canaries & Live Device Security Monitor\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/INOT-MCP2-DeepMemory** (`Python` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): IONITY MCP2 (inot-deepmemory) \u2014 Multi-tenant Temporal Vector, BM25 Hybrid & Entity Graph Deep Memory MCP Server (Dakera v0.12.3 Gateway)\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/INOT-MCP1-Memory** (`Python` \xB7 `04 \xB7 Data & Multi-Cloud` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): IONITY MCP1 (inot-memory) \u2014 Multi-tenant local & global Semantic Memory, ionity.md Knowledge Graph, Folder RAG, SSO/API-Key Auth & CLI/CI Installer (mcp-mem.ionity.co.za)\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/MEMORY-MCP-1** (`JavaScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Project Alpha Ai-M\n- **[PUBLIC] Ionity-Global-Pty-Ltd/Book-of-Code** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Ionity Global input and Index opensource code overall \u2014 https://github.com/Ionity-Global-Pty-Ltd/Book-of-Code\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/ionity-view-mobile** (`TypeScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): IONITY VIEW Mobile \u2014 Official Ionity Global (Pty) Ltd geofencing & live ops mobile app synced with IONITY VIEW Desktop & Web (Policy 986 AED)\n- **[PUBLIC] Ionity-Global-Pty-Ltd/Book-of-Code-Gen-Ai-Ionity-Global** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Book of CODE \u2014 https://github.com/Ionity-Global-Pty-Ltd/Book-of-Code-Gen-Ai-Ionity-Global\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Ai-M-Artificial-Intelligence---Module-** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Ai-M IONITY Global\n- **[PUBLIC] Ionity-Global/DATA-JWVA** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): DATA JWVA \u2014 https://github.com/Ionity-Global/DATA-JWVA\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/ionity-view-desktop** (`JavaScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Ionity View Desktop \u2014 Official Ionity Global (Pty) Ltd tactical 3D globe Windows app with Google OAuth 2.0 (@ionity.today/@ionity.digital), Vertex AI Gemini 3, Firestore sync & Policy 986 AED Mission Dossier.\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/CompreFace** (`Java` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Leading free and open-source face recognition system \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/CompreFace\n- **[PUBLIC] Ionity-Global/ionity-move-gauteng** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Example moving-company website for Gauteng (packing, wrapping, closed truck). Animated SVG, no photos. By Ionity Global. \u2014 https://github.com/Ionity-Global/ionity-move-gauteng\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/MOJAMIND-QA-TEST-INSTANCE** (`JavaScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): MojaMind QA TEST INSTANCE - private test server (Firebase project mojamind-qa). NOT the live study.\n- **[PUBLIC] Ionity-Global/epicure-menu-brochure** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): menu \u2014 https://github.com/Ionity-Global/epicure-menu-brochure\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/yoso111-96-solar-greenhouse** (`HTML` \xB7 `02 \xB7 Edge AI & Embedded` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): YOSO111-96 Home Stead: solar 12 V lean-to greenhouse 1500x400x1500 - CAD, BOM, ESP32 control, viewer (Policy 986 AED)\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/mylaw** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): MyLaw by Ionity - find a verified lawyer like finding a ride. AEDi guides, never advises.\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global/ite-content** (`Python` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): ITe - Ionity Training External: training spec, content and build (Basic to MCP)\n- **[PUBLIC] Ionity-Global/WRC-Record-Combat-Ionity** (`Python` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): WRC - WoW Record Combat by Ionity: WoW addon + Python/FFmpeg recorder that auto-records PvP when the opposite faction appears. \u2014 https://github.com/Ionity-Global/WRC-Record-Combat-Ionity\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/taxpilot** (`JavaScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): TaxPilot by Ionity - AEDi tax desk: reads SARS documents, reconciles, calculates, drafts objections. Firebase + Claude. Policy 986 AED.\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global/ionity-party-halo** (`Lua` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Ionity Party Halo - WISP party overlay for WoW: Forever + Ionity Halo Sidekick (AI companion). Building Tomorrow, Today.\n- **[PUBLIC] Ionity-Global-Pty-Ltd/ProGramerly** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Software Stack for Ai and Realted Software Dev - By Ionity Global (Pty) Ltd \u2014 https://github.com/Ionity-Global-Pty-Ltd/ProGramerly\n- **[PUBLIC] Ionity-Global/Ionity-offical-website-2026-remaster-Q3-plus** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Ionity Global official website \u2014 2026 Q3+ remaster. Native-AI \xB7 AIoT \xB7 Cloud \xB7 Edge \xB7 Audit & Forensics. Immersive build with a live on-device Edge Micro-Audit. www.ionity.today \u2014 https://github.com/Ionity-Global/Ionity-offical-website-2026-remaster-Q3-plus\n- **[PUBLIC] Ionity-Global-Pty-Ltd/FANZi-IO-nity** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): FANZi IO-nity \u2014 AI Thermal Intelligence, Smart Fan Control, RGB Lighting & System Health Monitoring for Windows. By Ionity Global (Pty) Ltd. \u2014 https://github.com/Ionity-Global-Pty-Ltd/FANZi-IO-nity\n- **[PUBLIC] AntwerpDesignsIonity/FANZi** (`C#` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Fan Control and Hardware Monitoring Program | Cross Platform | Windows, Linux , Mac, No Adds. Free | Simple layout , Low System Usage \u2014 https://github.com/AntwerpDesignsIonity/FANZi\n- **[PUBLIC] Ionity-Global/libala-gold** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Libala Gold Agribusiness Limited - website and brand kit. From the Plains of Sesheke to the Nations. \u2014 https://github.com/Ionity-Global/libala-gold\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global/dome-guard** (`PowerShell` \xB7 `04 \xB7 Data & Multi-Cloud` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): DOME Guard by Ionity - Windows device security: AV/NGAV/EPP, EDR/XDR, network, hardening, identity. Autopilot + Firebase login.\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/MM-Live-CLIENTSIDE** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): MoJamind app live\n- **[PUBLIC] Ionity-Global/ASSETS-IONITY-2026-** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `CC BY-NC-SA 4.0 \xB7 Policy 986 AED v7.3.1`): Ionity Global / AEDI official asset repository 2026 - logos, brand marks, stickers, media kit, design tokens, machine-readable catalogue. Policy 986 AED. \u2014 https://github.com/Ionity-Global/ASSETS-IONITY-2026-\n- **[PUBLIC] Ionity-Global/hh-wra-demo** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): HH-WRA demo - Ionity Global \u2014 https://github.com/Ionity-Global/hh-wra-demo\n- **[PUBLIC] Ionity-Global/IonityPartyHalo** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Ionity Party Halo - a glowing compass ring of your party for WoW: Forever. Living wisps, low-HP pulse, Halo Lens pings, Hardcore Will. \u2014 https://github.com/Ionity-Global/IonityPartyHalo\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/ionity-audit-mcp-v4** (`Python` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): IONITY Audit MCP v4 - close-out: client-owned cloud, tenant move, AWS shutdown, governance (Policy 986 AED)\n- **[PUBLIC] Ionity-Global/the-valley-releases** (`C#` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): The Valley (UE5 MMORPG by Ionity) - release channel: latest.json, patch manifests, auto-updater sources and release CI. Policy 986 AED. \u2014 https://github.com/Ionity-Global/the-valley-releases\n- **[PUBLIC] AntwerpDesignsIonity/wordcraft** (`Rust` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): An open-source, clean-room reimplementation of Microsoft Word in pure Rust \u2014 https://github.com/AntwerpDesignsIonity/wordcraft\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global/ionity-local-ai** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): IONITY Local AI - offline chat, markdown memory, RAG, vision and image generation on Ollama + ComfyUI. CLI + web UI. Policy 986 AED.\n- **[PUBLIC] Ionity-Global/ionity-bench** (`PHP` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Ionity Bench - the Ionity Global benchmarking platform for edge, IoT, AI and server hardware. Built on the Phoronix Test Suite backend (GPL-3.0). \u2014 https://github.com/Ionity-Global/ionity-bench\n- **[PUBLIC] AntwerpDesignsIonity/phoronix-test-suite** (`PHP` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): The Phoronix Test Suite open-source, cross-platform automated testing/benchmarking software. \u2014 https://github.com/AntwerpDesignsIonity/phoronix-test-suite\n- **[PUBLIC] Ionity-Global-Pty-Ltd/ComfyUI** (`Python` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world. \u2014 https://github.com/Ionity-Global-Pty-Ltd/ComfyUI\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global/pathfinder** (`JavaScript` \xB7 `04 \xB7 Data & Multi-Cloud` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): PATHFINDER by Ionity - consent-based workforce location safety & presence (Firebase). Policy 986 AED.\n- **[PUBLIC] AntwerpDesignsIonity/CompreFace** (`Java` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Leading free and open-source face recognition system \u2014 https://github.com/AntwerpDesignsIonity/CompreFace\n- **[PUBLIC] Ionity-Global/pathfinder-android** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Pathfinder by Ionity - Android app downloads (background check-ins). Source: Ionity-Global/pathfinder (private). Policy 986 AED. \u2014 https://github.com/Ionity-Global/pathfinder-android\n- **[PUBLIC] Ionity-Global-Pty-Ltd/IO-Man** (`HTML` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Public Project Internal MEME \u2014 https://github.com/Ionity-Global-Pty-Ltd/IO-Man\n- **[PUBLIC] AntwerpDesignsIonity/ASSETS-IONITY-2026-** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `CC BY-NC-SA 4.0 \xB7 Policy 986 AED v7.3.1`): Public mirror of the Ionity Global / AEDI official asset repository 2026. Canonical: github.com/Ionity-Global/ASSETS-IONITY-2026-. Policy 986 AED. \u2014 https://github.com/AntwerpDesignsIonity/ASSETS-IONITY-2026-\n- **[PUBLIC] Ionity-Global-Pty-Ltd/WISP** (`JavaScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): WISP - Aura Wisp by Ionity: a glowing, colour-changeable aura around the active window and active screen. Windows, macOS, Linux. Tray app, installer + portable. Policy 986 AED \u2014 https://github.com/Ionity-Global-Pty-Ltd/WISP\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/Iam** (`TypeScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Iam - the offline Bible with Scribe, an on-device AI companion. Voice, sketch, notes, Daily Text. Android (Expo/React Native). Ionity Global (Pty) Ltd - Policy 986 AED\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Iam** (`TypeScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Iam \u2014 the offline Bible with Scribe, an on-device AI (llama.cpp \xB7 Qwen3.5 / LFM2.5), grounded on 46 translations. Notes, cross-references, deep links, OCR. Ionity Global (Pty) Ltd \xB7 Johan Wilhelm van Antwerp \xB7 Policy 986 AED.\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global/not-just-revival-we-want-resurrection** (`JavaScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Not Just Revival, We Want Resurrection - manuscript & editions (private)\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global/IO-GENESIS** (`C#` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): IO-GENESIS / PAWN* Unity Edition - Unity 6 HDRP open-world RPG. Ionity (Pty) Ltd - Policy 986 AED\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global/moo** (`TypeScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Moo - Management Operations Orchestrator (Ionity Global internal, Policy 986 AED)\n- **[PUBLIC] Ionity-Global-Pty-Ltd/IO-Combat** (`HTML` \xB7 `06 \xB7 Mechanical & CAD/CAM` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): IO-COMBAT - original Ionity 2D arcade fighter in one HTML file. Play at ionity.fun/combat. Policy 986 AED - AED 900 \u2014 https://github.com/Ionity-Global-Pty-Ltd/IO-Combat\n- **[PUBLIC] Ionity-Global/Iam-releases** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Iam - Offline Bible + AI | APK downloads | Ionity Global (Pty) Ltd \u2014 https://github.com/Ionity-Global/Iam-releases\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global/cryptonic** (`Python` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Cryptonic - Ionity cross-platform file encryption AES-256-GCM plus native MS Office lock and unlock, vault scanning, password tools and on-device AI assistant. Electron and Python. Policy 986 AED.\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/aos-alpha-ops-system** (`Python` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): AOS : Alpha Ops System - AEDi governance node with MCG (Model Context Governance) | Ionity (Pty) Ltd | Policy 986 AED\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global/ionity-neo-spacemouse** (`Python` \xB7 `02 \xB7 Edge AI & Embedded` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): NEO Space Mouse - .Neo Navigation Environment Orchestrator: no-touch ESP32-S3 HID mouse + range map (Ionity (Pty) Ltd | AEDI | Policy 986 AED | License AED 900)\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/ionity-shout-chomi-kit** (`PowerShell` \xB7 `04 \xB7 Data & Multi-Cloud` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Ionity (Pty) Ltd - Shout It Now Chomi/BotPress migration kit (backup to Azure + blueprint). Policy 986 AED - CONFIDENTIAL\n- **[PRIVATE \u2014 Non-Clickable] Shout-It-Now-South-Africa/shout-chomi-blueprint** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Shout It Now - Chomi (BotPress Cloud) blueprint, backup manifests and migration kit. Ionity (Pty) Ltd - Policy 986 AED - CONFIDENTIAL\n- **[PUBLIC] Ionity-Global-Pty-Ltd/ASSETS-IONITY-2026-** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `CC BY-NC-SA 4.0 \xB7 Policy 986 AED v7.3.1`): Ionity Global Pty Ltd asset repository \u2014 https://github.com/Ionity-Global-Pty-Ltd/ASSETS-IONITY-2026-\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/ASSETS-IONITY-2026-** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `CC BY-NC-SA 4.0 \xB7 Policy 986 AED v7.3.1`): Ionity Global Pty Ltd asset repository \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/ASSETS-IONITY-2026-\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/ionity-art-information-return** (`TypeScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): P1-P7 Platform Owner Information Return (ION-NDOH-IRF-2026-014) - web form for ionity.art\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/ionity-audit-mcp-v3** (`Python` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): IONITY AUDIT MCP (IA-MCP) v3 - Professional IT Audit, Reporting & Cloud Migration platform with local AEDI AI. Ionity Global (Pty) Ltd | Policy 986 AED | NOT OPEN SOURCE\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/shout-aws-estate** (`HCL` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Shout It Now - AWS estate configuration snapshot (IA-MCP v3.3, read-only). CONFIDENTIAL - Policy 986 AED\n- **[PRIVATE \u2014 Non-Clickable] Shout-It-Now-South-Africa/MM-Live-CLIENTSIDE** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): MoJamind app live (copy of AntwerpDesignsIonity/MM-Live-CLIENTSIDE @ main)\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/ndoh-navigator** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): NDoH Navigator - One Front Door: the system doorway tree for the NDoH digital health estate, with AEDi chat assistance centred on B-Wise. Ionity Global prototype for the NDoH TWG (ION-NDOH-SOW-2026-013). Not an official Department service.\n- **[PUBLIC] AntwerpDesignsIonity/ProGramerly** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Software Stack for Ai and Realted Software Dev - By Ionity Global (Pty) Ltd \u2014 https://github.com/AntwerpDesignsIonity/ProGramerly\n- **[PUBLIC] Ionity-Global-Pty-Ltd/ionity-local-drive** (`C#` \xB7 `01 \xB7 Software & Native-AI` \xB7 `GPL-3.0 + Policy 986 AED`): Ionity Local Drive \u2014 Wi-Fi share drive, PasteZone & AI file hub. Turns any Windows, Linux or Raspberry Pi machine into a secure local share drive with scan-to-pair access, encrypted vault, previews, sync & WebDAV. Source-available. \u2014 https://github.com/Ionity-Global-Pty-Ltd/ionity-local-drive\n- **[PUBLIC] AntwerpDesignsIonity/Google-Docs** (`JavaScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Google Docs Desktop App made with :electron:. Includes Google Docs, Sheets, Slides, Forms, and Drive. \u2014 https://github.com/AntwerpDesignsIonity/Google-Docs\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/AEDi-Sight--RuView-** (`Rust` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): \u03C0 RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection \u2014 all without a single pixel of video. \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/AEDi-Sight--RuView-\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/RuVector** (`Rust` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): RuVector is a High Performance, Real-Time, Self-Learning, Vector GNN, Memory DB built in Rust. \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/RuVector\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/AEDI-CSI--RuView-** (`Rust` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): \u03C0 RuView: WiFi DensePose turns commodity WiFi signals into real-time human pose estimation, vital sign monitoring, and presence detection \u2014 all without a single pixel of video. \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/AEDI-CSI--RuView-\n- **[PUBLIC] AntwerpDesignsIonity/Metadata** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): METADATA \u2014 https://github.com/AntwerpDesignsIonity/Metadata\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/Ionity-offical-werbsite** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Website Ionity | Ionity (Pty) Ltd | Johan Wilhelm van Antwerp \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/Ionity-offical-werbsite\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/DI-TI-FIDO-key** (`C` \xB7 `02 \xB7 Edge AI & Embedded` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Digital Identity key using esp32 \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/DI-TI-FIDO-key\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/unsloth** (`Python` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Fine-tuning & Reinforcement Learning for LLMs. \u{1F9A5} Train OpenAI gpt-oss, DeepSeek-R1, Qwen3, Gemma 3, TTS 2x faster with 70% less VRAM. \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/unsloth\n- **[PUBLIC] AntwerpDesignsIonity/suricata** (`C` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Suricata is a network Intrusion Detection System, Intrusion Prevention System and Network Security Monitoring engine developed by the OISF and the Suricata community. \u2014 https://github.com/AntwerpDesignsIonity/suricata\n- **[PUBLIC] AntwerpDesignsIonity/POLICY-986-AED---Antwerp-Designs** (`HTML` \xB7 `05 \xB7 Zero-Trust & Crypto` \xB7 `CC BY-NC-SA 4.0 \xB7 Policy 986 AED v7.3.1`): Policy 986 AEDi - Creative Commons 4.0 BY-NC-SA ON PERSONAL and NON profit and/or GAIN in anyway. Commercial and  gain and use must be obtained by Author: Johan Wilhelm van Antwerp , Born Rustenburg 1990. In writing PEN. \u2014 https://github.com/AntwerpDesignsIonity/POLICY-986-AED---Antwerp-Designs\n- **[PUBLIC] AntwerpDesignsIonity/ssh-log-cli** (`Rust` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Cloudfare_SSH_Loggin \u2014 https://github.com/AntwerpDesignsIonity/ssh-log-cli\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/ionity-pm** (`Python` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): IONITY PM - live project-management register: Excel workbook + Firebase-hosted app (Google auth, Firestore realtime). Ionity Global (Pty) Ltd - AEDI - Policy 986 AED.\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/ionity-portal** (`JavaScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Ionity Partner Portal - sign in, name the project, the archive opens. Firebase Hosting + Auth + Firestore. Policy 986 AED.\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/msd01-poc-medical-sensory-device** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): MSD01 - Medical Sensory Device 01. Your Digital AI Assistant in Personal Healthcare Monitoring. Ionity (Pty) Ltd / AEDI. Governed by Policy 986 AED.\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/msd01-ionity-fun** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): msd01.ionity.fun - MSD01 Medical Sensory Device 01: public lander and passphrase-gated partner portal. Ionity (Pty) Ltd / AEDI. Policy 986 AED.\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/programerly-payload** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private payload for ProGramerly: bundled Ionity utilities fetched by CI at build time. Policy 986 AED.\n- **[PUBLIC] AntwerpDesignsIonity/Non-Invasive-Glucose-Monitoring-System** (`C++` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): A prototype system for non-invasive glucose level estimation using PPG signals from MAX30102 sensor and machine learning algorithms. \u2014 https://github.com/AntwerpDesignsIonity/Non-Invasive-Glucose-Monitoring-System\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/seamless-law** (`HTML` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Seamless by Ionity \u2014 Project SEAMLESS LAW POC: Legal \xB7 Financial \xB7 Tax pillars, gated roof, per-user RAG, copilot. Policy 986 AED.\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/MM-Live-CLIENTSIDE** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): MoJamind app live\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Seamless-Law** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Seamless Law\n- **[PUBLIC] Ionity-Global-Pty-Ltd/archify** (`JavaScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Agent skill for beautiful, verifiable architecture, workflow, sequence, data-flow, and lifecycle diagrams\u2014self-contained HTML with motion and crisp export. \u2014 https://github.com/Ionity-Global-Pty-Ltd/archify\n- **[PUBLIC] AntwerpDesignsIonity/archify** (`JavaScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Agent skill for beautiful, verifiable architecture, workflow, sequence, data-flow, and lifecycle diagrams\u2014self-contained HTML with motion and crisp export. \u2014 https://github.com/AntwerpDesignsIonity/archify\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/ionity-ai-os** (`JavaScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private Ionity-Global-Pty-Ltd engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PUBLIC] Ionity-Global-Pty-Ltd/ionity-assets-public** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `CC BY-NC-SA 4.0 \xB7 Policy 986 AED v7.3.1`): ionity-assets - Ionity (Pty) Ltd | AEDI | Policy 986 AED | JKohan Wilhelm van Antwerp Ionity Global (Pty) Ltd \u2014 https://github.com/Ionity-Global-Pty-Ltd/ionity-assets-public\n- **[PUBLIC] Ionity-Global/ionity-assets-ionity-global-ionity-today** (`JavaScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `CC BY-NC-SA 4.0 \xB7 Policy 986 AED v7.3.1`): Nobify \u2014 real-time human-presence detection (24GHz mmWave + WiFi CSI) on ESP32-S3. Node server, live dashboard, tray companion, OTA + browser flasher. By Ionity Global (Pty) Ltd. \u2014 https://github.com/Ionity-Global/ionity-assets-ionity-global-ionity-today\n- **[PUBLIC] AntwerpDesignsIonity/crush** (`Go` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Glamourous agentic coding for all \u{1F498} \u2014 https://github.com/AntwerpDesignsIonity/crush\n- **[PUBLIC] Ionity-Global-Pty-Ltd/ionity-central** (`JavaScript` \xB7 `04 \xB7 Data & Multi-Cloud` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Ionity Central \u2014 Enterprise Unified Workspace, CRM Pipeline, SCRUM Sprint Hub, Moveable Video Camera, P2P Screenshare & Local Tiny AI with Google Cloud Always-Free VM & Firebase Hosting. \u2014 https://github.com/Ionity-Global-Pty-Ltd/ionity-central\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global/aedi-mcp-firebase** (`TypeScript` \xB7 `04 \xB7 Data & Multi-Cloud` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): AEDI Personal Data MCP Server - Firebase-backed Model Context Protocol server. 73 tools: memory, knowledge, web harvest, storage, publishing, cross-device AI logging. Ionity (Pty) Ltd | Policy 986 AED.\n- **[PUBLIC] Ionity-Global-Pty-Ltd/ionity-openrouter-studio** (`JavaScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Ionity Global OpenRouter Studio - full-stack GUI for the OpenRouter API. AES-256-GCM key vault, multimodal chat with vision and reasoning (stealth/ox-alpha, o-series, R1), OCR for images, video and scanned PDFs, and retrieval-grounded RAG projects with on-device embeddings. By Ionity Global (Pty) Ltd | AEDI | Policy 986 AED. \u2014 https://github.com/Ionity-Global-Pty-Ltd/ionity-openrouter-studio\n- **[PUBLIC] AntwerpDesignsIonity/gallery** (`Kotlin` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): A gallery that showcases on-device ML/GenAI use cases and allows people to try and use models locally. \u2014 https://github.com/AntwerpDesignsIonity/gallery\n- **[PUBLIC] Ionity-Global-Pty-Ltd/MM-ionity** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): MojaMind (MM-ionity) \u2014 Creative Resilience Intervention PWA by Ionity Global (Pty) Ltd & Antwerp Designs. \u2014 https://github.com/Ionity-Global-Pty-Ltd/MM-ionity\n- **[PUBLIC] AntwerpDesignsIonity/Gate-Flame** (`Python` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Public AntwerpDesignsIonity repository \u2014 https://github.com/AntwerpDesignsIonity/Gate-Flame\n- **[PUBLIC] Ionity-Global-Pty-Ltd/OpenBible** (`C#` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Open-source, cross platform Bible app written in C# MAUI for mobile and PC, and a Blazor SPA for the web. \u2014 https://github.com/Ionity-Global-Pty-Ltd/OpenBible\n- **[PUBLIC] AntwerpDesignsIonity/Reia** (`GDScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): RPG game action-adventure MMO built with Godot and Rust. \u2014 https://github.com/AntwerpDesignsIonity/Reia\n- **[PUBLIC] Ionity-Global-Pty-Ltd/finance-audit-requirements** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Ionity Global \u2014 Finance & Audit software requiremens intake form (REF ION-SIN-2026). Responses email toai@ionity.today. \u2014 https://github.com/Ionity-Global-Pty-Ltd/finance-audit-requirements\n- **[PUBLIC] AntwerpDesignsIonity/vpn-server** (`Shell` \xB7 `05 \xB7 Zero-Trust & Crypto` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Ionity VPN server: OpenVPN node bootstrap + Ionity API (Proton-compatible mini-API for the Ionity VPN Windows client) \u2014 https://github.com/AntwerpDesignsIonity/vpn-server\n- **[PUBLIC] AntwerpDesignsIonity/win-app** (`C#` \xB7 `05 \xB7 Zero-Trust & Crypto` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Official ProtonVPN Windows app \u2014 https://github.com/AntwerpDesignsIonity/win-app\n- **[PUBLIC] Ionity-Global-Pty-Ltd/antigravity-auto-accept** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Automatically accepts Antigravity agent steps without limits. True hands-free automation for your Antigravity Agent. \u2014 https://github.com/Ionity-Global-Pty-Ltd/antigravity-auto-accept\n- **[PUBLIC] AntwerpDesignsIonity/antigravity-auto-accept** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Automatically accepts Antigravity agent steps without limits. True hands-free automation for your Antigravity Agent. \u2014 https://github.com/AntwerpDesignsIonity/antigravity-auto-accept\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/qwen-qwen3-coder-home** (`PowerShell` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): qwen Home for dev from all\n- **[PUBLIC] AntwerpDesignsIonity/Qwen3-Coder** (`Python` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Qwen3-Coder is the code version of Qwen3, the large language model series developed by Qwen team. \u2014 https://github.com/AntwerpDesignsIonity/Qwen3-Coder\n- **[PUBLIC] Ionity-Global-Pty-Ltd/ionity-co-za** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Ionity Global (Pty) Ltd \u2014 ionity.co.za website. Mirrors Ionity-Global/ionity-web. Policy 986 AED. \u2014 https://github.com/Ionity-Global-Pty-Ltd/ionity-co-za\n- **[PUBLIC] Ionity-Global-Pty-Ltd/cach-out-ionity-app** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): CACH OUT Ionity App - privacy reset PWA for IONITY.co.za \u2014 https://github.com/Ionity-Global-Pty-Ltd/cach-out-ionity-app\n- **[PUBLIC] AntwerpDesignsIonity/AI-Product-Seller** (`TypeScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Public AntwerpDesignsIonity repository \u2014 https://github.com/AntwerpDesignsIonity/AI-Product-Seller\n- **[PUBLIC] Ionity-Global-Pty-Ltd/ionity-control-center-icc** (`C#` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `Apache-2.0 + Policy 986 AED`): Ionity Control Center (iCC) - one unified list for everything that glows or spins in your PC. Open RGB+fan SDK, Lumina AI scene director, icc.exe CLI. Apache-2.0, by Ionity Global (Pty) Ltd. \u2014 https://github.com/Ionity-Global-Pty-Ltd/ionity-control-center-icc\n- **[PUBLIC] AntwerpDesignsIonity/pnpm** (`Rust` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Fast, disk space efficient package manager \u2014 https://github.com/AntwerpDesignsIonity/pnpm\n- **[PUBLIC] Ionity-Global-Pty-Ltd/cloudflare-os** (`TypeScript` \xB7 `04 \xB7 Data & Multi-Cloud` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Agent workspace built on Cloudflare Workers for creating documents, building apps, and running agents with your company\u2019s context and systems. \u2014 https://github.com/Ionity-Global-Pty-Ltd/cloudflare-os\n- **[PUBLIC] AntwerpDesignsIonity/cloudflare-os** (`TypeScript` \xB7 `04 \xB7 Data & Multi-Cloud` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Agent workspace built on Cloudflare Workers for creating documents, building apps, and running agents with your company\u2019s context and systems. \u2014 https://github.com/AntwerpDesignsIonity/cloudflare-os\n- **[PUBLIC] Ionity-Global-Pty-Ltd/esp32-ai** (`Python` \xB7 `02 \xB7 Edge AI & Embedded` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Ai ESP \u2014 https://github.com/Ionity-Global-Pty-Ltd/esp32-ai\n- **[PUBLIC] AntwerpDesignsIonity/esp32-ai** (`Python` \xB7 `02 \xB7 Edge AI & Embedded` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Public AntwerpDesignsIonity repository \u2014 https://github.com/AntwerpDesignsIonity/esp32-ai\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/.Final-Sensing-Prototype** (`Python` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private AntwerpDesignsIonity engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PUBLIC] AntwerpDesignsIonity/ionity-assets1** (`JavaScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `CC BY-NC-SA 4.0 \xB7 Policy 986 AED v7.3.1`): Official Ionity Global digital asset directory with human and AI-readable catalogs \u2014 https://github.com/AntwerpDesignsIonity/ionity-assets1\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/final-sensing-prototype** (`Python` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): ESP32-S3 + DFRobot C4002 24GHz mmWave presence, motion and activity sensing platform\n- **[PUBLIC] AntwerpDesignsIonity/avr8js** (`TypeScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Arduino (8-bit AVR) simulator, written in JavaScript and runs in the browser / Node.js \u2014 https://github.com/AntwerpDesignsIonity/avr8js\n- **[PUBLIC] Ionity-Global-Pty-Ltd/light-of-the-world** (`JavaScript` \xB7 `02 \xB7 Edge AI & Embedded` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Botanical candles and essential oils, hand-poured in Centurion, South Africa. \u2014 https://github.com/Ionity-Global-Pty-Ltd/light-of-the-world\n- **[PUBLIC] AntwerpDesignsIonity/esp-dsp** (`C` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): DSP library for ESP-IDF \u2014 https://github.com/AntwerpDesignsIonity/esp-dsp\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/Nobify** (`C++` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Nobify - dual-sensor human presence detection for ESP32-S3 (24GHz mmWave + WiFi CSI). Server, dashboard, browser flasher, desktop companion & OTA. By Ionity Global (Pty) Ltd.\n- **[PUBLIC] AntwerpDesignsIonity/BLE-RSSI-Indoor-Localisation** (`Jupyter Notebook` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Aims to classify the BLE-RSSI (Bluetooth Low Energy Received Signal Strength Indicator) signals form iBeacons in a university library. The labelled dataset was from the UCI Machine Learnign repository: https://archive.ics.uci.edu/ml/datasets/BLE+RSSI+Dataset+for+Indoor+localization+and+Navigation \u2014 https://github.com/AntwerpDesignsIonity/BLE-RSSI-Indoor-Localisation\n- **[PUBLIC] AntwerpDesignsIonity/velxio** (`TypeScript` \xB7 `02 \xB7 Edge AI & Embedded` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Emulate Arduino, ESP32 & Raspberry Pi. in your browser. Write code, compile, and run on 19 real boards \u2014 Arduino Uno, ESP32, ESP32-C3, Raspberry Pi Pico, Raspberry Pi 3, and more. No hardware, no cloud, no limits.. Discord: https://discord.gg/3mARjJrh4E \u2014 https://github.com/AntwerpDesignsIonity/velxio\n- **[PUBLIC] Ionity-Global-Pty-Ltd/ionity-note** (`HTML` \xB7 `02 \xB7 Edge AI & Embedded` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Ionity Note - push notes and OTA firmware to the Ionity scripture display \u2014 https://github.com/Ionity-Global-Pty-Ltd/ionity-note\n- **[PUBLIC] AntwerpDesignsIonity/pico-dvi-art-server** (`C` \xB7 `02 \xB7 Edge AI & Embedded` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Infinite non-repeating generative art streamed over Wi-Fi to a Raspberry Pi Pico W + Pico DVI LCD 10.1, with live clock/date/temperature HUD and GitHub OTA firmware updates. \u2014 https://github.com/AntwerpDesignsIonity/pico-dvi-art-server\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/GateLookup** (`TypeScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): ESP32-S3-N16R8 + DFRobot C4002 mmWave presence platform - firmware, React/Electron app, ESPHome\n- **[PUBLIC] AntwerpDesignsIonity/ESP32-S3-N16R8** (`Multi/Config` \xB7 `02 \xB7 Edge AI & Embedded` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): ESP32 S3 Dev Board - 16MB Flash, 8MB PSRAM \u2014 https://github.com/AntwerpDesignsIonity/ESP32-S3-N16R8\n- **[PUBLIC] AntwerpDesignsIonity/DFRobot_C4002** (`Python` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): This is a 24Ghz millimeter-wave ranging radar sensor with a side-mounted motion detection range of 11m and a static detection range of 11m. \u2014 https://github.com/AntwerpDesignsIonity/DFRobot_C4002\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global/Nobify** (`JavaScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Nobify - ESP32-S3 human presence detection (24GHz DFRobot C4001 mmWave + WiFi CSI): firmware, Node server, live dashboard, desktop companion, OTA & wiki.\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Ionity-EDGE-VIEW** (`C` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private AntwerpDesignsIonity engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PUBLIC] Ionity-Global/Ionity-EDGE-VIEW** (`C` \xB7 `02 \xB7 Edge AI & Embedded` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Raspberry Pi Pico 2W + Waveshare 10.1 DVI Display - EDGE-VIEW firmware by IO-nity \u2014 https://github.com/Ionity-Global/Ionity-EDGE-VIEW\n- **[PUBLIC] Ionity-Global/picolink** (`C` \xB7 `02 \xB7 Edge AI & Embedded` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): IONITY PicoLink - turn a Raspberry Pi Pico W into a plug-and-play USB Bluetooth Classic + BLE dongle with OLED status display, logs and a cross-platform companion console. Native drivers on Windows & Linux. \u2014 https://github.com/Ionity-Global/picolink\n- **[PUBLIC] AntwerpDesignsIonity/agent-orchestrator-DUEL-AGENTS** (`TypeScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Agentic orchestrator for parallel coding agents \u2014 plans tasks, spawns agents, and autonomously handles CI    fixes, merge conflicts, and code reviews. \u2014 https://github.com/AntwerpDesignsIonity/agent-orchestrator-DUEL-AGENTS\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/devvault** (`JavaScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private Ionity-Global-Pty-Ltd engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/mojomind** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): MojoMind \u2014 Creative Resilience PWA. 8-week creative resilience intervention. Crafted by IONITY Global (Pty) Ltd.\n- **[PUBLIC] AntwerpDesignsIonity/vlr-holdings-portfol** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Public AntwerpDesignsIonity repository \u2014 https://github.com/AntwerpDesignsIonity/vlr-holdings-portfol\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/SHOUTITNOW-RAG-PRIVATE-20260720-100815** (`HTML` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private Ionity-Global-Pty-Ltd engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PUBLIC] Ionity-Global-Pty-Ltd/photino.NET** (`C#` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Cross platform \u2014 https://github.com/Ionity-Global-Pty-Ltd/photino.NET\n- **[PUBLIC] Ionity-Global-Pty-Ltd/Ionity-NoMore** (`TypeScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Privacy-first mobile cleanup and peer-to-peer Safety Circle for South Africa \u2014 https://github.com/Ionity-Global-Pty-Ltd/Ionity-NoMore\n- **[PUBLIC] Ionity-Global/Ionity-NoMore** (`TypeScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Public mirror of Ionity NoMore, a privacy-first mobile cleanup and peer Safety Circle app \u2014 https://github.com/Ionity-Global/Ionity-NoMore\n- **[PUBLIC] AntwerpDesignsIonity/.Nomore** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Public AntwerpDesignsIonity repository \u2014 https://github.com/AntwerpDesignsIonity/.Nomore\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global/MCP-AUDIT** (`Python` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Ionity MCP AUDIT\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/Repository-MCP-Server-AUDIT-SYSTEMS-IONITY-GLOBAL** (`Python` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Repository MCP Server AUDIT SYSTEMS IONITY GLOBAL This is for AUDIT of SYSTEMS, THIS IS NOT OPENSOURCE AS OF DATE 23/07/2026 and POLICY 986 AED in DEV\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/SHOUTITNOW-RAG-20260720** (`Multi/Config` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private Ionity-Global-Pty-Ltd engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/.github-private** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): for agents\n- **[PUBLIC] Ionity-Global/ionity-k10-edge** (`Python` \xB7 `02 \xB7 Edge AI & Embedded` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): IonityEdge K10 \u2014 UNIHIKER K10 (ESP32-S3) edge-AI: sensory-frontend firmware, FastAPI Edge Brain, and web installer. Policy 986 AED. \u2014 https://github.com/Ionity-Global/ionity-k10-edge\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global/ionity-folder-iconizer** (`C#` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private Ionity-Global engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PUBLIC] Ionity-Global/ionity-official-website** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Ionity official website \u2014 static site (mirrored from Ionity-offical-werbsite). Served via GitHub Pages on default github.io URL. \u2014 https://github.com/Ionity-Global/ionity-official-website\n- **[PUBLIC] Ionity-Global/ionity-web** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Ionity official website \u2014 v1.1 premium B2B enhancement (premium loader, cinematic transitions, opt-in audio, crawlable ionity.co.za cross-links, Consent Mode v2 fixes). Served on GitHub Pages. \u2014 https://github.com/Ionity-Global/ionity-web\n- **[PUBLIC] Ionity-Global-Pty-Ltd/.github** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Ionity Global (Pty) Ltd \u2014 organization profile & community health files \u2014 https://github.com/Ionity-Global-Pty-Ltd/.github\n- **[PUBLIC] Ionity-Global-Pty-Ltd/ionity-today** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Ionity Global (Pty) Ltd \u2014 www.ionity.today official website, 2026 Q3+ remaster. Mirrors Ionity-Global/Ionity-offical-website-2026-remaster-Q3-plus. Policy 986 AED. \u2014 https://github.com/Ionity-Global-Pty-Ltd/ionity-today\n- **[PUBLIC] Ionity-Global-Pty-Ltd/ionity-metadata** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Ionity Global (Pty) Ltd \u2014 AEDI brand metadata, manifests & webpage config. Mirrors Ionity-Global/Meta-Data-AEDI. Policy 986 AED. \u2014 https://github.com/Ionity-Global-Pty-Ltd/ionity-metadata\n- **[PUBLIC] Ionity-Global/Meta-Data-AEDI** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `CC BY-NC-SA 4.0 \xB7 Policy 986 AED v7.3.1`): AEDI - Meta-data + Ionity | JWVA | Ionity Global (Pty) Ltd \u2014 https://github.com/Ionity-Global/Meta-Data-AEDI\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global/ionity-bio-node** (`C` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private Ionity-Global engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/demo-repository** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): A code repository designed to show the best GitHub has to offer.\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/special-train-demo-repository** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): A code repository designed to show the best GitHub has to offer.\n- **[PUBLIC] Ionity-Global/DFRobot_HumanDetection** (`C++` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Public Ionity-Global repository \u2014 https://github.com/Ionity-Global/DFRobot_HumanDetection\n- **[PUBLIC] AntwerpDesignsIonity/DFRobot_HumanDetection** (`C++` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Public AntwerpDesignsIonity repository \u2014 https://github.com/AntwerpDesignsIonity/DFRobot_HumanDetection\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global/ionity-sentinel** (`C` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Ionity Sentinel \u2014 ESP32-S3 + DFRobot C1001 60GHz mmWave presence/vitals/fall guardian (ESP-IDF + LVGL). Re-targeting to Waveshare ESP32-S3-Touch-LCD-2 240x320.\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/ionity-sense-c1001-heartrate** (`C` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private AntwerpDesignsIonity engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PUBLIC] Ionity-Global/ionity-Mario-windows** (`PowerShell` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Super Mario system-sound theme for Windows/Linux/macOS/Android by Ionity - ionity.today \u2014 https://github.com/Ionity-Global/ionity-Mario-windows\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Ionity-Website-APRIL-2026-V2.1** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Website Ionity | Ionity (Pty) Ltd | Johan Wilhelm van Antwerp\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global/Ionity-offical-werbsite-2026-** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Website Ionity | Ionity (Pty) Ltd | Johan Wilhelm van Antwerp\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global/Ionity-offical-werbsite** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Website Ionity | Ionity (Pty) Ltd | Johan Wilhelm van Antwerp\n- **[PUBLIC] Ionity-Global/finance-audit-requirements** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Ionity Global \u2014 Finance & Audit software requiremens intake form (REF ION-SIN-2026). Responses email toai@ionity.today. \u2014 https://github.com/Ionity-Global/finance-audit-requirements\n- **[PUBLIC] Ionity-Global/ionity-css-and-theme** (`CSS` \xB7 `01 \xB7 Software & Native-AI` \xB7 `CC BY-NC-SA 4.0 \xB7 Policy 986 AED v7.3.1`): Ionity CSS design system & theme \u2014 design tokens, components, brand colours, web and app stylesheets. POL-986-AED \xB7 ionity.today \u2014 https://github.com/Ionity-Global/ionity-css-and-theme\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/ionity-assets-ionity-global-jwva** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `CC BY-NC-SA 4.0 \xB7 Policy 986 AED v7.3.1`): Ionity Assets | Digital Assets ionity Global \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/ionity-assets-ionity-global-jwva\n- **[PUBLIC] AntwerpDesignsIonity/ionity-assets-ionity-global-jwva** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `CC BY-NC-SA 4.0 \xB7 Policy 986 AED v7.3.1`): Ionity Assets | Digital Assets ionity Global \u2014 https://github.com/AntwerpDesignsIonity/ionity-assets-ionity-global-jwva\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global/ei3-Widget** (`PowerShell` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): EI3 DOME \u2014 Ionity x Shout-It-Now orb command-center (AEDi, Policy 986). Private.\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global/Gateway-Io** (`TypeScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private Ionity-Global engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PUBLIC] AntwerpDesignsIonity/Ionity-offical-website-2026-remaster-Q3-plus** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Ionity Global official website \u2014 2026 Q3+ remaster. Native-AI \xB7 AIoT \xB7 Cloud \xB7 Edge \xB7 Audit & Forensics. Immersive build with a live on-device Edge Micro-Audit. www.ionity.today \u2014 https://github.com/AntwerpDesignsIonity/Ionity-offical-website-2026-remaster-Q3-plus\n- **[PUBLIC] Ionity-Global/.github** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Ionity Global \u2014 organization profile & community health files \u2014 https://github.com/Ionity-Global/.github\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global/ionity-webaudit** (`HTML` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Ionity WebAudit \u2014 live website audit engine + CEO-grade report generator + Electron app (POL 986 AED)\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/proposal** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Proposal hosting repo \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/proposal\n- **[PUBLIC] AntwerpDesignsIonity/proposal** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Proposal hosting repo \u2014 https://github.com/AntwerpDesignsIonity/proposal\n- **[PUBLIC] Ionity-Global/proposal** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Proposal hosting repo \u2014 https://github.com/Ionity-Global/proposal\n- **[PUBLIC] AntwerpDesignsIonity/awesome-selfhosted** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): A list of Free Software network services and web applications which can be hosted on your own servers \u2014 https://github.com/AntwerpDesignsIonity/awesome-selfhosted\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/ionity-assets** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `CC BY-NC-SA 4.0 \xB7 Policy 986 AED v7.3.1`): general assets ionity (Pty) Ltd and Ionity Global (Pty) Ltd \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/ionity-assets\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/Meta-Data-AEDI** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `CC BY-NC-SA 4.0 \xB7 Policy 986 AED v7.3.1`): AEDI - Meta-data + Ionity | JWVA \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/Meta-Data-AEDI\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Ionity** (`JavaScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private AntwerpDesignsIonity engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/IONITY_ESP_CALL** (`JavaScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private AntwerpDesignsIonity engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PUBLIC] AntwerpDesignsIonity/electron-api-demos** (`HTML` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Explore the Electron APIs \u2014 https://github.com/AntwerpDesignsIonity/electron-api-demos\n- **[PUBLIC] AntwerpDesignsIonity/electron** (`C++` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): :electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS \u2014 https://github.com/AntwerpDesignsIonity/electron\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/scribe** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Scribe \u2014 fully offline Bible study app with AI assistant (Ant)\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/mcp-africa-business** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Custom MCP server for African (South Africa-first) business data: CIPC company registry + OpenCorporates, Dojah, Smile ID KYB. Works on mock data out of the box.\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/ionity-launchpad** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): AI-controlled startup Launchpad: stage-aware hub for 600+ founder resources with a local Gemma 4 (gemma4:e2b) guide and screenshot OCR. Foundation: founders-kit (.launchpad).\n- **[PUBLIC] AntwerpDesignsIonity/overseer** (`TypeScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Public AntwerpDesignsIonity repository \u2014 https://github.com/AntwerpDesignsIonity/overseer\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/iot-realtime-dashboard** (`TypeScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private AntwerpDesignsIonity engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Ionity-Global** (`Multi/Config` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private AntwerpDesignsIonity engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/my-site** (`HTML` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private AntwerpDesignsIonity engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/PDM-EDC-Magnet** (`Python` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private AntwerpDesignsIonity engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/ionity-iot-rpi-controller** (`JavaScript` \xB7 `02 \xB7 Edge AI & Embedded` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Ionity IoT \u2014 cross-platform .NET MAUI app + Windows installer + hardened Node.js/nginx backend + MicroPython Pico W firmware. NC/NO relay control with AI assistance. ionity.today\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Git-Helper** (`C#` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private AntwerpDesignsIonity engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PUBLIC] AntwerpDesignsIonity/Ionity-Mobile** (`TypeScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): application for Ionity into mobile that is Ionity (Pty) Ltd and Ionity Global (Pty) Ltd \u2014 https://github.com/AntwerpDesignsIonity/Ionity-Mobile\n- **[PUBLIC] AntwerpDesignsIonity/Ionity-CSI** (`Multi/Config` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): CSI Metrix and relations to distance over wifi and tracking assistance for devices and Libraries custom by Ionity Global Johan Wilhelm van Antwerp \u2014 https://github.com/AntwerpDesignsIonity/Ionity-CSI\n- **[PUBLIC] AntwerpDesignsIonity/founders-kit-Basis-for-startups** (`Multi/Config` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): A curated collection of essential resources, tools, and playbooks to help founders build, launch, and scale startups successfully. \u2014 https://github.com/AntwerpDesignsIonity/founders-kit-Basis-for-startups\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/AEDi-Home-assit** (`C` \xB7 `02 \xB7 Edge AI & Embedded` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): AI Home Assistant firmware for MaTouch ESP32-S3 4.0 inch 480x480 ST7701 TFT \u2014 Claude AI, Home Assistant REST, MQTT, Bluetooth voice (A2DP + HFP)\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/Hellion-site** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Hellion website \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/Hellion-site\n- **[PRIVATE \u2014 Non-Clickable] Antwerp-Ecosystem-Designs-Ionity/EDC-site** (`CSS` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): EDC South Africa Website\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Ionity-cloud-drive** (`JavaScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private AntwerpDesignsIonity engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PRIVATE \u2014 Non-Clickable] Antwerp-Ecosystem-Designs-Ionity/Anti-Gravity-Only--RPO** (`HTML` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private Antwerp-Ecosystem-Designs-Ionity engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/elect-dash** (`JavaScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Ionity Global - AI-PMS Electrical Dashboard | Antwerp Designs\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/IO-CT** (`Multi/Config` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): IO-CT \u2014 IONITY cross-target sensing console\n- **[PRIVATE \u2014 Non-Clickable] Antwerp-Ecosystem-Designs-Ionity/vlr-holdings-portfol** (`TypeScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private Antwerp-Ecosystem-Designs-Ionity engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PUBLIC] AntwerpDesignsIonity/claude-desktop-debian** (`TypeScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Claude Desktop for Linux \u2014 https://github.com/AntwerpDesignsIonity/claude-desktop-debian\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/verdict-aedi-monorepo** (`TypeScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Verdict program + AEDi-ERP desktop (Tauri/FastAPI) scaffold\n- **[PUBLIC] AntwerpDesignsIonity/apps-script-samples** (`JavaScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Apps Script samples for Google Workspace products. \u2014 https://github.com/AntwerpDesignsIonity/apps-script-samples\n- **[PUBLIC] AntwerpDesignsIonity/google-apps-script-awesome-list** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): The usual list of links to interesting resources for Google Apps Script \u2014 https://github.com/AntwerpDesignsIonity/google-apps-script-awesome-list\n- **[PUBLIC] AntwerpDesignsIonity/open-bibles** (`Python` \xB7 `05 \xB7 Zero-Trust & Crypto` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Repository of public domain and freely (libre) licensed bible translations in some standard XML formats. \u2014 https://github.com/AntwerpDesignsIonity/open-bibles\n- **[PRIVATE \u2014 Non-Clickable] Antwerp-Ecosystem-Designs-Ionity/Ionify** (`Rust` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Ionify \u2014 WiFi-based AIoT sensing platform by Ionity Global (Pty) Ltd\n- **[PRIVATE \u2014 Non-Clickable] Antwerp-Ecosystem-Designs-Ionity/ionity-Network-Manager** (`JavaScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): iNm \u2014 ionity Network Manager | Tauri v2 + React + Rust | Wi-Fi, Ethernet, BLE, AI Cluster\n- **[PUBLIC] AntwerpDesignsIonity/ssr** (`C++` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): SimpleScreenRecorder, a screen recorder for Linux \u2014 https://github.com/AntwerpDesignsIonity/ssr\n- **[PUBLIC] AntwerpDesignsIonity/.ionity-assets** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `CC BY-NC-SA 4.0 \xB7 Policy 986 AED v7.3.1`): Assets public of ionity.today | Ionity Global (Pty) Ltd and related \u2014 https://github.com/AntwerpDesignsIonity/.ionity-assets\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/RuView** (`Rust` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): \u03C0 RuView: WiFi DensePose turns commodity WiFi signals into real-time human pose estimation, vital sign monitoring, and presence detection \u2014 all without a single pixel of video. \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/RuView\n- **[PUBLIC] AntwerpDesignsIonity/AEDI-SIGHT-IO-with-RuView** (`Rust` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): \u03C0 RuView: WiFi DensePose turns commodity WiFi signals into real-time human pose estimation, vital sign monitoring, and presence detection \u2014 all without a single pixel of video. \u2014 https://github.com/AntwerpDesignsIonity/AEDI-SIGHT-IO-with-RuView\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/gemini-cli-** (`TypeScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): An open-source AI agent that brings the power of Gemini directly into your terminal. \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/gemini-cli-\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Ionity---Data-Analizer** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Data Handeling and Datasets\n- **[PUBLIC] AntwerpDesignsIonity/cookbook_cursor** (`TypeScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): All in details \u2014 https://github.com/AntwerpDesignsIonity/cookbook_cursor\n- **[PUBLIC] AntwerpDesignsIonity/Offline-Ai-Mobile-Antwerp-Designs-Ecosystems-Ionity-AEDI** (`HTML` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): A collection of extension libraries for Jetpack Compose \u2014 https://github.com/AntwerpDesignsIonity/Offline-Ai-Mobile-Antwerp-Designs-Ecosystems-Ionity-AEDI\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/AEDI_IONITY_BLE_ECOSYSTEMS_AIBE** (`Roff` \xB7 `02 \xB7 Edge AI & Embedded` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): BLE PROGRAM BETWEEN ESP32 s3 and devices - muiltiple use also wifi share for the other usb end like the pc with no wifi\n- **[PUBLIC] AntwerpDesignsIonity/NetworkzeroMonitor** (`Python` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): NetworkZeroMonitor | Antwerpdesigns | Antwerp Ecosystems Designs Ionity | Simple Network Monitor | Ports -Traffic Up and Down | \u2014 https://github.com/AntwerpDesignsIonity/NetworkzeroMonitor\n- **[PUBLIC] AntwerpDesignsIonity/chromium-OG** (`C++` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): The official GitHub mirror of the Chromium source \u2014 https://github.com/AntwerpDesignsIonity/chromium-OG\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/PaddleOCR-SUPERSMALL-OCR-15MB-** (`Python` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages. \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/PaddleOCR-SUPERSMALL-OCR-15MB-\n- **[PUBLIC] AntwerpDesignsIonity/PaddleOCR-SUPERSMALL-OCR-15MB-** (`Python` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages. \u2014 https://github.com/AntwerpDesignsIonity/PaddleOCR-SUPERSMALL-OCR-15MB-\n- **[PRIVATE \u2014 Non-Clickable] Antwerp-Ecosystem-Designs-Ionity/TMI-Ionity-Time-Minutes-Intervals-** (`Python` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): TMI Product\n- **[PRIVATE \u2014 Non-Clickable] Antwerp-Ecosystem-Designs-Ionity/Tmi_Tracing_My_intercation** (`Multi/Config` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Tmi_Tracing_My_intercation is a Ionity (Pty) Ltd System Program that is able to enhance the effectiveness of a corparation\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/AEDI** (`Multi/Config` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Product Install solutions for better UX and best Time online :)\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Monitoring-SOUND-RSSI** (`Python` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private AntwerpDesignsIonity engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/AEDI-Linux** (`Rust` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): AEDI Linux - WiFi DensePose + Ionity Integration\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/vibing** (`TypeScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): gg \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/vibing\n- **[PUBLIC] AntwerpDesignsIonity/vibing** (`TypeScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Public AntwerpDesignsIonity repository \u2014 https://github.com/AntwerpDesignsIonity/vibing\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/aedi-view-i-Frontier** (`Multi/Config` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): AEDI \u2014 AI Edge Detection Intelligence: AIE V1.1 Frontier build\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/ADi** (`C` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private AntwerpDesignsIonity engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/AEDi-i-aie-Ionity** (`Multi/Config` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): AEDi \u2014 AI Edge Detection Intelligence | Ionity (Pty) Ltd \u2014 Live CSI/RSSI 3D sensing dashboard, ESP32-S3 pipeline, unified launcher\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/AEDi-FanControl-Ionity** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): This is the release repository for Fan Control, a highly customizable fan controlling software for Windows. \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/AEDi-FanControl-Ionity\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/agentic-security** (`TypeScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Public Antwerp-Ecosystem-Designs-Ionity repository \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/agentic-security\n- **[PUBLIC] AntwerpDesignsIonity/agentic-security** (`TypeScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Public AntwerpDesignsIonity repository \u2014 https://github.com/AntwerpDesignsIonity/agentic-security\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/ruflo** (`TypeScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): \u{1F30A} The leading agent orchestration platform for Claude. Deploy intelligent multi-agent swarms, coordinate autonomous workflows, and build conversational AI systems. Features    enterprise-grade architecture, distributed swarm intelligence, RAG integration, and native Claude Code / Codex Integration \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/ruflo\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Application-App--.NET-** (`HTML` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private AntwerpDesignsIonity engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PUBLIC] AntwerpDesignsIonity/WiFi-CSI-Sensing-Benchmark** (`Python` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Public AntwerpDesignsIonity repository \u2014 https://github.com/AntwerpDesignsIonity/WiFi-CSI-Sensing-Benchmark\n- **[PUBLIC] AntwerpDesignsIonity/WiMANS** (`Python` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): [ECCV 2024] WiMANS: A Benchmark Dataset for WiFi-based Multi-user Activity Sensing \u2014 https://github.com/AntwerpDesignsIonity/WiMANS\n- **[PUBLIC] AntwerpDesignsIonity/csi2pointcloud** (`Python` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Spatio-Temporal 3D Point Clouds from WiFi-CSI Data via Transformer Networks \u2014 https://github.com/AntwerpDesignsIonity/csi2pointcloud\n- **[PUBLIC] AntwerpDesignsIonity/ESP32-CSI-Collection-and-Display** (`C` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): A real-time ESP32 CSI collection and display tool \u2014 https://github.com/AntwerpDesignsIonity/ESP32-CSI-Collection-and-Display\n- **[PUBLIC] AntwerpDesignsIonity/ESP32-CSI-Tool** (`C++` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Extract Channel State Information from WiFi-enabled ESP32 Microcontroller. Active and Passive modes available. (https://stevenmhernandez.github.io/ESP32-CSI-Tool/) \u2014 https://github.com/AntwerpDesignsIonity/ESP32-CSI-Tool\n- **[PUBLIC] AntwerpDesignsIonity/mcp-google** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Google \u{1F49A} MCP \u2014 https://github.com/AntwerpDesignsIonity/mcp-google\n- **[PUBLIC] AntwerpDesignsIonity/unity-mcp** (`C#` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Unity MCP acts as a bridge, allowing AI assistants (like Claude, Cursor) to interact directly with your Unity Editor via a local MCP (Model Context Protocol) Client. Give your LLM tools to manage assets, control scenes, edit scripts, and automate tasks within Unity. \u2014 https://github.com/AntwerpDesignsIonity/unity-mcp\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/ESP32-S3** (`Multi/Config` \xB7 `02 \xB7 Edge AI & Embedded` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): ESP32 Controll\n- **[PRIVATE \u2014 Non-Clickable] Antwerp-Ecosystem-Designs-Ionity/SWL** (`HTML` \xB7 `02 \xB7 Edge AI & Embedded` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): ESP32-S3 ++ LTE + SIM AND HOUSING\n- **[PUBLIC] AntwerpDesignsIonity/platformio-vscode-ide** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): PlatformIO IDE for VSCode: The next generation integrated development environment for IoT \u2014 https://github.com/AntwerpDesignsIonity/platformio-vscode-ide\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/AEDI-SIGHT-IO** (`Multi/Config` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): AEDI Sight IO - Ionity Installer by RuView\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/MiroFish** (`Python` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): A Simple and Universal Swarm Intelligence Engine, Predicting Anything. \u7B80\u6D01\u901A\u7528\u7684\u7FA4\u4F53\u667A\u80FD\u5F15\u64CE\uFF0C\u9884\u6D4B\u4E07\u7269 \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/MiroFish\n- **[PUBLIC] AntwerpDesignsIonity/openclaw** (`TypeScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Your own personal AI assistant. Any OS. Any Platform. The lobster way. \u{1F99E} \u2014 https://github.com/AntwerpDesignsIonity/openclaw\n- **[PUBLIC] AntwerpDesignsIonity/UPRLens** (`ShaderLab` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Unity Prototype of user-perspective rendering for AR on iOS \u2014 https://github.com/AntwerpDesignsIonity/UPRLens\n- **[PUBLIC] AntwerpDesignsIonity/diff-ml-rand-svd** (`Jupyter Notebook` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Public AntwerpDesignsIonity repository \u2014 https://github.com/AntwerpDesignsIonity/diff-ml-rand-svd\n- **[PUBLIC] AntwerpDesignsIonity/RuVector** (`Rust` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): RuVector is a High Performance, Real-Time, Self-Learning, Vector Graph Neural Network, and Database built in Rust. \u2014 https://github.com/AntwerpDesignsIonity/RuVector\n- **[PUBLIC] AntwerpDesignsIonity/RuView_Radar_Lite** (`Python` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): A lightweight pure Python DSP engine for ESP32 Wi-Fi CSI spatial sensing. \u6781\u7B80\u7248\u7EAF Python Wi-Fi \u2014 https://github.com/AntwerpDesignsIonity/RuView_Radar_Lite\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/AEDI-CSI** (`Rust` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Ruview oimplemented CSI with Automated Ecosystems Designs Ionity\n- **[PUBLIC] AntwerpDesignsIonity/ruflo** (`TypeScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): \u{1F30A} The leading agent orchestration platform for Claude. Deploy intelligent multi-agent swarms, coordinate autonomous workflows, and build conversational AI systems. Features    enterprise-grade architecture, distributed swarm intelligence, RAG integration, and native Claude Code / Codex Integration \u2014 https://github.com/AntwerpDesignsIonity/ruflo\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/AEDI-CSI--RuView-** (`Rust` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private AntwerpDesignsIonity engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/RuView-Detailed-2022-I-Overcast** (`Rust` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): \u03C0 \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/RuView-Detailed-2022-I-Overcast\n- **[PUBLIC] AntwerpDesignsIonity/Wifi_Dongle_ESP** (`C` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): For ESP 32 S3 \u2014 https://github.com/AntwerpDesignsIonity/Wifi_Dongle_ESP\n- **[PUBLIC] AntwerpDesignsIonity/WIFI-DONGLE-IONITY-ESP** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): WIFI DONGLE + EXSTRAS \u2014 https://github.com/AntwerpDesignsIonity/WIFI-DONGLE-IONITY-ESP\n- **[PUBLIC] AntwerpDesignsIonity/mcuviewer-esp32-uart-example** (`C` \xB7 `02 \xB7 Edge AI & Embedded` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Public AntwerpDesignsIonity repository \u2014 https://github.com/AntwerpDesignsIonity/mcuviewer-esp32-uart-example\n- **[PUBLIC] AntwerpDesignsIonity/IonityFanController** (`C#` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Public AntwerpDesignsIonity repository \u2014 https://github.com/AntwerpDesignsIonity/IonityFanController\n- **[PUBLIC] AntwerpDesignsIonity/FanControl.Releases** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): This is the release repository for Fan Control, a highly customizable fan controlling software for Windows. \u2014 https://github.com/AntwerpDesignsIonity/FanControl.Releases\n- **[PUBLIC] AntwerpDesignsIonity/demos** (`Dart` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): This repo is for unmaintained code that supports talks, blogs, and other experiments. \u2014 https://github.com/AntwerpDesignsIonity/demos\n- **[PUBLIC] AntwerpDesignsIonity/pytorch** (`Python` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Tensors and Dynamic neural networks in Python with strong GPU acceleration \u2014 https://github.com/AntwerpDesignsIonity/pytorch\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Anti-Gravity-Only--RPO** (`Multi/Config` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private AntwerpDesignsIonity engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PRIVATE \u2014 Non-Clickable] Antwerp-Ecosystem-Designs-Ionity/RAG-on-PostgreSQL-LLM-** (`Python` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private Antwerp-Ecosystem-Designs-Ionity engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Presentation-site** (`HTML` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private AntwerpDesignsIonity engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PUBLIC] AntwerpDesignsIonity/Expandable-6-Channel-ESP32-Energy-Meter** (`C++` \xB7 `02 \xB7 Edge AI & Embedded` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Hardware & Software documentation for the CircuitSetup Expandable 6 Channel ESP32 Energy Meter. Works with ESPHome and Home Assistant. \u2014 https://github.com/AntwerpDesignsIonity/Expandable-6-Channel-ESP32-Energy-Meter\n- **[PUBLIC] AntwerpDesignsIonity/deepseek-desktop** (`JavaScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): A desktop version of DeepSeek, an AI-powered application that provides intelligent assistance and interaction. This application allows users to access DeepSeek's chat interface directly from their desktop, with support for local storage and cookies. \u2014 https://github.com/AntwerpDesignsIonity/deepseek-desktop\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/Rocket.Chat** (`TypeScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): The Secure CommsOS\u2122 for mission-critical operations \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/Rocket.Chat\n- **[PUBLIC] AntwerpDesignsIonity/ionity-assets** (`Multi/Config` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `CC BY-NC-SA 4.0 \xB7 Policy 986 AED v7.3.1`): Logos_favicon, and svg ect. \u2014 https://github.com/AntwerpDesignsIonity/ionity-assets\n- **[PRIVATE \u2014 Non-Clickable] Antwerp-Ecosystem-Designs-Ionity/Okta-TheScriptAgenicRunner** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): OKTA-GIT-IONITY-MAIN\n- **[PUBLIC] AntwerpDesignsIonity/google-analytics-mcp** (`Python` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Public AntwerpDesignsIonity repository \u2014 https://github.com/AntwerpDesignsIonity/google-analytics-mcp\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/jquery-SuperCookie** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): A simple, jQuery plugin for reading, writing and deleting JSON values in cookies. \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/jquery-SuperCookie\n- **[PUBLIC] AntwerpDesignsIonity/jquery-SuperCookie** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): A simple, jQuery plugin for reading, writing and deleting JSON values in cookies. \u2014 https://github.com/AntwerpDesignsIonity/jquery-SuperCookie\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Time-Runner--TR-HR-Application** (`HTML` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Ionity HR software- Time Runner - Activity Monitor and Data capture\n- **[PRIVATE \u2014 Non-Clickable] Antwerp-Ecosystem-Designs-Ionity/Time-Runner---TR-HR-Application** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): HR Timesheets and Entropy\n- **[PRIVATE \u2014 Non-Clickable] Antwerp-Ecosystem-Designs-Ionity/antwerp-ecosystem-designs-ionity.github.io** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): WEBSITE | Github | Repo | AEDI | Antwerp Designs | Ionity.today\n- **[PRIVATE \u2014 Non-Clickable] Antwerp-Ecosystem-Designs-Ionity/website-offical-copy-iontiy** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): copy of website for DEV purpose\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Anti-Gravity** (`Multi/Config` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private AntwerpDesignsIonity engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/gemini-cli** (`TypeScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): An open-source AI agent that brings the power of Gemini directly into your terminal. \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/gemini-cli\n- **[PUBLIC] AntwerpDesignsIonity/n8n** (`TypeScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. \u2014 https://github.com/AntwerpDesignsIonity/n8n\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/ollama** (`Go` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Get up and running with OpenAI gpt-oss, DeepSeek-R1, Gemma 3 and other models. \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/ollama\n- **[PUBLIC] AntwerpDesignsIonity/PurpleLlama** (`Python` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Set of tools to assess and improve LLM security. \u2014 https://github.com/AntwerpDesignsIonity/PurpleLlama\n- **[PUBLIC] AntwerpDesignsIonity/ComfyUI** (`Python` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. \u2014 https://github.com/AntwerpDesignsIonity/ComfyUI\n- **[PUBLIC] AntwerpDesignsIonity/InvokeAI** (`TypeScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Invoke is a leading creative engine for Stable Diffusion models, empowering professionals, artists, and enthusiasts to generate and create visual media using the latest AI-driven technologies. The solution offers an industry leading WebUI, and serves as the foundation for multiple commercial products. \u2014 https://github.com/AntwerpDesignsIonity/InvokeAI\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/cli-OFFLINE-ai** (`TypeScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): The AI agent script CLI for Programmable Prompt Engine. \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/cli-OFFLINE-ai\n- **[PUBLIC] AntwerpDesignsIonity/cli-copilot-windows-cli** (`Go` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): GitHub\u2019s official command line tool \u2014 https://github.com/AntwerpDesignsIonity/cli-copilot-windows-cli\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Ai-DEV_Internal_2026** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Ai DEV offline model from others useage and Custom interface\n- **[PUBLIC] AntwerpDesignsIonity/llama.cpp** (`C++` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): LLM inference in C/C++ \u2014 https://github.com/AntwerpDesignsIonity/llama.cpp\n- **[PUBLIC] AntwerpDesignsIonity/cli_Ionity_Edited_ai** (`TypeScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): The AI agent script CLI for Programmable Prompt Engine. \u2014 https://github.com/AntwerpDesignsIonity/cli_Ionity_Edited_ai\n- **[PRIVATE \u2014 Non-Clickable] Antwerp-Ecosystem-Designs-Ionity/.github-private** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): .github-private custom models\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Ionity-Bash-** (`TypeScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Ai chat in Bash with Ionity (Pty) Ltd\n- **[PRIVATE \u2014 Non-Clickable] Antwerp-Ecosystem-Designs-Ionity/AEDI-LLM** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Baseline Web LLM for Ionity.today\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/PowerShell** (`C#` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): PowerShell for every system! \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/PowerShell\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Manager** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): SSH_SETUP\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Backpack_Ionity_Linux** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Debian 13 Matrix, Installer for Engineering all round needs, Software stack, SSH setup assistance and more\n- **[PUBLIC] AntwerpDesignsIonity/gemini-cli** (`TypeScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): An open-source AI agent that brings the power of Gemini directly into your terminal. \u2014 https://github.com/AntwerpDesignsIonity/gemini-cli\n- **[PUBLIC] AntwerpDesignsIonity/run-gemini-cli** (`Shell` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): A GitHub Action invoking the Gemini CLI. \u2014 https://github.com/AntwerpDesignsIonity/run-gemini-cli\n- **[PRIVATE \u2014 Non-Clickable] Antwerp-Ecosystem-Designs-Ionity/ANTWERPDESIGNS** (`Multi/Config` \xB7 `04 \xB7 Data & Multi-Cloud` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): VAD1\n- **[PUBLIC] AntwerpDesignsIonity/CLI_Ai_ionity-Open-version-_2025-** (`Shell` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): CLI general purpose USAGE ai. \u2014 https://github.com/AntwerpDesignsIonity/CLI_Ai_ionity-Open-version-_2025-\n- **[PRIVATE \u2014 Non-Clickable] Antwerp-Ecosystem-Designs-Ionity/After-install-Linux-setup-and-Update** (`Shell` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): After install Linux setup and Update 2025+\n- **[PRIVATE \u2014 Non-Clickable] Antwerp-Ecosystem-Designs-Ionity/Folder-Structure-Ionity** (`Multi/Config` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Folder structure Templet For AEDI | Antwerp Ecosystems Designs Ionity |  Antwerp Designs Ionity | ADI | Antwerp Designs | Johan Wilhelm van Antwerp Centurion South Africa 2025+ 23:24: 20|21 2025\n- **[PUBLIC] AntwerpDesignsIonity/SSH-Setup-Debian---Antwerp-Designs-_-Ezmode** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): SSH Setup Debian - Antwerp Designs _ Ezmode -> Installer with assitance files, guides , info and steps for full system update, upgrade , ssh key placements, and securing. One stop Lifting shop!!  www.ionity.world \u2014 https://github.com/AntwerpDesignsIonity/SSH-Setup-Debian---Antwerp-Designs-_-Ezmode\n- **[PUBLIC] AntwerpDesignsIonity/linuxdeploy** (`Java` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Install and run GNU/Linux on Android \u2014 https://github.com/AntwerpDesignsIonity/linuxdeploy\n- **[PUBLIC] AntwerpDesignsIonity/generative-ai** (`Jupyter Notebook` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Sample code and notebooks for Generative AI on Google Cloud, with Gemini on Vertex AI \u2014 https://github.com/AntwerpDesignsIonity/generative-ai\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/-i3** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Break the Cycle | New A\xCFoT Browser for all. \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/-i3\n- **[PUBLIC] AntwerpDesignsIonity/Bib** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Bible backed fun. \u2014 https://github.com/AntwerpDesignsIonity/Bib\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Last-Gi-From-House-of-The-Rising-Son-Business-Relations** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Business | DOCS | MEMOS\n- **[PRIVATE \u2014 Non-Clickable] Antwerp-Ecosystem-Designs-Ionity/5F** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): 5 Fold | Software stack | C++ | .Net | JavaScript/TypeScript | Node | Python | Installer for all needs and updates\n- **[PRIVATE \u2014 Non-Clickable] Antwerp-Ecosystem-Designs-Ionity/W-** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): FREE only Creative Commons 4.0 BY-NC-SA | GtG | Way In Ionity  |  - Powered by Ionity (Ltd) Pty Antwerp Designs Ecosystems Ionity 2019-2025+  | Johan Wilhelm van Antwerp | Centurion\n- **[PUBLIC] AntwerpDesignsIonity/LearningMaterialEngineering** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Material basis and INPUTS for Engineering students, development for application learning not limited to cloud or device \u2014 https://github.com/AntwerpDesignsIonity/LearningMaterialEngineering\n- **[PUBLIC] AntwerpDesignsIonity/mcp** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Official Microsoft Learn MCP Server \u2013 powering LLMs and AI agents with real-time, trusted Microsoft docs & code samples. \u2014 https://github.com/AntwerpDesignsIonity/mcp\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Ionity-Media-Clips** (`TypeScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Media Clips for Use and amrketing\n- **[PUBLIC] AntwerpDesignsIonity/Software-Stack-2025-Coding-S-lang-Needed-for-General-Coders-WINDOWS** (`Multi/Config` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Installer For Coding Needs Genral and Stack:Npm, powershell, Git-bash, Java, Rust, venv, python, html5, Javascript, html/css, SQL, php, typescript, bash/shell, C$, C++, Go (Golang), Kotlin, lua, flask, ruby, swift , assembly, firebase CLI, SDK Kits [GenAi, Firebase, Google Cloud, Android SDK], CSS, Scala, Object-C,matlab,perl,visual basic, Ada,Dart \u2014 https://github.com/AntwerpDesignsIonity/Software-Stack-2025-Coding-S-lang-Needed-for-General-Coders-WINDOWS\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Ionity_Ai_Hybrid_AEDI-io** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Ionity_Ai_Hybrid_AEDI-io\n- **[PUBLIC] AntwerpDesignsIonity/blockly-samples** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Plugins, codelabs, and examples related to the Blockly library. \u2014 https://github.com/AntwerpDesignsIonity/blockly-samples\n- **[PUBLIC] AntwerpDesignsIonity/esp-nimble-cpp** (`C++` \xB7 `02 \xB7 Edge AI & Embedded` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): C++ library for the esp32 NimBLE stack based on and mostly  compatible with @nkolban cpp_utils BLE library. \u2014 https://github.com/AntwerpDesignsIonity/esp-nimble-cpp\n- **[PUBLIC] AntwerpDesignsIonity/NimBLE-Arduino** (`C` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): A fork of the NimBLE library structured for compilation with Arduino, for use with ESP32, nRF5x. \u2014 https://github.com/AntwerpDesignsIonity/NimBLE-Arduino\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/AEDI-Interface-ACTIVE-LLM** (`Multi/Config` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): AEDI  - The Ai of ANtywerp deskgns Ecosystems Ionity by Johan Wilhelm van Antwerp | Ionity Pty Ltd . Co pilot CLI into a local output static webpage NON-FAKE working and active jsut cli connected as same linked chat\n- **[PUBLIC] AntwerpDesignsIonity/vscode** (`TypeScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Visual Studio Code \u2014 https://github.com/AntwerpDesignsIonity/vscode\n- **[PUBLIC] AntwerpDesignsIonity/DI-TI-FIDO-key** (`C` \xB7 `02 \xB7 Edge AI & Embedded` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Digital Identity key using esp32 \u2014 https://github.com/AntwerpDesignsIonity/DI-TI-FIDO-key\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Samantha** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): AEDI Sister Ai\n- **[PUBLIC] AntwerpDesignsIonity/AntwerpEcosystemsDesignsIonity** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): AEDI \u2014 https://github.com/AntwerpDesignsIonity/AntwerpEcosystemsDesignsIonity\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Watson_Ai_Project_Alpha** (`HTML` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Antwerp Designs | Antwerp Ecosystems Designs Ionity | Watson Ai - IBM - Services\n- **[PRIVATE \u2014 Non-Clickable] Antwerp-Ecosystem-Designs-Ionity/Website-Ionity-New-2012-12-15** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Website ionity\n- **[PUBLIC] AntwerpDesignsIonity/copilot-cli** (`Shell` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): GitHub Copilot CLI brings the power of Copilot coding agent directly to your terminal. \u2014 https://github.com/AntwerpDesignsIonity/copilot-cli\n- **[PUBLIC] AntwerpDesignsIonity/PowerShell** (`C#` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): PowerShell for every system! \u2014 https://github.com/AntwerpDesignsIonity/PowerShell\n- **[PUBLIC] AntwerpDesignsIonity/winget-cli** (`C++` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): WinGet is the Windows Package Manager. This project includes a CLI (Command Line Interface), PowerShell modules, and a COM (Component Object Model) API (Application Programming Interface). \u2014 https://github.com/AntwerpDesignsIonity/winget-cli\n- **[PRIVATE \u2014 Non-Clickable] Antwerp-Ecosystem-Designs-Ionity/AEDI-Antwerp-Ecosystem-Designs-Ionity** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): A code repository designed to show the best GitHub has to offer.\n- **[PRIVATE \u2014 Non-Clickable] Antwerp-Ecosystem-Designs-Ionity/Ionity.live-website** (`Shell` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Pages and Site needs to Host - Contains static pages also\n- **[PUBLIC] AntwerpDesignsIonity/accompanist** (`Kotlin` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): A collection of extension libraries for Jetpack Compose \u2014 https://github.com/AntwerpDesignsIonity/accompanist\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Abusive** (`TypeScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): gg\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Z** (`Multi/Config` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private AntwerpDesignsIonity engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/APP_IONITY_VIDEO_1** (`TypeScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): VIDEO JOINT CHANNELS\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/io-aedi** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): FRONTEND-BACKEND-HOST-SAAS-ALLSTACK\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/my-agent-project** (`Multi/Config` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private AntwerpDesignsIonity engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/studio** (`TypeScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private AntwerpDesignsIonity engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Firebase-Ionity** (`Multi/Config` \xB7 `04 \xB7 Data & Multi-Cloud` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): FIREBASE- PR01\n- **[PUBLIC] AntwerpDesignsIonity/AI-Learners-Journal-Kit-v3** (`Python` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): AI-powered learning journal system v3.0 for tracking and enhancing your learning journey with automated insights and progress tracking \u2014 https://github.com/AntwerpDesignsIonity/AI-Learners-Journal-Kit-v3\n- **[PUBLIC] AntwerpDesignsIonity/GameNGen** (`Jupyter Notebook` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Open-source implementation of the GameNGen paper. \u2014 https://github.com/AntwerpDesignsIonity/GameNGen\n- **[PUBLIC] AntwerpDesignsIonity/SuricataPi** (`Shell` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Scripts to setup a Raspberry Pi with Suricata installed \u2014 https://github.com/AntwerpDesignsIonity/SuricataPi\n- **[PUBLIC] AntwerpDesignsIonity/dnscrypt-proxy** (`Go` \xB7 `05 \xB7 Zero-Trust & Crypto` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): dnscrypt-proxy 2 - A flexible DNS proxy, with support for encrypted DNS protocols. \u2014 https://github.com/AntwerpDesignsIonity/dnscrypt-proxy\n- **[PUBLIC] AntwerpDesignsIonity/pihole-llm-analytics** (`Python` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): AI-powered DNS log analyzer for Pi-hole - detect suspicious domains, traffic patterns, and security threats using gpt-oss. \u2014 https://github.com/AntwerpDesignsIonity/pihole-llm-analytics\n- **[PUBLIC] AntwerpDesignsIonity/Raspberry-Pi-based-Intrusion-Detection-System** (`Jupyter Notebook` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Raspberry Pi-based Intrusion Detection System is a lightweight and efficient security solution leveraging machine learning and network traffic analysis to detect potential intrusions on a Raspberry Pi network. This system utilizes advanced algorithms, including LSTM neural networks, to provide real-time threat detection and enhance network security \u2014 https://github.com/AntwerpDesignsIonity/Raspberry-Pi-based-Intrusion-Detection-System\n- **[PUBLIC] AntwerpDesignsIonity/PiHole-Ultimate-DNS-Firewall** (`Multi/Config` \xB7 `05 \xB7 Zero-Trust & Crypto` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Transform your Raspberry Pi into an enterprise-grade DNS firewall that eliminates ads, trackers, malware, and telemetry across all devices. Complete setup guide with Pi-hole, Unbound recursive DNS, encrypted DoH fallback, and premium blocklists for maximum privacy and security. \u2014 https://github.com/AntwerpDesignsIonity/PiHole-Ultimate-DNS-Firewall\n- **[PUBLIC] AntwerpDesignsIonity/encrypted-dns-profiles** (`Multi/Config` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): macOS and iOS profiles to configure our DNS over TLS and DNS over HTTPS service. Can be applied with human interaction, or via MDM. \u2014 https://github.com/AntwerpDesignsIonity/encrypted-dns-profiles\n- **[PUBLIC] AntwerpDesignsIonity/dns-blocklists** (`Shell` \xB7 `05 \xB7 Zero-Trust & Crypto` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Lists and configuration for our DNS blocking service \u2014 https://github.com/AntwerpDesignsIonity/dns-blocklists\n- **[PUBLIC] AntwerpDesignsIonity/rp2350_hacking_challenge_2** (`Assembly` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Public AntwerpDesignsIonity repository \u2014 https://github.com/AntwerpDesignsIonity/rp2350_hacking_challenge_2\n- **[PUBLIC] AntwerpDesignsIonity/wg-easy** (`TypeScript` \xB7 `05 \xB7 Zero-Trust & Crypto` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): The easiest way to run WireGuard VPN + Web-based Admin UI. \u2014 https://github.com/AntwerpDesignsIonity/wg-easy\n- **[PUBLIC] AntwerpDesignsIonity/Pi-hole-Optimized-Blocklists** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Ready-to-use, optimized blocklists for Pi-hole, regularly updated and categorized by threat type \u2014 https://github.com/AntwerpDesignsIonity/Pi-hole-Optimized-Blocklists\n- **[PUBLIC] AntwerpDesignsIonity/pi-hole** (`Shell` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): A black hole for Internet advertisements \u2014 https://github.com/AntwerpDesignsIonity/pi-hole\n- **[PUBLIC] AntwerpDesignsIonity/granite-4.0-nano-language-models** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Public AntwerpDesignsIonity repository \u2014 https://github.com/AntwerpDesignsIonity/granite-4.0-nano-language-models\n- **[PUBLIC] AntwerpDesignsIonity/Esp32_VoiceChat_LLMs** (`C++` \xB7 `02 \xB7 Edge AI & Embedded` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): esp32 based device, mainly used for voice chat with large language models \u2014 https://github.com/AntwerpDesignsIonity/Esp32_VoiceChat_LLMs\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/AEDI-Core-Install** (`Shell` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): AEDI-Core install for Ionity.world. Local Ai | Under Policy 986\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/RPI-OS-TRIXI--OFFLINE-AI--** (`Multi/Config` \xB7 `02 \xB7 Edge AI & Embedded` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): RPI OS- TRIXI - OFFLINE AI -\n- **[PUBLIC] AntwerpDesignsIonity/rkhunter** (`Shell` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): An open source security, monitoring and analyzing tool for POSIX compliant systems. \u2014 https://github.com/AntwerpDesignsIonity/rkhunter\n- **[PUBLIC] AntwerpDesignsIonity/website-to-compute** (`Shell` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): A website you can deploy to Fastly Compute! \u2014 https://github.com/AntwerpDesignsIonity/website-to-compute\n- **[PUBLIC] AntwerpDesignsIonity/11ty-to-compute** (`Shell` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): An eleventy blog you can publish to Fastly Compute! \u2014 https://github.com/AntwerpDesignsIonity/11ty-to-compute\n- **[PUBLIC] AntwerpDesignsIonity/hello-compute** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): An app for learning about edge computing! \u2014 https://github.com/AntwerpDesignsIonity/hello-compute\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Antwerp_Designs_AEDI-Systems-Ionity** (`Shell` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Combined GIT for Total Ionity.world Project\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/AEDI-SAM-PRS01** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Internal Systems Designs - AEDI and Samatha Ai\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/ESP32-S3-SENSORS** (`Multi/Config` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): CONNECTED TO FIREBASE into webapp, 1) DFROBOT 6 AXIS accelometer. Falls UNDER POLICY 986 AED, CREATIVE COMMONS 4.0 BY-NC-SA , ALSO usage for COMERCIAL and or any gain must acquire LICENSE\n- **[PUBLIC] AntwerpDesignsIonity/udisks** (`C` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): The UDisks project provides a daemon, tools and libraries to access and manipulate disks, storage devices and technologies. \u2014 https://github.com/AntwerpDesignsIonity/udisks\n- **[PUBLIC] AntwerpDesignsIonity/Antwerp_Designs_AEDI-PRS01** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Internal Systems Designs - AEDI (Antwerp Designs), under Antwerp Ecosystems Designs Ionity. \u2014 https://github.com/AntwerpDesignsIonity/Antwerp_Designs_AEDI-PRS01\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Ionity-AEDi-Initiation-Bash** (`Multi/Config` \xB7 `02 \xB7 Edge AI & Embedded` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Linux/Rpi Setup after OS with some needed software\n- **[PUBLIC] AntwerpDesignsIonity/arduino-esp32** (`C++` \xB7 `02 \xB7 Edge AI & Embedded` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Arduino core for the ESP32 \u2014 https://github.com/AntwerpDesignsIonity/arduino-esp32\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/AEDI-The-MLM** (`Python` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): AEDI-THE-MLM-(MASSIVE LANGUAGE MODEL)Antwerp-Ecosystems-Designs_Ionity | Antwerp Designs | Meta-data| 2018-2025| All Rights Reserved\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/ARCHIVE-MATERIAL-ENGINEERING** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Engineering Ai+ | Study Material | Students | Thesis | Summary\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Project_Ionity** (`Multi/Config` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): TEMPLETS_GITHUB_Project_Ionity-Antwerp-Ecosystems-Designs_Ionity | Antwerp Designs | Meta-data| 2018-2025| All Rights Reserved\n- **[PUBLIC] AntwerpDesignsIonity/Awesome-Artistic-Typography** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Public AntwerpDesignsIonity repository \u2014 https://github.com/AntwerpDesignsIonity/Awesome-Artistic-Typography\n- **[PUBLIC] AntwerpDesignsIonity/AEDI-METADATAEDITOR** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): MAD-Metadata-Antwerp-Designs Web Application  {Version 7(Starting)} \u2014 https://github.com/AntwerpDesignsIonity/AEDI-METADATAEDITOR\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/META-DATA-AEDI** (`Shell` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Antwerp-Ecosystems-Designs_Ionity | Antwerp Designs | Meta-data| 2018-2025| All Rights Reserved\n- **[PUBLIC] AntwerpDesignsIonity/firmware** (`Multi/Config` \xB7 `02 \xB7 Edge AI & Embedded` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): This repository contains pre-compiled binaries of the current Raspberry Pi  kernel and modules, userspace libraries, and bootloader/GPU firmware. \u2014 https://github.com/AntwerpDesignsIonity/firmware\n- **[PUBLIC] AntwerpDesignsIonity/gumroad** (`Ruby` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Public AntwerpDesignsIonity repository \u2014 https://github.com/AntwerpDesignsIonity/gumroad\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/txttotimg** (`TypeScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private AntwerpDesignsIonity engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Project-Alio-_-Automated-Github-SSH-Login** (`Multi/Config` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Creates /home/ampies/.AEDI/.SECTIONS/Bundles/RPIOS/bash/script/Project Alio _ Automated Github SSH Login Script ( Key Based)/*Script here* For ease of usage can even add it to startup as a script.\n- **[PUBLIC] AntwerpDesignsIonity/vscode-copilot-chat** (`TypeScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Copilot Chat extension for VS Code \u2014 https://github.com/AntwerpDesignsIonity/vscode-copilot-chat\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Wet_AEDi** (`Shell` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): SSH asssitance for newusers on Linux systems , KeyGen help, RSA keys, Ai assistance To top it all off its a Backend File watcher so you always have keys just a click away. ionity.world\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/MAD_AEDi** (`Shell` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Meta (A)ntwerp Data Antwerp Ecosystem Designs Ionity\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Filesystem-AEDI** (`Shell` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Filesystem Layout for Antwerp Ecosystem Design Ionity\n- **[PRIVATE \u2014 Non-Clickable] Antwerp-Ecosystem-Designs-Ionity/AEDI-Project-Alpha-Antwerp-Ecosystem-Designs-Ionity-** (`Multi/Config` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): The Start of AEDI\n- **[PUBLIC] AntwerpDesignsIonity/simplewall** (`C` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Simple tool to configure Windows Filtering Platform (WFP) which can configure network activity on your computer. \u2014 https://github.com/AntwerpDesignsIonity/simplewall\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/ESP-Local-SSH** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): SSH/HTTPS/LOCALWIFI\n- **[PUBLIC] AntwerpDesignsIonity/AViShaWiFi** (`C++` \xB7 `02 \xB7 Edge AI & Embedded` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): AViShaWiFi adalah library untuk menyederhanakan penggunaan WiFi pada ESP8266 dan ESP32. Library ini memudahkan penggunaan WiFi pada ESP8266 dan ESP32 dengan menyediakan fungsi-fungsi yang mudah digunakan. \u2014 https://github.com/AntwerpDesignsIonity/AViShaWiFi\n- **[PUBLIC] AntwerpDesignsIonity/TheChosenOne** (`Python` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Unofficial implementation of the paper \"The Chosen One: Consistent Characters in Text-to-Image Diffusion Models\" \u2014 https://github.com/AntwerpDesignsIonity/TheChosenOne\n- **[PUBLIC] AntwerpDesignsIonity/vllm** (`Python` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): A high-throughput and memory-efficient inference and serving engine for LLMs \u2014 https://github.com/AntwerpDesignsIonity/vllm\n- **[PUBLIC] AntwerpDesignsIonity/Ionity-AEDI** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Public AntwerpDesignsIonity repository \u2014 https://github.com/AntwerpDesignsIonity/Ionity-AEDI\n- **[PUBLIC] AntwerpDesignsIonity/packet** (`Rust` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Quick Share client for Linux \u2014 https://github.com/AntwerpDesignsIonity/packet\n- **[PUBLIC] AntwerpDesignsIonity/awesome-deepseek-integration** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Integrate the DeepSeek API into popular softwares \u2014 https://github.com/AntwerpDesignsIonity/awesome-deepseek-integration\n- **[PUBLIC] AntwerpDesignsIonity/unsloth** (`Python` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Finetune Qwen3, Llama 4, TTS, DeepSeek-R1 & Gemma 3 LLMs 2x faster with 70% less memory! \u{1F9A5} Adhere to Standards as well this specific version is as is . Under Antwerp Designs as Creative Commons BY SA 4.0 and/or main branch root policies. \u2014 https://github.com/AntwerpDesignsIonity/unsloth\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/AED-ALPHA** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Antwerp Designs Ionity, Author Johan Wilhelm van Antwerp  Centurion South Africa, pravte nonshare playbox\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/AED_GC1** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Antwerp Ecosystem Designs\n- **[PUBLIC] AntwerpDesignsIonity/OpenGLRasPi** (`C++` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Raspberry Pi 4 & 5 OpenGL support library so you can just dive in and write OpenGL code. Original code by The Cherno, linux modifications by Dave Axiom.  Ras Pi modifications made by rstagers \u2014 https://github.com/AntwerpDesignsIonity/OpenGLRasPi\n- **[PUBLIC] AntwerpDesignsIonity/CPU-monitoring-webAPP** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): A simple app to monitor the system usage \u2014 https://github.com/AntwerpDesignsIonity/CPU-monitoring-webAPP\n";
+var INDEX_HTML = '<!doctype html>\n<html lang="en" data-theme="light">\n<head>\n  <meta charset="utf-8" />\n  <meta name="viewport" content="width=device-width, initial-scale=1" />\n  <title>Ionity Public RAG &amp; Ecosystem Index \xB7 Johan Wilhelm van Antwerp</title>\n  <meta name="description" content="Official Public RAG, Uniform Relations, Folder Structure, 13 Markets, 12 Licenses &amp; 3D Splitting-Orb Index for Johan Wilhelm van Antwerp &amp; Ionity Global (Pty) Ltd \u2014 Policy 986 AED v7.3.1." />\n  <meta property="og:title" content="Ionity Public RAG &amp; Ecosystem Index \xB7 Johan Wilhelm van Antwerp" />\n  <meta property="og:description" content="Official Logos \xB7 Uniform Relations \xB7 Folder Tree \xB7 13 Markets &amp; 6 Global Corridors \xB7 37 Websites \xB7 34 Socials \xB7 12 Licenses \xB7 415 GitHub Repos" />\n  <meta property="og:image" content="https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/04-social/ionity-global-logo-primary/ionity-global-logo-primary-og-facebook-linkedin-1200x630.png" />\n  <meta property="og:url" content="https://index.ionity.co.za/" />\n  <link rel="icon" type="image/svg+xml" href="/assets/official/ionity-favicon.svg" />\n  <link rel="alternate" type="text/plain" title="LLMs Index" href="/llms.txt" />\n  <link rel="alternate" type="text/plain" title="LLMs Full Corpus" href="/llms-full.txt" />\n  <script>\n    (function(){\n      try {\n        var t = localStorage.getItem(\'tp-theme\');\n        if (t === \'dark\' || t === \'light\') document.documentElement.setAttribute(\'data-theme\', t);\n      } catch(e){}\n    })();\n  <\/script>\n  <link rel="preconnect" href="https://fonts.googleapis.com" />\n  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />\n  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&family=Roboto+Mono:wght@400;500;600&display=swap" rel="stylesheet" />\n  <style>\n    /* TaxPilot / Ionity Official Design System Tokens */\n    :root, [data-theme="light"] {\n      --ionity-purple: #5746e3;\n      --ionity-purple-light: #7b6ef0;\n      --ionity-purple-soft: #f1effe;\n      --ionity-teal: #00b39c;\n      --ionity-teal-dark: #008f7d;\n      --ionity-teal-soft: #e6f8f5;\n      --ionity-blue: #1a58a6;\n      --ionity-amber: #b45309;\n      --ionity-amber-soft: #fef3c7;\n      --ionity-bg: #ffffff;\n      --ionity-surface-1: #f8f9fc;\n      --ionity-surface-2: #f1f3f9;\n      --ionity-glass: rgba(255, 255, 255, 0.92);\n      --ionity-border: #e2e6f0;\n      --ionity-border-strong: #cbd2e1;\n      --ionity-text: #141824;\n      --ionity-text-muted: #555e72;\n      --ionity-text-subtle: #848ea3;\n      --grad: linear-gradient(135deg, #5746e3 0%, #00b39c 100%);\n      --shadow-sm: 0 2px 8px rgba(20, 24, 36, 0.05);\n      --shadow-md: 0 10px 28px rgba(20, 24, 36, 0.09);\n      --shadow-lg: 0 20px 50px rgba(20, 24, 36, 0.16);\n      --private-bg: #f6f7fa;\n      --private-border: #d5dbe7;\n    }\n\n    [data-theme="dark"] {\n      --ionity-purple: #7b6ef0;\n      --ionity-purple-light: #9d93f7;\n      --ionity-purple-soft: rgba(123, 110, 240, 0.15);\n      --ionity-teal: #00d4b8;\n      --ionity-teal-dark: #00b39c;\n      --ionity-teal-soft: rgba(0, 212, 184, 0.13);\n      --ionity-blue: #5ea3ff;\n      --ionity-amber: #fbbf24;\n      --ionity-amber-soft: rgba(251, 191, 36, 0.14);\n      --ionity-bg: #0b0d12;\n      --ionity-surface-1: #131722;\n      --ionity-surface-2: #1a2030;\n      --ionity-glass: rgba(19, 23, 34, 0.90);\n      --ionity-border: #252d40;\n      --ionity-border-strong: #36415c;\n      --ionity-text: #f1f4fa;\n      --ionity-text-muted: #9da7bd;\n      --ionity-text-subtle: #6e7891;\n      --grad: linear-gradient(135deg, #6b5ce7 0%, #00d4b8 100%);\n      --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.35);\n      --shadow-md: 0 12px 32px rgba(0, 0, 0, 0.5);\n      --shadow-lg: 0 24px 60px rgba(0, 0, 0, 0.72);\n      --private-bg: #111520;\n      --private-border: #2a3347;\n    }\n\n    * { box-sizing: border-box; }\n    html, body {\n      margin: 0; padding: 0; height: 100%;\n      font-family: \'Roboto\', -apple-system, BlinkMacSystemFont, sans-serif;\n      background: var(--ionity-bg);\n      color: var(--ionity-text);\n      -webkit-font-smoothing: antialiased;\n    }\n\n    /* Official Theme-Aware Logo Visibility */\n    .logo-for-dark { display: none; }\n    .logo-for-light { display: block; }\n    [data-theme="dark"] .logo-for-dark { display: block; }\n    [data-theme="dark"] .logo-for-light { display: none; }\n\n    /* Top Header Navigation */\n    .tp-header {\n      position: sticky; top: 0; z-index: 60;\n      background: var(--ionity-glass);\n      backdrop-filter: blur(16px);\n      border-bottom: 1px solid var(--ionity-border);\n      padding: 8px 18px;\n      display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;\n    }\n    .tp-brand {\n      display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ionity-text);\n    }\n    .tp-brand-emblem {\n      width: 36px; height: 36px; border-radius: 9px; flex-shrink: 0;\n      box-shadow: var(--shadow-sm);\n    }\n    .tp-official-wordmark {\n      height: 28px; width: auto; object-fit: contain;\n    }\n    .tp-brand-sub {\n      font-family: \'Roboto Mono\', monospace; font-size: 10.5px; color: var(--ionity-text-muted);\n      line-height: 1.15;\n    }\n\n    .tp-tabs {\n      display: flex; align-items: center; gap: 4px; flex-wrap: wrap;\n    }\n    .tp-tab {\n      appearance: none; border: 1px solid transparent; background: transparent;\n      color: var(--ionity-text-muted); font: 500 12.5px/1 \'Roboto\', sans-serif;\n      padding: 7px 10px; border-radius: 8px; cursor: pointer;\n      display: inline-flex; align-items: center; gap: 5px; transition: all 0.16s ease;\n      white-space: nowrap;\n    }\n    .tp-tab:hover { background: var(--ionity-surface-2); color: var(--ionity-text); }\n    .tp-tab.active {\n      background: var(--ionity-purple-soft);\n      color: var(--ionity-purple);\n      border-color: rgba(87, 70, 227, 0.28);\n      font-weight: 700;\n    }\n\n    .tp-actions { display: flex; align-items: center; gap: 7px; }\n    .tp-search-input {\n      width: 195px; padding: 7px 11px; border-radius: 8px;\n      border: 1px solid var(--ionity-border); background: var(--ionity-surface-1);\n      color: var(--ionity-text); font: 400 12.5px/1.2 \'Roboto\', sans-serif;\n      outline: none; transition: border-color 0.16s, width 0.2s;\n    }\n    .tp-search-input:focus { border-color: var(--ionity-purple); width: 240px; }\n    .tp-icon-btn {\n      appearance: none; border: 1px solid var(--ionity-border);\n      background: var(--ionity-surface-1); color: var(--ionity-text);\n      padding: 7px 10px; border-radius: 8px; cursor: pointer;\n      font: 500 12px/1 \'Roboto\', sans-serif; display: inline-flex; align-items: center; gap: 5px;\n    }\n    .tp-icon-btn:hover { border-color: var(--ionity-purple); }\n\n    .tp-view { display: none; }\n    .tp-view.active { display: block; }\n\n    /* 3D Orb Network View */\n    .orb-stage {\n      position: relative;\n      height: calc(100vh - 58px);\n      min-height: 590px;\n      width: 100%;\n      overflow: hidden;\n      background: radial-gradient(circle at 46% 44%, var(--ionity-surface-1) 0%, var(--ionity-bg) 78%);\n    }\n    #orbCanvas { width: 100%; height: 100%; display: block; cursor: grab; }\n    #orbCanvas:active { cursor: grabbing; }\n\n    #orbLabelsLayer {\n      position: absolute; inset: 0; pointer-events: none; overflow: hidden; z-index: 12;\n    }\n    .orb-label {\n      position: absolute; transform: translate(-50%, -50%);\n      pointer-events: auto; cursor: pointer;\n      background: var(--ionity-glass);\n      backdrop-filter: blur(10px);\n      border: 1px solid var(--ionity-border);\n      border-radius: 999px;\n      padding: 5px 11px;\n      font-size: 11.5px; font-weight: 600; color: var(--ionity-text);\n      white-space: nowrap; box-shadow: var(--shadow-sm);\n      display: inline-flex; align-items: center; gap: 6px;\n      transition: transform 0.15s ease, border-color 0.15s ease;\n      user-select: none;\n    }\n    .orb-label:hover {\n      transform: translate(-50%, -53%) scale(1.04);\n      border-color: var(--ionity-purple);\n      box-shadow: var(--shadow-md);\n    }\n    .orb-label .dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }\n    .orb-label.is-primary { font-size: 12px; font-weight: 700; padding: 5px 12px; }\n    .orb-label.is-selected {\n      border-color: var(--ionity-purple);\n      box-shadow: 0 0 0 2px rgba(87, 70, 227, 0.25), var(--shadow-md);\n    }\n    .orb-label.is-related {\n      border-color: var(--ionity-teal);\n      box-shadow: 0 0 0 1.5px rgba(0, 179, 156, 0.30);\n    }\n    .orb-label.is-child {\n      font-size: 11px; font-weight: 600;\n      background: var(--ionity-surface-1);\n      border-color: var(--ionity-purple-light);\n      padding: 4px 10px;\n    }\n    .orb-label.is-leaf {\n      font-size: 10.5px; font-weight: 500;\n      background: var(--ionity-teal-soft);\n      color: var(--ionity-teal-dark);\n      border-color: var(--ionity-teal);\n      padding: 3px 9px;\n    }\n    .orb-split-hint {\n      font-family: \'Roboto Mono\', monospace; font-size: 9.5px;\n      color: var(--ionity-teal-dark); background: var(--ionity-teal-soft);\n      padding: 2px 5px; border-radius: 99px;\n    }\n\n    /* HUD Overlays on 3D Stage */\n    .orb-hud-top {\n      position: absolute; top: 14px; left: 14px; z-index: 20;\n      display: flex; flex-direction: column; gap: 7px; max-width: min(600px, calc(100vw - 32px));\n    }\n    .orb-breadcrumb-bar {\n      background: var(--ionity-glass); backdrop-filter: blur(14px);\n      border: 1px solid var(--ionity-border); border-radius: 12px;\n      padding: 9px 13px; box-shadow: var(--shadow-sm);\n      display: flex; align-items: center; gap: 9px; flex-wrap: wrap;\n    }\n    .orb-crumb { font-size: 12px; font-weight: 600; color: var(--ionity-text); }\n    .orb-help-note {\n      font-size: 11.5px; color: var(--ionity-text-muted);\n      background: var(--ionity-glass); backdrop-filter: blur(12px);\n      border: 1px solid var(--ionity-border); border-radius: 10px;\n      padding: 6px 11px; box-shadow: var(--shadow-sm);\n    }\n    .btn-collapse-split {\n      appearance: none; border: none; background: var(--grad); color: #fff;\n      font: 600 11.5px/1 \'Roboto\', sans-serif; padding: 6px 11px; border-radius: 8px;\n      cursor: pointer; display: none; align-items: center; gap: 5px;\n    }\n    .btn-collapse-split.visible { display: inline-flex; }\n\n    .orb-quick-strip {\n      position: absolute; bottom: 14px; left: 14px; z-index: 20;\n      display: flex; flex-wrap: wrap; gap: 5px;\n      max-width: min(780px, calc(100vw - 430px));\n    }\n    .orb-pill-btn {\n      appearance: none; border: 1px solid var(--ionity-border);\n      background: var(--ionity-glass); backdrop-filter: blur(12px);\n      color: var(--ionity-text); font: 500 11.5px/1 \'Roboto\', sans-serif;\n      padding: 6px 10px; border-radius: 999px; cursor: pointer;\n      display: inline-flex; align-items: center; gap: 5px;\n      box-shadow: var(--shadow-sm); transition: all 0.15s;\n    }\n    .orb-pill-btn:hover, .orb-pill-btn.active {\n      border-color: var(--ionity-purple);\n      background: var(--ionity-purple-soft);\n      color: var(--ionity-purple); font-weight: 700;\n    }\n    .orb-pill-dot { width: 7px; height: 7px; border-radius: 50%; }\n\n    /* Right Inspector Panel */\n    .orb-inspector {\n      position: absolute; top: 14px; right: 14px; bottom: 14px;\n      width: 410px; max-width: calc(100vw - 28px); z-index: 25;\n      background: var(--ionity-glass); backdrop-filter: blur(18px);\n      border: 1px solid var(--ionity-border); border-radius: 16px;\n      box-shadow: var(--shadow-md);\n      display: flex; flex-direction: column; overflow: hidden;\n    }\n    .orb-inspector::before { content: \'\'; display: block; height: 4px; background: var(--grad); flex-shrink: 0; }\n    .insp-head { padding: 14px 16px 11px; border-bottom: 1px solid var(--ionity-border); }\n    .insp-kicker {\n      font-family: \'Roboto Mono\', monospace; font-size: 10.5px; font-weight: 600;\n      color: var(--ionity-purple); letter-spacing: 0.03em;\n    }\n    .insp-title { margin: 4px 0 5px; font-size: 17px; font-weight: 800; line-height: 1.25; }\n    .insp-desc { margin: 0; font-size: 12.5px; color: var(--ionity-text-muted); line-height: 1.48; }\n    .insp-rel-pills { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 8px; }\n    .insp-rel-pill {\n      font-family: \'Roboto Mono\', monospace; font-size: 10px;\n      padding: 3px 7px; border-radius: 99px; cursor: pointer;\n      background: var(--ionity-teal-soft); color: var(--ionity-teal-dark);\n      border: 1px solid rgba(0, 179, 156, 0.25);\n    }\n    .insp-body {\n      padding: 12px 16px 18px; overflow-y: auto; flex: 1;\n      display: flex; flex-direction: column; gap: 11px;\n    }\n    .seg-card {\n      background: var(--ionity-surface-1);\n      border: 1px solid var(--ionity-border);\n      border-radius: 12px; padding: 11px 13px;\n    }\n    .seg-card.highlighted {\n      border-color: var(--ionity-purple);\n      box-shadow: 0 0 0 2px rgba(87, 70, 227, 0.18);\n    }\n    .seg-card-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 7px; }\n    .seg-card-title { font-weight: 700; font-size: 13.5px; color: var(--ionity-text); cursor: pointer; }\n    .seg-card-title:hover { color: var(--ionity-purple); }\n    .seg-open-link { font-family: \'Roboto Mono\', monospace; font-size: 11px; font-weight: 600; color: var(--ionity-purple); text-decoration: none; white-space: nowrap; }\n    .seg-bullets { margin: 0; padding-left: 16px; font-size: 12px; line-height: 1.52; color: var(--ionity-text-muted); }\n    .seg-bullets li { margin-bottom: 4px; word-break: break-word; }\n    .seg-bullets a { color: var(--ionity-purple); font-weight: 500; text-decoration: none; }\n    .seg-subchips { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 8px; padding-top: 7px; border-top: 1px dashed var(--ionity-border); }\n    .seg-subchip {\n      font-family: \'Roboto Mono\', monospace; font-size: 10.5px;\n      background: var(--ionity-bg); border: 1px solid var(--ionity-border);\n      padding: 3px 7px; border-radius: 6px; color: var(--ionity-text);\n      text-decoration: none;\n    }\n    a.seg-subchip:hover { border-color: var(--ionity-purple); color: var(--ionity-purple); }\n\n    /* Standard Containers & Grids */\n    .tp-container { max-width: 1340px; margin: 0 auto; padding: 26px 20px 80px; }\n    .tp-section-hero {\n      background: var(--ionity-surface-1); border: 1px solid var(--ionity-border);\n      border-radius: 16px; padding: 22px 26px; margin-bottom: 20px;\n      position: relative; overflow: hidden;\n      display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap;\n    }\n    .tp-section-hero::before { content: \'\'; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: var(--grad); }\n    .tp-section-hero h1 { margin: 5px 0 7px; font-size: 24px; font-weight: 800; }\n    .tp-section-hero p { margin: 0; color: var(--ionity-text-muted); font-size: 14px; line-height: 1.58; max-width: 880px; }\n    .tp-hero-crest { height: 64px; width: auto; border-radius: 10px; object-fit: contain; flex-shrink: 0; }\n    .tp-kicker {\n      display: inline-block; font-family: \'Roboto Mono\', monospace; font-size: 10.5px; font-weight: 600;\n      padding: 4px 10px; border-radius: 999px; background: var(--ionity-purple-soft); color: var(--ionity-purple);\n    }\n\n    .tp-filter-bar { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }\n    .tp-chip {\n      appearance: none; border: 1px solid var(--ionity-border);\n      background: var(--ionity-surface-1); color: var(--ionity-text-muted);\n      font: 500 12.5px/1 \'Roboto\', sans-serif; padding: 8px 13px; border-radius: 999px;\n      cursor: pointer; transition: all 0.15s;\n    }\n    .tp-chip:hover { color: var(--ionity-text); border-color: var(--ionity-border-strong); }\n    .tp-chip.active { background: var(--ionity-purple); color: #ffffff; border-color: var(--ionity-purple); font-weight: 600; }\n    .tp-select, .tp-inline-input {\n      padding: 8px 12px; border-radius: 9px; border: 1px solid var(--ionity-border);\n      background: var(--ionity-surface-1); color: var(--ionity-text);\n      font: 400 13px/1.2 \'Roboto\', sans-serif; outline: none;\n    }\n\n    .tp-group-heading {\n      margin: 26px 0 12px; font-size: 16px; font-weight: 800;\n      display: flex; align-items: center; gap: 8px; color: var(--ionity-text);\n      border-bottom: 1px solid var(--ionity-border); padding-bottom: 8px;\n    }\n    .tp-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(315px, 1fr)); gap: 14px; }\n\n    .tp-card {\n      display: flex; flex-direction: column; justify-content: space-between;\n      background: var(--ionity-bg); border: 1px solid var(--ionity-border);\n      border-radius: 14px; padding: 16px 18px; text-decoration: none; color: var(--ionity-text);\n      box-shadow: var(--shadow-sm); transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;\n      position: relative; overflow: hidden;\n    }\n    a.tp-card:hover { transform: translateY(-2px); border-color: var(--ionity-purple); box-shadow: var(--shadow-md); }\n    div.tp-card-private {\n      background: var(--private-bg);\n      border: 1px dashed var(--private-border);\n      cursor: not-allowed;\n      box-shadow: none;\n    }\n    .tp-card-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 8px; }\n    .tp-card-title { font-weight: 700; font-size: 15px; line-height: 1.3; word-break: break-word; }\n    .tp-badge {\n      font-family: \'Roboto Mono\', monospace; font-size: 10.5px; font-weight: 600;\n      padding: 3px 8px; border-radius: 999px; white-space: nowrap; flex-shrink: 0;\n      background: var(--ionity-teal-soft); color: var(--ionity-teal-dark);\n    }\n    .tp-badge-private {\n      background: var(--ionity-amber-soft); color: var(--ionity-amber);\n      display: inline-flex; align-items: center; gap: 4px;\n    }\n    .tp-badge-private img { width: 12px; height: 12px; }\n    .tp-card-desc { margin: 0 0 11px; font-size: 13px; color: var(--ionity-text-muted); line-height: 1.5; }\n    .tp-card-foot {\n      font-family: \'Roboto Mono\', monospace; font-size: 11px;\n      color: var(--ionity-purple); display: flex; align-items: center; justify-content: space-between; gap: 8px;\n      padding-top: 9px; border-top: 1px solid var(--ionity-border); word-break: break-word;\n    }\n    .tp-card-private .tp-card-foot { color: var(--ionity-text-subtle); }\n\n    /* Official Logo Preview Stage */\n    .logo-preview-stage {\n      height: 125px; border-radius: 10px; margin-bottom: 12px;\n      display: flex; align-items: center; justify-content: center; padding: 14px;\n      border: 1px solid var(--ionity-border); overflow: hidden;\n    }\n    .logo-preview-stage.bg-dark {\n      background: radial-gradient(circle at 50% 50%, #1a2236 0%, #0b0e17 100%);\n    }\n    .logo-preview-stage.bg-light {\n      background: linear-gradient(135deg, #ffffff 0%, #f1f4fa 100%);\n    }\n    .logo-preview-stage img { max-width: 100%; max-height: 96px; object-fit: contain; }\n\n    /* Interactive Folder Tree & Uniform Relations Table */\n    .folder-explorer-grid {\n      display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 16px; margin-bottom: 24px;\n    }\n    .tree-box, .ascii-box {\n      background: var(--ionity-surface-1); border: 1px solid var(--ionity-border);\n      border-radius: 14px; padding: 16px 18px; max-height: 540px; overflow: auto;\n    }\n    .ascii-pre {\n      margin: 0; font: 400 11.5px/1.5 \'Roboto Mono\', monospace;\n      color: var(--ionity-text); white-space: pre;\n    }\n    details.ft-node { margin-left: 14px; padding: 3px 0; }\n    details.ft-root { margin-left: 0; }\n    details.ft-node > summary {\n      cursor: pointer; font: 600 13px/1.45 \'Roboto Mono\', monospace;\n      color: var(--ionity-text); list-style: none; display: flex; align-items: center; gap: 7px;\n      padding: 3px 6px; border-radius: 6px;\n    }\n    details.ft-node > summary:hover { background: var(--ionity-surface-2); }\n    .ft-meta { font: 400 11.5px/1.3 \'Roboto\', sans-serif; color: var(--ionity-text-muted); margin-left: 6px; }\n    .ft-leaf {\n      margin-left: 28px; padding: 4px 8px; border-left: 2px solid var(--ionity-border);\n      font-size: 12.5px; display: flex; align-items: center; justify-content: space-between; gap: 8px;\n    }\n    .ft-leaf a { color: var(--ionity-purple); font-weight: 600; text-decoration: none; font-family: \'Roboto Mono\', monospace; font-size: 11px; }\n\n    .rel-table-wrap {\n      overflow-x: auto; border: 1px solid var(--ionity-border); border-radius: 14px; background: var(--ionity-bg);\n    }\n    table.rel-table { width: 100%; border-collapse: collapse; font-size: 12.5px; }\n    table.rel-table th {\n      text-align: left; padding: 11px 13px; background: var(--ionity-surface-2);\n      font-family: \'Roboto Mono\', monospace; font-size: 11px; text-transform: uppercase;\n      border-bottom: 1px solid var(--ionity-border); color: var(--ionity-text);\n    }\n    table.rel-table td {\n      padding: 10px 13px; border-bottom: 1px solid var(--ionity-border); vertical-align: top;\n    }\n    table.rel-table tr:hover td { background: var(--ionity-surface-1); }\n\n    .tp-notice-banner {\n      background: var(--ionity-amber-soft); border: 1px solid rgba(180, 83, 9, 0.28);\n      color: var(--ionity-text); border-radius: 12px; padding: 12px 16px;\n      font-size: 13px; line-height: 1.5; margin-bottom: 16px;\n      display: flex; align-items: center; gap: 10px;\n    }\n    .tp-btn-primary {\n      appearance: none; border: none; background: var(--grad); color: #ffffff;\n      font: 600 12.5px/1 \'Roboto\', sans-serif; padding: 9px 15px; border-radius: 9px;\n      cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 6px;\n    }\n    .tp-btn-secondary {\n      appearance: none; border: 1px solid var(--ionity-border-strong);\n      background: var(--ionity-surface-1); color: var(--ionity-text);\n      font: 600 12.5px/1 \'Roboto\', sans-serif; padding: 9px 14px; border-radius: 9px;\n      cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 6px;\n    }\n\n    /* Official RULES 991 & Policy 986 Global Footer */\n    .tp-footer {\n      border-top: 1px solid var(--ionity-border);\n      background: var(--ionity-surface-1);\n      padding: 22px 24px 56px; font-size: 12.5px; color: var(--ionity-text-muted);\n    }\n    .tp-footer-inner {\n      max-width: 1340px; margin: 0 auto;\n      display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;\n    }\n\n    .cookie-floating-pill {\n      position: fixed; bottom: 14px; right: 16px; z-index: 70;\n      appearance: none; border: 1px solid var(--ionity-border-strong);\n      background: var(--ionity-glass); backdrop-filter: blur(12px);\n      color: var(--ionity-text); font: 600 11.5px/1 \'Roboto\', sans-serif;\n      padding: 8px 12px; border-radius: 999px; cursor: pointer;\n      box-shadow: var(--shadow-sm);\n    }\n\n    /* Consent Modal */\n    .consent-backdrop {\n      position: fixed; inset: 0; z-index: 100;\n      background: rgba(12, 15, 24, 0.62); backdrop-filter: blur(6px);\n      display: none; align-items: center; justify-content: center; padding: 16px;\n    }\n    .consent-backdrop.open { display: flex; }\n    .consent-modal {\n      width: 100%; max-width: 670px; max-height: 90vh; overflow-y: auto;\n      background: var(--ionity-bg); border: 1px solid var(--ionity-border);\n      border-radius: 18px; padding: 24px 26px; box-shadow: var(--shadow-lg);\n      position: relative;\n    }\n    .consent-modal::before { content: \'\'; position: absolute; top: 0; left: 0; right: 0; height: 5px; background: var(--grad); }\n    .consent-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 14px 0; }\n    .consent-box { background: var(--ionity-surface-1); border: 1px solid var(--ionity-border); border-radius: 11px; padding: 11px 13px; font-size: 12.5px; }\n\n\n    /* Visual Gallery Grid & Full-Screen Lightbox */\n    .gal-grid {\n      display: grid; grid-template-columns: repeat(auto-fill, minmax(235px, 1fr)); gap: 14px;\n    }\n    .gal-card {\n      background: var(--ionity-bg); border: 1px solid var(--ionity-border);\n      border-radius: 14px; overflow: hidden; cursor: pointer;\n      box-shadow: var(--shadow-sm); display: flex; flex-direction: column;\n      transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;\n    }\n    .gal-card:hover {\n      transform: translateY(-3px); border-color: var(--ionity-purple); box-shadow: var(--shadow-md);\n    }\n    .gal-thumb-wrap {\n      height: 175px; background: var(--ionity-surface-2);\n      display: flex; align-items: center; justify-content: center; overflow: hidden; position: relative;\n    }\n    .gal-thumb-wrap img {\n      width: 100%; height: 100%; object-fit: cover; transition: transform 0.25s ease;\n    }\n    .gal-card:hover .gal-thumb-wrap img { transform: scale(1.05); }\n    .gal-era-pill {\n      position: absolute; top: 8px; right: 8px;\n      background: rgba(12, 15, 24, 0.76); color: #fff;\n      font: 600 10px/1 \'Roboto Mono\', monospace; padding: 4px 7px; border-radius: 99px;\n      backdrop-filter: blur(6px);\n    }\n    .gal-meta { padding: 11px 13px; flex: 1; display: flex; flex-direction: column; justify-content: space-between; gap: 6px; }\n    .gal-title { font-weight: 700; font-size: 12.5px; line-height: 1.35; color: var(--ionity-text); }\n    .gal-src { font: 500 10.5px/1.2 \'Roboto Mono\', monospace; color: var(--ionity-purple); }\n\n    .lightbox-backdrop {\n      position: fixed; inset: 0; z-index: 120;\n      background: rgba(8, 10, 16, 0.90); backdrop-filter: blur(10px);\n      display: none; flex-direction: column; align-items: center; justify-content: center; padding: 20px;\n    }\n    .lightbox-backdrop.open { display: flex; }\n    .lightbox-img-stage {\n      max-width: min(1160px, 94vw); max-height: 74vh;\n      display: flex; align-items: center; justify-content: center;\n    }\n    .lightbox-img-stage img {\n      max-width: 100%; max-height: 74vh; border-radius: 12px;\n      box-shadow: 0 20px 60px rgba(0,0,0,0.65); border: 1px solid rgba(255,255,255,0.16);\n      background: #121622;\n    }\n    .lightbox-bar {\n      margin-top: 14px; max-width: min(960px, 94vw); width: 100%;\n      background: rgba(20, 25, 38, 0.92); border: 1px solid rgba(255,255,255,0.14);\n      border-radius: 12px; padding: 12px 16px; color: #f1f4fa;\n      display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;\n    }\n    .lb-btn {\n      appearance: none; border: 1px solid rgba(255,255,255,0.22);\n      background: rgba(255,255,255,0.08); color: #fff;\n      font: 600 12px/1 \'Roboto\', sans-serif; padding: 8px 13px; border-radius: 8px;\n      cursor: pointer; text-decoration: none;\n    }\n    .lb-btn:hover { background: var(--ionity-purple); border-color: var(--ionity-purple); }\n\n    @media (max-width: 1024px) {\n      .orb-inspector { top: auto; left: 10px; right: 10px; bottom: 10px; width: auto; height: 42vh; }\n      .orb-quick-strip { display: none; }\n      .folder-explorer-grid, .consent-grid { grid-template-columns: 1fr; }\n    }\n  </style>\n</head>\n<body>\n  <!-- TOP HEADER WITH OFFICIAL IONITY LOGOS (LIGHT & DARK AWARE) -->\n  <header class="tp-header">\n    <a class="tp-brand" href="#orb" onclick="switchTab(\'orb\');return false;">\n      <img class="tp-brand-emblem" src="/assets/official/ionity-favicon.svg" alt="Official Ionity Emblem" />\n      <img class="tp-official-wordmark logo-for-light" src="https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-logo-dark.png" onerror="this.src=\'/assets/official/ionity-logo-primary-clean.svg\'" alt="Ionity Global Official Logo" />\n      <img class="tp-official-wordmark logo-for-dark" src="https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-logo-white.png" onerror="this.src=\'/assets/official/ionity-today-logo.svg\'" alt="Ionity Global Official White Logo" />\n      <div>\n        <div class="tp-brand-sub">Johan W. van Antwerp \xB7 Policy 986 AED</div>\n      </div>\n    </a>\n\n    <nav class="tp-tabs" aria-label="Primary Sections">\n      <button class="tp-tab active" data-tab="orb" onclick="switchTab(\'orb\')">\u{1FA90} 3D Orbs (14)</button>\n      <button class="tp-tab" data-tab="security" onclick="switchTab(\'security\')">\u{1F6E1}\uFE0F Security (<span id="cntSecurity">18</span>)</button>\n      <button class="tp-tab" data-tab="gallery" onclick="switchTab(\'gallery\')">\u{1F5BC}\uFE0F Gallery (<span id="cntGallery">291</span>)</button>\n      <button class="tp-tab" data-tab="tree" onclick="switchTab(\'tree\')">\u{1F4C1} Folder Tree &amp; Relations</button>\n      <button class="tp-tab" data-tab="markets" onclick="switchTab(\'markets\')">\u{1F30D} Markets (<span id="cntMarkets">13</span>)</button>\n      <button class="tp-tab" data-tab="sites" onclick="switchTab(\'sites\')">\u{1F310} Websites (<span id="cntSites">37</span>)</button>\n      <button class="tp-tab" data-tab="socials" onclick="switchTab(\'socials\')">\u{1F464} Socials (<span id="cntSocials">40</span>)</button>\n      <button class="tp-tab" data-tab="assets" onclick="switchTab(\'assets\')">\u{1F3A8} Logos &amp; Templates</button>\n      <button class="tp-tab" data-tab="repos" onclick="switchTab(\'repos\')">\u{1F4BB} GitHub (<span id="cntRepos">415</span>)</button>\n      <button class="tp-tab" data-tab="legal" onclick="switchTab(\'legal\')">\u2696\uFE0F Licenses (<span id="cntLicenses">12</span>)</button>\n      <button class="tp-tab" data-tab="rag" onclick="switchTab(\'rag\')">\u{1F916} AI RAG</button>\n    </nav>\n\n    <div class="tp-actions">\n      <input id="globalSearchInput" class="tp-search-input" type="search" placeholder="Search all 558 entries..." onkeydown="if(event.key===\'Enter\') runGlobalSearch(this.value)" />\n      <button class="tp-icon-btn" id="themeToggleBtn" onclick="toggleTheme()" title="Toggle TaxPilot Light / Dark Theme">\n        <span id="themeIcon">\u{1F319}</span> <span id="themeLabel">Dark</span>\n      </button>\n    </div>\n  </header>\n\n  <!-- =========================================================================\n       VIEW 1: REALISTIC 3D 3-LEVEL SPLITTING ORB NETWORK + UNIFORM RELATIONS\n       ========================================================================= -->\n  <section id="view-orb" class="tp-view active">\n    <div class="orb-stage">\n      <canvas id="orbCanvas"></canvas>\n      <div id="orbLabelsLayer"></div>\n\n      <div class="orb-hud-top">\n        <div class="orb-breadcrumb-bar">\n          <img src="/assets/official/ionity-favicon.svg" alt="" style="width:20px;height:20px;border-radius:5px;" />\n          <span class="orb-crumb" id="orbBreadcrumb">All 14 Ecosystem Orbs \xB7 Click an Orb to split into Sub-Orbs &amp; Sub-Items</span>\n          <button id="btnCollapseSplit" class="btn-collapse-split" onclick="collapseOrbSplit()">\u21BA Reset to All 14 Orbs</button>\n        </div>\n        <div class="orb-help-note">\n          <strong>3-Level Deep Split + Uniform Relations:</strong> Click any <strong>Primary Orb</strong> to split Sub-Orbs &amp; highlight cross-related Orbs; click a <strong>Sub-Orb</strong> to split even deeper into <strong>Sub-Item Leaf Orbs</strong>.\n        </div>\n      </div>\n\n      <div id="orbQuickStrip" class="orb-quick-strip"></div>\n\n      <aside class="orb-inspector" aria-live="polite">\n        <div class="insp-head">\n          <div class="insp-kicker" id="inspKicker">/00_identity_and_credentials</div>\n          <h2 class="insp-title" id="inspTitle">Johan W. van Antwerp &amp; Corporate Lineage</h2>\n          <p class="insp-desc" id="inspDesc"></p>\n          <div id="inspRelationsRow" class="insp-rel-pills"></div>\n          <div id="inspActionRow" style="margin-top:9px;display:none;"></div>\n        </div>\n        <div class="insp-body" id="inspBody"></div>\n      </aside>\n    </div>\n  </section>\n\n  <!-- =========================================================================\n       VIEW 2: INTERACTIVE FOLDER STRUCTURE (!FOLDERPATHVISUAL) & UNIFORM RELATIONS\n       ========================================================================= -->\n  <section id="view-tree" class="tp-view">\n    <div class="tp-container">\n      <div class="tp-section-hero">\n        <div>\n          <span class="tp-kicker">!FOLDERPATHVISUAL \xB7 UNIFORM ECOSYSTEM HIERARCHY</span>\n          <h1>Interactive Folder Structure &amp; Uniform Relations Matrix</h1>\n          <p>Browse the complete 12-folder hierarchical taxonomy (`Root \u2192 Category Folder \u2192 Sub-Folder \u2192 Sub-Item`) alongside the uniform relational mapping connecting Corporate Entities, 6 Engineering Pillars, Live Domains, GitHub Repositories, Governing Licenses, and Markets Entered.</p>\n        </div>\n        <img class="tp-hero-crest" src="https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/aedi-antwerp-designs-ionity-global.png" onerror="this.src=\'/assets/official/ionity-favicon.svg\'" alt="AEDi Antwerp Designs Ionity Global" />\n      </div>\n\n      <div class="tp-filter-bar">\n        <button class="tp-btn-secondary" onclick="toggleAllFolders(true)">\u2795 Expand All Folders</button>\n        <button class="tp-btn-secondary" onclick="toggleAllFolders(false)">\u2796 Collapse Sub-Folders</button>\n        <button class="tp-btn-primary" onclick="copyFolderAscii()">\u{1F4CB} Copy !FOLDERPATHVISUAL ASCII Tree</button>\n        <a class="tp-btn-secondary" href="/api/tree" target="_blank" rel="noopener">Open /api/tree JSON \u2197</a>\n        <a class="tp-btn-secondary" href="/api/relations" target="_blank" rel="noopener">Open /api/relations JSON \u2197</a>\n      </div>\n\n      <div class="folder-explorer-grid">\n        <div class="tree-box" id="interactiveFolderTree"></div>\n        <div class="ascii-box">\n          <div style="font-weight:700;font-size:13px;margin-bottom:8px;color:var(--ionity-purple);">!FOLDERPATHVISUAL \u2014 Canonical Directory Map</div>\n          <pre class="ascii-pre" id="asciiFolderPre"></pre>\n        </div>\n      </div>\n\n      <h3 class="tp-group-heading">Uniform Ecosystem Relations Matrix (Entity \u2794 Pillar \u2794 System \u2794 Domain \u2794 Repo \u2794 License \u2794 Market)</h3>\n      <div class="rel-table-wrap">\n        <table class="rel-table">\n          <thead>\n            <tr>\n              <th>Flagship System</th>\n              <th>Parent Entity</th>\n              <th>Engineering Pillar</th>\n              <th>Live Portal</th>\n              <th>GitHub Repository</th>\n              <th>Governing License</th>\n              <th>Market Entered</th>\n            </tr>\n          </thead>\n          <tbody id="uniformRelationsBody"></tbody>\n        </table>\n      </div>\n    </div>\n  </section>\n\n  <!-- =========================================================================\n       VIEW 3: MARKETS ENTERED (13 SECTORS + SUB-MARKETS) & 6 GLOBAL CORRIDORS\n       ========================================================================= -->\n  <section id="view-markets" class="tp-view">\n    <div class="tp-container">\n      <div class="tp-section-hero">\n        <div>\n          <span class="tp-kicker">13 INDUSTRY VERTICALS \xB7 6 GLOBAL CORRIDORS \xB7 SaaS / BaaS / PaaS / HaaS / DaaS</span>\n          <h1>Markets We Enter, Sub-Markets &amp; International Footprint</h1>\n          <p>Sixteen years of cross-sector delivery spanning underground mining, ~5\xB5m medical/aerospace EDM tooling, national digital health, defence/cyber security, camera-free smart spaces, LegalTech/SARS tax, solar/water utilities, industrial automation, logistics, fintech colocation, education, agriculture, and gaming.</p>\n        </div>\n        <img class="tp-hero-crest" src="/assets/official/ionity-favicon.svg" alt="Ionity Global" />\n      </div>\n\n      <div class="seg-card" style="margin-bottom:18px;">\n        <div class="seg-card-title" style="margin-bottom:6px;">7 Core Organizational Delivery Pillars &amp; 5 Commercial Models</div>\n        <div style="font-size:13px;color:var(--ionity-text-muted);line-height:1.6;">\n          <strong>7 Organizational Pillars:</strong> <code>01 HARDWARE</code> \xB7 <code>02 SOFTWARE</code> \xB7 <code>03 MONITOR</code> \xB7 <code>04 STARTUP</code> \xB7 <code>05 INSTALLATIONS</code> \xB7 <code>06 UPDATE REGULATIONS &amp; SYSTEMS</code> \xB7 <code>07 UPKEEP CONSISTENCY</code><br/>\n          <strong>5 Commercial Delivery Models:</strong> <code>SaaS</code> (Software-as-a-Service) \xB7 <code>BaaS</code> (Backend-as-a-Service) \xB7 <code>PaaS</code> (Platform-as-a-Service) \xB7 <code>HaaS</code> (Hardware-as-a-Service \u2014 Ionity-owned &amp; maintained field appliances) \xB7 <code>DaaS</code> (Data/Telemetry-as-a-Service)\n        </div>\n      </div>\n\n      <h3 class="tp-group-heading">13 Industry Sectors &amp; Sub-Markets Entered</h3>\n      <div id="marketsGrid" class="tp-grid"></div>\n\n      <h3 class="tp-group-heading">6 International Delivery &amp; Engineering Corridors</h3>\n      <div id="corridorsGrid" class="tp-grid"></div>\n    </div>\n  </section>\n\n  <!-- =========================================================================\n       VIEW 4: WEBSITES & CLOUD APPS (37)\n       ========================================================================= -->\n  <section id="view-sites" class="tp-view">\n    <div class="tp-container">\n      <div class="tp-section-hero">\n        <div>\n          <span class="tp-kicker">OFFICIAL DOMAINS &amp; CLOUD PLATFORMS</span>\n          <h1>Websites, Cloud SaaS Portals &amp; Heritage Domains (37)</h1>\n          <p>Every verified corporate website, cloud software portal, AI onboarding hub, browser game portal, and foundational Antwerp Designs heritage domain.</p>\n        </div>\n      </div>\n      <div id="sitesFilterBar" class="tp-filter-bar"></div>\n      <div id="sitesContainer"></div>\n    </div>\n  </section>\n\n  <!-- =========================================================================\n       VIEW 5: SOCIAL MEDIA, CREATOR & DEVELOPER PROFILES (34)\n       ========================================================================= -->\n  <section id="view-socials" class="tp-view">\n    <div class="tp-container">\n      <div class="tp-section-hero">\n        <div>\n          <span class="tp-kicker">VERIFIED PUBLIC IDENTITY LINKS</span>\n          <h1>Social Media, Video, Research &amp; Developer Profiles (34)</h1>\n          <p>Direct verified links across LinkedIn, GitHub (5 namespaces), ORCID, Gravatar, X, Threads, Bluesky, TikTok, Facebook, YouTube, Twitch, Vimeo, CurseForge, Stack Overflow, Credly, PeoplePerHour, Patreon, and Buy Me a Coffee.</p>\n        </div>\n      </div>\n      <div id="socialsFilterBar" class="tp-filter-bar"></div>\n      <div id="socialsContainer"></div>\n    </div>\n  </section>\n\n  <!-- =========================================================================\n       VIEW 6: OFFICIAL LOGOS, TEMPLATES (.DOCX), STANDARDS (.PDF) & BRAND KIT\n       ========================================================================= -->\n  <section id="view-assets" class="tp-view">\n    <div class="tp-container">\n      <div class="tp-section-hero">\n        <div>\n          <span class="tp-kicker">OFFICIAL LOGOS \xB7 WORD TEMPLATES \xB7 STANDARDS PDFS \xB7 DESIGN TOKENS</span>\n          <h1>Official Ionity Global, AEDi &amp; Antwerp Designs Logos &amp; Templates</h1>\n          <p>Authentic official vector (`.SVG`) and raster (`.PNG` / `.WEBP`) brand marks from `ionity-assets`, plus downloadable 2026 `.DOCX` working/meeting templates, `.PDF` cloud architecture standards, and CSS/JSON design tokens.</p>\n        </div>\n        <img class="tp-hero-crest" src="https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-global-pty-ltd-transparent-1000.png" onerror="this.src=\'/assets/official/ionity-favicon.svg\'" alt="Ionity Global Official Crest" />\n      </div>\n      <div id="assetsContainer"></div>\n    </div>\n  </section>\n\n  <!-- =========================================================================\n       VIEW 7: ALL 415 GITHUB REPOSITORIES + 11 GISTS (PRIVATE NON-CLICKABLE)\n       ========================================================================= -->\n  <section id="view-repos" class="tp-view">\n    <div class="tp-container">\n      <div class="tp-section-hero">\n        <div>\n          <span class="tp-kicker">5 GITHUB ORGANIZATIONS \xB7 25 LANGUAGES \xB7 UNIFORM PILLAR &amp; LICENSE TAGS</span>\n          <h1>GitHub Repositories (415 Total) &amp; GitHub Gists (11)</h1>\n          <p>Complete multi-organization code estate mapped uniformly by Engineering Pillar and Governing License. Public repositories (`242`) and Public Gists (`7`) are directly clickable; Private repositories (`173`) and Secret Gists (`4`) are non-clickable reference cards.</p>\n        </div>\n      </div>\n\n      <div class="tp-notice-banner">\n        <img src="/assets/icon-private-lock.svg" alt="Lock" style="width:20px;height:20px;flex-shrink:0;" />\n        <div>\n          <strong>Strict Private Repository Rule:</strong> All <strong>242 Public Repositories</strong> open on GitHub. All <strong>173 Private Repositories</strong> (and <strong>4 Secret Gists</strong>) have <code>url: null</code> and render as non-clickable reference cards under <strong>Policy 986 AED &amp; License AED 900 / AED 990 HARDLOCKED</strong>.\n        </div>\n      </div>\n\n      <div class="tp-filter-bar">\n        <button class="tp-chip active" data-vis="all" onclick="setRepoVis(\'all\')">All Repos (415)</button>\n        <button class="tp-chip" data-vis="public" onclick="setRepoVis(\'public\')">\u{1F513} Public Clickable (242)</button>\n        <button class="tp-chip" data-vis="private" onclick="setRepoVis(\'private\')">\u{1F512} Private Non-Clickable (173)</button>\n        <button class="tp-chip" data-vis="gists" onclick="setRepoVis(\'gists\')">\u{1F4DC} All Gists (11: 7 Pub + 4 Sec)</button>\n        <select id="repoOrgSelect" class="tp-select" onchange="renderReposDirectory()"></select>\n        <select id="repoLangSelect" class="tp-select" onchange="renderReposDirectory()"></select>\n        <input id="repoFilterInput" class="tp-inline-input" type="search" placeholder="Filter by repo, pillar, license..." oninput="renderReposDirectory()" />\n      </div>\n\n      <div id="reposStatsLine" style="font-family:\'Roboto Mono\',monospace;font-size:12px;color:var(--ionity-text-muted);margin-bottom:14px;"></div>\n      <div id="reposGrid" class="tp-grid"></div>\n    </div>\n  </section>\n\n  <!-- =========================================================================\n       VIEW 8: ALL 12 LICENSES, POLICY 986 AED, RULES 991 & DISAMBIGUATIONS\n       ========================================================================= -->\n  <section id="view-legal" class="tp-view">\n    <div class="tp-container">\n      <div class="tp-section-hero">\n        <div>\n          <span class="tp-kicker">COMPLETE 12-INSTRUMENT LICENSING, IP PROVENANCE &amp; COMPLIANCE SUITE</span>\n          <h1>All Official Licenses, Policy 986 AED (v7.3.1), EULA &amp; Treaties</h1>\n          <p>Every governing license across Antwerp Designs, AEDI, and Ionity Global (Pty) Ltd: Policy 986 AED, License AED 900 / AED 990 HARDLOCKED, Multi-Section Master License (Sections 0\u20139), HaaS EULA, AEDstamp/ORCHID, MIT, Apache-2.0, GPL-3.0, CC 4.0, RTP-NFT, RULES 991, ECTA s43 &amp; POPIA.</p>\n        </div>\n        <img class="tp-hero-crest" src="/assets/official/author-johan.svg" alt="Author Stamp" />\n      </div>\n\n      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px;">\n        <a class="tp-btn-primary" href="/policy-986" target="_blank">Standalone /policy-986 \u2197</a>\n        <a class="tp-btn-secondary" href="/terms" target="_blank">Standalone /terms (ECTA s43) \u2197</a>\n        <a class="tp-btn-secondary" href="/cookies" target="_blank">Standalone /cookies (POPIA) \u2197</a>\n        <a class="tp-btn-secondary" href="/api/licenses" target="_blank">/api/licenses JSON \u2197</a>\n        <button class="tp-btn-secondary" onclick="openConsentModal()">\u{1F36A} Open Cookie &amp; Tracker Settings</button>\n      </div>\n\n      <div id="licensesGrid" class="tp-grid"></div>\n\n      <h3 class="tp-group-heading">Mandatory Ionity 2026 NOTES &amp; Anti-Obfuscation Disambiguations (RULES 991)</h3>\n      <div class="seg-card">\n        <ul class="seg-bullets">\n          <li><strong>Entity &amp; Brand Disambiguation:</strong> Ionity Global (Pty) Ltd (<code>ionity.co.za</code> \xB7 <code>ionity.today</code> \xB7 <code>ionity.world</code>, Reg. <code>2026/276325/07</code>) and Antwerp Designs (Reg. <code>2018/649581/07</code>) are 100% independent of and unaffiliated with European EV-charging network IONITY GmbH (<code>ionity.com</code>).</li>\n          <li><strong>ORCID vs. Internal ORCHID:</strong> Academic researcher ID <code>ORCID 0009-0005-7181-0347</code> is distinct from Ionity\'s internal <code>ORCHID</code> (*Orchid of Antwerp*) AEDstamp enterprise license registry.</li>\n          <li><strong>AEDi Framework vs. AEDi.africa:</strong> In-house <code>AEDI / \xC6\u0110\xEF</code> (*Antwerp Ecosystems Designs Ionity*) is distinct from external grant partner <code>AEDi.africa</code>.</li>\n          <li><strong>AI-M Dual Hardware Tracks:</strong> <code>AI-M Track A</code> = Raspberry Pi 5 + Hailo-8/10H NPU vision cluster; <code>Ai-M Track B</code> (<code>AED103AIMPK26</code>) = 9-channel SCT-013 CT smart energy-metering PCB.</li>\n          <li><strong>Privacy &amp; Credential Hygiene:</strong> All passwords, API keys, raw national ID numbers, street numbers, private chat transcripts, and NDA client financials are strictly excluded under Policy 986 AED.</li>\n        </ul>\n      </div>\n    </div>\n  </section>\n\n  <!-- =========================================================================\n       VIEW 9: PUBLIC AI RAG API & SEARCH PLAYGROUND\n       ========================================================================= -->\n  <section id="view-rag" class="tp-view">\n    <div class="tp-container">\n      <div class="tp-section-hero">\n        <div>\n          <span class="tp-kicker">ZERO-AUTH ONLINE AI &amp; LLM GATEWAY (CORS *)</span>\n          <h1>Public AI RAG Search &amp; Machine-Readable Endpoints</h1>\n          <p>Pull verified identity, markets, all 12 licenses, folder structure, official logos, templates, 37 websites, 34 social profiles, and 415 repository records directly into any LLM or script over standard HTTPS.</p>\n        </div>\n      </div>\n\n      <div style="background:var(--ionity-surface-1);border:1px solid var(--ionity-border);border-radius:14px;padding:18px 20px;margin-bottom:22px;">\n        <div style="font-weight:700;margin-bottom:10px;">Live Public RAG Search Tester (<code>GET /api/rag?q=...</code> across 558 entries)</div>\n        <div style="display:flex;gap:8px;flex-wrap:wrap;">\n          <input id="ragQueryBox" class="tp-inline-input" style="flex:1;min-width:240px;" value="official logos licenses markets mining" onkeydown="if(event.key===\'Enter\') executeRagPlayground()" />\n          <button class="tp-btn-primary" onclick="executeRagPlayground()">Run RAG Query</button>\n          <a class="tp-btn-secondary" href="/llms.txt" target="_blank" rel="noopener">/llms.txt \u2197</a>\n          <a class="tp-btn-secondary" href="/llms-full.txt" target="_blank" rel="noopener">/llms-full.txt \u2197</a>\n        </div>\n        <div id="ragResultsBox" class="tp-grid" style="margin-top:16px;"></div>\n      </div>\n\n      <h3 class="tp-group-heading">Complete JSON &amp; Markdown API Endpoints</h3>\n      <div class="tp-grid">\n        <a class="tp-card" href="/llms.txt" target="_blank"><div><div class="tp-card-top"><span class="tp-card-title">/llms.txt</span><span class="tp-badge">Markdown</span></div><p class="tp-card-desc">Concise index with !FOLDERPATHVISUAL tree, 13 markets, 12 licenses, and official logos.</p></div><div class="tp-card-foot"><span>/llms.txt</span><span>\u2197</span></div></a>\n        <a class="tp-card" href="/llms-full.txt" target="_blank"><div><div class="tp-card-top"><span class="tp-card-title">/llms-full.txt</span><span class="tp-badge">Full RAG</span></div><p class="tp-card-desc">Complete single-shot Markdown corpus including all 37 sites, 34 socials, uniform relations, and 415 repos.</p></div><div class="tp-card-foot"><span>/llms-full.txt</span><span>\u2197</span></div></a>\n        <a class="tp-card" href="/api/tree" target="_blank"><div><div class="tp-card-top"><span class="tp-card-title">/api/tree</span><span class="tp-badge">Folder JSON</span></div><p class="tp-card-desc">Full 12-folder hierarchical directory tree + !FOLDERPATHVISUAL ASCII map.</p></div><div class="tp-card-foot"><span>/api/tree</span><span>\u2197</span></div></a>\n        <a class="tp-card" href="/api/markets" target="_blank"><div><div class="tp-card-top"><span class="tp-card-title">/api/markets</span><span class="tp-badge">13 + 6 JSON</span></div><p class="tp-card-desc">All 13 industry sectors, sub-markets, flagship systems, and 6 global corridors.</p></div><div class="tp-card-foot"><span>/api/markets</span><span>\u2197</span></div></a>\n        <a class="tp-card" href="/api/licenses" target="_blank"><div><div class="tp-card-top"><span class="tp-card-title">/api/licenses</span><span class="tp-badge">12 Licenses</span></div><p class="tp-card-desc">Policy 986 AED, License AED 900/990, Sections 0\u20139, EULA, MIT, Apache-2.0, GPL-3.0, CC 4.0 &amp; RTP-NFT.</p></div><div class="tp-card-foot"><span>/api/licenses</span><span>\u2197</span></div></a>\n        <a class="tp-card" href="/api/relations" target="_blank"><div><div class="tp-card-top"><span class="tp-card-title">/api/relations</span><span class="tp-badge">Uniform Map</span></div><p class="tp-card-desc">Uniform cross-reference matrix linking Entity, Pillar, Domain, Repo, License, and Market.</p></div><div class="tp-card-foot"><span>/api/relations</span><span>\u2197</span></div></a>\n        <a class="tp-card" href="/api/sites" target="_blank"><div><div class="tp-card-top"><span class="tp-card-title">/api/sites</span><span class="tp-badge">37 Sites</span></div><p class="tp-card-desc">All 37 official corporate websites, cloud SaaS apps, game hubs, and heritage domains.</p></div><div class="tp-card-foot"><span>/api/sites</span><span>\u2197</span></div></a>\n        <a class="tp-card" href="/api/socials" target="_blank"><div><div class="tp-card-top"><span class="tp-card-title">/api/socials</span><span class="tp-badge">34 Profiles</span></div><p class="tp-card-desc">All 34 verified social media, streaming, academic, and developer accounts.</p></div><div class="tp-card-foot"><span>/api/socials</span><span>\u2197</span></div></a>\n        <a class="tp-card" href="/api/repos" target="_blank"><div><div class="tp-card-top"><span class="tp-card-title">/api/repos</span><span class="tp-badge">415 Repos</span></div><p class="tp-card-desc">All 415 repositories (`242` clickable public + `173` non-clickable private) + 11 Gists.</p></div><div class="tp-card-foot"><span>/api/repos</span><span>\u2197</span></div></a>\n      </div>\n    </div>\n  </section>\n\n\n  <!-- =========================================================================\n       VIEW: SECURITY, ZERO-TRUST & CYBER DEFENSE (18 SYSTEMS \u2014 IP-SAFE POSTURE)\n       ========================================================================= -->\n  <section id="view-security" class="tp-view">\n    <div class="tp-container">\n      <div class="tp-section-hero">\n        <div>\n          <span class="tp-kicker">SOVEREIGN CYBERSECURITY \xB7 ZERO-TRUST \xB7 HARDWARE ISOLATION \xB7 CRYPTO PROVENANCE</span>\n          <h1>Security, Zero-Trust &amp; Cyber Defense Architecture (18 Systems)</h1>\n          <p>Comprehensive defense-in-depth engineering across DNS threat-shields, 4-zone anti-malware filers, passive out-of-band hardware guardians, developer-safe endpoint AV/VPN, mobile DNS/WireGuard firewalls, AES-256-GCM encryption, cryptographic OTA/SBOM signing, cloud tenant audits, and camera-free RF radar.</p>\n        </div>\n        <img class="tp-hero-crest" src="/assets/official/ionity-favicon.svg" alt="Ionity Security" />\n      </div>\n\n      <div class="tp-notice-banner">\n        <img src="/assets/icon-private-lock.svg" alt="IP Boundary" style="width:20px;height:20px;flex-shrink:0;" />\n        <div>\n          <strong>Strict IP &amp; Operational Security Boundary (Policy 986 AED):</strong> Capabilities, architectural layers, and compliance standards (<code>ISO/IEC 27001</code>, <code>NIST CSF 2.0</code>, <code>CIS v8.1</code>, <code>COBIT 2019</code>, <code>POPIA/FICA</code>) are documented publicly below without exposing proprietary source code, internal rulesets, network topologies, or cryptographic keys.\n        </div>\n      </div>\n\n      <div id="securityFilterBar" class="tp-filter-bar"></div>\n      <div id="securityContainer"></div>\n    </div>\n  </section>\n\n  <!-- =========================================================================\n       VIEW: ALL-TIME VISUAL GALLERY (291 PUBLIC IMAGES \xB7 2018\u20132026)\n       ========================================================================= -->\n  <section id="view-gallery" class="tp-view">\n    <div class="tp-container">\n      <div class="tp-section-hero">\n        <div>\n          <span class="tp-kicker">ALL-TIME PUBLIC VISUAL ARCHIVE (2018\u20132026) \xB7 ANTWERP DESIGNS \xB7 PEOPLEPERHOUR \xB7 GRAVATAR \xB7 IONITY</span>\n          <h1>All-Time Visual Gallery \u2014 Johan W. van Antwerp &amp; Antwerp Designs (291 Images)</h1>\n          <p>Complete chronological visual archive uniting founder portraits, all <strong>70 scraped PeoplePerHour (\'van Antwerp Design\')</strong> CAD/CAM, robotics &amp; IoT portfolio works, custom hardware PCBs, official crests, WoW addons/games, and all <strong>183 Gravatar Identity Hub</strong> uploads. Click any image for full-resolution Lightbox inspection.</p>\n        </div>\n        <img class="tp-hero-crest" src="https://dw3i9sxi97owk.cloudfront.net/uploads/036a7465b96948300d25d6c511239b5f.png" onerror="this.src=\'/assets/official/ionity-favicon.svg\'" alt="van Antwerp Design" />\n      </div>\n\n      <div class="seg-card" style="margin-bottom:16px;">\n        <div class="seg-card-title" style="margin-bottom:5px;">\u2B50 PeoplePerHour (\'van Antwerp Design\') \u2014 Top Endorsed Rank 5 \xB7 100% Rating \xB7 70 Portfolio Works Scraped</div>\n        <div style="font-size:12.5px;color:var(--ionity-text-muted);line-height:1.55;">\n          Verified international 5-star CAD/CAM &amp; product engineering track record (2019\u20132025+): <em>Acoustic Speaker Cube 2D/3D CAD</em> (Saratoga, CA, USA) \xB7 <em>Engineering &amp; Product Design</em> (Lemont, IL, USA) \xB7 <em>Product Design with CAD</em> (Hannover, Germany) \xB7 <em>Building Product Design Consulting</em> (Douglasville, GA, USA) \xB7 <a href="http://pph.me/johanvanantwerp" target="_blank" rel="noopener" style="color:var(--ionity-purple);font-weight:600;">Open Live PeoplePerHour Profile \u2197</a>\n        </div>\n      </div>\n\n      <div class="tp-filter-bar">\n        <div id="galleryChips" style="display:flex;gap:6px;flex-wrap:wrap;"></div>\n        <input id="gallerySearchInput" class="tp-inline-input" type="search" placeholder="Filter 291 images by keyword or year..." oninput="renderGalleryView()" />\n      </div>\n\n      <div id="galleryStatsLine" style="font-family:\'Roboto Mono\',monospace;font-size:12px;color:var(--ionity-text-muted);margin-bottom:14px;"></div>\n      <div id="galleryGrid" class="gal-grid"></div>\n    </div>\n  </section>\n\n  <!-- HIGH-RES LIGHTBOX VIEWER MODAL -->\n  <div id="lightboxBackdrop" class="lightbox-backdrop" onclick="if(event.target===this) closeLightbox()">\n    <div class="lightbox-img-stage">\n      <img id="lbImg" src="" alt="" />\n    </div>\n    <div class="lightbox-bar">\n      <div style="max-width:560px;">\n        <div id="lbTitle" style="font-weight:700;font-size:14px;"></div>\n        <div id="lbSub" style="font-family:\'Roboto Mono\',monospace;font-size:11px;color:#9da7bd;margin-top:3px;"></div>\n      </div>\n      <div style="display:flex;gap:7px;align-items:center;flex-wrap:wrap;">\n        <button class="lb-btn" onclick="stepLightbox(-1)">\u2190 Prev</button>\n        <button class="lb-btn" onclick="stepLightbox(1)">Next \u2192</button>\n        <a id="lbSourceLink" class="lb-btn" href="#" target="_blank" rel="noopener">Source Page \u2197</a>\n        <a id="lbFullLink" class="lb-btn" href="#" target="_blank" rel="noopener">Full-Res File \u2197</a>\n        <button class="lb-btn" onclick="closeLightbox()">\u2715 Close</button>\n      </div>\n    </div>\n  </div>\n\n  <!-- OFFICIAL RULES 991 & POLICY 986 FOOTER -->\n  <footer class="tp-footer">\n    <div class="tp-footer-inner">\n      <div style="display:flex;align-items:center;gap:10px;">\n        <img src="/assets/official/ionity-favicon.svg" alt="Ionity" style="width:28px;height:28px;border-radius:7px;" />\n        <div>\n          <strong>\xA9 2018\u20132026 Antwerp Designs | Ionity Global (Pty) Ltd (Reg. 2026/276325/07) \u2014 All Rights Reserved \u2014 TM</strong><br/>\n          <span>POL 986 AED (v7.3.1) \xB7 License AED 900 / AED 990 \xB7 RULES 991 \xB7 ORCID <a href="https://orcid.org/0009-0005-7181-0347" target="_blank" style="color:var(--ionity-purple);">0009-0005-7181-0347</a> \xB7 Building Tomorrow, Today.</span>\n        </div>\n      </div>\n      <div style="display:flex;gap:12px;flex-wrap:wrap;">\n        <a href="https://www.ionity.co.za" target="_blank" style="color:var(--ionity-purple);">ionity.co.za</a>\n        <a href="https://www.ionity.today" target="_blank" style="color:var(--ionity-purple);">ionity.today</a>\n        <a href="https://www.ionity.world" target="_blank" style="color:var(--ionity-purple);">ionity.world</a>\n        <a href="/policy-986" style="color:var(--ionity-purple);">Policy 986 AED</a>\n        <a href="/terms" style="color:var(--ionity-purple);">Terms</a>\n        <a href="/cookies" style="color:var(--ionity-purple);">Cookies</a>\n      </div>\n    </div>\n  </footer>\n\n  <!-- PERSISTENT COOKIE / POLICY PILL -->\n  <button class="cookie-floating-pill" onclick="openConsentModal()">\n    \u{1F36A} Policy 986 \xB7 Licenses &amp; Cookies\n  </button>\n\n  <!-- ON-LANDING POLICY 986 AED + ALL LICENSES + TERMS + COOKIE TRACKER MODAL -->\n  <div id="consentBackdrop" class="consent-backdrop" role="dialog" aria-modal="true" aria-labelledby="consentTitle">\n    <div class="consent-modal">\n      <div style="display:flex;align-items:center;gap:12px;margin-bottom:10px;flex-wrap:wrap;">\n        <img src="/assets/official/ionity-favicon.svg" alt="Official Ionity Mark" style="width:38px;height:38px;border-radius:9px;" />\n        <img class="logo-for-light" src="https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-logo-dark.png" onerror="this.style.display=\'none\'" alt="Ionity" style="height:26px;width:auto;" />\n        <img class="logo-for-dark" src="https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-logo-white.png" onerror="this.style.display=\'none\'" alt="Ionity" style="height:26px;width:auto;" />\n        <span class="tp-kicker">POLICY 986 AED v7.3.1 \xB7 LICENSE AED 900 \xB7 ECTA s43 &amp; POPIA</span>\n      </div>\n      <h2 id="consentTitle" style="margin:4px 0 8px;font-size:20px;font-weight:800;">Official Ionity Global Public RAG &amp; Ecosystem Gateway</h2>\n      <p style="margin:0;font-size:13px;color:var(--ionity-text-muted);line-height:1.55;">\n        Governed by <a href="/policy-986" target="_blank" style="color:var(--ionity-purple);">Policy 986 AED (v7.3.1)</a>, <a href="#legal" onclick="saveConsent(\'all_v1\');switchTab(\'legal\');return false;" style="color:var(--ionity-purple);">License AED 900 / AED 990 &amp; All 12 Ecosystem Licenses</a>, and our <a href="/terms" target="_blank" style="color:var(--ionity-purple);">Terms &amp; Conditions</a>. All 173 private repositories are listed as non-clickable reference entries only.\n      </p>\n\n      <div class="consent-grid">\n        <div class="consent-box">\n          <strong>\u2705 Essential Governance &amp; Theme (Active)</strong>\n          <div style="color:var(--ionity-text-muted);margin-top:4px;">Stores your Policy 986 / Terms acknowledgment (<code>ionity_idx_consent</code>) and Light/Dark theme (<code>tp-theme</code>).</div>\n        </div>\n        <div class="consent-box">\n          <label style="display:flex;align-items:flex-start;gap:8px;cursor:pointer;">\n            <input id="chkTelemetryCookie" type="checkbox" checked style="margin-top:3px;" />\n            <span>\n              <strong>\u{1F4CA} First-Party Edge &amp; Click Tracker</strong>\n              <span style="display:block;color:var(--ionity-text-muted);margin-top:3px;">Sets <code>ionity_idx_cid</code> to log anonymized 3D orb splits, RAG queries, and outbound clicks in Cloudflare D1 (<a href="/cookies" target="_blank" style="color:var(--ionity-purple);">POPIA Cookie Policy</a>).</span>\n            </span>\n          </label>\n        </div>\n      </div>\n\n      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;">\n        <button class="tp-btn-primary" onclick="saveConsent(\'all_v1\')">Accept All &amp; Enter Index</button>\n        <button class="tp-btn-secondary" onclick="saveConsent(document.getElementById(\'chkTelemetryCookie\').checked ? \'custom_tracker_v1\' : \'essential_v1\')">Save Selected Preferences</button>\n        <button class="tp-btn-secondary" onclick="saveConsent(\'essential_v1\')">Essential Cookies Only</button>\n      </div>\n    </div>\n  </div>\n\n  <!-- EMBEDDED CORPUS HYDRATION SLOT -->\n  <script>\n    window.__CORPUS__ = window.__EMBEDDED_PUBLIC_CORPUS__ || null;\n  <\/script>\n\n  <script type="importmap">\n    {\n      "imports": {\n        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",\n        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"\n      }\n    }\n  <\/script>\n\n  <script type="module">\n    import * as THREE from "three";\n    import { OrbitControls } from "three/addons/controls/OrbitControls.js";\n    import { RoomEnvironment } from "three/addons/environments/RoomEnvironment.js";\n\n    let CORPUS = window.__CORPUS__;\n    if (!CORPUS) {\n      const res = await fetch("/api/catalog");\n      CORPUS = await res.json();\n    }\n\n    document.getElementById("cntMarkets").textContent = CORPUS.markets_directory.length;\n    document.getElementById("cntSites").textContent = CORPUS.sites_directory.length;\n    document.getElementById("cntSocials").textContent = CORPUS.socials_directory.length;\n    document.getElementById("cntRepos").textContent = CORPUS.all_repos.length;\n    document.getElementById("cntLicenses").textContent = CORPUS.licenses_directory.length;\n\n    document.getElementById("cntSecurity").textContent = (CORPUS.security_directory || []).length;\n    document.getElementById("cntGallery").textContent = (CORPUS.gallery_directory || []).length;\n\n    // -------------------------------------------------------------------------\n    // POPULATE SECURITY & ZERO-TRUST VIEW (18 SYSTEMS \u2014 IP-SAFE)\n    // -------------------------------------------------------------------------\n    let activeSecDomain = "ALL";\n    function renderSecurityView() {\n      const secList = CORPUS.security_directory || [];\n      const domains = ["ALL", ...new Set(secList.map(s => s.domain))];\n      document.getElementById("securityFilterBar").innerHTML = domains.map(d =>\n        `<button class="tp-chip ${activeSecDomain===d?\'active\':\'\'}" onclick="window.__setSecDom(\'${esc(d)}\')">${esc(d === \'ALL\' ? \'All 6 Security Domains (\' + secList.length + \')\' : d)}</button>`\n      ).join("");\n\n      const targetDoms = activeSecDomain === "ALL" ? domains.slice(1) : [activeSecDomain];\n      document.getElementById("securityContainer").innerHTML = targetDoms.map(d => {\n        const items = secList.filter(s => s.domain === d);\n        return `<h3 class="tp-group-heading">\u{1F6E1}\uFE0F ${esc(d)} (${items.length})</h3>\n          <div class="tp-grid">${items.map(s => `\n            <div class="tp-card">\n              <div>\n                <div class="tp-card-top">\n                  <span class="tp-card-title">${esc(s.name)}</span>\n                  <span class="tp-badge">${esc(s.code)}</span>\n                </div>\n                <div style="font-family:\'Roboto Mono\',monospace;font-size:11px;color:var(--ionity-purple);margin-bottom:6px;">${esc(s.posture)}</div>\n                <p class="tp-card-desc">${esc(s.summary)}</p>\n                <div style="display:flex;flex-wrap:wrap;gap:4px;margin-bottom:8px;">\n                  ${(s.standards || []).map(st => `<span class="seg-subchip">${esc(st)}</span>`).join("")}\n                </div>\n              </div>\n              <div class="tp-card-foot">\n                <span style="color:var(--ionity-text-subtle);font-size:10.5px;">\u{1F512} ${esc(s.ip_note)}</span>\n                ${s.live_url ? `<a href="${esc(s.live_url)}" target="_blank" rel="noopener" style="color:var(--ionity-purple);font-weight:700;text-decoration:none;white-space:nowrap;">Portal \u2197</a>` : ""}\n              </div>\n            </div>`).join("")}</div>`;\n      }).join("");\n    }\n    window.__setSecDom = (d) => { activeSecDomain = d; renderSecurityView(); };\n    renderSecurityView();\n\n    // -------------------------------------------------------------------------\n    // POPULATE ALL-TIME VISUAL GALLERY (291 IMAGES) + LIGHTBOX VIEWER\n    // -------------------------------------------------------------------------\n    let activeGalCol = "ALL";\n    let currentFilteredGallery = [];\n    let currentLbIndex = 0;\n\n    function buildGalleryChips() {\n      const gal = CORPUS.gallery_directory || [];\n      const cols = ["ALL", ...new Set(gal.map(g => g.collection))];\n      document.getElementById("galleryChips").innerHTML = cols.map(c => {\n        const cnt = c === "ALL" ? gal.length : gal.filter(x => x.collection === c).length;\n        const shortC = c === "ALL" ? `All Images (${cnt})` : `${c.replace(/^\\d+\\s*\xB7\\s*/, \'\')} (${cnt})`;\n        return `<button class="tp-chip ${activeGalCol===c?\'active\':\'\'}" onclick="window.__setGalCol(\'${esc(c)}\')">${esc(shortC)}</button>`;\n      }).join("");\n    }\n\n    window.renderGalleryView = function() {\n      buildGalleryChips();\n      const gal = CORPUS.gallery_directory || [];\n      const q = (document.getElementById("gallerySearchInput").value || "").trim().toLowerCase();\n      currentFilteredGallery = gal.filter(it => {\n        if (activeGalCol !== "ALL" && it.collection !== activeGalCol) return false;\n        if (q && !(it.title + " " + it.collection + " " + it.era + " " + it.source_label).toLowerCase().includes(q)) return false;\n        return true;\n      });\n      document.getElementById("galleryStatsLine").textContent = `Showing ${currentFilteredGallery.length} of ${gal.length} verified all-time public images (Click any card for high-resolution Lightbox)`;\n      document.getElementById("galleryGrid").innerHTML = currentFilteredGallery.map((it, idx) => `\n        <div class="gal-card" onclick="openLightbox(${idx})">\n          <div class="gal-thumb-wrap">\n            <img loading="lazy" src="${esc(it.thumb_url)}" onerror="this.src=\'/assets/official/ionity-favicon.svg\'" alt="${esc(it.title)}" />\n            <span class="gal-era-pill">${esc(it.era)}</span>\n          </div>\n          <div class="gal-meta">\n            <div class="gal-title">${esc(it.title)}</div>\n            <div class="gal-src">${esc(it.source_label)} ${it.dims ? \'\xB7 \' + esc(it.dims) : \'\'}</div>\n          </div>\n        </div>\n      `).join("");\n    };\n\n    window.__setGalCol = function(col) {\n      activeGalCol = col;\n      window.renderGalleryView();\n    };\n    window.jumpToGalleryCollection = function(col) {\n      activeGalCol = col || "ALL";\n      window.switchTab("gallery");\n      window.renderGalleryView();\n    };\n\n    window.openLightbox = function(idx) {\n      if (!currentFilteredGallery.length) return;\n      currentLbIndex = (idx + currentFilteredGallery.length) % currentFilteredGallery.length;\n      const it = currentFilteredGallery[currentLbIndex];\n      document.getElementById("lbImg").src = it.full_url;\n      document.getElementById("lbTitle").textContent = `${it.title} (${currentLbIndex + 1} / ${currentFilteredGallery.length})`;\n      document.getElementById("lbSub").textContent = `${it.collection} \xB7 Era: ${it.era} \xB7 Source: ${it.source_label}`;\n      document.getElementById("lbSourceLink").href = it.source_url || it.full_url;\n      document.getElementById("lbFullLink").href = it.full_url;\n      document.getElementById("lightboxBackdrop").classList.add("open");\n      sendTrackerBeacon("gallery_lightbox", it.id, it.title.slice(0, 60));\n    };\n    window.closeLightbox = function() {\n      document.getElementById("lightboxBackdrop").classList.remove("open");\n      document.getElementById("lbImg").src = "";\n    };\n    window.stepLightbox = function(delta) {\n      window.openLightbox(currentLbIndex + delta);\n    };\n    document.addEventListener("keydown", (e) => {\n      if (!document.getElementById("lightboxBackdrop").classList.contains("open")) return;\n      if (e.key === "Escape") window.closeLightbox();\n      if (e.key === "ArrowRight") window.stepLightbox(1);\n      if (e.key === "ArrowLeft") window.stepLightbox(-1);\n    });\n    window.renderGalleryView();\n\n\n    function getCookie(name) {\n      const m = document.cookie.match(new RegExp("(^| )" + name + "=([^;]+)"));\n      return m ? decodeURIComponent(m[2]) : "";\n    }\n    function setCookie(name, val, days = 365) {\n      document.cookie = `${name}=${encodeURIComponent(val)}; Path=/; Max-Age=${days * 86400}; SameSite=Lax; Secure`;\n    }\n    function deleteCookie(name) {\n      document.cookie = `${name}=; Path=/; Max-Age=0; SameSite=Lax; Secure`;\n    }\n    function sendTrackerBeacon(eventType, target, meta = "") {\n      try {\n        const consent = getCookie("ionity_idx_consent") || localStorage.getItem("ionity_idx_consent") || "";\n        if (!consent || consent === "essential_v1") return;\n        let cid = getCookie("ionity_idx_cid") || localStorage.getItem("ionity_idx_cid");\n        if (!cid) {\n          cid = "cid_" + Math.random().toString(36).slice(2, 10) + Date.now().toString(36);\n          localStorage.setItem("ionity_idx_cid", cid);\n        }\n        fetch("/api/tracker/event", {\n          method: "POST",\n          headers: { "content-type": "application/json" },\n          body: JSON.stringify({ cid, consent, event_type: eventType, target, meta }),\n          keepalive: true\n        }).catch(() => {});\n      } catch (e) {}\n    }\n\n    window.openConsentModal = () => document.getElementById("consentBackdrop").classList.add("open");\n    window.saveConsent = function(level) {\n      setCookie("ionity_idx_consent", level, 365);\n      try { localStorage.setItem("ionity_idx_consent", level); } catch(e){}\n      if (level === "essential_v1") {\n        deleteCookie("ionity_idx_cid");\n        try { localStorage.removeItem("ionity_idx_cid"); } catch(e){}\n      } else {\n        sendTrackerBeacon("consent_accepted", "/", level);\n      }\n      document.getElementById("consentBackdrop").classList.remove("open");\n    };\n    if (!(getCookie("ionity_idx_consent") || localStorage.getItem("ionity_idx_consent"))) {\n      setTimeout(() => document.getElementById("consentBackdrop").classList.add("open"), 250);\n    }\n\n    function syncThemeUI() {\n      const cur = document.documentElement.getAttribute("data-theme") || "light";\n      document.getElementById("themeIcon").textContent = cur === "dark" ? "\u2600\uFE0F" : "\u{1F319}";\n      document.getElementById("themeLabel").textContent = cur === "dark" ? "Light" : "Dark";\n      if (window.__updateThreeTheme) window.__updateThreeTheme(cur);\n    }\n    window.toggleTheme = function() {\n      const cur = document.documentElement.getAttribute("data-theme") || "light";\n      const next = cur === "dark" ? "light" : "dark";\n      document.documentElement.setAttribute("data-theme", next);\n      try { localStorage.setItem("tp-theme", next); } catch(e){}\n      syncThemeUI();\n      sendTrackerBeacon("theme_toggle", next);\n    };\n\n    window.switchTab = function(tabId) {\n      document.querySelectorAll(".tp-tab").forEach(b => b.classList.toggle("active", b.dataset.tab === tabId));\n      document.querySelectorAll(".tp-view").forEach(v => v.classList.toggle("active", v.id === "view-" + tabId));\n      sendTrackerBeacon("tab_view", tabId);\n      if (tabId === "orb" && window.__resizeOrbScene) setTimeout(window.__resizeOrbScene, 30);\n    };\n\n    window.runGlobalSearch = function(q) {\n      const term = String(q || "").trim();\n      if (!term) return;\n      document.getElementById("ragQueryBox").value = term;\n      window.switchTab("rag");\n      window.executeRagPlayground();\n    };\n\n    document.addEventListener("click", (ev) => {\n      const a = ev.target.closest("a[href]");\n      if (a && a.href && a.href.startsWith("http")) {\n        sendTrackerBeacon("outbound_link", a.href, (a.textContent || "").trim().slice(0, 60));\n      }\n    });\n\n    function esc(s) {\n      return String(s == null ? "" : s)\n        .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");\n    }\n    function linkifyBullet(text) {\n      return esc(text).replace(/(https?:\\/\\/[^\\s|<)]+)/g, \'<a href="$1" target="_blank" rel="noopener">$1</a>\');\n    }\n\n    // -------------------------------------------------------------------------\n    // POPULATE FOLDER STRUCTURE (!FOLDERPATHVISUAL) & UNIFORM RELATIONS VIEW\n    // -------------------------------------------------------------------------\n    document.getElementById("asciiFolderPre").textContent = CORPUS.folder_path_visual || "";\n    window.copyFolderAscii = function() {\n      navigator.clipboard.writeText(CORPUS.folder_path_visual || "");\n    };\n    window.toggleAllFolders = function(openState) {\n      document.querySelectorAll("#interactiveFolderTree details").forEach(d => { d.open = openState; });\n    };\n\n    function renderFolderTree() {\n      const root = CORPUS.folder_tree;\n      const html = `<details class="ft-node ft-root" open>\n        <summary>\u{1F5C2}\uFE0F <strong>${esc(root.name)}</strong> <span class="ft-meta">${esc(root.meta)}</span></summary>\n        ${(root.children || []).map(cat => `\n          <details class="ft-node" open>\n            <summary>\u{1F4C1} <span>${esc(cat.name)}</span> <span class="ft-meta">\u2014 ${esc(cat.meta)}</span></summary>\n            ${(cat.children || []).map(sub => `\n              <details class="ft-node">\n                <summary>\u{1F4C2} <span>${esc(sub.name)}</span> <span class="ft-meta">(${esc(sub.meta)})</span></summary>\n                ${(sub.children || []).map(lf => `\n                  <div class="ft-leaf">\n                    <span>\u{1F4C4} <strong>${esc(lf.label)}</strong> <span style="color:var(--ionity-text-muted);">\u2014 ${esc(lf.meta)}</span></span>\n                    ${lf.clickable && lf.url ? `<a href="${esc(lf.url)}" target="_blank" rel="noopener">Open \u2197</a>` : `<span style="font-family:\'Roboto Mono\',monospace;font-size:10.5px;color:var(--ionity-text-subtle);">Node Ref</span>`}\n                  </div>\n                `).join("")}\n              </details>\n            `).join("")}\n          </details>\n        `).join("")}\n      </details>`;\n      document.getElementById("interactiveFolderTree").innerHTML = html;\n    }\n    renderFolderTree();\n\n    document.getElementById("uniformRelationsBody").innerHTML = (CORPUS.uniform_relations || []).map(r => `\n      <tr>\n        <td><strong>${esc(r.system)}</strong></td>\n        <td>${esc(r.entity)}</td>\n        <td><span class="tp-badge">${esc(r.pillar)}</span></td>\n        <td><a href="${esc(r.live_url)}" target="_blank" rel="noopener" style="color:var(--ionity-purple);font-family:\'Roboto Mono\',monospace;font-size:11.5px;">${esc(r.live_url)}</a></td>\n        <td>${r.repo_clickable && r.repo_url\n          ? `<a href="${esc(r.repo_url)}" target="_blank" rel="noopener" style="color:var(--ionity-teal-dark);font-family:\'Roboto Mono\',monospace;font-size:11.5px;">\u{1F513} ${esc(r.repo)} \u2197</a>`\n          : `<span style="color:var(--ionity-amber);font-family:\'Roboto Mono\',monospace;font-size:11.5px;">\u{1F512} ${esc(r.repo)}</span>`}</td>\n        <td style="font-family:\'Roboto Mono\',monospace;font-size:11px;">${esc(r.license)}</td>\n        <td>${esc(r.market)}</td>\n      </tr>\n    `).join("");\n\n    // -------------------------------------------------------------------------\n    // POPULATE MARKETS (13 SECTORS + SUB-MARKETS) & 6 GLOBAL CORRIDORS\n    // -------------------------------------------------------------------------\n    document.getElementById("marketsGrid").innerHTML = (CORPUS.markets_directory || []).map(m => `\n      <div class="tp-card">\n        <div>\n          <div class="tp-card-top">\n            <span class="tp-card-title">${esc(m.sector)}</span>\n            <span class="tp-badge">${esc(m.era)}</span>\n          </div>\n          <div style="font-family:\'Roboto Mono\',monospace;font-size:11px;color:var(--ionity-purple);margin-bottom:7px;">Regions: ${esc(m.regions.join(" \xB7 "))}</div>\n          <div style="font-size:12px;font-weight:700;margin-bottom:4px;">Sub-Markets &amp; Capabilities:</div>\n          <ul class="seg-bullets" style="margin-bottom:9px;">${m.sub_markets.map(sm => `<li>${esc(sm)}</li>`).join("")}</ul>\n          <div style="font-size:12px;color:var(--ionity-text-muted);"><strong>Deployed Systems:</strong> ${esc(m.flagship_systems.join(" \xB7 "))}</div>\n        </div>\n        <div class="tp-card-foot">\n          <span>Models: ${esc(m.delivery_models.join(" \xB7 "))}</span>\n          <span>${esc(m.code)}</span>\n        </div>\n      </div>\n    `).join("");\n\n    document.getElementById("corridorsGrid").innerHTML = (CORPUS.geographic_corridors || []).map(c => `\n      <div class="tp-card">\n        <div>\n          <div class="tp-card-top">\n            <span class="tp-card-title">${esc(c.region)}</span>\n            <span class="tp-badge">Global Corridor</span>\n          </div>\n          <div style="font-family:\'Roboto Mono\',monospace;font-size:11.5px;color:var(--ionity-purple);margin-bottom:7px;">${esc(c.locations)}</div>\n          <p class="tp-card-desc">${esc(c.focus)}</p>\n        </div>\n        <div class="tp-card-foot"><span>Ionity Global Delivery Footprint</span><span>Active</span></div>\n      </div>\n    `).join("");\n\n    // -------------------------------------------------------------------------\n    // POPULATE WEBSITES (37) & SOCIALS (34)\n    // -------------------------------------------------------------------------\n    let activeSiteGroup = "ALL";\n    function renderSitesView() {\n      const groups = ["ALL", ...new Set(CORPUS.sites_directory.map(s => s.group))];\n      document.getElementById("sitesFilterBar").innerHTML = groups.map(g =>\n        `<button class="tp-chip ${activeSiteGroup===g?\'active\':\'\'}" onclick="window.__setSiteGrp(\'${esc(g)}\')">${esc(g === \'ALL\' ? \'All Websites & Apps (\' + CORPUS.sites_directory.length + \')\' : g)}</button>`\n      ).join("");\n      const targetGroups = activeSiteGroup === "ALL" ? groups.slice(1) : [activeSiteGroup];\n      document.getElementById("sitesContainer").innerHTML = targetGroups.map(g => {\n        const items = CORPUS.sites_directory.filter(s => s.group === g);\n        return `<h3 class="tp-group-heading">${esc(g)} (${items.length})</h3>\n          <div class="tp-grid">${items.map(s => `\n            <a class="tp-card" href="${esc(s.url)}" target="_blank" rel="noopener">\n              <div>\n                <div class="tp-card-top"><span class="tp-card-title">${esc(s.name)}</span><span class="tp-badge">${esc(s.badge)}</span></div>\n                <p class="tp-card-desc">${esc(s.desc)}</p>\n              </div>\n              <div class="tp-card-foot"><span>${esc(s.url)}</span><span>Open \u2197</span></div>\n            </a>`).join("")}</div>`;\n      }).join("");\n    }\n    window.__setSiteGrp = (g) => { activeSiteGroup = g; renderSitesView(); };\n    renderSitesView();\n\n    let activeSocGroup = "ALL";\n    function renderSocialsView() {\n      const groups = ["ALL", ...new Set(CORPUS.socials_directory.map(s => s.group))];\n      document.getElementById("socialsFilterBar").innerHTML = groups.map(g =>\n        `<button class="tp-chip ${activeSocGroup===g?\'active\':\'\'}" onclick="window.__setSocGrp(\'${esc(g)}\')">${esc(g === \'ALL\' ? \'All Profiles (\' + CORPUS.socials_directory.length + \')\' : g)}</button>`\n      ).join("");\n      const targetGroups = activeSocGroup === "ALL" ? groups.slice(1) : [activeSocGroup];\n      document.getElementById("socialsContainer").innerHTML = targetGroups.map(g => {\n        const items = CORPUS.socials_directory.filter(s => s.group === g);\n        return `<h3 class="tp-group-heading">${esc(g)} (${items.length})</h3>\n          <div class="tp-grid">${items.map(s => `\n            <a class="tp-card" href="${esc(s.url)}" target="_blank" rel="noopener">\n              <div>\n                <div class="tp-card-top"><span class="tp-card-title">${esc(s.platform)}</span><span class="tp-badge">${esc(s.handle)}</span></div>\n                <p class="tp-card-desc">${esc(s.desc)}</p>\n              </div>\n              <div class="tp-card-foot"><span>${esc(s.url)}</span><span>Profile \u2197</span></div>\n            </a>`).join("")}</div>`;\n      }).join("");\n    }\n    window.__setSocGrp = (g) => { activeSocGroup = g; renderSocialsView(); };\n    renderSocialsView();\n\n    // -------------------------------------------------------------------------\n    // POPULATE OFFICIAL LOGOS GALLERY + TEMPLATES & STANDARDS\n    // -------------------------------------------------------------------------\n    function renderAssetsView() {\n      const logosHtml = `<h3 class="tp-group-heading">Official Ionity Global, AEDi &amp; Antwerp Designs Brand Marks (${CORPUS.official_logos.length})</h3>\n        <div class="tp-grid">${CORPUS.official_logos.map(lg => `\n          <div class="tp-card">\n            <div>\n              <div class="logo-preview-stage ${lg.bg === \'light\' ? \'bg-light\' : \'bg-dark\'}">\n                <img src="${esc(lg.preview_url)}" onerror="this.src=\'/assets/official/ionity-favicon.svg\'" alt="${esc(lg.name)}" />\n              </div>\n              <div class="tp-card-top">\n                <span class="tp-card-title">${esc(lg.name)}</span>\n              </div>\n              <p class="tp-card-desc"><strong>Entity:</strong> ${esc(lg.entity)}<br/><strong>License:</strong> ${esc(lg.license)}</p>\n            </div>\n            <div class="tp-card-foot">\n              <a href="${esc(lg.download_url)}" target="_blank" rel="noopener" style="color:var(--ionity-purple);text-decoration:none;font-weight:700;">Master Vector/File \u2197</a>\n              <a href="${esc(lg.png_url)}" target="_blank" rel="noopener" style="color:var(--ionity-teal-dark);text-decoration:none;font-weight:700;">PNG Render \u2197</a>\n            </div>\n          </div>\n        `).join("")}</div>`;\n\n      const tmplNode = CORPUS.orb_nodes.find(n => n.id === "templates");\n      const docsHtml = tmplNode.segments.slice(1).map(seg => `\n        <h3 class="tp-group-heading">${esc(seg.title)}</h3>\n        <div class="seg-card" style="margin-bottom:14px;">\n          <ul class="seg-bullets">${seg.bullets.map(b => `<li>${linkifyBullet(b)}</li>`).join("")}</ul>\n        </div>\n      `).join("");\n\n      document.getElementById("assetsContainer").innerHTML = logosHtml + docsHtml;\n    }\n    renderAssetsView();\n\n    // -------------------------------------------------------------------------\n    // POPULATE ALL 12 OFFICIAL LICENSES & POLICIES\n    // -------------------------------------------------------------------------\n    document.getElementById("licensesGrid").innerHTML = (CORPUS.licenses_directory || []).map(l => `\n      <div class="tp-card">\n        <div>\n          <div class="tp-card-top">\n            <span class="tp-card-title">${esc(l.name)}</span>\n            <span class="tp-badge">${esc(l.code)}</span>\n          </div>\n          <div style="font-family:\'Roboto Mono\',monospace;font-size:11px;color:var(--ionity-purple);margin-bottom:6px;">Ref: ${esc(l.ref_id)}</div>\n          <div style="font-size:12px;margin-bottom:6px;"><strong>Applies To:</strong> ${esc(l.applies_to)}</div>\n          <p class="tp-card-desc">${esc(l.summary)}</p>\n        </div>\n        <div class="tp-card-foot">\n          <a href="${esc(l.url)}" target="_blank" rel="noopener" style="color:var(--ionity-purple);text-decoration:none;font-weight:700;">Primary Document \u2197</a>\n          <a href="${esc(l.pdf_url)}" target="_blank" rel="noopener" style="color:var(--ionity-teal-dark);text-decoration:none;">Reference / PDF \u2197</a>\n        </div>\n      </div>\n    `).join("");\n\n    // -------------------------------------------------------------------------\n    // POPULATE 415 GITHUB REPOSITORIES + 11 GISTS (PRIVATE STRICTLY NON-CLICKABLE)\n    // -------------------------------------------------------------------------\n    let repoVisFilter = "all";\n    const orgsList = [...new Set(CORPUS.all_repos.map(r => r.org))];\n    const langsList = [...new Set(CORPUS.all_repos.map(r => r.lang))].sort();\n    document.getElementById("repoOrgSelect").innerHTML = `<option value="">All 5 GitHub Namespaces</option>` +\n      orgsList.map(o => `<option value="${esc(o)}">${esc(o)} (${CORPUS.all_repos.filter(r => r.org===o).length})</option>`).join("");\n    document.getElementById("repoLangSelect").innerHTML = `<option value="">All Languages</option>` +\n      langsList.map(l => `<option value="${esc(l)}">${esc(l)}</option>`).join("");\n\n    window.setRepoVis = function(vis) {\n      repoVisFilter = vis;\n      document.querySelectorAll("[data-vis]").forEach(b => b.classList.toggle("active", b.dataset.vis === vis));\n      window.renderReposDirectory();\n    };\n    window.jumpToOrgRepos = function(orgName) {\n      repoVisFilter = "all";\n      document.querySelectorAll("[data-vis]").forEach(b => b.classList.toggle("active", b.dataset.vis === "all"));\n      document.getElementById("repoOrgSelect").value = orgName || "";\n      window.switchTab("repos");\n      window.renderReposDirectory();\n    };\n\n    window.renderReposDirectory = function() {\n      const grid = document.getElementById("reposGrid");\n      const stats = document.getElementById("reposStatsLine");\n\n      if (repoVisFilter === "gists") {\n        const gists = CORPUS.all_gists || CORPUS.public_gists || [];\n        const pubG = gists.filter(g => g.clickable).length;\n        const secG = gists.length - pubG;\n        stats.textContent = `Showing all ${gists.length} GitHub Gists (${pubG} Public Clickable \xB7 ${secG} Secret Non-Clickable Reference)`;\n        grid.innerHTML = gists.map(g => {\n          if (!g.clickable) {\n            return `<div class="tp-card tp-card-private" aria-disabled="true">\n              <div>\n                <div class="tp-card-top">\n                  <span class="tp-card-title">${esc(g.title)}</span>\n                  <span class="tp-badge tp-badge-private"><img src="/assets/icon-private-lock.svg" alt="" /> Secret Gist</span>\n                </div>\n                <p class="tp-card-desc">Files: ${esc((g.files || []).join(", "))} \xB7 ${esc(g.license || "Policy 986 AED")}</p>\n              </div>\n              <div class="tp-card-foot"><span>${esc(g.updated || "")}</span><span>\u{1F512} Link Disabled</span></div>\n            </div>`;\n          }\n          return `<a class="tp-card" href="${esc(g.url)}" target="_blank" rel="noopener">\n            <div>\n              <div class="tp-card-top"><span class="tp-card-title">${esc(g.title)}</span><span class="tp-badge">\u{1F513} Public Gist</span></div>\n              <p class="tp-card-desc">Files: ${esc((g.files || []).join(", "))} \xB7 ${esc(g.license || "MIT / Policy 986")}</p>\n            </div>\n            <div class="tp-card-foot"><span>${esc(g.url)}</span><span>Open Gist \u2197</span></div>\n          </a>`;\n        }).join("");\n        return;\n      }\n\n      const orgVal = document.getElementById("repoOrgSelect").value;\n      const langVal = document.getElementById("repoLangSelect").value;\n      const qVal = (document.getElementById("repoFilterInput").value || "").trim().toLowerCase();\n\n      const filtered = CORPUS.all_repos.filter(r => {\n        if (repoVisFilter === "public" && r.private) return false;\n        if (repoVisFilter === "private" && !r.private) return false;\n        if (orgVal && r.org !== orgVal) return false;\n        if (langVal && r.lang !== langVal) return false;\n        if (qVal && !(r.name + " " + r.org + " " + r.desc + " " + r.lang + " " + r.pillar + " " + r.license).toLowerCase().includes(qVal)) return false;\n        return true;\n      });\n\n      const pubCnt = filtered.filter(r => !r.private).length;\n      const pvtCnt = filtered.filter(r => r.private).length;\n      stats.textContent = `Showing ${filtered.length} matching repositories (${pubCnt} Public Clickable \xB7 ${pvtCnt} Private Non-Clickable Reference)`;\n\n      grid.innerHTML = filtered.map(r => {\n        if (r.private) {\n          return `<div class="tp-card tp-card-private" aria-disabled="true" title="Private repository \u2014 link disabled under Policy 986 AED &amp; License AED 900">\n            <div>\n              <div class="tp-card-top">\n                <span class="tp-card-title">${esc(r.org)} / ${esc(r.name)}</span>\n                <span class="tp-badge tp-badge-private"><img src="/assets/icon-private-lock.svg" alt="" /> Private \xB7 No Link</span>\n              </div>\n              <div style="font-family:\'Roboto Mono\',monospace;font-size:10.5px;color:var(--ionity-text-subtle);margin-bottom:5px;">${esc(r.pillar)} \xB7 ${esc(r.lang)}</div>\n              <p class="tp-card-desc">${esc(r.desc)}</p>\n            </div>\n            <div class="tp-card-foot">\n              <span>${esc(r.license)}</span>\n              <span>\u{1F512} Non-Clickable (${esc(r.updated)})</span>\n            </div>\n          </div>`;\n        }\n        return `<a class="tp-card" href="${esc(r.url)}" target="_blank" rel="noopener">\n          <div>\n            <div class="tp-card-top">\n              <span class="tp-card-title">${esc(r.org)} / ${esc(r.name)}</span>\n              <span class="tp-badge">\u{1F513} Public \xB7 ${esc(r.lang)}</span>\n            </div>\n            <div style="font-family:\'Roboto Mono\',monospace;font-size:10.5px;color:var(--ionity-purple);margin-bottom:5px;">${esc(r.pillar)} \xB7 ${esc(r.license)}</div>\n            <p class="tp-card-desc">${esc(r.desc)}</p>\n          </div>\n          <div class="tp-card-foot">\n            <span>Updated ${esc(r.updated)}</span>\n            <span>Open on GitHub \u2197</span>\n          </div>\n        </a>`;\n      }).join("");\n    };\n    window.renderReposDirectory();\n\n    // -------------------------------------------------------------------------\n    // RAG PLAYGROUND\n    // -------------------------------------------------------------------------\n    window.executeRagPlayground = async function() {\n      const q = document.getElementById("ragQueryBox").value.trim();\n      const box = document.getElementById("ragResultsBox");\n      box.innerHTML = `<div style="font-size:13px;color:var(--ionity-text-muted);">Searching 558 RAG entries...</div>`;\n      sendTrackerBeacon("rag_search", q);\n      const res = await fetch(`/api/rag?q=${encodeURIComponent(q)}&limit=18`);\n      const data = await res.json();\n      if (!data.results || !data.results.length) {\n        box.innerHTML = `<div style="font-size:13px;color:var(--ionity-text-muted);">No matching entries found.</div>`;\n        return;\n      }\n      box.innerHTML = data.results.map(item => {\n        const isClickable = Boolean(item.clickable && item.url);\n        const body = `\n          <div>\n            <div class="tp-card-top">\n              <span class="tp-card-title">${esc(item.title)}</span>\n              <span class="tp-badge ${isClickable ? \'\' : \'tp-badge-private\'}">${isClickable ? \'Score \' + item.score : \'\u{1F512} Private Ref\'}</span>\n            </div>\n            <div style="font-family:\'Roboto Mono\',monospace;font-size:11px;color:var(--ionity-text-subtle);margin-bottom:6px;">${esc(item.category)}</div>\n            <ul class="seg-bullets">${(item.bullets || []).slice(0, 3).map(b => `<li>${linkifyBullet(b)}</li>`).join("")}</ul>\n          </div>\n          <div class="tp-card-foot">\n            <span>${isClickable ? esc(item.url) : \'\u{1F512} Private Repository \u2014 Link Disabled (Policy 986 AED)\'}</span>\n            <span>${isClickable ? \'\u2197\' : \'\'}</span>\n          </div>`;\n        return isClickable\n          ? `<a class="tp-card" href="${esc(item.url)}" target="_blank" rel="noopener">${body}</a>`\n          : `<div class="tp-card tp-card-private" aria-disabled="true">${body}</div>`;\n      }).join("");\n    };\n    window.executeRagPlayground();\n\n    // =========================================================================\n    // REALISTIC 3D 3-LEVEL SPLITTING ORB ENGINE + UNIFORM CROSS-RELATIONS\n    // =========================================================================\n    const canvas = document.getElementById("orbCanvas");\n    const stageEl = canvas.parentElement;\n    const labelsLayer = document.getElementById("orbLabelsLayer");\n\n    const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: "high-performance" });\n    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));\n    renderer.toneMapping = THREE.ACESFilmicToneMapping;\n    renderer.toneMappingExposure = 1.12;\n\n    const scene = new THREE.Scene();\n    const pmrem = new THREE.PMREMGenerator(renderer);\n    scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;\n\n    const camera = new THREE.PerspectiveCamera(44, 1, 0.5, 950);\n    camera.position.set(0, 46, 128);\n\n    const controls = new OrbitControls(camera, canvas);\n    controls.enableDamping = true;\n    controls.dampingFactor = 0.065;\n    controls.minDistance = 18;\n    controls.maxDistance = 240;\n    controls.maxPolarAngle = Math.PI * 0.63;\n\n    const ambientLight = new THREE.AmbientLight(0xffffff, 1.05);\n    scene.add(ambientLight);\n    const keyLight = new THREE.DirectionalLight(0xffffff, 1.85);\n    keyLight.position.set(45, 80, 60);\n    scene.add(keyLight);\n    const rimLight = new THREE.DirectionalLight(0x00d4b8, 1.15);\n    rimLight.position.set(-60, 30, -50);\n    scene.add(rimLight);\n    const corePointLight = new THREE.PointLight(0x7b6ef0, 2.2, 190, 1.4);\n    corePointLight.position.set(0, 6, 0);\n    scene.add(corePointLight);\n\n    function createGlowTexture(hexColor) {\n      const c = document.createElement("canvas");\n      c.width = 256; c.height = 256;\n      const ctx = c.getContext("2d");\n      const col = new THREE.Color(hexColor);\n      const r = Math.round(col.r * 255), g = Math.round(col.g * 255), b = Math.round(col.b * 255);\n      const grad = ctx.createRadialGradient(128, 128, 8, 128, 128, 126);\n      grad.addColorStop(0.0, `rgba(255,255,255,0.92)`);\n      grad.addColorStop(0.22, `rgba(${r},${g},${b},0.62)`);\n      grad.addColorStop(0.55, `rgba(${r},${g},${b},0.18)`);\n      grad.addColorStop(1.0, `rgba(${r},${g},${b},0.0)`);\n      ctx.fillStyle = grad; ctx.fillRect(0, 0, 256, 256);\n      return new THREE.CanvasTexture(c);\n    }\n\n    function createOrganicOrbDetailTexture() {\n      const c = document.createElement("canvas");\n      c.width = 512; c.height = 256;\n      const ctx = c.getContext("2d");\n      ctx.fillStyle = "#808080"; ctx.fillRect(0, 0, 512, 256);\n      for (let i = 0; i < 95; i++) {\n        const x = Math.random() * 512, y = Math.random() * 256, rad = 14 + Math.random() * 54;\n        const grd = ctx.createRadialGradient(x, y, 1, x, y, rad);\n        const v = i % 2 === 0 ? 215 : 65;\n        grd.addColorStop(0, `rgba(${v},${v},${v},0.18)`);\n        grd.addColorStop(1, `rgba(128,128,128,0)`);\n        ctx.fillStyle = grd; ctx.beginPath(); ctx.arc(x, y, rad, 0, Math.PI * 2); ctx.fill();\n      }\n      const tex = new THREE.CanvasTexture(c);\n      tex.wrapS = THREE.RepeatWrapping; tex.wrapT = THREE.ClampToEdgeWrapping;\n      return tex;\n    }\n    const orbDetailTex = createOrganicOrbDetailTexture();\n\n    // Concentric Polar Horizon Rings\n    const horizonGroup = new THREE.Group();\n    horizonGroup.position.y = -15;\n    [26, 52, 78, 106].forEach((rad, i) => {\n      const ringGeo = new THREE.RingGeometry(rad - 0.14, rad + 0.14, 160);\n      ringGeo.rotateX(-Math.PI / 2);\n      const ringMat = new THREE.MeshBasicMaterial({\n        color: i % 2 === 0 ? 0x5746e3 : 0x00b39c, transparent: true, opacity: 0.16, side: THREE.DoubleSide\n      });\n      horizonGroup.add(new THREE.Mesh(ringGeo, ringMat));\n    });\n    scene.add(horizonGroup);\n\n    // Ambient Dust Field\n    const dustCount = 280;\n    const dustPos = new Float32Array(dustCount * 3);\n    for (let i = 0; i < dustCount; i++) {\n      const r = 38 + Math.random() * 145;\n      const theta = Math.random() * Math.PI * 2;\n      const phi = (Math.random() - 0.35) * Math.PI * 0.65;\n      dustPos[i * 3] = r * Math.cos(phi) * Math.cos(theta);\n      dustPos[i * 3 + 1] = r * Math.sin(phi) + 8;\n      dustPos[i * 3 + 2] = r * Math.cos(phi) * Math.sin(theta);\n    }\n    const dustGeo = new THREE.BufferGeometry();\n    dustGeo.setAttribute("position", new THREE.BufferAttribute(dustPos, 3));\n    const dustMat = new THREE.PointsMaterial({\n      size: 1.35, map: createGlowTexture("#7b6ef0"), transparent: true, opacity: 0.52, depthWrite: false\n    });\n    const dustPoints = new THREE.Points(dustGeo, dustMat);\n    scene.add(dustPoints);\n\n    const sharedSphereGeo = new THREE.SphereGeometry(1, 64, 64);\n    const sharedCoreGeo = new THREE.SphereGeometry(0.48, 32, 32);\n    const sharedSparkGeo = new THREE.SphereGeometry(0.18, 20, 20);\n    const sharedRingGeo = new THREE.TorusGeometry(1.42, 0.022, 20, 128);\n\n    function buildRealisticOrb(hexColor, radius, withRing = true) {\n      const group = new THREE.Group();\n      const col = new THREE.Color(hexColor);\n      const shellMat = new THREE.MeshPhysicalMaterial({\n        color: col, emissive: col, emissiveIntensity: 0.22,\n        roughness: 0.07, metalness: 0.08, clearcoat: 1.0, clearcoatRoughness: 0.04,\n        reflectivity: 0.95, bumpMap: orbDetailTex, bumpScale: 0.04,\n        transparent: true, opacity: 0.88\n      });\n      const shellMesh = new THREE.Mesh(sharedSphereGeo, shellMat);\n      shellMesh.scale.setScalar(radius);\n      group.add(shellMesh);\n\n      const coreMat = new THREE.MeshStandardMaterial({ color: 0xffffff, emissive: col, emissiveIntensity: 1.35, roughness: 0.15 });\n      const coreMesh = new THREE.Mesh(sharedCoreGeo, coreMat);\n      coreMesh.scale.setScalar(radius);\n      group.add(coreMesh);\n\n      const sparkMesh = new THREE.Mesh(sharedSparkGeo, new THREE.MeshBasicMaterial({ color: 0xffffff }));\n      sparkMesh.scale.setScalar(radius);\n      group.add(sparkMesh);\n\n      const halo = new THREE.Sprite(new THREE.SpriteMaterial({\n        map: createGlowTexture(hexColor), transparent: true, opacity: 0.70, depthWrite: false\n      }));\n      halo.scale.setScalar(radius * 4.0);\n      group.add(halo);\n\n      let ringMesh = null;\n      if (withRing) {\n        ringMesh = new THREE.Mesh(sharedRingGeo, new THREE.MeshBasicMaterial({ color: col, transparent: true, opacity: 0.36 }));\n        ringMesh.scale.setScalar(radius);\n        ringMesh.rotation.x = Math.PI * 0.38;\n        ringMesh.rotation.y = Math.random() * Math.PI;\n        group.add(ringMesh);\n      }\n\n      group.userData = { shellMesh, coreMesh, halo, ringMesh, baseRadius: radius, hexColor };\n      return group;\n    }\n\n    const primaryOrbs = [];\n    const primaryById = {};\n    const pickableMeshes = [];\n    const pulseOrbs = [];\n    const pulseGeo = new THREE.SphereGeometry(0.36, 16, 16);\n    const centerPos = new THREE.Vector3(0, 0, 0);\n\n    CORPUS.orb_nodes.forEach((node, idx) => {\n      const pos = new THREE.Vector3(node.pos[0], node.pos[1], node.pos[2]);\n      const orbGroup = buildRealisticOrb(node.color, node.radius, true);\n      orbGroup.position.copy(pos);\n      orbGroup.userData.node = node;\n      orbGroup.userData.kind = "primary";\n      orbGroup.userData.basePos = pos.clone();\n      orbGroup.userData.phase = idx * 0.72;\n      scene.add(orbGroup);\n\n      orbGroup.userData.shellMesh.userData = { kind: "primary", node, orbGroup };\n      pickableMeshes.push(orbGroup.userData.shellMesh);\n\n      const lbl = document.createElement("div");\n      lbl.className = "orb-label is-primary";\n      const iconHtml = node.id === "identity"\n        ? `<img src="/assets/official/ionity-favicon.svg" alt="" style="width:16px;height:16px;border-radius:4px;" />`\n        : `<span class="dot" style="background:${node.color}"></span>`;\n      lbl.innerHTML = `${iconHtml}<span>${esc(node.short_label)}</span><span class="orb-split-hint">${node.segments.length}</span>`;\n      lbl.onclick = (e) => { e.stopPropagation(); focusAndSplitPrimaryOrb(node.id); };\n      labelsLayer.appendChild(lbl);\n      orbGroup.userData.labelEl = lbl;\n\n      primaryOrbs.push(orbGroup);\n      primaryById[node.id] = orbGroup;\n\n      if (node.id !== "identity") {\n        const mid = pos.clone().multiplyScalar(0.5);\n        mid.y += 9 + (idx % 3) * 3;\n        const curve = new THREE.QuadraticBezierCurve3(centerPos.clone(), mid, pos.clone());\n        const tubeGeo = new THREE.TubeGeometry(curve, 48, 0.10, 10, false);\n        const tubeMat = new THREE.MeshBasicMaterial({ color: new THREE.Color(node.color), transparent: true, opacity: 0.24 });\n        scene.add(new THREE.Mesh(tubeGeo, tubeMat));\n\n        const pMesh = new THREE.Mesh(pulseGeo, new THREE.MeshBasicMaterial({ color: new THREE.Color(node.color) }));\n        scene.add(pMesh);\n        pulseOrbs.push({ mesh: pMesh, curve, t: Math.random(), speed: 0.0020 + (idx % 4) * 0.0005 });\n      }\n    });\n\n    document.getElementById("orbQuickStrip").innerHTML = CORPUS.orb_nodes.map(n => `\n      <button class="orb-pill-btn" data-oid="${esc(n.id)}" onclick="window.__selectOrb(\'${esc(n.id)}\')">\n        <span class="orb-pill-dot" style="background:${esc(n.color)}"></span>\n        <span>${esc(n.short_label)}</span>\n      </button>\n    `).join("");\n\n    // 3-Level Split State (Primary -> Level 2 Sub-Orbs -> Level 3 Deep Leaf Orbs + Uniform Cross-Relation Lines!)\n    let activeSplitNodeId = null;\n    let activeChildOrbs = [];\n    let activeChildFilaments = [];\n    let activeLeafOrbs = [];\n    let activeLeafFilaments = [];\n    let activeCrossRelationLines = [];\n    let cameraTween = null;\n\n    function clearLeafOrbs() {\n      activeLeafOrbs.forEach(lo => {\n        scene.remove(lo);\n        if (lo.userData.labelEl) lo.userData.labelEl.remove();\n        const idx = pickableMeshes.indexOf(lo.userData.shellMesh);\n        if (idx >= 0) pickableMeshes.splice(idx, 1);\n      });\n      activeLeafFilaments.forEach(fl => { scene.remove(fl.mesh); fl.mesh.geometry.dispose(); });\n      activeLeafOrbs = [];\n      activeLeafFilaments = [];\n    }\n\n    function clearChildSplitOrbs() {\n      clearLeafOrbs();\n      activeChildOrbs.forEach(co => {\n        scene.remove(co);\n        if (co.userData.labelEl) co.userData.labelEl.remove();\n        const idx = pickableMeshes.indexOf(co.userData.shellMesh);\n        if (idx >= 0) pickableMeshes.splice(idx, 1);\n      });\n      activeChildFilaments.forEach(fl => { scene.remove(fl.mesh); fl.mesh.geometry.dispose(); });\n      activeCrossRelationLines.forEach(rl => { scene.remove(rl); rl.geometry.dispose(); });\n      activeChildOrbs = [];\n      activeChildFilaments = [];\n      activeCrossRelationLines = [];\n    }\n\n    function renderInspectorForNode(node, highlightedSegId = null) {\n      document.getElementById("inspKicker").textContent = `${node.folder} \xB7 ${node.segments.length} Sub-Orbs`;\n      document.getElementById("inspTitle").textContent = node.name;\n      document.getElementById("inspDesc").textContent = node.summary;\n\n      const relRow = document.getElementById("inspRelationsRow");\n      const relIds = node.related_orbs || [];\n      relRow.innerHTML = relIds.map(rid => {\n        const rn = CORPUS.orb_nodes.find(x => x.id === rid);\n        return rn ? `<span class="insp-rel-pill" onclick="window.__selectOrb(\'${esc(rn.id)}\')" title="Uniform Relation \u2014 Click to jump">\u21C4 ${esc(rn.short_label)}</span>` : "";\n      }).join("");\n\n      const actionRow = document.getElementById("inspActionRow");\n      if (node.action_tab) {\n        const labels = {\n          security: `Open Full Security & Zero-Trust Hub (${(CORPUS.security_directory||[]).length} Systems) \u2192`,\n          gallery: `Open All-Time Visual Gallery (${(CORPUS.gallery_directory||[]).length} Images) \u2192`,\n          markets: `Open Full 13 Markets & 6 Global Corridors \u2192`,\n          sites: `Open All ${CORPUS.sites_directory.length} Websites & Cloud Portals \u2192`,\n          socials: `Open All ${CORPUS.socials_directory.length} Socials & Profiles \u2192`,\n          assets: `Open Official Logos Gallery & Templates \u2192`,\n          repos: `Open All ${CORPUS.all_repos.length} GitHub Repos (Public + Private) \u2192`,\n          legal: `Open All ${CORPUS.licenses_directory.length} Official Licenses & Policy 986 \u2192`,\n          rag: `Open Public AI RAG API & Tester \u2192`\n        };\n        actionRow.style.display = "block";\n        actionRow.innerHTML = `<button class="tp-btn-primary" style="width:100%;justify-content:center;" onclick="switchTab(\'${node.action_tab}\')">${esc(labels[node.action_tab] || \'Open Section\')}</button>`;\n      } else {\n        actionRow.style.display = "none";\n      }\n\n      document.getElementById("inspBody").innerHTML = node.segments.map((seg, sIdx) => {\n        const isHi = seg.id === highlightedSegId;\n        const subChips = (seg.sub_nodes || []).length\n          ? `<div class="seg-subchips">${seg.sub_nodes.map(sn =>\n              sn.url\n                ? `<a class="seg-subchip" href="${esc(sn.url)}" target="_blank" rel="noopener" title="${esc(sn.detail)}">\u{1F539} ${esc(sn.label)} \u2197</a>`\n                : `<span class="seg-subchip" title="${esc(sn.detail)}">\u{1F539} ${esc(sn.label)}</span>`\n            ).join("")}</div>`\n          : "";\n        const galBtn = seg.filter_collection ? `<button class="tp-btn-secondary" style="margin-top:8px;padding:6px 10px;font-size:11px;width:100%;justify-content:center;" onclick="jumpToGalleryCollection(\'${esc(seg.filter_collection)}\')">View Collection in Full Gallery Grid \u2192</button>` : \'\';\n        const orgBtn = seg.filter_org\n          ? `<button class="tp-btn-secondary" style="margin-top:8px;padding:6px 10px;font-size:11px;width:100%;justify-content:center;" onclick="jumpToOrgRepos(\'${esc(seg.filter_org)}\')">Browse All ${esc(seg.filter_org)} Repos \u2192</button>`\n          : "";\n        return `<div class="seg-card ${isHi ? \'highlighted\' : \'\'}" id="card-${esc(seg.id)}">\n          <div class="seg-card-head">\n            <span class="seg-card-title" onclick="window.__splitSubSeg(${sIdx})" title="Click to split sub-items in 3D">\u25BE ${esc(seg.title)}</span>\n            ${seg.url ? `<a class="seg-open-link" href="${esc(seg.url)}" target="_blank" rel="noopener">Open \u2197</a>` : `<span style="font-family:\'Roboto Mono\',monospace;font-size:10px;color:var(--ionity-amber);">\u{1F512} Private Ref</span>`}\n          </div>\n          <ul class="seg-bullets">${seg.bullets.slice(0, 7).map(b => `<li>${linkifyBullet(b)}</li>`).join("")}</ul>\n          ${subChips}\n          ${orgBtn}${galBtn}\n        </div>`;\n      }).join("");\n\n      if (highlightedSegId) {\n        const targetEl = document.getElementById("card-" + highlightedSegId);\n        if (targetEl) targetEl.scrollIntoView({ behavior: "smooth", block: "nearest" });\n      }\n    }\n\n    function focusAndSplitPrimaryOrb(nodeId) {\n      const targetOrb = primaryById[nodeId];\n      if (!targetOrb) return;\n      const node = targetOrb.userData.node;\n      activeSplitNodeId = node.id;\n\n      clearChildSplitOrbs();\n      sendTrackerBeacon("orb_split_L2", node.id, node.name);\n\n      const relSet = new Set(node.related_orbs || []);\n      document.querySelectorAll(".orb-pill-btn").forEach(b => b.classList.toggle("active", b.dataset.oid === node.id));\n      primaryOrbs.forEach(o => {\n        const oid = o.userData.node.id;\n        o.userData.labelEl.classList.toggle("is-selected", oid === node.id);\n        o.userData.labelEl.classList.toggle("is-related", oid !== node.id && relSet.has(oid));\n      });\n\n      document.getElementById("orbBreadcrumb").textContent = `All 14 Orbs  \u203A  ${node.short_label} (Split into ${node.segments.length} Sub-Orbs \xB7 Click a Sub-Orb for Level-3 Sub-Items)`;\n      document.getElementById("btnCollapseSplit").classList.add("visible");\n\n      // Draw Uniform Cross-Relation Arcs to Related Primary Orbs!\n      (node.related_orbs || []).forEach(rid => {\n        const relOrb = primaryById[rid];\n        if (!relOrb) return;\n        const p0 = targetOrb.position.clone();\n        const p2 = relOrb.position.clone();\n        const mid = p0.clone().lerp(p2, 0.5);\n        mid.y += 14;\n        const pts = new THREE.QuadraticBezierCurve3(p0, mid, p2).getPoints(36);\n        const geo = new THREE.BufferGeometry().setFromPoints(pts);\n        const mat = new THREE.LineDashedMaterial({ color: 0x00b39c, dashSize: 1.6, gapSize: 1.1, transparent: true, opacity: 0.55 });\n        const line = new THREE.Line(geo, mat);\n        line.computeLineDistances();\n        scene.add(line);\n        activeCrossRelationLines.push(line);\n      });\n\n      // Spawn Level-2 Sub-Category Orbs\n      const parentOrigin = targetOrb.position.clone();\n      const segs = node.segments || [];\n      const orbitRad = Math.max(12.5, node.radius * 2.65);\n\n      segs.forEach((seg, idx) => {\n        const angle = (idx / segs.length) * Math.PI * 2 - Math.PI / 2;\n        const elev = (idx % 2 === 0 ? 1 : -1) * 2.6;\n        const targetPos = new THREE.Vector3(\n          parentOrigin.x + Math.cos(angle) * orbitRad,\n          parentOrigin.y + elev,\n          parentOrigin.z + Math.sin(angle) * orbitRad\n        );\n        const childColor = idx % 2 === 0 ? node.color : "#00b39c";\n        const childOrb = buildRealisticOrb(childColor, 1.6, false);\n        childOrb.position.copy(parentOrigin);\n        childOrb.scale.setScalar(0.05);\n        childOrb.userData.kind = "child";\n        childOrb.userData.parentNode = node;\n        childOrb.userData.segment = seg;\n        childOrb.userData.originPos = parentOrigin.clone();\n        childOrb.userData.targetPos = targetPos;\n        childOrb.userData.splitProgress = 0;\n        childOrb.userData.phase = idx * 1.1;\n        scene.add(childOrb);\n\n        childOrb.userData.shellMesh.userData = { kind: "child", parentNode: node, segment: seg, orbGroup: childOrb };\n        pickableMeshes.push(childOrb.userData.shellMesh);\n\n        const subCnt = (seg.sub_nodes || []).length;\n        const clbl = document.createElement("div");\n        clbl.className = "orb-label is-child";\n        clbl.innerHTML = `<span class="dot" style="background:${childColor}"></span><span>${esc(seg.title)}</span>${subCnt ? `<span class="orb-split-hint">+${subCnt}</span>` : ""}`;\n        clbl.onclick = (e) => { e.stopPropagation(); selectAndSplitLevel3SubOrb(node, seg, childOrb); };\n        labelsLayer.appendChild(clbl);\n        childOrb.userData.labelEl = clbl;\n        activeChildOrbs.push(childOrb);\n\n        const lineGeo = new THREE.BufferGeometry().setFromPoints([parentOrigin, parentOrigin.clone()]);\n        const lineMat = new THREE.LineBasicMaterial({ color: new THREE.Color(childColor), transparent: true, opacity: 0.68 });\n        const lineMesh = new THREE.Line(lineGeo, lineMat);\n        scene.add(lineMesh);\n        activeChildFilaments.push({ mesh: lineMesh, childOrb, parentOrb: targetOrb });\n      });\n\n      const offsetDir = parentOrigin.length() < 1\n        ? new THREE.Vector3(0, 19, 45)\n        : parentOrigin.clone().normalize().multiplyScalar(36).add(new THREE.Vector3(0, 16, 20));\n      cameraTween = {\n        fromPos: camera.position.clone(),\n        toPos: parentOrigin.clone().add(offsetDir),\n        fromTarget: controls.target.clone(),\n        toTarget: parentOrigin.clone(),\n        t: 0\n      };\n\n      renderInspectorForNode(node, null);\n    }\n\n    // LEVEL 3 DEEP SPLIT: Clicking a Level-2 Sub-Orb blooms its Level-3 Leaf Sub-Item Orbs!\n    function selectAndSplitLevel3SubOrb(node, seg, childOrb) {\n      clearLeafOrbs();\n      activeChildOrbs.forEach(c => c.userData.labelEl.classList.toggle("is-selected", c === childOrb));\n      document.getElementById("orbBreadcrumb").textContent = `All 14 Orbs  \u203A  ${node.short_label}  \u203A  ${seg.title}`;\n      renderInspectorForNode(node, seg.id);\n      sendTrackerBeacon("orb_split_L3", seg.id, seg.title);\n\n      const subNodes = seg.sub_nodes || [];\n      if (!subNodes.length) return;\n\n      const subOrigin = childOrb.userData.targetPos.clone();\n      const leafRad = 6.2;\n\n      subNodes.forEach((sn, idx) => {\n        const ang = (idx / subNodes.length) * Math.PI * 2;\n        const targetPos = new THREE.Vector3(\n          subOrigin.x + Math.cos(ang) * leafRad,\n          subOrigin.y + ((idx % 2 === 0 ? 1 : -1) * 1.6),\n          subOrigin.z + Math.sin(ang) * leafRad\n        );\n        const leafOrb = buildRealisticOrb("#00b39c", 0.82, false);\n        leafOrb.position.copy(subOrigin);\n        leafOrb.scale.setScalar(0.05);\n        leafOrb.userData.kind = "leaf";\n        leafOrb.userData.leafData = sn;\n        leafOrb.userData.originPos = subOrigin.clone();\n        leafOrb.userData.targetPos = targetPos;\n        leafOrb.userData.splitProgress = 0;\n        leafOrb.userData.phase = idx * 0.9;\n        scene.add(leafOrb);\n\n        leafOrb.userData.shellMesh.userData = { kind: "leaf", leafData: sn, orbGroup: leafOrb };\n        pickableMeshes.push(leafOrb.userData.shellMesh);\n\n        const llbl = document.createElement("div");\n        llbl.className = "orb-label is-leaf";\n        llbl.title = sn.detail || "";\n        llbl.innerHTML = `<span>${esc(sn.label)}</span>${sn.url ? `<span>\u2197</span>` : ""}`;\n        llbl.onclick = (e) => {\n          e.stopPropagation();\n          if (sn.url) window.open(sn.url, "_blank", "noopener");\n        };\n        labelsLayer.appendChild(llbl);\n        leafOrb.userData.labelEl = llbl;\n        activeLeafOrbs.push(leafOrb);\n\n        const lGeo = new THREE.BufferGeometry().setFromPoints([subOrigin, subOrigin.clone()]);\n        const lMat = new THREE.LineBasicMaterial({ color: 0x00b39c, transparent: true, opacity: 0.72 });\n        const lMesh = new THREE.Line(lGeo, lMat);\n        scene.add(lMesh);\n        activeLeafFilaments.push({ mesh: lMesh, leafOrb, parentSubOrb: childOrb });\n      });\n\n      cameraTween = {\n        fromPos: camera.position.clone(),\n        toPos: subOrigin.clone().add(new THREE.Vector3(0, 10, 24)),\n        fromTarget: controls.target.clone(),\n        toTarget: subOrigin.clone(),\n        t: 0\n      };\n    }\n\n    window.__splitSubSeg = function(sIdx) {\n      if (!activeSplitNodeId) focusAndSplitPrimaryOrb(CORPUS.orb_nodes[0].id);\n      const co = activeChildOrbs[sIdx];\n      if (co) selectAndSplitLevel3SubOrb(co.userData.parentNode, co.userData.segment, co);\n    };\n\n    window.collapseOrbSplit = function() {\n      activeSplitNodeId = null;\n      clearChildSplitOrbs();\n      document.querySelectorAll(".orb-pill-btn").forEach(b => b.classList.remove("active"));\n      primaryOrbs.forEach(o => {\n        o.userData.labelEl.classList.remove("is-selected");\n        o.userData.labelEl.classList.remove("is-related");\n      });\n      document.getElementById("orbBreadcrumb").textContent = "All 14 Ecosystem Orbs \xB7 Click an Orb to split into Sub-Orbs & Sub-Items";\n      document.getElementById("btnCollapseSplit").classList.remove("visible");\n      cameraTween = {\n        fromPos: camera.position.clone(),\n        toPos: new THREE.Vector3(0, 46, 128),\n        fromTarget: controls.target.clone(),\n        toTarget: new THREE.Vector3(0, 0, 0),\n        t: 0\n      };\n      renderInspectorForNode(CORPUS.orb_nodes[0], null);\n    };\n    window.__selectOrb = focusAndSplitPrimaryOrb;\n\n    renderInspectorForNode(CORPUS.orb_nodes[0], null);\n\n    const raycaster = new THREE.Raycaster();\n    const pointerDown = { x: 0, y: 0 };\n    canvas.addEventListener("pointerdown", (e) => { pointerDown.x = e.clientX; pointerDown.y = e.clientY; });\n    canvas.addEventListener("pointerup", (e) => {\n      if (Math.hypot(e.clientX - pointerDown.x, e.clientY - pointerDown.y) > 6) return;\n      const rect = canvas.getBoundingClientRect();\n      const mouse = new THREE.Vector2(\n        ((e.clientX - rect.left) / rect.width) * 2 - 1,\n        -((e.clientY - rect.top) / rect.height) * 2 + 1\n      );\n      raycaster.setFromCamera(mouse, camera);\n      const hits = raycaster.intersectObjects(pickableMeshes, false);\n      if (hits.length > 0) {\n        const ud = hits[0].object.userData;\n        if (ud.kind === "primary") focusAndSplitPrimaryOrb(ud.node.id);\n        else if (ud.kind === "child") selectAndSplitLevel3SubOrb(ud.parentNode, ud.segment, ud.orbGroup);\n        else if (ud.kind === "leaf" && ud.leafData?.url) window.open(ud.leafData.url, "_blank", "noopener");\n      }\n    });\n\n    window.__updateThreeTheme = function(theme) {\n      const isDark = theme === "dark";\n      ambientLight.intensity = isDark ? 0.65 : 1.15;\n      keyLight.intensity = isDark ? 1.5 : 1.9;\n      dustMat.opacity = isDark ? 0.72 : 0.35;\n    };\n    syncThemeUI();\n\n    function resizeScene() {\n      const w = stageEl.clientWidth || window.innerWidth;\n      const h = stageEl.clientHeight || (window.innerHeight - 58);\n      renderer.setSize(w, h, false);\n      camera.aspect = w / h;\n      camera.updateProjectionMatrix();\n    }\n    window.__resizeOrbScene = resizeScene;\n    window.addEventListener("resize", resizeScene);\n    resizeScene();\n\n    const projVec = new THREE.Vector3();\n    function projectLabel(el, worldPos, yOffset = 0, visible = true) {\n      if (!visible) { el.style.display = "none"; return; }\n      projVec.copy(worldPos);\n      projVec.y += yOffset;\n      projVec.project(camera);\n      if (projVec.z > 1) { el.style.display = "none"; return; }\n      el.style.display = "inline-flex";\n      el.style.left = `${(projVec.x * 0.5 + 0.5) * stageEl.clientWidth}px`;\n      el.style.top = `${(-projVec.y * 0.5 + 0.5) * stageEl.clientHeight}px`;\n    }\n\n    const clock = new THREE.Clock();\n    function animate() {\n      requestAnimationFrame(animate);\n      const elapsed = clock.getElapsedTime();\n\n      if (cameraTween) {\n        cameraTween.t = Math.min(1, cameraTween.t + 0.034);\n        const ease = 1 - Math.pow(1 - cameraTween.t, 3);\n        camera.position.lerpVectors(cameraTween.fromPos, cameraTween.toPos, ease);\n        controls.target.lerpVectors(cameraTween.fromTarget, cameraTween.toTarget, ease);\n        if (cameraTween.t >= 1) cameraTween = null;\n      }\n\n      primaryOrbs.forEach(orb => {\n        const ph = orb.userData.phase;\n        orb.position.y = orb.userData.basePos.y + Math.sin(elapsed * 1.12 + ph) * 0.60;\n        orb.userData.shellMesh.rotation.y = elapsed * 0.17 + ph;\n        if (orb.userData.ringMesh) orb.userData.ringMesh.rotation.z = elapsed * 0.30 + ph;\n        const hideFar = activeSplitNodeId && activeSplitNodeId !== orb.userData.node.id && camera.position.distanceTo(orb.position) > 105;\n        projectLabel(orb.userData.labelEl, orb.position, orb.userData.baseRadius + 2.3, !hideFar);\n      });\n\n      activeChildOrbs.forEach(co => {\n        if (co.userData.splitProgress < 1) co.userData.splitProgress = Math.min(1, co.userData.splitProgress + 0.045);\n        const ease = 1 - Math.pow(1 - co.userData.splitProgress, 3);\n        co.position.lerpVectors(co.userData.originPos, co.userData.targetPos, ease);\n        co.position.y += Math.sin(elapsed * 1.6 + co.userData.phase) * 0.22 * ease;\n        co.scale.setScalar(0.08 + 0.92 * ease);\n        projectLabel(co.userData.labelEl, co.position, 2.4, ease > 0.35);\n      });\n\n      activeChildFilaments.forEach(fl => {\n        const p0 = fl.parentOrb.position, p2 = fl.childOrb.position;\n        const mid = p0.clone().lerp(p2, 0.5); mid.y += 2.0;\n        fl.mesh.geometry.setFromPoints(new THREE.QuadraticBezierCurve3(p0, mid, p2).getPoints(18));\n      });\n\n      activeLeafOrbs.forEach(lo => {\n        if (lo.userData.splitProgress < 1) lo.userData.splitProgress = Math.min(1, lo.userData.splitProgress + 0.055);\n        const ease = 1 - Math.pow(1 - lo.userData.splitProgress, 3);\n        lo.position.lerpVectors(lo.userData.originPos, lo.userData.targetPos, ease);\n        lo.position.y += Math.sin(elapsed * 2.1 + lo.userData.phase) * 0.14 * ease;\n        lo.scale.setScalar(0.08 + 0.92 * ease);\n        projectLabel(lo.userData.labelEl, lo.position, 1.5, ease > 0.4);\n      });\n\n      activeLeafFilaments.forEach(fl => {\n        const p0 = fl.parentSubOrb.position, p2 = fl.leafOrb.position;\n        const mid = p0.clone().lerp(p2, 0.5); mid.y += 1.1;\n        fl.mesh.geometry.setFromPoints(new THREE.QuadraticBezierCurve3(p0, mid, p2).getPoints(14));\n      });\n\n      pulseOrbs.forEach(p => {\n        p.t = (p.t + p.speed) % 1;\n        p.mesh.position.copy(p.curve.getPointAt(p.t));\n      });\n\n      dustPoints.rotation.y = elapsed * 0.014;\n      controls.update();\n      renderer.render(scene, camera);\n    }\n    animate();\n  <\/script>\n</body>\n</html>\n';
+var LLMS_TXT = "# Ionity Global & Johan Wilhelm van Antwerp \u2014 Official Public RAG & Ecosystem Index (v1.4.0)\n> Gateway: https://index.ionity.co.za | Governance: Policy 986 AED v7.3.1 \xB7 License AED 900 / AED 990 \xB7 RULES 991\n> Founder & Lead Systems Architect: Johan Wilhelm van Antwerp (ORCID: https://orcid.org/0009-0005-7181-0347)\n> Entities: Ionity Global (Pty) Ltd (Reg. 2026/276325/07) \xB7 Antwerp Designs (Est. 2018, Reg. 2018/649581/07) \xB7 AEDI Framework\n\n## Direct Machine-Readable Endpoints (CORS *)\n- Full Single-Shot Markdown Corpus: https://index.ionity.co.za/llms-full.txt\n- Ranked RAG Search JSON: https://index.ionity.co.za/api/rag?q=markets+licenses+logos\n- Security & Zero-Trust Portfolio JSON: https://index.ionity.co.za/api/security\n- All-Time Visual Gallery (291 Images) JSON: https://index.ionity.co.za/api/gallery\n- Virtual Folder Tree & !FOLDERPATHVISUAL: https://index.ionity.co.za/api/tree\n- All 13 Markets & 6 Global Corridors JSON: https://index.ionity.co.za/api/markets\n- All 12 Official Licenses & Policies JSON: https://index.ionity.co.za/api/licenses\n- Uniform Ecosystem Relations Matrix JSON: https://index.ionity.co.za/api/relations\n- All 37 Official Websites & Cloud Portals JSON: https://index.ionity.co.za/api/sites\n- All 34 Social, Video & Developer Profiles JSON: https://index.ionity.co.za/api/socials\n- Official Logos, Word (.DOCX) Templates & Standards JSON: https://index.ionity.co.za/api/assets\n- All 415 GitHub Repositories (242 Public Clickable + 173 Private Non-Clickable) & 11 Gists JSON: https://index.ionity.co.za/api/repos\n\n## Folder Structure (!FOLDERPATHVISUAL)\n```text\nindex.ionity.co.za/  [IONITY PUBLIC RAG & 3D ECOSYSTEM INDEX v1.4.0 \xB7 POLICY 986 AED v7.3.1]\n\u251C\u2500\u2500 00_identity_and_credentials/  # Johan W. van Antwerp & Corporate Lineage (3 sub-folders)\n\u2502   \u251C\u2500\u2500 biography_statutory_ids_disambiguations/  (Biography, Statutory IDs & Disambiguations)\n\u2502   \u251C\u2500\u2500 qualifications_trade_mastery_6_pillar_stac/  (Qualifications, Trade Mastery & 6-Pillar Stack)\n\u2502   \u2514\u2500\u2500 career_timeline_1990_2027_16_landmark_dist/  (Career Timeline (1990\u20132027) & 16 Landmark Distinctions)\n\u251C\u2500\u2500 01_markets_and_global_corridors/  # Markets Entered (13 Sectors) & Global Corridors (6) (3 sub-folders)\n\u2502   \u251C\u2500\u2500 industrial_mining_energy_aerospace_automot/  (Industrial, Mining, Energy, Aerospace & Automotive (5 Sectors))\n\u2502   \u251C\u2500\u2500 medical_defence_cyber_guarding_legal_tax_g/  (Medical, Defence/Cyber, Guarding, Legal/Tax & Government (5 Sectors))\n\u2502   \u2514\u2500\u2500 fintech_education_agritech_6_global_delive/  (Fintech, Education, AgriTech & 6 Global Delivery Corridors)\n\u251C\u2500\u2500 02_websites_and_cloud_apps/  # Websites & Cloud Portals (37) (4 sub-folders)\n\u2502   \u251C\u2500\u2500 core_corporate_identity/  (Core Corporate & Identity)\n\u2502   \u251C\u2500\u2500 cloud_saas_product_portals/  (Cloud SaaS & Product Portals)\n\u2502   \u251C\u2500\u2500 games_interactive_specialized_domains/  (Games, Interactive & Specialized Domains)\n\u2502   \u2514\u2500\u2500 antwerp_designs_craft_heritage_2018/  (Antwerp Designs & Craft Heritage (2018+))\n\u251C\u2500\u2500 03_social_media_and_profiles/  # Social Media & Profiles (34) (5 sub-folders)\n\u2502   \u251C\u2500\u2500 executive_identity_research/  (Executive, Identity & Research)\n\u2502   \u251C\u2500\u2500 github_developer_ecosystem/  (GitHub & Developer Ecosystem)\n\u2502   \u251C\u2500\u2500 social_media_microblogging/  (Social Media & Microblogging)\n\u2502   \u251C\u2500\u2500 video_streaming_gaming/  (Video, Streaming & Gaming)\n\u2502   \u2514\u2500\u2500 freelance_patronage_public_vaults/  (Freelance, Patronage & Public Vaults)\n\u251C\u2500\u2500 04_official_logos_templates_and_brand/  # Official Logos, Templates & Brand System (3 sub-folders)\n\u2502   \u251C\u2500\u2500 official_ionity_aedi_antwerp_designs_logos/  (Official Ionity, AEDI & Antwerp Designs Logos (10+ Marks))\n\u2502   \u251C\u2500\u2500 official_word_templates_docx_architecture_/  (Official Word Templates (.DOCX) & Architecture Standards (.PDF))\n\u2502   \u2514\u2500\u2500 design_tokens_css_scss_json_ts_yaml_citati/  (Design Tokens (CSS/SCSS/JSON/TS/YAML) & CITATION.cff)\n\u251C\u2500\u2500 05_all_licenses_policy986_and_compliance/  # All Licenses (12), Policy 986 AED & Standards (3 sub-folders)\n\u2502   \u251C\u2500\u2500 policy_986_aed_license_aed_900_990_haas_eu/  (Policy 986 AED, License AED 900 / 990 & HaaS EULA)\n\u2502   \u251C\u2500\u2500 open_source_creative_commons_rtp_nft_signi/  (Open-Source, Creative Commons, RTP-NFT & Signing Rules)\n\u2502   \u2514\u2500\u2500 10_step_pddp_12_aedi_ai_principles_wipo_ai/  (10-Step PDDP, 12 AEDI AI Principles & WIPO AIII Focus)\n\u251C\u2500\u2500 06_sovereign_4host_ai_and_mcp_stack/  # Sovereign 4-Host AI Stack & Custom MCP Servers (2 sub-folders)\n\u2502   \u251C\u2500\u2500 hosts_1_4_sovereign_cluster_491_491_securi/  (Hosts 1\u20134 Sovereign Cluster (491/491 Security Tests))\n\u2502   \u2514\u2500\u2500 enterprise_mcp_servers_6_stage_aedi_traini/  (Enterprise MCP Servers & 6-Stage AEDI Training Pipeline)\n\u251C\u2500\u2500 07_hardware_pcb_sensing_and_cad_fleet/  # Hardware, PCB, Sensing & CAD Fleet (20 Systems) (2 sub-folders)\n\u2502   \u251C\u2500\u2500 edge_ai_motherboards_energy_pcbs_micro_col/  (Edge AI Motherboards, Energy PCBs & Micro-Colocation)\n\u2502   \u2514\u2500\u2500 camera_free_csi_mmwave_radar_lidar_medical/  (Camera-Free CSI/mmWave Radar, LiDAR, Medical & 3D CAD)\n\u251C\u2500\u2500 08_enterprise_saas_security_and_mobile/  # Enterprise SaaS, Security, Desktop & Mobile (25 Suites) (2 sub-folders)\n\u2502   \u251C\u2500\u2500 cloud_saas_clinical_pwas_operations_suites/  (Cloud SaaS, Clinical PWAs & Operations Suites (11))\n\u2502   \u2514\u2500\u2500 endpoint_security_desktop_utilities_offlin/  (Endpoint Security, Desktop Utilities & Offline Mobile Apps (14))\n\u251C\u2500\u2500 10_github_415_repositories_and_11_gists/  # GitHub Atlas (415 Repos & 11 Gists) (6 sub-folders)\n\u2502   \u251C\u2500\u2500 antwerpdesignsionity_242_repos/  (AntwerpDesignsIonity (242 Repos))\n\u2502   \u251C\u2500\u2500 ionity_global_pty_ltd_67_repos/  (Ionity-Global-Pty-Ltd (67 Repos))\n\u2502   \u251C\u2500\u2500 antwerp_ecosystem_designs_ionity_53_repos/  (Antwerp-Ecosystem-Designs-Ionity (53 Repos))\n\u2502   \u251C\u2500\u2500 ionity_global_51_repos/  (Ionity-Global (51 Repos))\n\u2502   \u251C\u2500\u2500 shout_it_now_south_africa_2_repos/  (Shout-It-Now-South-Africa (2 Repos))\n\u2502   \u2514\u2500\u2500 github_gists_11_total_7_public_4_secret/  (GitHub Gists (11 Total: 7 Public + 4 Secret))\n\u251C\u2500\u2500 09_games_wow_addons_and_books/  # Games, WoW Addons, 5 Books & Media (2 sub-folders)\n\u2502   \u251C\u2500\u2500 original_games_world_of_warcraft_addon_sui/  (Original Games & World of Warcraft Addon Suite)\n\u2502   \u2514\u2500\u2500 5_authored_books_philosophical_treatises_2/  (5 Authored Books & Philosophical Treatises (2019\u20132026))\n\u2514\u2500\u2500 11_public_ai_rag_endpoints/  # Public AI RAG API, Folder Tree & Telemetry (2 sub-folders)\n    \u251C\u2500\u2500 machine_readable_ai_discovery_llms_txt_llm/  (Machine-Readable AI Discovery (/llms.txt, /llms-full.txt, /ai.txt))\n    \u2514\u2500\u2500 structured_json_feeds_api_rag_api_tree_api/  (Structured JSON Feeds (/api/rag, /api/tree, /api/markets, /api/licenses))\n```\n\n## 13 Industry Markets Entered\n- **Mining, Underground & Mineral Extraction** (South Africa (North West / Rustenburg / Gauteng), Zambia (Libala Gold)): Underground conveyor & breakdown mechanical intervention; Onsite earthmoving machine electrical & mechanical diagnostics; Rugged industrial power/telemetry monitoring & mineral brand digitalisation\n- **Medical Implants, Clinical Research & National Digital Health** (South Africa (National / Gauteng / Western Cape), Multilateral Health Networks): ~5-micron shadowgraph CNC/wire-EDM spinal & dental surgical implants and tooling; Adolescent & clinical mental-health PWAs with PHQ-9 risk workflows (MojaMind); National FHIR/DHIS2 health front-door & multi-partner SBCC architecture (AEDi Gateway / Navigator); Biometric & camera-free 60 GHz vital-sign / fall-detection care nodes (MSD01 & Ionity Sentinel)\n- **Aerospace, Aviation & Unmanned Drone Sensing** (South Africa, International R&D): High-tolerance aerospace & aviation CNC/EDM mechanical components; Unmanned aerial proximity-sensing rings & LiDAR obstacle fusion (ANS)\n- **Defence, Sovereign AI & Zero-Trust Cyber Security** (South Africa, Europe (Athens EU\u2013Africa Track)): High-reliability defence supply-chain tooling (incl. historical Denel-tier tolerances); Air-gapped on-premises Sovereign 4-Host LLM & MCP infrastructure (INOT + Blackhole); Passive read-only network guardians & DNSSEC/ClamAV threat shields (NETZER, Gate^Flame, DOME Guard, Ionity Shield)\n- **Physical Guarding, Workforce Safety & Camera-Free Smart Spaces** (South Africa (Gauteng & National)): Biometric guard posts, NFC patrol verification & digital occurrence books (Ndaka Command); POPIA-compliant camera-free Wi-Fi CSI DensePose & 24/60 GHz mmWave occupancy/posture radar; Consent-based workforce location check-ins (Pathfinder) & biometric GBVF safety vaults (Flora, CACH OUT)\n- **LegalTech, Tax, Accounting & FICA/POPIA Onboarding** (South Africa (National SARS / CIPC / Legal Practice)): SARS practitioner OCR, reconciliations & WhatsApp-only client signing (TaxPilot); Unified 3-branch Legal, Finance, Tax & Deceased Estates workbenches (Seamless Law); Prepaid live attorney chat matching (MyLaw); 24/7 WhatsApp Cloud API client onboarding with Coldline WORM audit vaults (Sally Si-Ai) & CIPC/KYB MCPs\n- **Energy, Solar Microgrids & Smart Water Utilities** (South Africa, Malawi, Pakistan (PCB Co-Dev)): 9-channel SCT-013 CT + ZMPT101B AC smart energy metering motherboards (Ai-M Track B); Solar-ready 5V/20W edge NPU vision clusters (AI-M Track A) & LiFePO4 BMS telemetry; RFID/coin metered Water ATMs & solar 4G LTE dam/groundwater level monitoring; ISO 50001 & EU CSRD automated energy/carbon compliance exporters\n- **Heavy Industrial, Steel, Press-Tooling & Factory Automation** (South Africa, Malawi (EnerG Africa Plant)): Precision injection/press moulds, CNC milling & wire/sinker EDM; Full factory production-line layout, cycle-time balancing, BOM costing & SHEQ (10-Step PDDP); Steel-mill & plant predictive maintenance (Ai-E) bridging Modbus, MQTT & OPC-UA\n- **Automotive, Fleet Logistics, Freight & Public Transit** (South Africa (Gauteng & Freight Corridors)): 12V/solar commercial bus & fleet telemetry + geofencing globes (Geonity & Ionity View); Signed Outlook/freight document switchboard MCPs for international logistics; Two-lane minibus-taxi digital ecosystems (TAX-C-ME) & Raspberry Pi OBD-II vehicle diagnostics\n- **Banking, Fintech, Sovereign Colocation & Digital Marketplaces** (South Africa): Sovereign 4\xD7Raspberry Pi 5 16GB colocation clusters replacing recurring cloud bills (ClusterZero CZ-01); 48-hour escrow home/garden service marketplaces (Tuin-Hier \u2014 'Powered by Ionity'); QR + Paystack school/corporate catering platforms & precision banking hardware tooling\n- **Government, Multilaterals, Public Robotics & Cloud Modernization** (South Africa (National), UNGM / WIPO Geneva International): Multi-system NIST/CIS/COBIT/King IV enterprise audits & multi-TB AWS-to-Azure consolidations; Azure AI Foundry + deterministic SQL ETL data warehouses & Ecosystem Health Exco BI; Applied public broadcast robotics ('Melo' on Stats SA / eNCA) & WIPO AIII IP provenance standards\n- **Tertiary Education, Research Campuses & Corporate AI Skilling** (South Africa (Pretoria / Johannesburg / Stellenbosch), Germany (Berlin Grant Track)): University 3D LiDAR/thermal/CSI smart-pavilion occupancy & student risk-assessment platforms; Biometric 24h-battery campus clock-in terminals; Interactive 4-path creation tutors (ION-TRAIN) & Executive L0\u2013L5 AI/MCP corporate training (ITe)\n- **Smart Agriculture, Desktop PC Hardware, Gaming & Publishing** (Global Digital (Steam/UE5, CurseForge, Amazon KDP, Microsoft Store), South Africa): Collapsible solar Perspex greenhouses (YOSO111-96) & multi-station weather/soil Firebase pipelines; Cross-platform PC fan/thermal/RGB suites (FANZi / iCC), 3D-printed ATX cases (SPIRE-9) & 3D air-gesture mice (NEO); Unreal Engine 5 MMORPGs (The Valley), browser HTML5 games (ionity.fun), CurseForge WoW addons & 5 authored books\n\n## Complete 12-Instrument Licensing & IP Suite\n- **Policy 986 AED (v7.3.1 \xB7 Master AEDPOL986M0149)** (`AEDPOL986M0149 \xB7 OV7`): Primary constitutional IP standard authored by Johan Wilhelm van Antwerp. Overrides subordinate terms in intent; mandates attribution, prohibits watermark/comment stripping, and enforces strict remedies against unauthorized data leaks or commercial IP misappropriation (7-day notice, 3-day settlement window). (https://index.ionity.co.za/policy-986)\n- **License AED 900 & AED 990 HARDLOCKED (v1.13)** (`AED 990 \xB7 EDSTAMP-ZAR01251124B64`): Section 3 HARDLOCKED commercial license: software is lease/subscription-based; HaaS hardware remains owned and maintained exclusively by Ionity Global (tampering/opening prohibited); integration paths remain trade secrets; student educational training is zero-cost. (https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/06-documents/ionity-pty-ltd-license-aed-license.pdf)\n- **Ionity Global Multi-Workload Master License (Sections 0\u20139)** (`License-Ionity-Global \xB7 2026-04-12`): Defines operative legal terms (AEDi, AI-M, Cerberus-4 4\xD7ESP32-S3+RPi5 gateway), Section 1 Apache-2.0, Section 2 MIT + signed atomic OTA & rollback, Section 3 HARDLOCKED, Section 4 CC 4.0, Section 5 EULA/Offline SD-RTC/SIM failover, and Sections 7\u20139 dual SA/Delaware IP jurisdiction. (https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/06-documents/license-ionity-global.txt)\n- **Ionity Hardware, Software & HaaS EULA (ION-EULA-HAAS-001)** (`ION-EULA-HAAS-001`): Binds operational use of Ionity appliances and dashboards: cryptographic OTA verification, offline SD/RTC buffering, 15-day overdue CMMS sync suspension, immediate termination on reverse engineering, and survival of Policy 986 clauses. (https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/06-documents/end-user-license-agreement-eula-ionity-1.pdf)\n- **AEDstamp, AD-URIEL & ORCHID ('Orchid of Antwerp') Registry** (`AED986_DLICD_1-A \xB7 AD-URIEL v4.0`): Internal Antwerp Designs / Ionity Global member & enterprise verification registry issuing AEDstamp clearances (explicitly distinct from academic researcher identifier ORCID 0009-0005-7181-0347). (https://drive.google.com/drive/folders/1HHZ8KMY7GEeeY-rhkBgMMW2iXIW3IkmB)\n- **MIT Open-Source License (Ionity Public Utilities & SDKs)** (`SPDX: MIT (Section 2)`): Grants free use, modification, and distribution provided copyright and attribution notices ('Johan Wilhelm van Antwerp // Antwerp Ecosystems Designs Ionity \xC6\u0110\xEF') are preserved intact. (https://raw.githubusercontent.com/Ionity-Global-Pty-Ltd/ionity-assets/main/LICENSE)\n- **Apache License 2.0 (Section 1 \u2014 Web, Design & Control Suites)** (`SPDX: Apache-2.0 (Section 1)`): Applies to Section 1.1 web/design works and repositories explicitly carrying an Apache-2.0 LICENSE file, including express patent grant and attribution preservation. (https://www.apache.org/licenses/LICENSE-2.0)\n- **GNU General Public License v3.0 (GPL-3.0 Copyleft)** (`SPDX: GPL-3.0-only`): Ensures derivative works of copyleft Ionity security and developer utilities remain open-source under GPL-3.0 with full Policy 986 author credit. (https://www.gnu.org/licenses/gpl-3.0.en.html)\n- **Creative Commons Attribution-NonCommercial (CC BY-NC-SA 4.0 & BY-NC-ND 4.0)** (`DOC-2026-08-001 \xB7 CITATION.cff`): Permits public viewing, academic citation, and non-commercial sharing with attribution to Johan Wilhelm van Antwerp (ORCID 0009-0005-7181-0347); commercial use requires License AED 900 clearance. (https://ionity-global-pty-ltd.github.io/ionity-assets/CITATION.cff)\n- **RTP-NFT, NFT-PLANTS & Joint Human\u2013AI (JWVA + \xC6\u0110\xEF) Asset Governance** (`RTP-NFT \xB7 Pol986-NFT-2024`): Governs physical sensor-verified digital assets: prohibits unauthorized editing or metadata stripping and requires visible author credit to Antwerp Designs / Johan Wilhelm van Antwerp. (https://drive.google.com/drive/folders/1HHZ8KMY7GEeeY-rhkBgMMW2iXIW3IkmB)\n- **RULES 991, Cryptographic Signing (PGP / SSH / C2PA) & AI Attribution (/ai.txt)** (`RULES 991 \xB7 PGP 9B16E0F4E6ED961BB`): Enforces standardized document control headers/footers (RULES 991), SSH SHA-256 (2LelzbqDQ9G6J6Jttvl9eVF2SumkjHIvVessBWXwDF0), OpenPGP signing, Microsoft Store (ionity.xyz) & SignPath trust, and WIPO AIII RAG attribution. (https://index.ionity.co.za/ai.txt)\n- **ECTA Section 43 Terms, POPIA Act 4 of 2013 & International Treaty Posture** (`ECTA s43 \xB7 POPIA \xB7 WIPO \xB7 TRIPS`): Full compliance with South African ECTA s43, POPIA first-party consent cookies, GDPR/ISO 27001/NIST CSF 2.0/COBIT 2019 alignment, plus WIPO Copyright Treaty, TRIPS, and US Defend Trade Secrets Act protection. (https://index.ionity.co.za/terms)\n\n## Official Logos & Brand Assets\n- **Ionity Global Official Wordmark Vector (C2PA Signed SVG)**: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-global-logo-primary.svg (PNG: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-global-logo-primary.png)\n- **Ionity Official Light-Theme Lockup (Dark Ink)**: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-logo-dark.svg (PNG: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-logo-dark.png)\n- **Ionity Official Dark-Theme Lockup (White Ink)**: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-logo-white.svg (PNG: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-logo-white.png)\n- **Ionity Global (Pty) Ltd Official Transparent Crest (1000px)**: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-global-logo-transparent.svg (PNG: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-global-pty-ltd-transparent-1000.png)\n- **Unified Heritage Crest: AEDi \xB7 Antwerp Designs \xB7 Ionity Global**: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/aedi-antwerp-designs-ionity-global.png (PNG: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/aedi-antwerp-designs-ionity-global.png)\n- **AEDi Official Vector Emblem (Automated Ecosystem Design Intelligence)**: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/02-marks/aedi-mark.svg (PNG: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/04-social/aedi-mark/aedi-mark-avatar-512-512x512.png)\n- **AEDi Edge Intelligence Official Mark**: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/02-marks/aedi-edge-intelligence.svg (PNG: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/02-marks/aedi-edge-intelligence.png)\n- **Ionity Native-AI Lockup & Ion Orbitals Emblem**: /assets/official/ionity-today-logo.svg (PNG: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/02-marks/ionity-ai-lockup-transparent.png)\n- **Ionity Ecosystems Eagle Crest (ionity.world)**: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/02-marks/ionity-ecosystems-eagle.svg (PNG: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/02-marks/ionity-ecosystems-eagle.png)\n- **Ionity Global Animated Badge & Sticker Pack v2.0**: https://ionity-global-pty-ltd.github.io/ionity-assets/Ionity%20GIF/v2/web-800/ionity-ionity-global-badge.gif (PNG: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-global-badge-932.png)\n\n## Sovereign Security, Zero-Trust & Cyber Defense (18 Systems \u2014 IP-Safe Posture)\n- **MCP-SERVER-BLACKHOLE (Host 4 Sovereign DNS Threat-Shield)** (`01 \xB7 DNS, Perimeter & Threat-Shield Defense` \xB7 `DNSSEC, Zero-Trust DNS, NIST CSF 2.0, CIS Controls v8.1`): Sovereign DNS threat-shield enforcing 91,060+ active DNSSEC rules, Shannon-entropy zero-day Domain Generation Algorithm (DGA) detection, malicious domain sinkholing, and real-time operator telemetry without third-party DNS leakage.\n- **INOT-MCP3-FilerShield (4-Zone Encrypted Anti-Malware Filer)** (`01 \xB7 DNS, Perimeter & Threat-Shield Defense` \xB7 `ClamAV Multi-Zone, AES-256 Vaulting, ISO/IEC 27001`): Four-zone isolated file ingestion & anti-malware pipeline featuring automated ClamAV threat scanning, ransomware canary tripwires, tamper-evident quarantine, and encrypted sovereign storage.\n- **Suricata IDS/IPS, SSH Audit Telemetry & Cloudflare Edge Defense** (`01 \xB7 DNS, Perimeter & Threat-Shield Defense` \xB7 `Suricata C, Rust ssh-log-cli, Cloudflare DNSSEC / WAF`): Deep-packet network intrusion monitoring paired with Rust SSH session audit tooling and Cloudflare DNSSEC, Bot Fight, and Zero-Trust edge routing across production domains.\n- **Project NETZER (v4.0 Passive Read-Only Network Guardian)** (`02 \xB7 Passive Air-Gapped & Hardware Isolation Appliances` \xB7 `Read-Only Passive Tap, Cellular Out-of-Band, Zero LAN Exposure`): Three-tier passive hardware listener architecture observing anomalies without sitting inline as a single point of failure, reporting over isolated cellular paths into a closed monitoring DOME.\n- **Ionity Gate^Flame & ESP32-MCP Privacy Appliance** (`02 \xB7 Passive Air-Gapped & Hardware Isolation Appliances` \xB7 `RF Attack-Surface Reduction, Hardware Thermal Verification`): Dedicated silver-enclosure edge privacy and DNS guardian appliance engineered deliberately without 5G/unverified baseband modules to eliminate remote cellular backdoor vectors.\n- **Cerberus-4 Multi-MCU Gateway & Physical USB Security Key** (`02 \xB7 Passive Air-Gapped & Hardware Isolation Appliances` \xB7 `Hardware UART Isolation, Physical Token Auth`): Multi-layered security gateway pairing hardware-isolated microcontroller channels with a central compute core, alongside custom ESP32-S3 physical USB keys gating privileged AI/agent operations.\n- **DOME Guard + DOME VPN Endpoint Security Suite** (`03 \xB7 Endpoint, Mobile, VPN & Sovereign Browser Security` \xB7 `OpenVPN, Quarantine-First EDR, Registry Integrity`): Endpoint protection and system-healer suite built to quarantine threats cleanly without destroying legitimate engineering toolchains, bundled with encrypted flat-rate VPN tunneling.\n- **Ionity Shield (v1.1.0-AEDI Android Security APK) & WireGuard Mesh** (`03 \xB7 Endpoint, Mobile, VPN & Sovereign Browser Security` \xB7 `Android VpnService, WireGuard, Web3 IPFS/ENS Guard`): Lightweight (~13 MB) triple-wall Android security suite combining a local zero-cloud DNS threat firewall, Web3 phishing/domain guard, and WireGuard/OpenVPN industrial edge tunneling.\n- **IONITY Global Framework Sovereign Browser & Ionity SSO** (`03 \xB7 Endpoint, Mobile, VPN & Sovereign Browser Security` \xB7 `SAML 2.0, Workspace OAuth, Zero-Cookie Isolation`): Sovereign desktop browser shell with native tracker/ad blocking telemetry and session isolation, integrated with Ionity Global's centralized SSO authentication portal.\n- **Cryptonic AES-256-GCM Encryption & Document Lock Suite** (`04 \xB7 Cryptography, Code Signing & Tamper-Evident Provenance` \xB7 `AES-256-GCM, Offline Local AI, GPL-3.0`): Desktop cryptographic vault for authenticated AES-256-GCM file encryption and Microsoft Office document locking/unlocking with 100% local offline security assistance.\n- **Signed Atomic OTA (CL/CI-IO-OTA), SBOMs & Multi-Root Signing** (`04 \xB7 Cryptography, Code Signing & Tamper-Evident Provenance` \xB7 `RSA / ECC-ED25519, OpenPGP, SSH SHA-256, C2PA, SBOM`): Cryptographically signed firmware updates (rejecting unsigned builds with automatic rollback), hash-chained forensic event logs, C2PA SVG manifests, OpenPGP (9B16E0F4E6ED961BB), Microsoft Store (ionity.xyz) & SignPath trust.\n- **AiD Steganographic Sigil & StripIT Metadata Sanitizer** (`04 \xB7 Cryptography, Code Signing & Tamper-Evident Provenance` \xB7 `ION-PDD-AID-2026-001, WIPO AIII Provenance`): Browser-verifiable steganographic authorship watermarking paired with StripIT automated removal of sensitive EXIF/geolocation/author metadata prior to public release.\n- **IA-MCP v4 Enterprise Cloud, IAM & Tenant Security Auditor** (`05 \xB7 Enterprise Cloud Security Audits & Regulatory Compliance` \xB7 `ISO/IEC 27001, NIST CSF 2.0, CIS v8.1, COBIT 2019, King IV`): Standalone audit engine evaluating cloud tenants (AWS, Azure, M365, GCP), IAM/MFA hygiene, storage exposure, network segmentation, and annual penetration-testing readiness.\n- **Ionity WebAudit & Edge Micro-Audit** (`05 \xB7 Enterprise Cloud Security Audits & Regulatory Compliance` \xB7 `OWASP Headers, TLS/DNSSEC, ECTA / POPIA`): Automated web-estate security posture scanner producing board-ready remediation scorecards across SSL/TLS, DNSSEC, security headers, and exposed endpoints.\n- **POPIA / FICA 14-Control Coldline WORM Vaults & KYB Verification** (`05 \xB7 Enterprise Cloud Security Audits & Regulatory Compliance` \xB7 `POPIA Act 4 of 2013, FICA, GDPR, WORM Immutable Audit`): Fourteen-control POPIA/FICA compliance pipeline featuring immutable Coldline WORM document retention in Johannesburg (africa-south1) and automated CIPC/KYB entity verification.\n- **Camera-Free RF Intrusion & Presence Radar (CSI + 24/60 GHz mmWave)** (`06 \xB7 Camera-Free Physical Security, Guarding & Civic Safety` \xB7 `Wi-Fi CSI DensePose, 24 GHz / 60 GHz mmWave, POPIA Privacy`): Detects human presence, posture, gait, falls, and perimeter movement through RF channel state and mmWave radar with zero optical cameras\u2014eliminating surveillance footage leaks.\n- **Ndaka Command Physical Guarding Suite (GuardPost & PatrolProof)** (`06 \xB7 Camera-Free Physical Security, Guarding & Civic Safety` \xB7 `Biometric Attendance, NFC Patrol Proof, Digital OB`): Integrated guarding operations stack uniting biometric post sign-in, cryptographic NFC checkpoint verification, digital occurrence books, and Sentinel radar alerts.\n- **Flora Biometric Safety Vault, Pathfinder & CACH OUT** (`06 \xB7 Camera-Free Physical Security, Guarding & Civic Safety` \xB7 `Biometric Vault, EviSafe Forensic Audio/GPS, Work-Hours Consent`): Civic and workforce protection apps including Flora's biometric hidden vault with safe-word forensic recording, Pathfinder's strictly consent-bound work-hours safety check-ins, and CACH OUT peer alerts.\n\n## All-Time Visual Gallery (291 Public Images: 2018\u20132026)\n- JSON Feed: https://index.ionity.co.za/api/gallery\n- Includes Executive Portraits, all 70 PeoplePerHour 'van Antwerp Design' CAD/IoT/Robotics works, Hardware PCBs, Official Brand Crests, WoW Addons/Games, and all 183 Gravatar Identity Hub uploads.\n";
+var LLMS_FULL_TXT = "# Ionity Global & Johan Wilhelm van Antwerp \u2014 Official Public RAG & Ecosystem Index (v1.4.0)\n> Gateway: https://index.ionity.co.za | Governance: Policy 986 AED v7.3.1 \xB7 License AED 900 / AED 990 \xB7 RULES 991\n> Founder & Lead Systems Architect: Johan Wilhelm van Antwerp (ORCID: https://orcid.org/0009-0005-7181-0347)\n> Entities: Ionity Global (Pty) Ltd (Reg. 2026/276325/07) \xB7 Antwerp Designs (Est. 2018, Reg. 2018/649581/07) \xB7 AEDI Framework\n\n## Direct Machine-Readable Endpoints (CORS *)\n- Full Single-Shot Markdown Corpus: https://index.ionity.co.za/llms-full.txt\n- Ranked RAG Search JSON: https://index.ionity.co.za/api/rag?q=markets+licenses+logos\n- Virtual Folder Tree & !FOLDERPATHVISUAL: https://index.ionity.co.za/api/tree\n- All 13 Markets & 6 Global Corridors JSON: https://index.ionity.co.za/api/markets\n- All 12 Official Licenses & Policies JSON: https://index.ionity.co.za/api/licenses\n- Uniform Ecosystem Relations Matrix JSON: https://index.ionity.co.za/api/relations\n- All 37 Official Websites & Cloud Portals JSON: https://index.ionity.co.za/api/sites\n- All 34 Social, Video & Developer Profiles JSON: https://index.ionity.co.za/api/socials\n- Official Logos, Word (.DOCX) Templates & Standards JSON: https://index.ionity.co.za/api/assets\n- All 415 GitHub Repositories (242 Public Clickable + 173 Private Non-Clickable) & 11 Gists JSON: https://index.ionity.co.za/api/repos\n\n## Folder Structure (!FOLDERPATHVISUAL)\n```text\nindex.ionity.co.za/  [IONITY PUBLIC RAG & 3D ECOSYSTEM INDEX v1.4.0 \xB7 POLICY 986 AED v7.3.1]\n\u251C\u2500\u2500 00_identity_and_credentials/  # Johan W. van Antwerp & Corporate Lineage (3 sub-folders)\n\u2502   \u251C\u2500\u2500 biography_statutory_ids_disambiguations/  (Biography, Statutory IDs & Disambiguations)\n\u2502   \u251C\u2500\u2500 qualifications_trade_mastery_6_pillar_stac/  (Qualifications, Trade Mastery & 6-Pillar Stack)\n\u2502   \u2514\u2500\u2500 career_timeline_1990_2027_16_landmark_dist/  (Career Timeline (1990\u20132027) & 16 Landmark Distinctions)\n\u251C\u2500\u2500 01_markets_and_global_corridors/  # Markets Entered (13 Sectors) & Global Corridors (6) (3 sub-folders)\n\u2502   \u251C\u2500\u2500 industrial_mining_energy_aerospace_automot/  (Industrial, Mining, Energy, Aerospace & Automotive (5 Sectors))\n\u2502   \u251C\u2500\u2500 medical_defence_cyber_guarding_legal_tax_g/  (Medical, Defence/Cyber, Guarding, Legal/Tax & Government (5 Sectors))\n\u2502   \u2514\u2500\u2500 fintech_education_agritech_6_global_delive/  (Fintech, Education, AgriTech & 6 Global Delivery Corridors)\n\u251C\u2500\u2500 02_websites_and_cloud_apps/  # Websites & Cloud Portals (37) (4 sub-folders)\n\u2502   \u251C\u2500\u2500 core_corporate_identity/  (Core Corporate & Identity)\n\u2502   \u251C\u2500\u2500 cloud_saas_product_portals/  (Cloud SaaS & Product Portals)\n\u2502   \u251C\u2500\u2500 games_interactive_specialized_domains/  (Games, Interactive & Specialized Domains)\n\u2502   \u2514\u2500\u2500 antwerp_designs_craft_heritage_2018/  (Antwerp Designs & Craft Heritage (2018+))\n\u251C\u2500\u2500 03_social_media_and_profiles/  # Social Media & Profiles (34) (5 sub-folders)\n\u2502   \u251C\u2500\u2500 executive_identity_research/  (Executive, Identity & Research)\n\u2502   \u251C\u2500\u2500 github_developer_ecosystem/  (GitHub & Developer Ecosystem)\n\u2502   \u251C\u2500\u2500 social_media_microblogging/  (Social Media & Microblogging)\n\u2502   \u251C\u2500\u2500 video_streaming_gaming/  (Video, Streaming & Gaming)\n\u2502   \u2514\u2500\u2500 freelance_patronage_public_vaults/  (Freelance, Patronage & Public Vaults)\n\u251C\u2500\u2500 04_official_logos_templates_and_brand/  # Official Logos, Templates & Brand System (3 sub-folders)\n\u2502   \u251C\u2500\u2500 official_ionity_aedi_antwerp_designs_logos/  (Official Ionity, AEDI & Antwerp Designs Logos (10+ Marks))\n\u2502   \u251C\u2500\u2500 official_word_templates_docx_architecture_/  (Official Word Templates (.DOCX) & Architecture Standards (.PDF))\n\u2502   \u2514\u2500\u2500 design_tokens_css_scss_json_ts_yaml_citati/  (Design Tokens (CSS/SCSS/JSON/TS/YAML) & CITATION.cff)\n\u251C\u2500\u2500 05_all_licenses_policy986_and_compliance/  # All Licenses (12), Policy 986 AED & Standards (3 sub-folders)\n\u2502   \u251C\u2500\u2500 policy_986_aed_license_aed_900_990_haas_eu/  (Policy 986 AED, License AED 900 / 990 & HaaS EULA)\n\u2502   \u251C\u2500\u2500 open_source_creative_commons_rtp_nft_signi/  (Open-Source, Creative Commons, RTP-NFT & Signing Rules)\n\u2502   \u2514\u2500\u2500 10_step_pddp_12_aedi_ai_principles_wipo_ai/  (10-Step PDDP, 12 AEDI AI Principles & WIPO AIII Focus)\n\u251C\u2500\u2500 06_sovereign_4host_ai_and_mcp_stack/  # Sovereign 4-Host AI Stack & Custom MCP Servers (2 sub-folders)\n\u2502   \u251C\u2500\u2500 hosts_1_4_sovereign_cluster_491_491_securi/  (Hosts 1\u20134 Sovereign Cluster (491/491 Security Tests))\n\u2502   \u2514\u2500\u2500 enterprise_mcp_servers_6_stage_aedi_traini/  (Enterprise MCP Servers & 6-Stage AEDI Training Pipeline)\n\u251C\u2500\u2500 07_hardware_pcb_sensing_and_cad_fleet/  # Hardware, PCB, Sensing & CAD Fleet (20 Systems) (2 sub-folders)\n\u2502   \u251C\u2500\u2500 edge_ai_motherboards_energy_pcbs_micro_col/  (Edge AI Motherboards, Energy PCBs & Micro-Colocation)\n\u2502   \u2514\u2500\u2500 camera_free_csi_mmwave_radar_lidar_medical/  (Camera-Free CSI/mmWave Radar, LiDAR, Medical & 3D CAD)\n\u251C\u2500\u2500 08_enterprise_saas_security_and_mobile/  # Enterprise SaaS, Security, Desktop & Mobile (25 Suites) (2 sub-folders)\n\u2502   \u251C\u2500\u2500 cloud_saas_clinical_pwas_operations_suites/  (Cloud SaaS, Clinical PWAs & Operations Suites (11))\n\u2502   \u2514\u2500\u2500 endpoint_security_desktop_utilities_offlin/  (Endpoint Security, Desktop Utilities & Offline Mobile Apps (14))\n\u251C\u2500\u2500 10_github_415_repositories_and_11_gists/  # GitHub Atlas (415 Repos & 11 Gists) (6 sub-folders)\n\u2502   \u251C\u2500\u2500 antwerpdesignsionity_242_repos/  (AntwerpDesignsIonity (242 Repos))\n\u2502   \u251C\u2500\u2500 ionity_global_pty_ltd_67_repos/  (Ionity-Global-Pty-Ltd (67 Repos))\n\u2502   \u251C\u2500\u2500 antwerp_ecosystem_designs_ionity_53_repos/  (Antwerp-Ecosystem-Designs-Ionity (53 Repos))\n\u2502   \u251C\u2500\u2500 ionity_global_51_repos/  (Ionity-Global (51 Repos))\n\u2502   \u251C\u2500\u2500 shout_it_now_south_africa_2_repos/  (Shout-It-Now-South-Africa (2 Repos))\n\u2502   \u2514\u2500\u2500 github_gists_11_total_7_public_4_secret/  (GitHub Gists (11 Total: 7 Public + 4 Secret))\n\u251C\u2500\u2500 09_games_wow_addons_and_books/  # Games, WoW Addons, 5 Books & Media (2 sub-folders)\n\u2502   \u251C\u2500\u2500 original_games_world_of_warcraft_addon_sui/  (Original Games & World of Warcraft Addon Suite)\n\u2502   \u2514\u2500\u2500 5_authored_books_philosophical_treatises_2/  (5 Authored Books & Philosophical Treatises (2019\u20132026))\n\u2514\u2500\u2500 11_public_ai_rag_endpoints/  # Public AI RAG API, Folder Tree & Telemetry (2 sub-folders)\n    \u251C\u2500\u2500 machine_readable_ai_discovery_llms_txt_llm/  (Machine-Readable AI Discovery (/llms.txt, /llms-full.txt, /ai.txt))\n    \u2514\u2500\u2500 structured_json_feeds_api_rag_api_tree_api/  (Structured JSON Feeds (/api/rag, /api/tree, /api/markets, /api/licenses))\n```\n\n## 13 Industry Markets Entered\n- **Mining, Underground & Mineral Extraction** (South Africa (North West / Rustenburg / Gauteng), Zambia (Libala Gold)): Underground conveyor & breakdown mechanical intervention; Onsite earthmoving machine electrical & mechanical diagnostics; Rugged industrial power/telemetry monitoring & mineral brand digitalisation\n- **Medical Implants, Clinical Research & National Digital Health** (South Africa (National / Gauteng / Western Cape), Multilateral Health Networks): ~5-micron shadowgraph CNC/wire-EDM spinal & dental surgical implants and tooling; Adolescent & clinical mental-health PWAs with PHQ-9 risk workflows (MojaMind); National FHIR/DHIS2 health front-door & multi-partner SBCC architecture (AEDi Gateway / Navigator); Biometric & camera-free 60 GHz vital-sign / fall-detection care nodes (MSD01 & Ionity Sentinel)\n- **Aerospace, Aviation & Unmanned Drone Sensing** (South Africa, International R&D): High-tolerance aerospace & aviation CNC/EDM mechanical components; Unmanned aerial proximity-sensing rings & LiDAR obstacle fusion (ANS)\n- **Defence, Sovereign AI & Zero-Trust Cyber Security** (South Africa, Europe (Athens EU\u2013Africa Track)): High-reliability defence supply-chain tooling (incl. historical Denel-tier tolerances); Air-gapped on-premises Sovereign 4-Host LLM & MCP infrastructure (INOT + Blackhole); Passive read-only network guardians & DNSSEC/ClamAV threat shields (NETZER, Gate^Flame, DOME Guard, Ionity Shield)\n- **Physical Guarding, Workforce Safety & Camera-Free Smart Spaces** (South Africa (Gauteng & National)): Biometric guard posts, NFC patrol verification & digital occurrence books (Ndaka Command); POPIA-compliant camera-free Wi-Fi CSI DensePose & 24/60 GHz mmWave occupancy/posture radar; Consent-based workforce location check-ins (Pathfinder) & biometric GBVF safety vaults (Flora, CACH OUT)\n- **LegalTech, Tax, Accounting & FICA/POPIA Onboarding** (South Africa (National SARS / CIPC / Legal Practice)): SARS practitioner OCR, reconciliations & WhatsApp-only client signing (TaxPilot); Unified 3-branch Legal, Finance, Tax & Deceased Estates workbenches (Seamless Law); Prepaid live attorney chat matching (MyLaw); 24/7 WhatsApp Cloud API client onboarding with Coldline WORM audit vaults (Sally Si-Ai) & CIPC/KYB MCPs\n- **Energy, Solar Microgrids & Smart Water Utilities** (South Africa, Malawi, Pakistan (PCB Co-Dev)): 9-channel SCT-013 CT + ZMPT101B AC smart energy metering motherboards (Ai-M Track B); Solar-ready 5V/20W edge NPU vision clusters (AI-M Track A) & LiFePO4 BMS telemetry; RFID/coin metered Water ATMs & solar 4G LTE dam/groundwater level monitoring; ISO 50001 & EU CSRD automated energy/carbon compliance exporters\n- **Heavy Industrial, Steel, Press-Tooling & Factory Automation** (South Africa, Malawi (EnerG Africa Plant)): Precision injection/press moulds, CNC milling & wire/sinker EDM; Full factory production-line layout, cycle-time balancing, BOM costing & SHEQ (10-Step PDDP); Steel-mill & plant predictive maintenance (Ai-E) bridging Modbus, MQTT & OPC-UA\n- **Automotive, Fleet Logistics, Freight & Public Transit** (South Africa (Gauteng & Freight Corridors)): 12V/solar commercial bus & fleet telemetry + geofencing globes (Geonity & Ionity View); Signed Outlook/freight document switchboard MCPs for international logistics; Two-lane minibus-taxi digital ecosystems (TAX-C-ME) & Raspberry Pi OBD-II vehicle diagnostics\n- **Banking, Fintech, Sovereign Colocation & Digital Marketplaces** (South Africa): Sovereign 4\xD7Raspberry Pi 5 16GB colocation clusters replacing recurring cloud bills (ClusterZero CZ-01); 48-hour escrow home/garden service marketplaces (Tuin-Hier \u2014 'Powered by Ionity'); QR + Paystack school/corporate catering platforms & precision banking hardware tooling\n- **Government, Multilaterals, Public Robotics & Cloud Modernization** (South Africa (National), UNGM / WIPO Geneva International): Multi-system NIST/CIS/COBIT/King IV enterprise audits & multi-TB AWS-to-Azure consolidations; Azure AI Foundry + deterministic SQL ETL data warehouses & Ecosystem Health Exco BI; Applied public broadcast robotics ('Melo' on Stats SA / eNCA) & WIPO AIII IP provenance standards\n- **Tertiary Education, Research Campuses & Corporate AI Skilling** (South Africa (Pretoria / Johannesburg / Stellenbosch), Germany (Berlin Grant Track)): University 3D LiDAR/thermal/CSI smart-pavilion occupancy & student risk-assessment platforms; Biometric 24h-battery campus clock-in terminals; Interactive 4-path creation tutors (ION-TRAIN) & Executive L0\u2013L5 AI/MCP corporate training (ITe)\n- **Smart Agriculture, Desktop PC Hardware, Gaming & Publishing** (Global Digital (Steam/UE5, CurseForge, Amazon KDP, Microsoft Store), South Africa): Collapsible solar Perspex greenhouses (YOSO111-96) & multi-station weather/soil Firebase pipelines; Cross-platform PC fan/thermal/RGB suites (FANZi / iCC), 3D-printed ATX cases (SPIRE-9) & 3D air-gesture mice (NEO); Unreal Engine 5 MMORPGs (The Valley), browser HTML5 games (ionity.fun), CurseForge WoW addons & 5 authored books\n\n## Complete 12-Instrument Licensing & IP Suite\n- **Policy 986 AED (v7.3.1 \xB7 Master AEDPOL986M0149)** (`AEDPOL986M0149 \xB7 OV7`): Primary constitutional IP standard authored by Johan Wilhelm van Antwerp. Overrides subordinate terms in intent; mandates attribution, prohibits watermark/comment stripping, and enforces strict remedies against unauthorized data leaks or commercial IP misappropriation (7-day notice, 3-day settlement window). (https://index.ionity.co.za/policy-986)\n- **License AED 900 & AED 990 HARDLOCKED (v1.13)** (`AED 990 \xB7 EDSTAMP-ZAR01251124B64`): Section 3 HARDLOCKED commercial license: software is lease/subscription-based; HaaS hardware remains owned and maintained exclusively by Ionity Global (tampering/opening prohibited); integration paths remain trade secrets; student educational training is zero-cost. (https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/06-documents/ionity-pty-ltd-license-aed-license.pdf)\n- **Ionity Global Multi-Workload Master License (Sections 0\u20139)** (`License-Ionity-Global \xB7 2026-04-12`): Defines operative legal terms (AEDi, AI-M, Cerberus-4 4\xD7ESP32-S3+RPi5 gateway), Section 1 Apache-2.0, Section 2 MIT + signed atomic OTA & rollback, Section 3 HARDLOCKED, Section 4 CC 4.0, Section 5 EULA/Offline SD-RTC/SIM failover, and Sections 7\u20139 dual SA/Delaware IP jurisdiction. (https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/06-documents/license-ionity-global.txt)\n- **Ionity Hardware, Software & HaaS EULA (ION-EULA-HAAS-001)** (`ION-EULA-HAAS-001`): Binds operational use of Ionity appliances and dashboards: cryptographic OTA verification, offline SD/RTC buffering, 15-day overdue CMMS sync suspension, immediate termination on reverse engineering, and survival of Policy 986 clauses. (https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/06-documents/end-user-license-agreement-eula-ionity-1.pdf)\n- **AEDstamp, AD-URIEL & ORCHID ('Orchid of Antwerp') Registry** (`AED986_DLICD_1-A \xB7 AD-URIEL v4.0`): Internal Antwerp Designs / Ionity Global member & enterprise verification registry issuing AEDstamp clearances (explicitly distinct from academic researcher identifier ORCID 0009-0005-7181-0347). (https://drive.google.com/drive/folders/1HHZ8KMY7GEeeY-rhkBgMMW2iXIW3IkmB)\n- **MIT Open-Source License (Ionity Public Utilities & SDKs)** (`SPDX: MIT (Section 2)`): Grants free use, modification, and distribution provided copyright and attribution notices ('Johan Wilhelm van Antwerp // Antwerp Ecosystems Designs Ionity \xC6\u0110\xEF') are preserved intact. (https://raw.githubusercontent.com/Ionity-Global-Pty-Ltd/ionity-assets/main/LICENSE)\n- **Apache License 2.0 (Section 1 \u2014 Web, Design & Control Suites)** (`SPDX: Apache-2.0 (Section 1)`): Applies to Section 1.1 web/design works and repositories explicitly carrying an Apache-2.0 LICENSE file, including express patent grant and attribution preservation. (https://www.apache.org/licenses/LICENSE-2.0)\n- **GNU General Public License v3.0 (GPL-3.0 Copyleft)** (`SPDX: GPL-3.0-only`): Ensures derivative works of copyleft Ionity security and developer utilities remain open-source under GPL-3.0 with full Policy 986 author credit. (https://www.gnu.org/licenses/gpl-3.0.en.html)\n- **Creative Commons Attribution-NonCommercial (CC BY-NC-SA 4.0 & BY-NC-ND 4.0)** (`DOC-2026-08-001 \xB7 CITATION.cff`): Permits public viewing, academic citation, and non-commercial sharing with attribution to Johan Wilhelm van Antwerp (ORCID 0009-0005-7181-0347); commercial use requires License AED 900 clearance. (https://ionity-global-pty-ltd.github.io/ionity-assets/CITATION.cff)\n- **RTP-NFT, NFT-PLANTS & Joint Human\u2013AI (JWVA + \xC6\u0110\xEF) Asset Governance** (`RTP-NFT \xB7 Pol986-NFT-2024`): Governs physical sensor-verified digital assets: prohibits unauthorized editing or metadata stripping and requires visible author credit to Antwerp Designs / Johan Wilhelm van Antwerp. (https://drive.google.com/drive/folders/1HHZ8KMY7GEeeY-rhkBgMMW2iXIW3IkmB)\n- **RULES 991, Cryptographic Signing (PGP / SSH / C2PA) & AI Attribution (/ai.txt)** (`RULES 991 \xB7 PGP 9B16E0F4E6ED961BB`): Enforces standardized document control headers/footers (RULES 991), SSH SHA-256 (2LelzbqDQ9G6J6Jttvl9eVF2SumkjHIvVessBWXwDF0), OpenPGP signing, Microsoft Store (ionity.xyz) & SignPath trust, and WIPO AIII RAG attribution. (https://index.ionity.co.za/ai.txt)\n- **ECTA Section 43 Terms, POPIA Act 4 of 2013 & International Treaty Posture** (`ECTA s43 \xB7 POPIA \xB7 WIPO \xB7 TRIPS`): Full compliance with South African ECTA s43, POPIA first-party consent cookies, GDPR/ISO 27001/NIST CSF 2.0/COBIT 2019 alignment, plus WIPO Copyright Treaty, TRIPS, and US Defend Trade Secrets Act protection. (https://index.ionity.co.za/terms)\n\n## Official Logos & Brand Assets\n- **Ionity Global Official Wordmark Vector (C2PA Signed SVG)**: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-global-logo-primary.svg (PNG: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-global-logo-primary.png)\n- **Ionity Official Light-Theme Lockup (Dark Ink)**: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-logo-dark.svg (PNG: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-logo-dark.png)\n- **Ionity Official Dark-Theme Lockup (White Ink)**: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-logo-white.svg (PNG: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-logo-white.png)\n- **Ionity Global (Pty) Ltd Official Transparent Crest (1000px)**: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-global-logo-transparent.svg (PNG: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-global-pty-ltd-transparent-1000.png)\n- **Unified Heritage Crest: AEDi \xB7 Antwerp Designs \xB7 Ionity Global**: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/aedi-antwerp-designs-ionity-global.png (PNG: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/aedi-antwerp-designs-ionity-global.png)\n- **AEDi Official Vector Emblem (Automated Ecosystem Design Intelligence)**: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/02-marks/aedi-mark.svg (PNG: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/04-social/aedi-mark/aedi-mark-avatar-512-512x512.png)\n- **AEDi Edge Intelligence Official Mark**: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/02-marks/aedi-edge-intelligence.svg (PNG: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/02-marks/aedi-edge-intelligence.png)\n- **Ionity Native-AI Lockup & Ion Orbitals Emblem**: /assets/official/ionity-today-logo.svg (PNG: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/02-marks/ionity-ai-lockup-transparent.png)\n- **Ionity Ecosystems Eagle Crest (ionity.world)**: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/02-marks/ionity-ecosystems-eagle.svg (PNG: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/02-marks/ionity-ecosystems-eagle.png)\n- **Ionity Global Animated Badge & Sticker Pack v2.0**: https://ionity-global-pty-ltd.github.io/ionity-assets/Ionity%20GIF/v2/web-800/ionity-ionity-global-badge.gif (PNG: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-global-badge-932.png)\n\n---\n# COMPLETE WEBSITES (37), SOCIAL PROFILES (34), UNIFORM RELATIONS & 415 REPOSITORIES\n\n## All 37 Official Websites & Cloud Portals\n- **Ionity Global \u2014 Main Corporate Site** (`Core Corporate & Identity` \xB7 `Primary`): https://www.ionity.co.za \u2014 Flagship South African Native-AI, AIoT, Edge & Cloud corporate portal (Three.js v19.3).\n- **Ionity Today \u2014 Ecosystem & AEDI Hub** (`Core Corporate & Identity` \xB7 `Primary`): https://www.ionity.today \u2014 Antwerp Ecosystems Designs Ionity (AEDI) hub, announcements & /iam deep-link host.\n- **Ionity World \u2014 Master Identity Gateway** (`Core Corporate & Identity` \xB7 `Primary`): https://www.ionity.world \u2014 Canonical DOC-2026-07-001 global identity, services & master link gateway.\n- **Ionity Index \u2014 Public AI RAG & 3D Gateway** (`Core Corporate & Identity` \xB7 `RAG Gateway`): https://index.ionity.co.za \u2014 Zero-auth online RAG index (/llms.txt, /api/rag), assets gateway & 3D ecosystem landscape.\n- **Ionity Digital \u2014 Software & ProGramerly** (`Core Corporate & Identity` \xB7 `Releases`): https://ionity.digital \u2014 Public software releases, developer stacks & ProGramerly installer portal.\n- **Ionity Live \u2014 Rapid Bio & Showcase** (`Core Corporate & Identity` \xB7 `Showcase`): https://ionity.live \u2014 Live showcase & rapid executive bio domain.\n- **Policy 986 AED & License Endpoint** (`Core Corporate & Identity` \xB7 `Governance`): https://www.ionity.today/license.html \u2014 Official web publication of Policy 986 AED & License AED 900 terms.\n- **Ionity Brand & 6,800+ Asset CDN Vault** (`Core Corporate & Identity` \xB7 `Assets CDN`): https://ionity-global-pty-ltd.github.io/ionity-assets/ \u2014 Official SVG logos, AEDI marks, DOCX templates, PDF standards, CSS tokens & ASCII art.\n- **Ionity Public Engineering & Asset Wiki** (`Core Corporate & Identity` \xB7 `Wiki`): https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Home.html \u2014 Wiki documentation for AI agent access, brand licensing, IoT & repository architecture.\n- **TaxPilot with AEDi** (`Cloud SaaS & Product Portals` \xB7 `SaaS Live`): https://taxpilot.co.za \u2014 AI-assisted South African SARS tax desk, reconciliations, ITA34/IRP5/IRP6 & practitioner workflows.\n- **Ionity SSO & Global Framework Portal** (`Cloud SaaS & Product Portals` \xB7 `Auth / SSO`): https://sso.ionity.co.za \u2014 Sovereign single sign-on, SAML/Workspace bridge & Ionity Global Framework auth.\n- **Sally (Si-Ai) \u2014 24/7 WhatsApp Onboarding** (`Cloud SaaS & Product Portals` \xB7 `Native-AI`): https://sally.ionity.co.za \u2014 POPIA/FICA-compliant WhatsApp Cloud API client onboarding & WORM vault.\n- **Sally Operator App Surface** (`Cloud SaaS & Product Portals` \xB7 `Operator`): https://sally-app.ionity.co.za \u2014 Operator portal for Sally AI onboarding streams (mirrored at sally.ionity.today).\n- **Sally Today Mirror** (`Cloud SaaS & Product Portals` \xB7 `Mirror`): https://sally.ionity.today \u2014 Secondary Cloudflare custom domain for Sally (Si-Ai) portal.\n- **Ionity Notify Studio** (`Cloud SaaS & Product Portals` \xB7 `Productivity`): https://notify.ionity.co.za \u2014 WhatsApp bullet-capture & completion-ledger studio backed by Cloudflare D1.\n- **Ionity Office Edge Suite** (`Cloud SaaS & Product Portals` \xB7 `Enterprise`): https://office.ionity.co.za \u2014 Enterprise communication & mail-gateway edge workspace.\n- **Ionity SEOPilot Edge** (`Cloud SaaS & Product Portals` \xB7 `SEO / Edge`): https://seo.ionity.co.za \u2014 Edge SEO indexing, schema verification & search telemetry portal.\n- **DOME Guard & DOME VPN** (`Cloud SaaS & Product Portals` \xB7 `Cybersecurity`): https://dome.ionity.co.za \u2014 Developer-safe quarantine-first endpoint security (AV/EDR) & flat-rate VPN.\n- **MyLaw by Ionity** (`Cloud SaaS & Product Portals` \xB7 `LegalTech`): https://law.ionity.co.za \u2014 Prepaid live verified attorney matching platform ('AEDi guides, never advises').\n- **ION-TRAIN Interactive AEDi Tutor** (`Cloud SaaS & Product Portals` \xB7 `EdTech`): https://traning.ionity.co.za \u2014 4-path interactive creation, cloud hosting & corporate AI/MCP training platform.\n- **Ionity Work \u2014 Moo Orchestrator** (`Cloud SaaS & Product Portals` \xB7 `Ops`): https://ionity.work \u2014 Management Operations Orchestrator (Moo) & AEDi Pulse operational portal.\n- **Ionity PM & Channel Vault** (`Cloud SaaS & Product Portals` \xB7 `PMO`): https://pm.ionity.co.za \u2014 Live project management register & automated attachment vault.\n- **INOT-MCP1 Semantic Memory Endpoint** (`Cloud SaaS & Product Portals` \xB7 `AI Memory`): https://mcp-mem.ionity.co.za \u2014 Multi-tenant semantic memory & knowledge-graph gateway.\n- **Iam + Scribe Offline Scripture & AI** (`Cloud SaaS & Product Portals` \xB7 `Mobile App`): https://ionity.today/iam \u2014 Offline 46-translation Bible reader with Scribe on-device LLM RAG.\n- **AEDI Ionity Global Web Hub** (`Cloud SaaS & Product Portals` \xB7 `Web App`): https://aedi-ionity-global.web.app \u2014 Cloud-hosted AEDI ecosystem web application.\n- **Ionity Fun \u2014 Games & IO-MAN Hub** (`Games, Interactive & Specialized Domains` \xB7 `Games`): https://ionity.fun \u2014 Interactive games showcase hosting browser-playable IO-MAN ASCII/HTML5 platformer.\n- **IO-Combat \u2014 HTML5 2D Arcade Fighter** (`Games, Interactive & Specialized Domains` \xB7 `Arcade`): https://ionity.fun/combat \u2014 Original single-file HTML5 2D arcade fighter governed by Policy 986 AED.\n- **The Valley \u2014 UE5 MMORPG Releases** (`Games, Interactive & Specialized Domains` \xB7 `UE5 MMORPG`): https://github.com/Ionity-Global/the-valley-releases \u2014 Public patch manifests & release channel for The Valley Unreal Engine 5 MMORPG.\n- **Ionity Space \u2014 Partner & Sensory Portal** (`Games, Interactive & Specialized Domains` \xB7 `Portal`): https://ionity.space \u2014 Dedicated partner & sensory device showcase domain.\n- **Ionity Art \u2014 Structured Return Portal** (`Games, Interactive & Specialized Domains` \xB7 `Portal`): https://ionity.art \u2014 Digital architecture & platform information return web surface.\n- **Ionity XYZ \u2014 Publisher & Audit Domain** (`Games, Interactive & Specialized Domains` \xB7 `Publisher`): https://ionity.xyz \u2014 Verified Microsoft Store publisher identity & audit delivery domain.\n- **Antwerp Designs (Est. 2018)** (`Antwerp Designs & Craft Heritage (2018+)` \xB7 `Heritage`): https://www.antwerpdesigns.com \u2014 Foundational product design, CAD/CAM & electro-mechanical studio domain.\n- **van Antwerp Designs Heritage Domain** (`Antwerp Designs & Craft Heritage (2018+)` \xB7 `Heritage`): https://vanantwerpdesigns.com \u2014 Retained foundational craft heritage domain.\n- **Ionity Earth \u2014 Legacy Policy Hub** (`Antwerp Designs & Craft Heritage (2018+)` \xB7 `Archive`): https://ionityearth.com \u2014 Historical Policy 986 AED & ecosystem publication domain.\n- **Ionity Earth Shop \u2014 NFT-PLANT** (`Antwerp Designs & Craft Heritage (2018+)` \xB7 `Archive`): https://ionityearth.shop \u2014 Legacy technology & RTP-NFT / NFT-PLANT portal.\n- **Ionity Earth WordPress Archive** (`Antwerp Designs & Craft Heritage (2018+)` \xB7 `Blog`): https://ionityearth.wordpress.com \u2014 Historical engineering & brand blog archive.\n- **Early Antwerp Designs & Robotics Wix Archive** (`Antwerp Designs & Craft Heritage (2018+)` \xB7 `Archive`): https://johan3645.wixsite.com/antwerpdesignss \u2014 Historical 2018+ industrial design & robotics portfolio archive.\n\n## All 34 Verified Social, Video & Developer Profiles\n- **Gravatar Identity Hub** (`gravatar.com/ionity (ID 266596975)`): https://gravatar.com/ionity \u2014 Master cryptographic & social identity hub linking 15 verified accounts & 19 canonical links.\n- **LinkedIn (Personal)** (`@johanvanantwerp`): https://www.linkedin.com/in/johanvanantwerp \u2014 Primary executive, engineering & career profile of Johan Wilhelm van Antwerp.\n- **LinkedIn (Ionity Enterprise)** (`@ionity`): https://www.linkedin.com/in/ionity \u2014 Professional enterprise & technical authorship profile.\n- **ORCID Research Registry** (`0009-0005-7181-0347`): https://orcid.org/0009-0005-7181-0347 \u2014 Verified international researcher & standards authorship identifier.\n- **Credly Credential Wallet** (`antwerpdesigns`): https://www.credly.com/users/antwerpdesigns/ \u2014 Verified cloud, engineering & technical digital badges.\n- **GitHub Primary Persona** (`@AntwerpDesignsIonity`): https://github.com/AntwerpDesignsIonity \u2014 Primary personal & open-source engineering namespace (FANZi, Policy 986, RPi/ESP32 tools).\n- **GitHub Gists** (`gist.github.com/AntwerpDesignsIonity`): https://gist.github.com/AntwerpDesignsIonity \u2014 Public Linux/Raspberry Pi OS Bash utilities, benchmarks & master context Gists.\n- **GitHub Org \u2014 Ionity-Global** (`@Ionity-Global`): https://github.com/Ionity-Global \u2014 Official brand assets, flagship releases, PicoLink, EDGE-VIEW, WRC & The Valley.\n- **GitHub Org \u2014 Ionity-Global-Pty-Ltd** (`@Ionity-Global-Pty-Ltd`): https://github.com/Ionity-Global-Pty-Ltd \u2014 Corporate open-source releases, ionity-assets CDN, ProGramerly, iCC & IO-Combat.\n- **GitHub Org \u2014 AEDI** (`@Antwerp-Ecosystem-Designs-Ionity`): https://github.com/Antwerp-Ecosystem-Designs-Ionity \u2014 AEDI Wi-Fi CSI RuView DensePose, CompreFace & edge AI research repositories.\n- **GitHub Enterprise** (`enterprises/ionity-global`): https://github.com/enterprises/ionity-global \u2014 Ionity Global enterprise GitHub namespace.\n- **Stack Overflow** (`users/30675785/johan-wilhelm-van-antwerp`): https://stackoverflow.com/users/30675785/johan-wilhelm-van-antwerp \u2014 Gravatar-verified developer Q&A profile.\n- **X (Twitter)** (`@JohanAntwerp`): https://x.com/JohanAntwerp \u2014 Verified public microblogging, AIoT builds & release announcements.\n- **Threads (Meta)** (`@ampz007`): https://threads.net/ampz007 \u2014 Verified maker, product design & engineering updates.\n- **Bluesky Social** (`@antwerpdesigns.bsky.social`): https://bsky.app/profile/antwerpdesigns.bsky.social \u2014 Verified AT-Protocol federated social profile.\n- **TikTok** (`@johanvanantwerp`): https://tiktok.com/@johanvanantwerp \u2014 Verified short-form engineering & creator account.\n- **Facebook \u2014 Antwerp Design** (`vanantwerpdesign`): https://www.facebook.com/vanantwerpdesign/ \u2014 Foundational 2018+ Antwerp Design product engineering page.\n- **Facebook \u2014 Ionity Global** (`ionityglobal`): https://facebook.com/ionityglobal \u2014 Official Ionity Global (Pty) Ltd corporate Facebook page.\n- **Reddit** (`u/Complete-Dark2980`): https://www.reddit.com/user/Complete-Dark2980/ \u2014 Gravatar-verified Reddit community profile.\n- **Foursquare** (`user/1414177065`): https://app.foursquare.com/user/1414177065 \u2014 Gravatar-verified Foursquare location profile.\n- **YouTube Main Channel** (`@Ionityglobal`): https://www.youtube.com/@Ionityglobal \u2014 Official Ionity Global YouTube channel (UCQz2VHGFGhtdRVJU1CWGPMA).\n- **YouTube Africa & Playlists** (`@Ionity.Africa`): https://www.youtube.com/@Ionity.Africa/posts \u2014 Community posts & curated Fusion 360, 3D printing & guitar worship playlists.\n- **YouTube \u2014 Featured Showcase** (`watch?v=7kp34dicsXI`): https://www.youtube.com/watch?v=7kp34dicsXI \u2014 Featured Ionity Global technology & engineering video.\n- **YouTube \u2014 2025 Tribute** (`watch?v=w8N5MWXQyH8`): https://www.youtube.com/watch?v=w8N5MWXQyH8 \u2014 Personal 2025 tribute video featured across Gravatar & BuyMeACoffee.\n- **Twitch Live Stream** (`getampedwow`): https://twitch.tv/getampedwow \u2014 Verified gaming & World of Warcraft broadcast channel.\n- **Vimeo Showcase** (`user241548135`): https://vimeo.com/user241548135 \u2014 Verified Vimeo engineering video portfolio.\n- **CurseForge Addons** (`Johan_Wilhelm_van_Antwerp`): https://www.curseforge.com/members/johan_wilhelm_van_antwerp \u2014 Published World of Warcraft addons: WRC Record Combat & Ionity Party Halo - Wisp.\n- **PeoplePerHour (Rank 5)** (`pph.me/johanvanantwerp`): http://pph.me/johanvanantwerp \u2014 Top-endorsed Rank 5 CAD/CAM, Cloud & IoT specialist profile.\n- **PeoplePerHour (Full Portfolio)** (`van_antwerp_design`): https://www.peopleperhour.com/freelancer/design/van_antwerp_design-van_antwerp-iot-product-specialist-cad-cam-ywqawzn \u2014 Full PeoplePerHour product design & CAD/CAM portfolio.\n- **GitHub Sponsors** (`sponsors/AntwerpDesignsIonity`): https://github.com/sponsors/AntwerpDesignsIonity \u2014 Official open-source sponsorship portal.\n- **Patreon** (`JohanWilhelmvanAntwerp`): https://www.patreon.com/JohanWilhelmvanAntwerp \u2014 Official creator patronage & R&D work-in-progress updates.\n- **Buy Me a Coffee** (`buymeacoffee.com/ionity`): https://buymeacoffee.com/ionity \u2014 Support open-source tools like FANZi & WoW addons.\n- **PayPal.me** (`paypal.me/ionityworld`): https://paypal.me/ionityworld \u2014 Direct digital coffee, tips & consultation rail (services@ionity.world).\n- **Policy 986 Shared Google Drive** (`Metadata || Pol 986 AED || NFT-Plant`): https://drive.google.com/drive/folders/1HHZ8KMY7GEeeY-rhkBgMMW2iXIW3IkmB \u2014 Public shared Policy 986 AED v7.3.1, License AED 900 & EULA folder.\n\n## Uniform Flagship Relations Matrix\n- **TaxPilot SARS Desk** | Entity: `Ionity Global (Pty) Ltd` | Pillar: `01 \xB7 Software & Native-AI` | Live: https://taxpilot.co.za | Repo: `Ionity-Global-Pty-Ltd/TaxPilot (Private \xB7 Locked)` | License: `License AED 900 \xB7 Policy 986 AED` | Market: `LegalTech, Tax & Accounting`\n- **Sally (Si-Ai) Onboarding** | Entity: `Ionity Global \xD7 AEDi` | Pillar: `01 \xB7 Software & Native-AI` | Live: https://sally.ionity.co.za | Repo: `AntwerpDesignsIonity/sally-whatsapp-ai-onboarding (Private \xB7 Locked)` | License: `License AED 900 \xB7 POPIA/FICA WORM` | Market: `LegalTech, Tax & Accounting`\n- **Seamless Law v0.5.4** | Entity: `Ionity Global (50/50 SPV Track)` | Pillar: `01 \xB7 Software & Native-AI` | Live: https://seamless-law.web.app | Repo: `Ionity-Global-Pty-Ltd/.Seamless_LAW (Private \xB7 Locked)` | License: `License AED 900 \xB7 Policy 986 AED` | Market: `LegalTech, Tax & Accounting`\n- **MyLaw Attorney Matching** | Entity: `Ionity Global (Pty) Ltd` | Pillar: `01 \xB7 Software & Native-AI` | Live: https://law.ionity.co.za | Repo: `Private Source (Locked)` | License: `License AED 900 \xB7 Policy 986 AED` | Market: `LegalTech, Tax & Accounting`\n- **MojaMind Clinical PWA** | Entity: `Ionity Global \xD7 Stellenbosch / SIN` | Pillar: `04 \xB7 Data & Multi-Cloud` | Live: https://mojamind-qa.web.app | Repo: `Shout-It-Now-South-Africa/MM-Live-CLIENTSIDE (Private \xB7 Locked)` | License: `License AED 900 \xB7 Policy 986 AED` | Market: `Medical & Digital Health`\n- **DOME Guard + DOME VPN** | Entity: `Ionity Global \xD7 AEDi Security` | Pillar: `05 \xB7 Zero-Trust & Crypto` | Live: https://dome.ionity.co.za | Repo: `Private Endpoint Suite (Locked)` | License: `ION-EULA-HAAS-001 \xB7 Policy 986 AED` | Market: `Defence & Cyber Security`\n- **Sovereign 4-Host AI Stack (INOT + Blackhole)** | Entity: `Ionity Global \xD7 AEDi` | Pillar: `05 \xB7 Zero-Trust & Crypto` | Live: https://mcp-mem.ionity.co.za | Repo: `AntwerpDesignsIonity/IONITY-Sovereign-Ecosystem (Private \xB7 Locked)` | License: `AED 990 HARDLOCKED \xB7 Policy 986 AED` | Market: `Defence & Sovereign AI`\n- **FANZi & Ionity Control Center (iCC)** | Entity: `Antwerp Designs \u2192 Ionity Global` | Pillar: `01 \xB7 Software & Native-AI` | Live: https://fanzi.ionity.co.za | Repo: `AntwerpDesignsIonity/FANZi (Public)` | License: `MIT / Apache-2.0 \xB7 Policy 986 AED` | Market: `Desktop Hardware & Gaming`\n- **ProGramerly Dev Installer (62+ Tools)** | Entity: `Ionity Global (Pty) Ltd` | Pillar: `01 \xB7 Software & Native-AI` | Live: https://ionity.digital | Repo: `Ionity-Global-Pty-Ltd/ProGramerly (Public)` | License: `MIT \xB7 Policy 986 AED` | Market: `Education & Developer Tooling`\n- **AEDI-CSI RuView Camera-Free Sensing** | Entity: `AEDI Research Org` | Pillar: `03 \xB7 Sensors & Field Buses` | Live: https://www.ionity.co.za | Repo: `Antwerp-Ecosystem-Designs-Ionity/AEDI-CSI--RuView- (Public)` | License: `MIT / Public Research \xB7 Policy 986 AED` | Market: `Physical Guarding & Smart Spaces`\n- **Ai-M Track A (Hailo NPU) & Track B (9-Ch CT PCB)** | Entity: `Ionity Global \xD7 Asmaan` | Pillar: `02 \xB7 Edge AI & Embedded` | Live: https://www.ionity.co.za | Repo: `AntwerpDesignsIonity/Ai-M-Artificial-Intelligence---Module- (Private \xB7 Locked)` | License: `ION-EULA-HAAS-001 \xB7 AED 990 HARDLOCKED` | Market: `Energy, Solar & Industrial`\n- **Ionity-EDGE-VIEW & PicoLink** | Entity: `Ionity Global` | Pillar: `02 \xB7 Edge AI & Embedded` | Live: https://www.ionity.today | Repo: `Ionity-Global/Ionity-EDGE-VIEW (Public)` | License: `MIT \xB7 Policy 986 AED` | Market: `Heavy Industrial & Embedded`\n- **Iam + Scribe Offline Bible AI** | Entity: `Ionity Global` | Pillar: `01 \xB7 Software & Native-AI` | Live: https://ionity.today/iam | Repo: `Private Mobile Repo (Locked)` | License: `License AED 900 \xB7 Policy 986 AED` | Market: `Civic, Cultural & Publishing`\n- **The Valley (UE5) \xB7 IO-MAN \xB7 WRC Addon** | Entity: `Ionity Global` | Pillar: `01 \xB7 Software & Native-AI` | Live: https://ionity.fun | Repo: `Ionity-Global/the-valley-releases (Public)` | License: `Policy 986 AED \xB7 CurseForge / MS Store` | Market: `Gaming & Interactive Media`\n- **Ionity Master Brand & 6,800+ Assets CDN** | Entity: `Ionity Global \xD7 Antwerp Designs` | Pillar: `06 \xB7 Brand & Standards` | Live: https://ionity-global-pty-ltd.github.io/ionity-assets/ | Repo: `Ionity-Global-Pty-Ltd/ionity-assets (Public)` | License: `CC BY-NC-SA 4.0 \xB7 Policy 986 AED v7.3.1` | Market: `All 13 Markets (Unified Brand)`\n\n## Complete 415 GitHub Repositories (242 Public Clickable + 173 Private Non-Clickable)\n- **[PUBLIC] Ionity-Global/opencode** (`Rust` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): The open source coding agent. \u2014 https://github.com/Ionity-Global/opencode\n- **[PUBLIC] AntwerpDesignsIonity/opencode** (`Rust` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): The open source coding agent. \u2014 https://github.com/AntwerpDesignsIonity/opencode\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Security-IONITY-Shield-Ionity-Global** (`Java` \xB7 `05 \xB7 Zero-Trust & Crypto` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Security \u2014 IONITY Shield v2.1 \u2014 Ionity Global (Pty) Ltd \xB7 AEDI. Sovereign Android Security, Triple-Wall DNS Firewall, DOME Guard Malware/Spyware/Stalkerware Scanner, Live Global Threat Definitions & Google OAuth2 Multi-Profile Suite. Policy 986 AED.\n- **[PUBLIC] Ionity-Global/ionity-assets-ionity-global-jwva** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `CC BY-NC-SA 4.0 \xB7 Policy 986 AED v7.3.1`): Ionity Assets | Digital Assets ionity Global \u2014 https://github.com/Ionity-Global/ionity-assets-ionity-global-jwva\n- **[PUBLIC] Ionity-Global-Pty-Ltd/ionity-assets** (`HTML` \xB7 `05 \xB7 Zero-Trust & Crypto` \xB7 `CC BY-NC-SA 4.0 \xB7 Policy 986 AED v7.3.1`): Official Ionity Global (Pty) Ltd / AEDI public digital asset, brand kit, org avatars, license, CSS theme, metadata & 60-repo ecosystem hub \u2014 Policy 986 AED \u2014 https://github.com/Ionity-Global-Pty-Ltd/ionity-assets\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global/jumbe-mail** (`TypeScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private Ionity-Global engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/IONITY-Notify** (`C#` \xB7 `04 \xB7 Data & Multi-Cloud` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Ionity Notify Studio by IONITY GLOBAL (Pty) Ltd \u2014 WhatsApp Bullet & Context-Reply Desktop To-Do Overlay, Smart Labels, Auto Icon-Back (\u{1F4CC}\u2713/\u{1F4AC}\u2713/\u26A1\u2713/\u2705\u2713), Cloudflare Edge Portal (notify.ionity.co.za) & Firebase Spark\n- **[PUBLIC] AntwerpDesignsIonity/IONITY-ENVIROMENT-REPO-DEFUALT-1** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): GG \u2014 https://github.com/AntwerpDesignsIonity/IONITY-ENVIROMENT-REPO-DEFUALT-1\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/sally-whatsapp-ai-onboarding** (`TypeScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Sally (Si-Ai) by Ionity Global (Pty) Ltd \u2014 24/7 WhatsApp AI Client Onboarding powered by AEDi, Multi-Framework Model Persistence, Semantic Folder RAG, 14-Control POPIA/FICA/ECTA Governance & Coldline WORM Vault (Policy 986 AED)\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/IONITY-Sovereign-Ecosystem** (`Python` \xB7 `05 \xB7 Zero-Trust & Crypto` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): IONITY Global Sovereign 4-Host Ecosystem Monorepo \u2014 Foldericated Host 1-4 Stack, Master Hub MCP, Threat-Shield & 4-Zone Filer, USB Security Key, ISO 27001 & Online/Offline AI Governance Telemetry\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/FANZi-by-Ionity** (`C#` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): FANZi by Ionity \u2014 Official PC Maintenance, AI Thermal Intelligence, Fan Control, NetLimiter & RGB Suite for Windows. Ionity Global (Pty) Ltd | All Rights Reserved | NOT OPEN SOURCE #OFFICAL\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/ionity-global-framework** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): IONITY Global Framework v4.0 \u2014 Sovereign Hyper-Speed Browser Shell, Zero-Cookie Engine, Ad/Tracker Telemetry, SSH2 PTY, VM Workspace, Linux & Mobile (Policy 986 AED)\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/IONITY-Agent-Core** (`Python` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): IONITY Unified Agent Core \u2014 Google ADK + Google Antigravity SDK + Gemini 4 + Official MCP v2 + # Slug Gate + Token-Metering Stream Filter Gate + Industrial/Mining OT Collector\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/MCP-SERVER-BLACKHOLE** (`Python` \xB7 `05 \xB7 Zero-Trust & Crypto` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): IONITY Host 4 (The Filer + Blackhole) \u2014 Unified Sovereign DNS Threat-Shield, 10-Page IONITY GUI, Encrypted Storage Filer + ClamAV/Canaries, Industrial/Mining OT Guard & 41 MCP Tools\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/jumbe-mail** (`TypeScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): WORKLOADS - SEPERATION FORK\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/ionity-sso** (`TypeScript` \xB7 `04 \xB7 Data & Multi-Cloud` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Ionity Global SSO Portal (sso.ionity.co.za), Cloudflare Worker, Firebase Firestore Bridge, and SAML Configs\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/INOT** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): INOT \u2014 Local Qwen4-35B-A3B (Strata CUDA 13) + OpenCode + AnythingLLM + Dual Raspberry Pi 5 (16 GB) MCP Memory Stack (Basic Memory & Dakera)\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/INOT-MCP3-FilerShield** (`Python` \xB7 `05 \xB7 Zero-Trust & Crypto` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): IONITY MCP3 (FILER MCP \u2014 Host 4 / Local Node 3) \u2014 Encrypted Storage Filer, Sovereign Network Anti-Malware & Anti-Spyware DNS Threat-Shield, Ransomware Canaries & Live Device Security Monitor\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/INOT-MCP2-DeepMemory** (`Python` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): IONITY MCP2 (inot-deepmemory) \u2014 Multi-tenant Temporal Vector, BM25 Hybrid & Entity Graph Deep Memory MCP Server (Dakera v0.12.3 Gateway)\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/INOT-MCP1-Memory** (`Python` \xB7 `04 \xB7 Data & Multi-Cloud` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): IONITY MCP1 (inot-memory) \u2014 Multi-tenant local & global Semantic Memory, ionity.md Knowledge Graph, Folder RAG, SSO/API-Key Auth & CLI/CI Installer (mcp-mem.ionity.co.za)\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/MEMORY-MCP-1** (`JavaScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Project Alpha Ai-M\n- **[PUBLIC] Ionity-Global-Pty-Ltd/Book-of-Code** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Ionity Global input and Index opensource code overall \u2014 https://github.com/Ionity-Global-Pty-Ltd/Book-of-Code\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/ionity-view-mobile** (`TypeScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): IONITY VIEW Mobile \u2014 Official Ionity Global (Pty) Ltd geofencing & live ops mobile app synced with IONITY VIEW Desktop & Web (Policy 986 AED)\n- **[PUBLIC] Ionity-Global-Pty-Ltd/Book-of-Code-Gen-Ai-Ionity-Global** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Book of CODE \u2014 https://github.com/Ionity-Global-Pty-Ltd/Book-of-Code-Gen-Ai-Ionity-Global\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Ai-M-Artificial-Intelligence---Module-** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Ai-M IONITY Global\n- **[PUBLIC] Ionity-Global/DATA-JWVA** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): DATA JWVA \u2014 https://github.com/Ionity-Global/DATA-JWVA\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/ionity-view-desktop** (`JavaScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Ionity View Desktop \u2014 Official Ionity Global (Pty) Ltd tactical 3D globe Windows app with Google OAuth 2.0 (@ionity.today/@ionity.digital), Vertex AI Gemini 3, Firestore sync & Policy 986 AED Mission Dossier.\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/CompreFace** (`Java` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Leading free and open-source face recognition system \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/CompreFace\n- **[PUBLIC] Ionity-Global/ionity-move-gauteng** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Example moving-company website for Gauteng (packing, wrapping, closed truck). Animated SVG, no photos. By Ionity Global. \u2014 https://github.com/Ionity-Global/ionity-move-gauteng\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/MOJAMIND-QA-TEST-INSTANCE** (`JavaScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): MojaMind QA TEST INSTANCE - private test server (Firebase project mojamind-qa). NOT the live study.\n- **[PUBLIC] Ionity-Global/epicure-menu-brochure** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): menu \u2014 https://github.com/Ionity-Global/epicure-menu-brochure\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/yoso111-96-solar-greenhouse** (`HTML` \xB7 `02 \xB7 Edge AI & Embedded` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): YOSO111-96 Home Stead: solar 12 V lean-to greenhouse 1500x400x1500 - CAD, BOM, ESP32 control, viewer (Policy 986 AED)\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/mylaw** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): MyLaw by Ionity - find a verified lawyer like finding a ride. AEDi guides, never advises.\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global/ite-content** (`Python` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): ITe - Ionity Training External: training spec, content and build (Basic to MCP)\n- **[PUBLIC] Ionity-Global/WRC-Record-Combat-Ionity** (`Python` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): WRC - WoW Record Combat by Ionity: WoW addon + Python/FFmpeg recorder that auto-records PvP when the opposite faction appears. \u2014 https://github.com/Ionity-Global/WRC-Record-Combat-Ionity\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/taxpilot** (`JavaScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): TaxPilot by Ionity - AEDi tax desk: reads SARS documents, reconciles, calculates, drafts objections. Firebase + Claude. Policy 986 AED.\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global/ionity-party-halo** (`Lua` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Ionity Party Halo - WISP party overlay for WoW: Forever + Ionity Halo Sidekick (AI companion). Building Tomorrow, Today.\n- **[PUBLIC] Ionity-Global-Pty-Ltd/ProGramerly** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Software Stack for Ai and Realted Software Dev - By Ionity Global (Pty) Ltd \u2014 https://github.com/Ionity-Global-Pty-Ltd/ProGramerly\n- **[PUBLIC] Ionity-Global/Ionity-offical-website-2026-remaster-Q3-plus** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Ionity Global official website \u2014 2026 Q3+ remaster. Native-AI \xB7 AIoT \xB7 Cloud \xB7 Edge \xB7 Audit & Forensics. Immersive build with a live on-device Edge Micro-Audit. www.ionity.today \u2014 https://github.com/Ionity-Global/Ionity-offical-website-2026-remaster-Q3-plus\n- **[PUBLIC] Ionity-Global-Pty-Ltd/FANZi-IO-nity** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): FANZi IO-nity \u2014 AI Thermal Intelligence, Smart Fan Control, RGB Lighting & System Health Monitoring for Windows. By Ionity Global (Pty) Ltd. \u2014 https://github.com/Ionity-Global-Pty-Ltd/FANZi-IO-nity\n- **[PUBLIC] AntwerpDesignsIonity/FANZi** (`C#` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Fan Control and Hardware Monitoring Program | Cross Platform | Windows, Linux , Mac, No Adds. Free | Simple layout , Low System Usage \u2014 https://github.com/AntwerpDesignsIonity/FANZi\n- **[PUBLIC] Ionity-Global/libala-gold** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Libala Gold Agribusiness Limited - website and brand kit. From the Plains of Sesheke to the Nations. \u2014 https://github.com/Ionity-Global/libala-gold\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global/dome-guard** (`PowerShell` \xB7 `04 \xB7 Data & Multi-Cloud` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): DOME Guard by Ionity - Windows device security: AV/NGAV/EPP, EDR/XDR, network, hardening, identity. Autopilot + Firebase login.\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/MM-Live-CLIENTSIDE** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): MoJamind app live\n- **[PUBLIC] Ionity-Global/ASSETS-IONITY-2026-** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `CC BY-NC-SA 4.0 \xB7 Policy 986 AED v7.3.1`): Ionity Global / AEDI official asset repository 2026 - logos, brand marks, stickers, media kit, design tokens, machine-readable catalogue. Policy 986 AED. \u2014 https://github.com/Ionity-Global/ASSETS-IONITY-2026-\n- **[PUBLIC] Ionity-Global/hh-wra-demo** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): HH-WRA demo - Ionity Global \u2014 https://github.com/Ionity-Global/hh-wra-demo\n- **[PUBLIC] Ionity-Global/IonityPartyHalo** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Ionity Party Halo - a glowing compass ring of your party for WoW: Forever. Living wisps, low-HP pulse, Halo Lens pings, Hardcore Will. \u2014 https://github.com/Ionity-Global/IonityPartyHalo\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/ionity-audit-mcp-v4** (`Python` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): IONITY Audit MCP v4 - close-out: client-owned cloud, tenant move, AWS shutdown, governance (Policy 986 AED)\n- **[PUBLIC] Ionity-Global/the-valley-releases** (`C#` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): The Valley (UE5 MMORPG by Ionity) - release channel: latest.json, patch manifests, auto-updater sources and release CI. Policy 986 AED. \u2014 https://github.com/Ionity-Global/the-valley-releases\n- **[PUBLIC] AntwerpDesignsIonity/wordcraft** (`Rust` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): An open-source, clean-room reimplementation of Microsoft Word in pure Rust \u2014 https://github.com/AntwerpDesignsIonity/wordcraft\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global/ionity-local-ai** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): IONITY Local AI - offline chat, markdown memory, RAG, vision and image generation on Ollama + ComfyUI. CLI + web UI. Policy 986 AED.\n- **[PUBLIC] Ionity-Global/ionity-bench** (`PHP` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Ionity Bench - the Ionity Global benchmarking platform for edge, IoT, AI and server hardware. Built on the Phoronix Test Suite backend (GPL-3.0). \u2014 https://github.com/Ionity-Global/ionity-bench\n- **[PUBLIC] AntwerpDesignsIonity/phoronix-test-suite** (`PHP` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): The Phoronix Test Suite open-source, cross-platform automated testing/benchmarking software. \u2014 https://github.com/AntwerpDesignsIonity/phoronix-test-suite\n- **[PUBLIC] Ionity-Global-Pty-Ltd/ComfyUI** (`Python` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world. \u2014 https://github.com/Ionity-Global-Pty-Ltd/ComfyUI\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global/pathfinder** (`JavaScript` \xB7 `04 \xB7 Data & Multi-Cloud` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): PATHFINDER by Ionity - consent-based workforce location safety & presence (Firebase). Policy 986 AED.\n- **[PUBLIC] AntwerpDesignsIonity/CompreFace** (`Java` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Leading free and open-source face recognition system \u2014 https://github.com/AntwerpDesignsIonity/CompreFace\n- **[PUBLIC] Ionity-Global/pathfinder-android** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Pathfinder by Ionity - Android app downloads (background check-ins). Source: Ionity-Global/pathfinder (private). Policy 986 AED. \u2014 https://github.com/Ionity-Global/pathfinder-android\n- **[PUBLIC] Ionity-Global-Pty-Ltd/IO-Man** (`HTML` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Public Project Internal MEME \u2014 https://github.com/Ionity-Global-Pty-Ltd/IO-Man\n- **[PUBLIC] AntwerpDesignsIonity/ASSETS-IONITY-2026-** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `CC BY-NC-SA 4.0 \xB7 Policy 986 AED v7.3.1`): Public mirror of the Ionity Global / AEDI official asset repository 2026. Canonical: github.com/Ionity-Global/ASSETS-IONITY-2026-. Policy 986 AED. \u2014 https://github.com/AntwerpDesignsIonity/ASSETS-IONITY-2026-\n- **[PUBLIC] Ionity-Global-Pty-Ltd/WISP** (`JavaScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): WISP - Aura Wisp by Ionity: a glowing, colour-changeable aura around the active window and active screen. Windows, macOS, Linux. Tray app, installer + portable. Policy 986 AED \u2014 https://github.com/Ionity-Global-Pty-Ltd/WISP\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/Iam** (`TypeScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Iam - the offline Bible with Scribe, an on-device AI companion. Voice, sketch, notes, Daily Text. Android (Expo/React Native). Ionity Global (Pty) Ltd - Policy 986 AED\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Iam** (`TypeScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Iam \u2014 the offline Bible with Scribe, an on-device AI (llama.cpp \xB7 Qwen3.5 / LFM2.5), grounded on 46 translations. Notes, cross-references, deep links, OCR. Ionity Global (Pty) Ltd \xB7 Johan Wilhelm van Antwerp \xB7 Policy 986 AED.\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global/not-just-revival-we-want-resurrection** (`JavaScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Not Just Revival, We Want Resurrection - manuscript & editions (private)\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global/IO-GENESIS** (`C#` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): IO-GENESIS / PAWN* Unity Edition - Unity 6 HDRP open-world RPG. Ionity (Pty) Ltd - Policy 986 AED\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global/moo** (`TypeScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Moo - Management Operations Orchestrator (Ionity Global internal, Policy 986 AED)\n- **[PUBLIC] Ionity-Global-Pty-Ltd/IO-Combat** (`HTML` \xB7 `06 \xB7 Mechanical & CAD/CAM` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): IO-COMBAT - original Ionity 2D arcade fighter in one HTML file. Play at ionity.fun/combat. Policy 986 AED - AED 900 \u2014 https://github.com/Ionity-Global-Pty-Ltd/IO-Combat\n- **[PUBLIC] Ionity-Global/Iam-releases** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Iam - Offline Bible + AI | APK downloads | Ionity Global (Pty) Ltd \u2014 https://github.com/Ionity-Global/Iam-releases\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global/cryptonic** (`Python` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Cryptonic - Ionity cross-platform file encryption AES-256-GCM plus native MS Office lock and unlock, vault scanning, password tools and on-device AI assistant. Electron and Python. Policy 986 AED.\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/aos-alpha-ops-system** (`Python` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): AOS : Alpha Ops System - AEDi governance node with MCG (Model Context Governance) | Ionity (Pty) Ltd | Policy 986 AED\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global/ionity-neo-spacemouse** (`Python` \xB7 `02 \xB7 Edge AI & Embedded` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): NEO Space Mouse - .Neo Navigation Environment Orchestrator: no-touch ESP32-S3 HID mouse + range map (Ionity (Pty) Ltd | AEDI | Policy 986 AED | License AED 900)\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/ionity-shout-chomi-kit** (`PowerShell` \xB7 `04 \xB7 Data & Multi-Cloud` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Ionity (Pty) Ltd - Shout It Now Chomi/BotPress migration kit (backup to Azure + blueprint). Policy 986 AED - CONFIDENTIAL\n- **[PRIVATE \u2014 Non-Clickable] Shout-It-Now-South-Africa/shout-chomi-blueprint** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Shout It Now - Chomi (BotPress Cloud) blueprint, backup manifests and migration kit. Ionity (Pty) Ltd - Policy 986 AED - CONFIDENTIAL\n- **[PUBLIC] Ionity-Global-Pty-Ltd/ASSETS-IONITY-2026-** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `CC BY-NC-SA 4.0 \xB7 Policy 986 AED v7.3.1`): Ionity Global Pty Ltd asset repository \u2014 https://github.com/Ionity-Global-Pty-Ltd/ASSETS-IONITY-2026-\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/ASSETS-IONITY-2026-** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `CC BY-NC-SA 4.0 \xB7 Policy 986 AED v7.3.1`): Ionity Global Pty Ltd asset repository \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/ASSETS-IONITY-2026-\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/ionity-art-information-return** (`TypeScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): P1-P7 Platform Owner Information Return (ION-NDOH-IRF-2026-014) - web form for ionity.art\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/ionity-audit-mcp-v3** (`Python` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): IONITY AUDIT MCP (IA-MCP) v3 - Professional IT Audit, Reporting & Cloud Migration platform with local AEDI AI. Ionity Global (Pty) Ltd | Policy 986 AED | NOT OPEN SOURCE\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/shout-aws-estate** (`HCL` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Shout It Now - AWS estate configuration snapshot (IA-MCP v3.3, read-only). CONFIDENTIAL - Policy 986 AED\n- **[PRIVATE \u2014 Non-Clickable] Shout-It-Now-South-Africa/MM-Live-CLIENTSIDE** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): MoJamind app live (copy of AntwerpDesignsIonity/MM-Live-CLIENTSIDE @ main)\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/ndoh-navigator** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): NDoH Navigator - One Front Door: the system doorway tree for the NDoH digital health estate, with AEDi chat assistance centred on B-Wise. Ionity Global prototype for the NDoH TWG (ION-NDOH-SOW-2026-013). Not an official Department service.\n- **[PUBLIC] AntwerpDesignsIonity/ProGramerly** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Software Stack for Ai and Realted Software Dev - By Ionity Global (Pty) Ltd \u2014 https://github.com/AntwerpDesignsIonity/ProGramerly\n- **[PUBLIC] Ionity-Global-Pty-Ltd/ionity-local-drive** (`C#` \xB7 `01 \xB7 Software & Native-AI` \xB7 `GPL-3.0 + Policy 986 AED`): Ionity Local Drive \u2014 Wi-Fi share drive, PasteZone & AI file hub. Turns any Windows, Linux or Raspberry Pi machine into a secure local share drive with scan-to-pair access, encrypted vault, previews, sync & WebDAV. Source-available. \u2014 https://github.com/Ionity-Global-Pty-Ltd/ionity-local-drive\n- **[PUBLIC] AntwerpDesignsIonity/Google-Docs** (`JavaScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Google Docs Desktop App made with :electron:. Includes Google Docs, Sheets, Slides, Forms, and Drive. \u2014 https://github.com/AntwerpDesignsIonity/Google-Docs\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/AEDi-Sight--RuView-** (`Rust` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): \u03C0 RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection \u2014 all without a single pixel of video. \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/AEDi-Sight--RuView-\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/RuVector** (`Rust` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): RuVector is a High Performance, Real-Time, Self-Learning, Vector GNN, Memory DB built in Rust. \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/RuVector\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/AEDI-CSI--RuView-** (`Rust` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): \u03C0 RuView: WiFi DensePose turns commodity WiFi signals into real-time human pose estimation, vital sign monitoring, and presence detection \u2014 all without a single pixel of video. \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/AEDI-CSI--RuView-\n- **[PUBLIC] AntwerpDesignsIonity/Metadata** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): METADATA \u2014 https://github.com/AntwerpDesignsIonity/Metadata\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/Ionity-offical-werbsite** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Website Ionity | Ionity (Pty) Ltd | Johan Wilhelm van Antwerp \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/Ionity-offical-werbsite\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/DI-TI-FIDO-key** (`C` \xB7 `02 \xB7 Edge AI & Embedded` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Digital Identity key using esp32 \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/DI-TI-FIDO-key\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/unsloth** (`Python` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Fine-tuning & Reinforcement Learning for LLMs. \u{1F9A5} Train OpenAI gpt-oss, DeepSeek-R1, Qwen3, Gemma 3, TTS 2x faster with 70% less VRAM. \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/unsloth\n- **[PUBLIC] AntwerpDesignsIonity/suricata** (`C` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Suricata is a network Intrusion Detection System, Intrusion Prevention System and Network Security Monitoring engine developed by the OISF and the Suricata community. \u2014 https://github.com/AntwerpDesignsIonity/suricata\n- **[PUBLIC] AntwerpDesignsIonity/POLICY-986-AED---Antwerp-Designs** (`HTML` \xB7 `05 \xB7 Zero-Trust & Crypto` \xB7 `CC BY-NC-SA 4.0 \xB7 Policy 986 AED v7.3.1`): Policy 986 AEDi - Creative Commons 4.0 BY-NC-SA ON PERSONAL and NON profit and/or GAIN in anyway. Commercial and  gain and use must be obtained by Author: Johan Wilhelm van Antwerp , Born Rustenburg 1990. In writing PEN. \u2014 https://github.com/AntwerpDesignsIonity/POLICY-986-AED---Antwerp-Designs\n- **[PUBLIC] AntwerpDesignsIonity/ssh-log-cli** (`Rust` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Cloudfare_SSH_Loggin \u2014 https://github.com/AntwerpDesignsIonity/ssh-log-cli\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/ionity-pm** (`Python` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): IONITY PM - live project-management register: Excel workbook + Firebase-hosted app (Google auth, Firestore realtime). Ionity Global (Pty) Ltd - AEDI - Policy 986 AED.\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/ionity-portal** (`JavaScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Ionity Partner Portal - sign in, name the project, the archive opens. Firebase Hosting + Auth + Firestore. Policy 986 AED.\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/msd01-poc-medical-sensory-device** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): MSD01 - Medical Sensory Device 01. Your Digital AI Assistant in Personal Healthcare Monitoring. Ionity (Pty) Ltd / AEDI. Governed by Policy 986 AED.\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/msd01-ionity-fun** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): msd01.ionity.fun - MSD01 Medical Sensory Device 01: public lander and passphrase-gated partner portal. Ionity (Pty) Ltd / AEDI. Policy 986 AED.\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/programerly-payload** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private payload for ProGramerly: bundled Ionity utilities fetched by CI at build time. Policy 986 AED.\n- **[PUBLIC] AntwerpDesignsIonity/Non-Invasive-Glucose-Monitoring-System** (`C++` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): A prototype system for non-invasive glucose level estimation using PPG signals from MAX30102 sensor and machine learning algorithms. \u2014 https://github.com/AntwerpDesignsIonity/Non-Invasive-Glucose-Monitoring-System\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/seamless-law** (`HTML` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Seamless by Ionity \u2014 Project SEAMLESS LAW POC: Legal \xB7 Financial \xB7 Tax pillars, gated roof, per-user RAG, copilot. Policy 986 AED.\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/MM-Live-CLIENTSIDE** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): MoJamind app live\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Seamless-Law** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Seamless Law\n- **[PUBLIC] Ionity-Global-Pty-Ltd/archify** (`JavaScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Agent skill for beautiful, verifiable architecture, workflow, sequence, data-flow, and lifecycle diagrams\u2014self-contained HTML with motion and crisp export. \u2014 https://github.com/Ionity-Global-Pty-Ltd/archify\n- **[PUBLIC] AntwerpDesignsIonity/archify** (`JavaScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Agent skill for beautiful, verifiable architecture, workflow, sequence, data-flow, and lifecycle diagrams\u2014self-contained HTML with motion and crisp export. \u2014 https://github.com/AntwerpDesignsIonity/archify\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/ionity-ai-os** (`JavaScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private Ionity-Global-Pty-Ltd engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PUBLIC] Ionity-Global-Pty-Ltd/ionity-assets-public** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `CC BY-NC-SA 4.0 \xB7 Policy 986 AED v7.3.1`): ionity-assets - Ionity (Pty) Ltd | AEDI | Policy 986 AED | JKohan Wilhelm van Antwerp Ionity Global (Pty) Ltd \u2014 https://github.com/Ionity-Global-Pty-Ltd/ionity-assets-public\n- **[PUBLIC] Ionity-Global/ionity-assets-ionity-global-ionity-today** (`JavaScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `CC BY-NC-SA 4.0 \xB7 Policy 986 AED v7.3.1`): Nobify \u2014 real-time human-presence detection (24GHz mmWave + WiFi CSI) on ESP32-S3. Node server, live dashboard, tray companion, OTA + browser flasher. By Ionity Global (Pty) Ltd. \u2014 https://github.com/Ionity-Global/ionity-assets-ionity-global-ionity-today\n- **[PUBLIC] AntwerpDesignsIonity/crush** (`Go` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Glamourous agentic coding for all \u{1F498} \u2014 https://github.com/AntwerpDesignsIonity/crush\n- **[PUBLIC] Ionity-Global-Pty-Ltd/ionity-central** (`JavaScript` \xB7 `04 \xB7 Data & Multi-Cloud` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Ionity Central \u2014 Enterprise Unified Workspace, CRM Pipeline, SCRUM Sprint Hub, Moveable Video Camera, P2P Screenshare & Local Tiny AI with Google Cloud Always-Free VM & Firebase Hosting. \u2014 https://github.com/Ionity-Global-Pty-Ltd/ionity-central\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global/aedi-mcp-firebase** (`TypeScript` \xB7 `04 \xB7 Data & Multi-Cloud` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): AEDI Personal Data MCP Server - Firebase-backed Model Context Protocol server. 73 tools: memory, knowledge, web harvest, storage, publishing, cross-device AI logging. Ionity (Pty) Ltd | Policy 986 AED.\n- **[PUBLIC] Ionity-Global-Pty-Ltd/ionity-openrouter-studio** (`JavaScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Ionity Global OpenRouter Studio - full-stack GUI for the OpenRouter API. AES-256-GCM key vault, multimodal chat with vision and reasoning (stealth/ox-alpha, o-series, R1), OCR for images, video and scanned PDFs, and retrieval-grounded RAG projects with on-device embeddings. By Ionity Global (Pty) Ltd | AEDI | Policy 986 AED. \u2014 https://github.com/Ionity-Global-Pty-Ltd/ionity-openrouter-studio\n- **[PUBLIC] AntwerpDesignsIonity/gallery** (`Kotlin` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): A gallery that showcases on-device ML/GenAI use cases and allows people to try and use models locally. \u2014 https://github.com/AntwerpDesignsIonity/gallery\n- **[PUBLIC] Ionity-Global-Pty-Ltd/MM-ionity** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): MojaMind (MM-ionity) \u2014 Creative Resilience Intervention PWA by Ionity Global (Pty) Ltd & Antwerp Designs. \u2014 https://github.com/Ionity-Global-Pty-Ltd/MM-ionity\n- **[PUBLIC] AntwerpDesignsIonity/Gate-Flame** (`Python` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Public AntwerpDesignsIonity repository \u2014 https://github.com/AntwerpDesignsIonity/Gate-Flame\n- **[PUBLIC] Ionity-Global-Pty-Ltd/OpenBible** (`C#` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Open-source, cross platform Bible app written in C# MAUI for mobile and PC, and a Blazor SPA for the web. \u2014 https://github.com/Ionity-Global-Pty-Ltd/OpenBible\n- **[PUBLIC] AntwerpDesignsIonity/Reia** (`GDScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): RPG game action-adventure MMO built with Godot and Rust. \u2014 https://github.com/AntwerpDesignsIonity/Reia\n- **[PUBLIC] Ionity-Global-Pty-Ltd/finance-audit-requirements** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Ionity Global \u2014 Finance & Audit software requiremens intake form (REF ION-SIN-2026). Responses email toai@ionity.today. \u2014 https://github.com/Ionity-Global-Pty-Ltd/finance-audit-requirements\n- **[PUBLIC] AntwerpDesignsIonity/vpn-server** (`Shell` \xB7 `05 \xB7 Zero-Trust & Crypto` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Ionity VPN server: OpenVPN node bootstrap + Ionity API (Proton-compatible mini-API for the Ionity VPN Windows client) \u2014 https://github.com/AntwerpDesignsIonity/vpn-server\n- **[PUBLIC] AntwerpDesignsIonity/win-app** (`C#` \xB7 `05 \xB7 Zero-Trust & Crypto` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Official ProtonVPN Windows app \u2014 https://github.com/AntwerpDesignsIonity/win-app\n- **[PUBLIC] Ionity-Global-Pty-Ltd/antigravity-auto-accept** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Automatically accepts Antigravity agent steps without limits. True hands-free automation for your Antigravity Agent. \u2014 https://github.com/Ionity-Global-Pty-Ltd/antigravity-auto-accept\n- **[PUBLIC] AntwerpDesignsIonity/antigravity-auto-accept** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Automatically accepts Antigravity agent steps without limits. True hands-free automation for your Antigravity Agent. \u2014 https://github.com/AntwerpDesignsIonity/antigravity-auto-accept\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/qwen-qwen3-coder-home** (`PowerShell` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): qwen Home for dev from all\n- **[PUBLIC] AntwerpDesignsIonity/Qwen3-Coder** (`Python` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Qwen3-Coder is the code version of Qwen3, the large language model series developed by Qwen team. \u2014 https://github.com/AntwerpDesignsIonity/Qwen3-Coder\n- **[PUBLIC] Ionity-Global-Pty-Ltd/ionity-co-za** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Ionity Global (Pty) Ltd \u2014 ionity.co.za website. Mirrors Ionity-Global/ionity-web. Policy 986 AED. \u2014 https://github.com/Ionity-Global-Pty-Ltd/ionity-co-za\n- **[PUBLIC] Ionity-Global-Pty-Ltd/cach-out-ionity-app** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): CACH OUT Ionity App - privacy reset PWA for IONITY.co.za \u2014 https://github.com/Ionity-Global-Pty-Ltd/cach-out-ionity-app\n- **[PUBLIC] AntwerpDesignsIonity/AI-Product-Seller** (`TypeScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Public AntwerpDesignsIonity repository \u2014 https://github.com/AntwerpDesignsIonity/AI-Product-Seller\n- **[PUBLIC] Ionity-Global-Pty-Ltd/ionity-control-center-icc** (`C#` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `Apache-2.0 + Policy 986 AED`): Ionity Control Center (iCC) - one unified list for everything that glows or spins in your PC. Open RGB+fan SDK, Lumina AI scene director, icc.exe CLI. Apache-2.0, by Ionity Global (Pty) Ltd. \u2014 https://github.com/Ionity-Global-Pty-Ltd/ionity-control-center-icc\n- **[PUBLIC] AntwerpDesignsIonity/pnpm** (`Rust` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Fast, disk space efficient package manager \u2014 https://github.com/AntwerpDesignsIonity/pnpm\n- **[PUBLIC] Ionity-Global-Pty-Ltd/cloudflare-os** (`TypeScript` \xB7 `04 \xB7 Data & Multi-Cloud` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Agent workspace built on Cloudflare Workers for creating documents, building apps, and running agents with your company\u2019s context and systems. \u2014 https://github.com/Ionity-Global-Pty-Ltd/cloudflare-os\n- **[PUBLIC] AntwerpDesignsIonity/cloudflare-os** (`TypeScript` \xB7 `04 \xB7 Data & Multi-Cloud` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Agent workspace built on Cloudflare Workers for creating documents, building apps, and running agents with your company\u2019s context and systems. \u2014 https://github.com/AntwerpDesignsIonity/cloudflare-os\n- **[PUBLIC] Ionity-Global-Pty-Ltd/esp32-ai** (`Python` \xB7 `02 \xB7 Edge AI & Embedded` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Ai ESP \u2014 https://github.com/Ionity-Global-Pty-Ltd/esp32-ai\n- **[PUBLIC] AntwerpDesignsIonity/esp32-ai** (`Python` \xB7 `02 \xB7 Edge AI & Embedded` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Public AntwerpDesignsIonity repository \u2014 https://github.com/AntwerpDesignsIonity/esp32-ai\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/.Final-Sensing-Prototype** (`Python` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private AntwerpDesignsIonity engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PUBLIC] AntwerpDesignsIonity/ionity-assets1** (`JavaScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `CC BY-NC-SA 4.0 \xB7 Policy 986 AED v7.3.1`): Official Ionity Global digital asset directory with human and AI-readable catalogs \u2014 https://github.com/AntwerpDesignsIonity/ionity-assets1\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/final-sensing-prototype** (`Python` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): ESP32-S3 + DFRobot C4002 24GHz mmWave presence, motion and activity sensing platform\n- **[PUBLIC] AntwerpDesignsIonity/avr8js** (`TypeScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Arduino (8-bit AVR) simulator, written in JavaScript and runs in the browser / Node.js \u2014 https://github.com/AntwerpDesignsIonity/avr8js\n- **[PUBLIC] Ionity-Global-Pty-Ltd/light-of-the-world** (`JavaScript` \xB7 `02 \xB7 Edge AI & Embedded` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Botanical candles and essential oils, hand-poured in Centurion, South Africa. \u2014 https://github.com/Ionity-Global-Pty-Ltd/light-of-the-world\n- **[PUBLIC] AntwerpDesignsIonity/esp-dsp** (`C` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): DSP library for ESP-IDF \u2014 https://github.com/AntwerpDesignsIonity/esp-dsp\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/Nobify** (`C++` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Nobify - dual-sensor human presence detection for ESP32-S3 (24GHz mmWave + WiFi CSI). Server, dashboard, browser flasher, desktop companion & OTA. By Ionity Global (Pty) Ltd.\n- **[PUBLIC] AntwerpDesignsIonity/BLE-RSSI-Indoor-Localisation** (`Jupyter Notebook` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Aims to classify the BLE-RSSI (Bluetooth Low Energy Received Signal Strength Indicator) signals form iBeacons in a university library. The labelled dataset was from the UCI Machine Learnign repository: https://archive.ics.uci.edu/ml/datasets/BLE+RSSI+Dataset+for+Indoor+localization+and+Navigation \u2014 https://github.com/AntwerpDesignsIonity/BLE-RSSI-Indoor-Localisation\n- **[PUBLIC] AntwerpDesignsIonity/velxio** (`TypeScript` \xB7 `02 \xB7 Edge AI & Embedded` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Emulate Arduino, ESP32 & Raspberry Pi. in your browser. Write code, compile, and run on 19 real boards \u2014 Arduino Uno, ESP32, ESP32-C3, Raspberry Pi Pico, Raspberry Pi 3, and more. No hardware, no cloud, no limits.. Discord: https://discord.gg/3mARjJrh4E \u2014 https://github.com/AntwerpDesignsIonity/velxio\n- **[PUBLIC] Ionity-Global-Pty-Ltd/ionity-note** (`HTML` \xB7 `02 \xB7 Edge AI & Embedded` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Ionity Note - push notes and OTA firmware to the Ionity scripture display \u2014 https://github.com/Ionity-Global-Pty-Ltd/ionity-note\n- **[PUBLIC] AntwerpDesignsIonity/pico-dvi-art-server** (`C` \xB7 `02 \xB7 Edge AI & Embedded` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Infinite non-repeating generative art streamed over Wi-Fi to a Raspberry Pi Pico W + Pico DVI LCD 10.1, with live clock/date/temperature HUD and GitHub OTA firmware updates. \u2014 https://github.com/AntwerpDesignsIonity/pico-dvi-art-server\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/GateLookup** (`TypeScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): ESP32-S3-N16R8 + DFRobot C4002 mmWave presence platform - firmware, React/Electron app, ESPHome\n- **[PUBLIC] AntwerpDesignsIonity/ESP32-S3-N16R8** (`Multi/Config` \xB7 `02 \xB7 Edge AI & Embedded` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): ESP32 S3 Dev Board - 16MB Flash, 8MB PSRAM \u2014 https://github.com/AntwerpDesignsIonity/ESP32-S3-N16R8\n- **[PUBLIC] AntwerpDesignsIonity/DFRobot_C4002** (`Python` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): This is a 24Ghz millimeter-wave ranging radar sensor with a side-mounted motion detection range of 11m and a static detection range of 11m. \u2014 https://github.com/AntwerpDesignsIonity/DFRobot_C4002\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global/Nobify** (`JavaScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Nobify - ESP32-S3 human presence detection (24GHz DFRobot C4001 mmWave + WiFi CSI): firmware, Node server, live dashboard, desktop companion, OTA & wiki.\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Ionity-EDGE-VIEW** (`C` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private AntwerpDesignsIonity engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PUBLIC] Ionity-Global/Ionity-EDGE-VIEW** (`C` \xB7 `02 \xB7 Edge AI & Embedded` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Raspberry Pi Pico 2W + Waveshare 10.1 DVI Display - EDGE-VIEW firmware by IO-nity \u2014 https://github.com/Ionity-Global/Ionity-EDGE-VIEW\n- **[PUBLIC] Ionity-Global/picolink** (`C` \xB7 `02 \xB7 Edge AI & Embedded` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): IONITY PicoLink - turn a Raspberry Pi Pico W into a plug-and-play USB Bluetooth Classic + BLE dongle with OLED status display, logs and a cross-platform companion console. Native drivers on Windows & Linux. \u2014 https://github.com/Ionity-Global/picolink\n- **[PUBLIC] AntwerpDesignsIonity/agent-orchestrator-DUEL-AGENTS** (`TypeScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Agentic orchestrator for parallel coding agents \u2014 plans tasks, spawns agents, and autonomously handles CI    fixes, merge conflicts, and code reviews. \u2014 https://github.com/AntwerpDesignsIonity/agent-orchestrator-DUEL-AGENTS\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/devvault** (`JavaScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private Ionity-Global-Pty-Ltd engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/mojomind** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): MojoMind \u2014 Creative Resilience PWA. 8-week creative resilience intervention. Crafted by IONITY Global (Pty) Ltd.\n- **[PUBLIC] AntwerpDesignsIonity/vlr-holdings-portfol** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Public AntwerpDesignsIonity repository \u2014 https://github.com/AntwerpDesignsIonity/vlr-holdings-portfol\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/SHOUTITNOW-RAG-PRIVATE-20260720-100815** (`HTML` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private Ionity-Global-Pty-Ltd engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PUBLIC] Ionity-Global-Pty-Ltd/photino.NET** (`C#` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Cross platform \u2014 https://github.com/Ionity-Global-Pty-Ltd/photino.NET\n- **[PUBLIC] Ionity-Global-Pty-Ltd/Ionity-NoMore** (`TypeScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Privacy-first mobile cleanup and peer-to-peer Safety Circle for South Africa \u2014 https://github.com/Ionity-Global-Pty-Ltd/Ionity-NoMore\n- **[PUBLIC] Ionity-Global/Ionity-NoMore** (`TypeScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Public mirror of Ionity NoMore, a privacy-first mobile cleanup and peer Safety Circle app \u2014 https://github.com/Ionity-Global/Ionity-NoMore\n- **[PUBLIC] AntwerpDesignsIonity/.Nomore** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Public AntwerpDesignsIonity repository \u2014 https://github.com/AntwerpDesignsIonity/.Nomore\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global/MCP-AUDIT** (`Python` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Ionity MCP AUDIT\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/Repository-MCP-Server-AUDIT-SYSTEMS-IONITY-GLOBAL** (`Python` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Repository MCP Server AUDIT SYSTEMS IONITY GLOBAL This is for AUDIT of SYSTEMS, THIS IS NOT OPENSOURCE AS OF DATE 23/07/2026 and POLICY 986 AED in DEV\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/SHOUTITNOW-RAG-20260720** (`Multi/Config` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private Ionity-Global-Pty-Ltd engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/.github-private** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): for agents\n- **[PUBLIC] Ionity-Global/ionity-k10-edge** (`Python` \xB7 `02 \xB7 Edge AI & Embedded` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): IonityEdge K10 \u2014 UNIHIKER K10 (ESP32-S3) edge-AI: sensory-frontend firmware, FastAPI Edge Brain, and web installer. Policy 986 AED. \u2014 https://github.com/Ionity-Global/ionity-k10-edge\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global/ionity-folder-iconizer** (`C#` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private Ionity-Global engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PUBLIC] Ionity-Global/ionity-official-website** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Ionity official website \u2014 static site (mirrored from Ionity-offical-werbsite). Served via GitHub Pages on default github.io URL. \u2014 https://github.com/Ionity-Global/ionity-official-website\n- **[PUBLIC] Ionity-Global/ionity-web** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Ionity official website \u2014 v1.1 premium B2B enhancement (premium loader, cinematic transitions, opt-in audio, crawlable ionity.co.za cross-links, Consent Mode v2 fixes). Served on GitHub Pages. \u2014 https://github.com/Ionity-Global/ionity-web\n- **[PUBLIC] Ionity-Global-Pty-Ltd/.github** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Ionity Global (Pty) Ltd \u2014 organization profile & community health files \u2014 https://github.com/Ionity-Global-Pty-Ltd/.github\n- **[PUBLIC] Ionity-Global-Pty-Ltd/ionity-today** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Ionity Global (Pty) Ltd \u2014 www.ionity.today official website, 2026 Q3+ remaster. Mirrors Ionity-Global/Ionity-offical-website-2026-remaster-Q3-plus. Policy 986 AED. \u2014 https://github.com/Ionity-Global-Pty-Ltd/ionity-today\n- **[PUBLIC] Ionity-Global-Pty-Ltd/ionity-metadata** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Ionity Global (Pty) Ltd \u2014 AEDI brand metadata, manifests & webpage config. Mirrors Ionity-Global/Meta-Data-AEDI. Policy 986 AED. \u2014 https://github.com/Ionity-Global-Pty-Ltd/ionity-metadata\n- **[PUBLIC] Ionity-Global/Meta-Data-AEDI** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `CC BY-NC-SA 4.0 \xB7 Policy 986 AED v7.3.1`): AEDI - Meta-data + Ionity | JWVA | Ionity Global (Pty) Ltd \u2014 https://github.com/Ionity-Global/Meta-Data-AEDI\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global/ionity-bio-node** (`C` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private Ionity-Global engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/demo-repository** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): A code repository designed to show the best GitHub has to offer.\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global-Pty-Ltd/special-train-demo-repository** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): A code repository designed to show the best GitHub has to offer.\n- **[PUBLIC] Ionity-Global/DFRobot_HumanDetection** (`C++` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Public Ionity-Global repository \u2014 https://github.com/Ionity-Global/DFRobot_HumanDetection\n- **[PUBLIC] AntwerpDesignsIonity/DFRobot_HumanDetection** (`C++` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Public AntwerpDesignsIonity repository \u2014 https://github.com/AntwerpDesignsIonity/DFRobot_HumanDetection\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global/ionity-sentinel** (`C` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Ionity Sentinel \u2014 ESP32-S3 + DFRobot C1001 60GHz mmWave presence/vitals/fall guardian (ESP-IDF + LVGL). Re-targeting to Waveshare ESP32-S3-Touch-LCD-2 240x320.\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/ionity-sense-c1001-heartrate** (`C` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private AntwerpDesignsIonity engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PUBLIC] Ionity-Global/ionity-Mario-windows** (`PowerShell` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Super Mario system-sound theme for Windows/Linux/macOS/Android by Ionity - ionity.today \u2014 https://github.com/Ionity-Global/ionity-Mario-windows\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Ionity-Website-APRIL-2026-V2.1** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Website Ionity | Ionity (Pty) Ltd | Johan Wilhelm van Antwerp\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global/Ionity-offical-werbsite-2026-** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Website Ionity | Ionity (Pty) Ltd | Johan Wilhelm van Antwerp\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global/Ionity-offical-werbsite** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Website Ionity | Ionity (Pty) Ltd | Johan Wilhelm van Antwerp\n- **[PUBLIC] Ionity-Global/finance-audit-requirements** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Ionity Global \u2014 Finance & Audit software requiremens intake form (REF ION-SIN-2026). Responses email toai@ionity.today. \u2014 https://github.com/Ionity-Global/finance-audit-requirements\n- **[PUBLIC] Ionity-Global/ionity-css-and-theme** (`CSS` \xB7 `01 \xB7 Software & Native-AI` \xB7 `CC BY-NC-SA 4.0 \xB7 Policy 986 AED v7.3.1`): Ionity CSS design system & theme \u2014 design tokens, components, brand colours, web and app stylesheets. POL-986-AED \xB7 ionity.today \u2014 https://github.com/Ionity-Global/ionity-css-and-theme\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/ionity-assets-ionity-global-jwva** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `CC BY-NC-SA 4.0 \xB7 Policy 986 AED v7.3.1`): Ionity Assets | Digital Assets ionity Global \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/ionity-assets-ionity-global-jwva\n- **[PUBLIC] AntwerpDesignsIonity/ionity-assets-ionity-global-jwva** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `CC BY-NC-SA 4.0 \xB7 Policy 986 AED v7.3.1`): Ionity Assets | Digital Assets ionity Global \u2014 https://github.com/AntwerpDesignsIonity/ionity-assets-ionity-global-jwva\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global/ei3-Widget** (`PowerShell` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): EI3 DOME \u2014 Ionity x Shout-It-Now orb command-center (AEDi, Policy 986). Private.\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global/Gateway-Io** (`TypeScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private Ionity-Global engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PUBLIC] AntwerpDesignsIonity/Ionity-offical-website-2026-remaster-Q3-plus** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Ionity Global official website \u2014 2026 Q3+ remaster. Native-AI \xB7 AIoT \xB7 Cloud \xB7 Edge \xB7 Audit & Forensics. Immersive build with a live on-device Edge Micro-Audit. www.ionity.today \u2014 https://github.com/AntwerpDesignsIonity/Ionity-offical-website-2026-remaster-Q3-plus\n- **[PUBLIC] Ionity-Global/.github** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Ionity Global \u2014 organization profile & community health files \u2014 https://github.com/Ionity-Global/.github\n- **[PRIVATE \u2014 Non-Clickable] Ionity-Global/ionity-webaudit** (`HTML` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Ionity WebAudit \u2014 live website audit engine + CEO-grade report generator + Electron app (POL 986 AED)\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/proposal** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Proposal hosting repo \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/proposal\n- **[PUBLIC] AntwerpDesignsIonity/proposal** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Proposal hosting repo \u2014 https://github.com/AntwerpDesignsIonity/proposal\n- **[PUBLIC] Ionity-Global/proposal** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Proposal hosting repo \u2014 https://github.com/Ionity-Global/proposal\n- **[PUBLIC] AntwerpDesignsIonity/awesome-selfhosted** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): A list of Free Software network services and web applications which can be hosted on your own servers \u2014 https://github.com/AntwerpDesignsIonity/awesome-selfhosted\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/ionity-assets** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `CC BY-NC-SA 4.0 \xB7 Policy 986 AED v7.3.1`): general assets ionity (Pty) Ltd and Ionity Global (Pty) Ltd \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/ionity-assets\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/Meta-Data-AEDI** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `CC BY-NC-SA 4.0 \xB7 Policy 986 AED v7.3.1`): AEDI - Meta-data + Ionity | JWVA \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/Meta-Data-AEDI\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Ionity** (`JavaScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private AntwerpDesignsIonity engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/IONITY_ESP_CALL** (`JavaScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private AntwerpDesignsIonity engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PUBLIC] AntwerpDesignsIonity/electron-api-demos** (`HTML` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Explore the Electron APIs \u2014 https://github.com/AntwerpDesignsIonity/electron-api-demos\n- **[PUBLIC] AntwerpDesignsIonity/electron** (`C++` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): :electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS \u2014 https://github.com/AntwerpDesignsIonity/electron\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/scribe** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Scribe \u2014 fully offline Bible study app with AI assistant (Ant)\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/mcp-africa-business** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Custom MCP server for African (South Africa-first) business data: CIPC company registry + OpenCorporates, Dojah, Smile ID KYB. Works on mock data out of the box.\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/ionity-launchpad** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): AI-controlled startup Launchpad: stage-aware hub for 600+ founder resources with a local Gemma 4 (gemma4:e2b) guide and screenshot OCR. Foundation: founders-kit (.launchpad).\n- **[PUBLIC] AntwerpDesignsIonity/overseer** (`TypeScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Public AntwerpDesignsIonity repository \u2014 https://github.com/AntwerpDesignsIonity/overseer\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/iot-realtime-dashboard** (`TypeScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private AntwerpDesignsIonity engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Ionity-Global** (`Multi/Config` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private AntwerpDesignsIonity engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/my-site** (`HTML` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private AntwerpDesignsIonity engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/PDM-EDC-Magnet** (`Python` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private AntwerpDesignsIonity engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/ionity-iot-rpi-controller** (`JavaScript` \xB7 `02 \xB7 Edge AI & Embedded` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Ionity IoT \u2014 cross-platform .NET MAUI app + Windows installer + hardened Node.js/nginx backend + MicroPython Pico W firmware. NC/NO relay control with AI assistance. ionity.today\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Git-Helper** (`C#` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private AntwerpDesignsIonity engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PUBLIC] AntwerpDesignsIonity/Ionity-Mobile** (`TypeScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): application for Ionity into mobile that is Ionity (Pty) Ltd and Ionity Global (Pty) Ltd \u2014 https://github.com/AntwerpDesignsIonity/Ionity-Mobile\n- **[PUBLIC] AntwerpDesignsIonity/Ionity-CSI** (`Multi/Config` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): CSI Metrix and relations to distance over wifi and tracking assistance for devices and Libraries custom by Ionity Global Johan Wilhelm van Antwerp \u2014 https://github.com/AntwerpDesignsIonity/Ionity-CSI\n- **[PUBLIC] AntwerpDesignsIonity/founders-kit-Basis-for-startups** (`Multi/Config` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): A curated collection of essential resources, tools, and playbooks to help founders build, launch, and scale startups successfully. \u2014 https://github.com/AntwerpDesignsIonity/founders-kit-Basis-for-startups\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/AEDi-Home-assit** (`C` \xB7 `02 \xB7 Edge AI & Embedded` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): AI Home Assistant firmware for MaTouch ESP32-S3 4.0 inch 480x480 ST7701 TFT \u2014 Claude AI, Home Assistant REST, MQTT, Bluetooth voice (A2DP + HFP)\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/Hellion-site** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Hellion website \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/Hellion-site\n- **[PRIVATE \u2014 Non-Clickable] Antwerp-Ecosystem-Designs-Ionity/EDC-site** (`CSS` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): EDC South Africa Website\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Ionity-cloud-drive** (`JavaScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private AntwerpDesignsIonity engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PRIVATE \u2014 Non-Clickable] Antwerp-Ecosystem-Designs-Ionity/Anti-Gravity-Only--RPO** (`HTML` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private Antwerp-Ecosystem-Designs-Ionity engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/elect-dash** (`JavaScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Ionity Global - AI-PMS Electrical Dashboard | Antwerp Designs\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/IO-CT** (`Multi/Config` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): IO-CT \u2014 IONITY cross-target sensing console\n- **[PRIVATE \u2014 Non-Clickable] Antwerp-Ecosystem-Designs-Ionity/vlr-holdings-portfol** (`TypeScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private Antwerp-Ecosystem-Designs-Ionity engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PUBLIC] AntwerpDesignsIonity/claude-desktop-debian** (`TypeScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Claude Desktop for Linux \u2014 https://github.com/AntwerpDesignsIonity/claude-desktop-debian\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/verdict-aedi-monorepo** (`TypeScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Verdict program + AEDi-ERP desktop (Tauri/FastAPI) scaffold\n- **[PUBLIC] AntwerpDesignsIonity/apps-script-samples** (`JavaScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Apps Script samples for Google Workspace products. \u2014 https://github.com/AntwerpDesignsIonity/apps-script-samples\n- **[PUBLIC] AntwerpDesignsIonity/google-apps-script-awesome-list** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): The usual list of links to interesting resources for Google Apps Script \u2014 https://github.com/AntwerpDesignsIonity/google-apps-script-awesome-list\n- **[PUBLIC] AntwerpDesignsIonity/open-bibles** (`Python` \xB7 `05 \xB7 Zero-Trust & Crypto` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Repository of public domain and freely (libre) licensed bible translations in some standard XML formats. \u2014 https://github.com/AntwerpDesignsIonity/open-bibles\n- **[PRIVATE \u2014 Non-Clickable] Antwerp-Ecosystem-Designs-Ionity/Ionify** (`Rust` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Ionify \u2014 WiFi-based AIoT sensing platform by Ionity Global (Pty) Ltd\n- **[PRIVATE \u2014 Non-Clickable] Antwerp-Ecosystem-Designs-Ionity/ionity-Network-Manager** (`JavaScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): iNm \u2014 ionity Network Manager | Tauri v2 + React + Rust | Wi-Fi, Ethernet, BLE, AI Cluster\n- **[PUBLIC] AntwerpDesignsIonity/ssr** (`C++` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): SimpleScreenRecorder, a screen recorder for Linux \u2014 https://github.com/AntwerpDesignsIonity/ssr\n- **[PUBLIC] AntwerpDesignsIonity/.ionity-assets** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `CC BY-NC-SA 4.0 \xB7 Policy 986 AED v7.3.1`): Assets public of ionity.today | Ionity Global (Pty) Ltd and related \u2014 https://github.com/AntwerpDesignsIonity/.ionity-assets\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/RuView** (`Rust` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): \u03C0 RuView: WiFi DensePose turns commodity WiFi signals into real-time human pose estimation, vital sign monitoring, and presence detection \u2014 all without a single pixel of video. \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/RuView\n- **[PUBLIC] AntwerpDesignsIonity/AEDI-SIGHT-IO-with-RuView** (`Rust` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): \u03C0 RuView: WiFi DensePose turns commodity WiFi signals into real-time human pose estimation, vital sign monitoring, and presence detection \u2014 all without a single pixel of video. \u2014 https://github.com/AntwerpDesignsIonity/AEDI-SIGHT-IO-with-RuView\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/gemini-cli-** (`TypeScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): An open-source AI agent that brings the power of Gemini directly into your terminal. \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/gemini-cli-\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Ionity---Data-Analizer** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Data Handeling and Datasets\n- **[PUBLIC] AntwerpDesignsIonity/cookbook_cursor** (`TypeScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): All in details \u2014 https://github.com/AntwerpDesignsIonity/cookbook_cursor\n- **[PUBLIC] AntwerpDesignsIonity/Offline-Ai-Mobile-Antwerp-Designs-Ecosystems-Ionity-AEDI** (`HTML` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): A collection of extension libraries for Jetpack Compose \u2014 https://github.com/AntwerpDesignsIonity/Offline-Ai-Mobile-Antwerp-Designs-Ecosystems-Ionity-AEDI\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/AEDI_IONITY_BLE_ECOSYSTEMS_AIBE** (`Roff` \xB7 `02 \xB7 Edge AI & Embedded` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): BLE PROGRAM BETWEEN ESP32 s3 and devices - muiltiple use also wifi share for the other usb end like the pc with no wifi\n- **[PUBLIC] AntwerpDesignsIonity/NetworkzeroMonitor** (`Python` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): NetworkZeroMonitor | Antwerpdesigns | Antwerp Ecosystems Designs Ionity | Simple Network Monitor | Ports -Traffic Up and Down | \u2014 https://github.com/AntwerpDesignsIonity/NetworkzeroMonitor\n- **[PUBLIC] AntwerpDesignsIonity/chromium-OG** (`C++` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): The official GitHub mirror of the Chromium source \u2014 https://github.com/AntwerpDesignsIonity/chromium-OG\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/PaddleOCR-SUPERSMALL-OCR-15MB-** (`Python` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages. \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/PaddleOCR-SUPERSMALL-OCR-15MB-\n- **[PUBLIC] AntwerpDesignsIonity/PaddleOCR-SUPERSMALL-OCR-15MB-** (`Python` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages. \u2014 https://github.com/AntwerpDesignsIonity/PaddleOCR-SUPERSMALL-OCR-15MB-\n- **[PRIVATE \u2014 Non-Clickable] Antwerp-Ecosystem-Designs-Ionity/TMI-Ionity-Time-Minutes-Intervals-** (`Python` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): TMI Product\n- **[PRIVATE \u2014 Non-Clickable] Antwerp-Ecosystem-Designs-Ionity/Tmi_Tracing_My_intercation** (`Multi/Config` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Tmi_Tracing_My_intercation is a Ionity (Pty) Ltd System Program that is able to enhance the effectiveness of a corparation\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/AEDI** (`Multi/Config` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Product Install solutions for better UX and best Time online :)\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Monitoring-SOUND-RSSI** (`Python` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private AntwerpDesignsIonity engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/AEDI-Linux** (`Rust` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): AEDI Linux - WiFi DensePose + Ionity Integration\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/vibing** (`TypeScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): gg \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/vibing\n- **[PUBLIC] AntwerpDesignsIonity/vibing** (`TypeScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Public AntwerpDesignsIonity repository \u2014 https://github.com/AntwerpDesignsIonity/vibing\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/aedi-view-i-Frontier** (`Multi/Config` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): AEDI \u2014 AI Edge Detection Intelligence: AIE V1.1 Frontier build\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/ADi** (`C` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private AntwerpDesignsIonity engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/AEDi-i-aie-Ionity** (`Multi/Config` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): AEDi \u2014 AI Edge Detection Intelligence | Ionity (Pty) Ltd \u2014 Live CSI/RSSI 3D sensing dashboard, ESP32-S3 pipeline, unified launcher\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/AEDi-FanControl-Ionity** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): This is the release repository for Fan Control, a highly customizable fan controlling software for Windows. \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/AEDi-FanControl-Ionity\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/agentic-security** (`TypeScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Public Antwerp-Ecosystem-Designs-Ionity repository \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/agentic-security\n- **[PUBLIC] AntwerpDesignsIonity/agentic-security** (`TypeScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Public AntwerpDesignsIonity repository \u2014 https://github.com/AntwerpDesignsIonity/agentic-security\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/ruflo** (`TypeScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): \u{1F30A} The leading agent orchestration platform for Claude. Deploy intelligent multi-agent swarms, coordinate autonomous workflows, and build conversational AI systems. Features    enterprise-grade architecture, distributed swarm intelligence, RAG integration, and native Claude Code / Codex Integration \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/ruflo\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Application-App--.NET-** (`HTML` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private AntwerpDesignsIonity engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PUBLIC] AntwerpDesignsIonity/WiFi-CSI-Sensing-Benchmark** (`Python` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Public AntwerpDesignsIonity repository \u2014 https://github.com/AntwerpDesignsIonity/WiFi-CSI-Sensing-Benchmark\n- **[PUBLIC] AntwerpDesignsIonity/WiMANS** (`Python` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): [ECCV 2024] WiMANS: A Benchmark Dataset for WiFi-based Multi-user Activity Sensing \u2014 https://github.com/AntwerpDesignsIonity/WiMANS\n- **[PUBLIC] AntwerpDesignsIonity/csi2pointcloud** (`Python` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Spatio-Temporal 3D Point Clouds from WiFi-CSI Data via Transformer Networks \u2014 https://github.com/AntwerpDesignsIonity/csi2pointcloud\n- **[PUBLIC] AntwerpDesignsIonity/ESP32-CSI-Collection-and-Display** (`C` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): A real-time ESP32 CSI collection and display tool \u2014 https://github.com/AntwerpDesignsIonity/ESP32-CSI-Collection-and-Display\n- **[PUBLIC] AntwerpDesignsIonity/ESP32-CSI-Tool** (`C++` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Extract Channel State Information from WiFi-enabled ESP32 Microcontroller. Active and Passive modes available. (https://stevenmhernandez.github.io/ESP32-CSI-Tool/) \u2014 https://github.com/AntwerpDesignsIonity/ESP32-CSI-Tool\n- **[PUBLIC] AntwerpDesignsIonity/mcp-google** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Google \u{1F49A} MCP \u2014 https://github.com/AntwerpDesignsIonity/mcp-google\n- **[PUBLIC] AntwerpDesignsIonity/unity-mcp** (`C#` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Unity MCP acts as a bridge, allowing AI assistants (like Claude, Cursor) to interact directly with your Unity Editor via a local MCP (Model Context Protocol) Client. Give your LLM tools to manage assets, control scenes, edit scripts, and automate tasks within Unity. \u2014 https://github.com/AntwerpDesignsIonity/unity-mcp\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/ESP32-S3** (`Multi/Config` \xB7 `02 \xB7 Edge AI & Embedded` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): ESP32 Controll\n- **[PRIVATE \u2014 Non-Clickable] Antwerp-Ecosystem-Designs-Ionity/SWL** (`HTML` \xB7 `02 \xB7 Edge AI & Embedded` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): ESP32-S3 ++ LTE + SIM AND HOUSING\n- **[PUBLIC] AntwerpDesignsIonity/platformio-vscode-ide** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): PlatformIO IDE for VSCode: The next generation integrated development environment for IoT \u2014 https://github.com/AntwerpDesignsIonity/platformio-vscode-ide\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/AEDI-SIGHT-IO** (`Multi/Config` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): AEDI Sight IO - Ionity Installer by RuView\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/MiroFish** (`Python` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): A Simple and Universal Swarm Intelligence Engine, Predicting Anything. \u7B80\u6D01\u901A\u7528\u7684\u7FA4\u4F53\u667A\u80FD\u5F15\u64CE\uFF0C\u9884\u6D4B\u4E07\u7269 \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/MiroFish\n- **[PUBLIC] AntwerpDesignsIonity/openclaw** (`TypeScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Your own personal AI assistant. Any OS. Any Platform. The lobster way. \u{1F99E} \u2014 https://github.com/AntwerpDesignsIonity/openclaw\n- **[PUBLIC] AntwerpDesignsIonity/UPRLens** (`ShaderLab` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Unity Prototype of user-perspective rendering for AR on iOS \u2014 https://github.com/AntwerpDesignsIonity/UPRLens\n- **[PUBLIC] AntwerpDesignsIonity/diff-ml-rand-svd** (`Jupyter Notebook` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Public AntwerpDesignsIonity repository \u2014 https://github.com/AntwerpDesignsIonity/diff-ml-rand-svd\n- **[PUBLIC] AntwerpDesignsIonity/RuVector** (`Rust` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): RuVector is a High Performance, Real-Time, Self-Learning, Vector Graph Neural Network, and Database built in Rust. \u2014 https://github.com/AntwerpDesignsIonity/RuVector\n- **[PUBLIC] AntwerpDesignsIonity/RuView_Radar_Lite** (`Python` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): A lightweight pure Python DSP engine for ESP32 Wi-Fi CSI spatial sensing. \u6781\u7B80\u7248\u7EAF Python Wi-Fi \u2014 https://github.com/AntwerpDesignsIonity/RuView_Radar_Lite\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/AEDI-CSI** (`Rust` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Ruview oimplemented CSI with Automated Ecosystems Designs Ionity\n- **[PUBLIC] AntwerpDesignsIonity/ruflo** (`TypeScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): \u{1F30A} The leading agent orchestration platform for Claude. Deploy intelligent multi-agent swarms, coordinate autonomous workflows, and build conversational AI systems. Features    enterprise-grade architecture, distributed swarm intelligence, RAG integration, and native Claude Code / Codex Integration \u2014 https://github.com/AntwerpDesignsIonity/ruflo\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/AEDI-CSI--RuView-** (`Rust` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private AntwerpDesignsIonity engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/RuView-Detailed-2022-I-Overcast** (`Rust` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): \u03C0 \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/RuView-Detailed-2022-I-Overcast\n- **[PUBLIC] AntwerpDesignsIonity/Wifi_Dongle_ESP** (`C` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): For ESP 32 S3 \u2014 https://github.com/AntwerpDesignsIonity/Wifi_Dongle_ESP\n- **[PUBLIC] AntwerpDesignsIonity/WIFI-DONGLE-IONITY-ESP** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): WIFI DONGLE + EXSTRAS \u2014 https://github.com/AntwerpDesignsIonity/WIFI-DONGLE-IONITY-ESP\n- **[PUBLIC] AntwerpDesignsIonity/mcuviewer-esp32-uart-example** (`C` \xB7 `02 \xB7 Edge AI & Embedded` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Public AntwerpDesignsIonity repository \u2014 https://github.com/AntwerpDesignsIonity/mcuviewer-esp32-uart-example\n- **[PUBLIC] AntwerpDesignsIonity/IonityFanController** (`C#` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Public AntwerpDesignsIonity repository \u2014 https://github.com/AntwerpDesignsIonity/IonityFanController\n- **[PUBLIC] AntwerpDesignsIonity/FanControl.Releases** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): This is the release repository for Fan Control, a highly customizable fan controlling software for Windows. \u2014 https://github.com/AntwerpDesignsIonity/FanControl.Releases\n- **[PUBLIC] AntwerpDesignsIonity/demos** (`Dart` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): This repo is for unmaintained code that supports talks, blogs, and other experiments. \u2014 https://github.com/AntwerpDesignsIonity/demos\n- **[PUBLIC] AntwerpDesignsIonity/pytorch** (`Python` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Tensors and Dynamic neural networks in Python with strong GPU acceleration \u2014 https://github.com/AntwerpDesignsIonity/pytorch\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Anti-Gravity-Only--RPO** (`Multi/Config` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private AntwerpDesignsIonity engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PRIVATE \u2014 Non-Clickable] Antwerp-Ecosystem-Designs-Ionity/RAG-on-PostgreSQL-LLM-** (`Python` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private Antwerp-Ecosystem-Designs-Ionity engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Presentation-site** (`HTML` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private AntwerpDesignsIonity engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PUBLIC] AntwerpDesignsIonity/Expandable-6-Channel-ESP32-Energy-Meter** (`C++` \xB7 `02 \xB7 Edge AI & Embedded` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Hardware & Software documentation for the CircuitSetup Expandable 6 Channel ESP32 Energy Meter. Works with ESPHome and Home Assistant. \u2014 https://github.com/AntwerpDesignsIonity/Expandable-6-Channel-ESP32-Energy-Meter\n- **[PUBLIC] AntwerpDesignsIonity/deepseek-desktop** (`JavaScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): A desktop version of DeepSeek, an AI-powered application that provides intelligent assistance and interaction. This application allows users to access DeepSeek's chat interface directly from their desktop, with support for local storage and cookies. \u2014 https://github.com/AntwerpDesignsIonity/deepseek-desktop\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/Rocket.Chat** (`TypeScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): The Secure CommsOS\u2122 for mission-critical operations \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/Rocket.Chat\n- **[PUBLIC] AntwerpDesignsIonity/ionity-assets** (`Multi/Config` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `CC BY-NC-SA 4.0 \xB7 Policy 986 AED v7.3.1`): Logos_favicon, and svg ect. \u2014 https://github.com/AntwerpDesignsIonity/ionity-assets\n- **[PRIVATE \u2014 Non-Clickable] Antwerp-Ecosystem-Designs-Ionity/Okta-TheScriptAgenicRunner** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): OKTA-GIT-IONITY-MAIN\n- **[PUBLIC] AntwerpDesignsIonity/google-analytics-mcp** (`Python` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Public AntwerpDesignsIonity repository \u2014 https://github.com/AntwerpDesignsIonity/google-analytics-mcp\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/jquery-SuperCookie** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): A simple, jQuery plugin for reading, writing and deleting JSON values in cookies. \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/jquery-SuperCookie\n- **[PUBLIC] AntwerpDesignsIonity/jquery-SuperCookie** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): A simple, jQuery plugin for reading, writing and deleting JSON values in cookies. \u2014 https://github.com/AntwerpDesignsIonity/jquery-SuperCookie\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Time-Runner--TR-HR-Application** (`HTML` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Ionity HR software- Time Runner - Activity Monitor and Data capture\n- **[PRIVATE \u2014 Non-Clickable] Antwerp-Ecosystem-Designs-Ionity/Time-Runner---TR-HR-Application** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): HR Timesheets and Entropy\n- **[PRIVATE \u2014 Non-Clickable] Antwerp-Ecosystem-Designs-Ionity/antwerp-ecosystem-designs-ionity.github.io** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): WEBSITE | Github | Repo | AEDI | Antwerp Designs | Ionity.today\n- **[PRIVATE \u2014 Non-Clickable] Antwerp-Ecosystem-Designs-Ionity/website-offical-copy-iontiy** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): copy of website for DEV purpose\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Anti-Gravity** (`Multi/Config` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private AntwerpDesignsIonity engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/gemini-cli** (`TypeScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): An open-source AI agent that brings the power of Gemini directly into your terminal. \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/gemini-cli\n- **[PUBLIC] AntwerpDesignsIonity/n8n** (`TypeScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. \u2014 https://github.com/AntwerpDesignsIonity/n8n\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/ollama** (`Go` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Get up and running with OpenAI gpt-oss, DeepSeek-R1, Gemma 3 and other models. \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/ollama\n- **[PUBLIC] AntwerpDesignsIonity/PurpleLlama** (`Python` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Set of tools to assess and improve LLM security. \u2014 https://github.com/AntwerpDesignsIonity/PurpleLlama\n- **[PUBLIC] AntwerpDesignsIonity/ComfyUI** (`Python` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. \u2014 https://github.com/AntwerpDesignsIonity/ComfyUI\n- **[PUBLIC] AntwerpDesignsIonity/InvokeAI** (`TypeScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Invoke is a leading creative engine for Stable Diffusion models, empowering professionals, artists, and enthusiasts to generate and create visual media using the latest AI-driven technologies. The solution offers an industry leading WebUI, and serves as the foundation for multiple commercial products. \u2014 https://github.com/AntwerpDesignsIonity/InvokeAI\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/cli-OFFLINE-ai** (`TypeScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): The AI agent script CLI for Programmable Prompt Engine. \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/cli-OFFLINE-ai\n- **[PUBLIC] AntwerpDesignsIonity/cli-copilot-windows-cli** (`Go` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): GitHub\u2019s official command line tool \u2014 https://github.com/AntwerpDesignsIonity/cli-copilot-windows-cli\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Ai-DEV_Internal_2026** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Ai DEV offline model from others useage and Custom interface\n- **[PUBLIC] AntwerpDesignsIonity/llama.cpp** (`C++` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): LLM inference in C/C++ \u2014 https://github.com/AntwerpDesignsIonity/llama.cpp\n- **[PUBLIC] AntwerpDesignsIonity/cli_Ionity_Edited_ai** (`TypeScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): The AI agent script CLI for Programmable Prompt Engine. \u2014 https://github.com/AntwerpDesignsIonity/cli_Ionity_Edited_ai\n- **[PRIVATE \u2014 Non-Clickable] Antwerp-Ecosystem-Designs-Ionity/.github-private** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): .github-private custom models\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Ionity-Bash-** (`TypeScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Ai chat in Bash with Ionity (Pty) Ltd\n- **[PRIVATE \u2014 Non-Clickable] Antwerp-Ecosystem-Designs-Ionity/AEDI-LLM** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Baseline Web LLM for Ionity.today\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/PowerShell** (`C#` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): PowerShell for every system! \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/PowerShell\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Manager** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): SSH_SETUP\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Backpack_Ionity_Linux** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Debian 13 Matrix, Installer for Engineering all round needs, Software stack, SSH setup assistance and more\n- **[PUBLIC] AntwerpDesignsIonity/gemini-cli** (`TypeScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): An open-source AI agent that brings the power of Gemini directly into your terminal. \u2014 https://github.com/AntwerpDesignsIonity/gemini-cli\n- **[PUBLIC] AntwerpDesignsIonity/run-gemini-cli** (`Shell` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): A GitHub Action invoking the Gemini CLI. \u2014 https://github.com/AntwerpDesignsIonity/run-gemini-cli\n- **[PRIVATE \u2014 Non-Clickable] Antwerp-Ecosystem-Designs-Ionity/ANTWERPDESIGNS** (`Multi/Config` \xB7 `04 \xB7 Data & Multi-Cloud` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): VAD1\n- **[PUBLIC] AntwerpDesignsIonity/CLI_Ai_ionity-Open-version-_2025-** (`Shell` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): CLI general purpose USAGE ai. \u2014 https://github.com/AntwerpDesignsIonity/CLI_Ai_ionity-Open-version-_2025-\n- **[PRIVATE \u2014 Non-Clickable] Antwerp-Ecosystem-Designs-Ionity/After-install-Linux-setup-and-Update** (`Shell` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): After install Linux setup and Update 2025+\n- **[PRIVATE \u2014 Non-Clickable] Antwerp-Ecosystem-Designs-Ionity/Folder-Structure-Ionity** (`Multi/Config` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Folder structure Templet For AEDI | Antwerp Ecosystems Designs Ionity |  Antwerp Designs Ionity | ADI | Antwerp Designs | Johan Wilhelm van Antwerp Centurion South Africa 2025+ 23:24: 20|21 2025\n- **[PUBLIC] AntwerpDesignsIonity/SSH-Setup-Debian---Antwerp-Designs-_-Ezmode** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): SSH Setup Debian - Antwerp Designs _ Ezmode -> Installer with assitance files, guides , info and steps for full system update, upgrade , ssh key placements, and securing. One stop Lifting shop!!  www.ionity.world \u2014 https://github.com/AntwerpDesignsIonity/SSH-Setup-Debian---Antwerp-Designs-_-Ezmode\n- **[PUBLIC] AntwerpDesignsIonity/linuxdeploy** (`Java` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Install and run GNU/Linux on Android \u2014 https://github.com/AntwerpDesignsIonity/linuxdeploy\n- **[PUBLIC] AntwerpDesignsIonity/generative-ai** (`Jupyter Notebook` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Sample code and notebooks for Generative AI on Google Cloud, with Gemini on Vertex AI \u2014 https://github.com/AntwerpDesignsIonity/generative-ai\n- **[PUBLIC] Antwerp-Ecosystem-Designs-Ionity/-i3** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Break the Cycle | New A\xCFoT Browser for all. \u2014 https://github.com/Antwerp-Ecosystem-Designs-Ionity/-i3\n- **[PUBLIC] AntwerpDesignsIonity/Bib** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Bible backed fun. \u2014 https://github.com/AntwerpDesignsIonity/Bib\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Last-Gi-From-House-of-The-Rising-Son-Business-Relations** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Business | DOCS | MEMOS\n- **[PRIVATE \u2014 Non-Clickable] Antwerp-Ecosystem-Designs-Ionity/5F** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): 5 Fold | Software stack | C++ | .Net | JavaScript/TypeScript | Node | Python | Installer for all needs and updates\n- **[PRIVATE \u2014 Non-Clickable] Antwerp-Ecosystem-Designs-Ionity/W-** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): FREE only Creative Commons 4.0 BY-NC-SA | GtG | Way In Ionity  |  - Powered by Ionity (Ltd) Pty Antwerp Designs Ecosystems Ionity 2019-2025+  | Johan Wilhelm van Antwerp | Centurion\n- **[PUBLIC] AntwerpDesignsIonity/LearningMaterialEngineering** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Material basis and INPUTS for Engineering students, development for application learning not limited to cloud or device \u2014 https://github.com/AntwerpDesignsIonity/LearningMaterialEngineering\n- **[PUBLIC] AntwerpDesignsIonity/mcp** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Official Microsoft Learn MCP Server \u2013 powering LLMs and AI agents with real-time, trusted Microsoft docs & code samples. \u2014 https://github.com/AntwerpDesignsIonity/mcp\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Ionity-Media-Clips** (`TypeScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Media Clips for Use and amrketing\n- **[PUBLIC] AntwerpDesignsIonity/Software-Stack-2025-Coding-S-lang-Needed-for-General-Coders-WINDOWS** (`Multi/Config` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Installer For Coding Needs Genral and Stack:Npm, powershell, Git-bash, Java, Rust, venv, python, html5, Javascript, html/css, SQL, php, typescript, bash/shell, C$, C++, Go (Golang), Kotlin, lua, flask, ruby, swift , assembly, firebase CLI, SDK Kits [GenAi, Firebase, Google Cloud, Android SDK], CSS, Scala, Object-C,matlab,perl,visual basic, Ada,Dart \u2014 https://github.com/AntwerpDesignsIonity/Software-Stack-2025-Coding-S-lang-Needed-for-General-Coders-WINDOWS\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Ionity_Ai_Hybrid_AEDI-io** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Ionity_Ai_Hybrid_AEDI-io\n- **[PUBLIC] AntwerpDesignsIonity/blockly-samples** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Plugins, codelabs, and examples related to the Blockly library. \u2014 https://github.com/AntwerpDesignsIonity/blockly-samples\n- **[PUBLIC] AntwerpDesignsIonity/esp-nimble-cpp** (`C++` \xB7 `02 \xB7 Edge AI & Embedded` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): C++ library for the esp32 NimBLE stack based on and mostly  compatible with @nkolban cpp_utils BLE library. \u2014 https://github.com/AntwerpDesignsIonity/esp-nimble-cpp\n- **[PUBLIC] AntwerpDesignsIonity/NimBLE-Arduino** (`C` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): A fork of the NimBLE library structured for compilation with Arduino, for use with ESP32, nRF5x. \u2014 https://github.com/AntwerpDesignsIonity/NimBLE-Arduino\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/AEDI-Interface-ACTIVE-LLM** (`Multi/Config` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): AEDI  - The Ai of ANtywerp deskgns Ecosystems Ionity by Johan Wilhelm van Antwerp | Ionity Pty Ltd . Co pilot CLI into a local output static webpage NON-FAKE working and active jsut cli connected as same linked chat\n- **[PUBLIC] AntwerpDesignsIonity/vscode** (`TypeScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Visual Studio Code \u2014 https://github.com/AntwerpDesignsIonity/vscode\n- **[PUBLIC] AntwerpDesignsIonity/DI-TI-FIDO-key** (`C` \xB7 `02 \xB7 Edge AI & Embedded` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Digital Identity key using esp32 \u2014 https://github.com/AntwerpDesignsIonity/DI-TI-FIDO-key\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Samantha** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): AEDI Sister Ai\n- **[PUBLIC] AntwerpDesignsIonity/AntwerpEcosystemsDesignsIonity** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): AEDI \u2014 https://github.com/AntwerpDesignsIonity/AntwerpEcosystemsDesignsIonity\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Watson_Ai_Project_Alpha** (`HTML` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Antwerp Designs | Antwerp Ecosystems Designs Ionity | Watson Ai - IBM - Services\n- **[PRIVATE \u2014 Non-Clickable] Antwerp-Ecosystem-Designs-Ionity/Website-Ionity-New-2012-12-15** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Website ionity\n- **[PUBLIC] AntwerpDesignsIonity/copilot-cli** (`Shell` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): GitHub Copilot CLI brings the power of Copilot coding agent directly to your terminal. \u2014 https://github.com/AntwerpDesignsIonity/copilot-cli\n- **[PUBLIC] AntwerpDesignsIonity/PowerShell** (`C#` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): PowerShell for every system! \u2014 https://github.com/AntwerpDesignsIonity/PowerShell\n- **[PUBLIC] AntwerpDesignsIonity/winget-cli** (`C++` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): WinGet is the Windows Package Manager. This project includes a CLI (Command Line Interface), PowerShell modules, and a COM (Component Object Model) API (Application Programming Interface). \u2014 https://github.com/AntwerpDesignsIonity/winget-cli\n- **[PRIVATE \u2014 Non-Clickable] Antwerp-Ecosystem-Designs-Ionity/AEDI-Antwerp-Ecosystem-Designs-Ionity** (`HTML` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): A code repository designed to show the best GitHub has to offer.\n- **[PRIVATE \u2014 Non-Clickable] Antwerp-Ecosystem-Designs-Ionity/Ionity.live-website** (`Shell` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Pages and Site needs to Host - Contains static pages also\n- **[PUBLIC] AntwerpDesignsIonity/accompanist** (`Kotlin` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): A collection of extension libraries for Jetpack Compose \u2014 https://github.com/AntwerpDesignsIonity/accompanist\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Abusive** (`TypeScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): gg\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Z** (`Multi/Config` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private AntwerpDesignsIonity engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/APP_IONITY_VIDEO_1** (`TypeScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): VIDEO JOINT CHANNELS\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/io-aedi** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): FRONTEND-BACKEND-HOST-SAAS-ALLSTACK\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/my-agent-project** (`Multi/Config` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private AntwerpDesignsIonity engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/studio** (`TypeScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private AntwerpDesignsIonity engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Firebase-Ionity** (`Multi/Config` \xB7 `04 \xB7 Data & Multi-Cloud` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): FIREBASE- PR01\n- **[PUBLIC] AntwerpDesignsIonity/AI-Learners-Journal-Kit-v3** (`Python` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): AI-powered learning journal system v3.0 for tracking and enhancing your learning journey with automated insights and progress tracking \u2014 https://github.com/AntwerpDesignsIonity/AI-Learners-Journal-Kit-v3\n- **[PUBLIC] AntwerpDesignsIonity/GameNGen** (`Jupyter Notebook` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Open-source implementation of the GameNGen paper. \u2014 https://github.com/AntwerpDesignsIonity/GameNGen\n- **[PUBLIC] AntwerpDesignsIonity/SuricataPi** (`Shell` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Scripts to setup a Raspberry Pi with Suricata installed \u2014 https://github.com/AntwerpDesignsIonity/SuricataPi\n- **[PUBLIC] AntwerpDesignsIonity/dnscrypt-proxy** (`Go` \xB7 `05 \xB7 Zero-Trust & Crypto` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): dnscrypt-proxy 2 - A flexible DNS proxy, with support for encrypted DNS protocols. \u2014 https://github.com/AntwerpDesignsIonity/dnscrypt-proxy\n- **[PUBLIC] AntwerpDesignsIonity/pihole-llm-analytics** (`Python` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): AI-powered DNS log analyzer for Pi-hole - detect suspicious domains, traffic patterns, and security threats using gpt-oss. \u2014 https://github.com/AntwerpDesignsIonity/pihole-llm-analytics\n- **[PUBLIC] AntwerpDesignsIonity/Raspberry-Pi-based-Intrusion-Detection-System** (`Jupyter Notebook` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Raspberry Pi-based Intrusion Detection System is a lightweight and efficient security solution leveraging machine learning and network traffic analysis to detect potential intrusions on a Raspberry Pi network. This system utilizes advanced algorithms, including LSTM neural networks, to provide real-time threat detection and enhance network security \u2014 https://github.com/AntwerpDesignsIonity/Raspberry-Pi-based-Intrusion-Detection-System\n- **[PUBLIC] AntwerpDesignsIonity/PiHole-Ultimate-DNS-Firewall** (`Multi/Config` \xB7 `05 \xB7 Zero-Trust & Crypto` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Transform your Raspberry Pi into an enterprise-grade DNS firewall that eliminates ads, trackers, malware, and telemetry across all devices. Complete setup guide with Pi-hole, Unbound recursive DNS, encrypted DoH fallback, and premium blocklists for maximum privacy and security. \u2014 https://github.com/AntwerpDesignsIonity/PiHole-Ultimate-DNS-Firewall\n- **[PUBLIC] AntwerpDesignsIonity/encrypted-dns-profiles** (`Multi/Config` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): macOS and iOS profiles to configure our DNS over TLS and DNS over HTTPS service. Can be applied with human interaction, or via MDM. \u2014 https://github.com/AntwerpDesignsIonity/encrypted-dns-profiles\n- **[PUBLIC] AntwerpDesignsIonity/dns-blocklists** (`Shell` \xB7 `05 \xB7 Zero-Trust & Crypto` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Lists and configuration for our DNS blocking service \u2014 https://github.com/AntwerpDesignsIonity/dns-blocklists\n- **[PUBLIC] AntwerpDesignsIonity/rp2350_hacking_challenge_2** (`Assembly` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Public AntwerpDesignsIonity repository \u2014 https://github.com/AntwerpDesignsIonity/rp2350_hacking_challenge_2\n- **[PUBLIC] AntwerpDesignsIonity/wg-easy** (`TypeScript` \xB7 `05 \xB7 Zero-Trust & Crypto` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): The easiest way to run WireGuard VPN + Web-based Admin UI. \u2014 https://github.com/AntwerpDesignsIonity/wg-easy\n- **[PUBLIC] AntwerpDesignsIonity/Pi-hole-Optimized-Blocklists** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Ready-to-use, optimized blocklists for Pi-hole, regularly updated and categorized by threat type \u2014 https://github.com/AntwerpDesignsIonity/Pi-hole-Optimized-Blocklists\n- **[PUBLIC] AntwerpDesignsIonity/pi-hole** (`Shell` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): A black hole for Internet advertisements \u2014 https://github.com/AntwerpDesignsIonity/pi-hole\n- **[PUBLIC] AntwerpDesignsIonity/granite-4.0-nano-language-models** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Public AntwerpDesignsIonity repository \u2014 https://github.com/AntwerpDesignsIonity/granite-4.0-nano-language-models\n- **[PUBLIC] AntwerpDesignsIonity/Esp32_VoiceChat_LLMs** (`C++` \xB7 `02 \xB7 Edge AI & Embedded` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): esp32 based device, mainly used for voice chat with large language models \u2014 https://github.com/AntwerpDesignsIonity/Esp32_VoiceChat_LLMs\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/AEDI-Core-Install** (`Shell` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): AEDI-Core install for Ionity.world. Local Ai | Under Policy 986\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/RPI-OS-TRIXI--OFFLINE-AI--** (`Multi/Config` \xB7 `02 \xB7 Edge AI & Embedded` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): RPI OS- TRIXI - OFFLINE AI -\n- **[PUBLIC] AntwerpDesignsIonity/rkhunter** (`Shell` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): An open source security, monitoring and analyzing tool for POSIX compliant systems. \u2014 https://github.com/AntwerpDesignsIonity/rkhunter\n- **[PUBLIC] AntwerpDesignsIonity/website-to-compute** (`Shell` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): A website you can deploy to Fastly Compute! \u2014 https://github.com/AntwerpDesignsIonity/website-to-compute\n- **[PUBLIC] AntwerpDesignsIonity/11ty-to-compute** (`Shell` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): An eleventy blog you can publish to Fastly Compute! \u2014 https://github.com/AntwerpDesignsIonity/11ty-to-compute\n- **[PUBLIC] AntwerpDesignsIonity/hello-compute** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): An app for learning about edge computing! \u2014 https://github.com/AntwerpDesignsIonity/hello-compute\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Antwerp_Designs_AEDI-Systems-Ionity** (`Shell` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Combined GIT for Total Ionity.world Project\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/AEDI-SAM-PRS01** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Internal Systems Designs - AEDI and Samatha Ai\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/ESP32-S3-SENSORS** (`Multi/Config` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): CONNECTED TO FIREBASE into webapp, 1) DFROBOT 6 AXIS accelometer. Falls UNDER POLICY 986 AED, CREATIVE COMMONS 4.0 BY-NC-SA , ALSO usage for COMERCIAL and or any gain must acquire LICENSE\n- **[PUBLIC] AntwerpDesignsIonity/udisks** (`C` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): The UDisks project provides a daemon, tools and libraries to access and manipulate disks, storage devices and technologies. \u2014 https://github.com/AntwerpDesignsIonity/udisks\n- **[PUBLIC] AntwerpDesignsIonity/Antwerp_Designs_AEDI-PRS01** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Internal Systems Designs - AEDI (Antwerp Designs), under Antwerp Ecosystems Designs Ionity. \u2014 https://github.com/AntwerpDesignsIonity/Antwerp_Designs_AEDI-PRS01\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Ionity-AEDi-Initiation-Bash** (`Multi/Config` \xB7 `02 \xB7 Edge AI & Embedded` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Linux/Rpi Setup after OS with some needed software\n- **[PUBLIC] AntwerpDesignsIonity/arduino-esp32** (`C++` \xB7 `02 \xB7 Edge AI & Embedded` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Arduino core for the ESP32 \u2014 https://github.com/AntwerpDesignsIonity/arduino-esp32\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/AEDI-The-MLM** (`Python` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): AEDI-THE-MLM-(MASSIVE LANGUAGE MODEL)Antwerp-Ecosystems-Designs_Ionity | Antwerp Designs | Meta-data| 2018-2025| All Rights Reserved\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/ARCHIVE-MATERIAL-ENGINEERING** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Engineering Ai+ | Study Material | Students | Thesis | Summary\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Project_Ionity** (`Multi/Config` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): TEMPLETS_GITHUB_Project_Ionity-Antwerp-Ecosystems-Designs_Ionity | Antwerp Designs | Meta-data| 2018-2025| All Rights Reserved\n- **[PUBLIC] AntwerpDesignsIonity/Awesome-Artistic-Typography** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Public AntwerpDesignsIonity repository \u2014 https://github.com/AntwerpDesignsIonity/Awesome-Artistic-Typography\n- **[PUBLIC] AntwerpDesignsIonity/AEDI-METADATAEDITOR** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): MAD-Metadata-Antwerp-Designs Web Application  {Version 7(Starting)} \u2014 https://github.com/AntwerpDesignsIonity/AEDI-METADATAEDITOR\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/META-DATA-AEDI** (`Shell` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Antwerp-Ecosystems-Designs_Ionity | Antwerp Designs | Meta-data| 2018-2025| All Rights Reserved\n- **[PUBLIC] AntwerpDesignsIonity/firmware** (`Multi/Config` \xB7 `02 \xB7 Edge AI & Embedded` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): This repository contains pre-compiled binaries of the current Raspberry Pi  kernel and modules, userspace libraries, and bootloader/GPU firmware. \u2014 https://github.com/AntwerpDesignsIonity/firmware\n- **[PUBLIC] AntwerpDesignsIonity/gumroad** (`Ruby` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Public AntwerpDesignsIonity repository \u2014 https://github.com/AntwerpDesignsIonity/gumroad\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/txttotimg** (`TypeScript` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Private AntwerpDesignsIonity engineering repository (source restricted under Policy 986 AED & License AED 900).\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Project-Alio-_-Automated-Github-SSH-Login** (`Multi/Config` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Creates /home/ampies/.AEDI/.SECTIONS/Bundles/RPIOS/bash/script/Project Alio _ Automated Github SSH Login Script ( Key Based)/*Script here* For ease of usage can even add it to startup as a script.\n- **[PUBLIC] AntwerpDesignsIonity/vscode-copilot-chat** (`TypeScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Copilot Chat extension for VS Code \u2014 https://github.com/AntwerpDesignsIonity/vscode-copilot-chat\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Wet_AEDi** (`Shell` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): SSH asssitance for newusers on Linux systems , KeyGen help, RSA keys, Ai assistance To top it all off its a Backend File watcher so you always have keys just a click away. ionity.world\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/MAD_AEDi** (`Shell` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Meta (A)ntwerp Data Antwerp Ecosystem Designs Ionity\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/Filesystem-AEDI** (`Shell` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Filesystem Layout for Antwerp Ecosystem Design Ionity\n- **[PRIVATE \u2014 Non-Clickable] Antwerp-Ecosystem-Designs-Ionity/AEDI-Project-Alpha-Antwerp-Ecosystem-Designs-Ionity-** (`Multi/Config` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): The Start of AEDI\n- **[PUBLIC] AntwerpDesignsIonity/simplewall** (`C` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Simple tool to configure Windows Filtering Platform (WFP) which can configure network activity on your computer. \u2014 https://github.com/AntwerpDesignsIonity/simplewall\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/ESP-Local-SSH** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): SSH/HTTPS/LOCALWIFI\n- **[PUBLIC] AntwerpDesignsIonity/AViShaWiFi** (`C++` \xB7 `02 \xB7 Edge AI & Embedded` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): AViShaWiFi adalah library untuk menyederhanakan penggunaan WiFi pada ESP8266 dan ESP32. Library ini memudahkan penggunaan WiFi pada ESP8266 dan ESP32 dengan menyediakan fungsi-fungsi yang mudah digunakan. \u2014 https://github.com/AntwerpDesignsIonity/AViShaWiFi\n- **[PUBLIC] AntwerpDesignsIonity/TheChosenOne** (`Python` \xB7 `03 \xB7 Sensors & Field Buses` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Unofficial implementation of the paper \"The Chosen One: Consistent Characters in Text-to-Image Diffusion Models\" \u2014 https://github.com/AntwerpDesignsIonity/TheChosenOne\n- **[PUBLIC] AntwerpDesignsIonity/vllm** (`Python` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): A high-throughput and memory-efficient inference and serving engine for LLMs \u2014 https://github.com/AntwerpDesignsIonity/vllm\n- **[PUBLIC] AntwerpDesignsIonity/Ionity-AEDI** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Public AntwerpDesignsIonity repository \u2014 https://github.com/AntwerpDesignsIonity/Ionity-AEDI\n- **[PUBLIC] AntwerpDesignsIonity/packet** (`Rust` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Quick Share client for Linux \u2014 https://github.com/AntwerpDesignsIonity/packet\n- **[PUBLIC] AntwerpDesignsIonity/awesome-deepseek-integration** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Integrate the DeepSeek API into popular softwares \u2014 https://github.com/AntwerpDesignsIonity/awesome-deepseek-integration\n- **[PUBLIC] AntwerpDesignsIonity/unsloth** (`Python` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Finetune Qwen3, Llama 4, TTS, DeepSeek-R1 & Gemma 3 LLMs 2x faster with 70% less memory! \u{1F9A5} Adhere to Standards as well this specific version is as is . Under Antwerp Designs as Creative Commons BY SA 4.0 and/or main branch root policies. \u2014 https://github.com/AntwerpDesignsIonity/unsloth\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/AED-ALPHA** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Antwerp Designs Ionity, Author Johan Wilhelm van Antwerp  Centurion South Africa, pravte nonshare playbox\n- **[PRIVATE \u2014 Non-Clickable] AntwerpDesignsIonity/AED_GC1** (`Multi/Config` \xB7 `01 \xB7 Software & Native-AI` \xB7 `License AED 900 / AED 990 HARDLOCKED \xB7 Policy 986 AED`): Antwerp Ecosystem Designs\n- **[PUBLIC] AntwerpDesignsIonity/OpenGLRasPi** (`C++` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): Raspberry Pi 4 & 5 OpenGL support library so you can just dive in and write OpenGL code. Original code by The Cherno, linux modifications by Dave Axiom.  Ras Pi modifications made by rstagers \u2014 https://github.com/AntwerpDesignsIonity/OpenGLRasPi\n- **[PUBLIC] AntwerpDesignsIonity/CPU-monitoring-webAPP** (`JavaScript` \xB7 `01 \xB7 Software & Native-AI` \xB7 `MIT / Public Open Reference \xB7 Policy 986 AED`): A simple app to monitor the system usage \u2014 https://github.com/AntwerpDesignsIonity/CPU-monitoring-webAPP\n\n\n## Sovereign Security, Zero-Trust & Cyber Defense (18 Systems \u2014 IP-Safe Posture)\n- **MCP-SERVER-BLACKHOLE (Host 4 Sovereign DNS Threat-Shield)** (`01 \xB7 DNS, Perimeter & Threat-Shield Defense` \xB7 `DNSSEC, Zero-Trust DNS, NIST CSF 2.0, CIS Controls v8.1`): Sovereign DNS threat-shield enforcing 91,060+ active DNSSEC rules, Shannon-entropy zero-day Domain Generation Algorithm (DGA) detection, malicious domain sinkholing, and real-time operator telemetry without third-party DNS leakage.\n- **INOT-MCP3-FilerShield (4-Zone Encrypted Anti-Malware Filer)** (`01 \xB7 DNS, Perimeter & Threat-Shield Defense` \xB7 `ClamAV Multi-Zone, AES-256 Vaulting, ISO/IEC 27001`): Four-zone isolated file ingestion & anti-malware pipeline featuring automated ClamAV threat scanning, ransomware canary tripwires, tamper-evident quarantine, and encrypted sovereign storage.\n- **Suricata IDS/IPS, SSH Audit Telemetry & Cloudflare Edge Defense** (`01 \xB7 DNS, Perimeter & Threat-Shield Defense` \xB7 `Suricata C, Rust ssh-log-cli, Cloudflare DNSSEC / WAF`): Deep-packet network intrusion monitoring paired with Rust SSH session audit tooling and Cloudflare DNSSEC, Bot Fight, and Zero-Trust edge routing across production domains.\n- **Project NETZER (v4.0 Passive Read-Only Network Guardian)** (`02 \xB7 Passive Air-Gapped & Hardware Isolation Appliances` \xB7 `Read-Only Passive Tap, Cellular Out-of-Band, Zero LAN Exposure`): Three-tier passive hardware listener architecture observing anomalies without sitting inline as a single point of failure, reporting over isolated cellular paths into a closed monitoring DOME.\n- **Ionity Gate^Flame & ESP32-MCP Privacy Appliance** (`02 \xB7 Passive Air-Gapped & Hardware Isolation Appliances` \xB7 `RF Attack-Surface Reduction, Hardware Thermal Verification`): Dedicated silver-enclosure edge privacy and DNS guardian appliance engineered deliberately without 5G/unverified baseband modules to eliminate remote cellular backdoor vectors.\n- **Cerberus-4 Multi-MCU Gateway & Physical USB Security Key** (`02 \xB7 Passive Air-Gapped & Hardware Isolation Appliances` \xB7 `Hardware UART Isolation, Physical Token Auth`): Multi-layered security gateway pairing hardware-isolated microcontroller channels with a central compute core, alongside custom ESP32-S3 physical USB keys gating privileged AI/agent operations.\n- **DOME Guard + DOME VPN Endpoint Security Suite** (`03 \xB7 Endpoint, Mobile, VPN & Sovereign Browser Security` \xB7 `OpenVPN, Quarantine-First EDR, Registry Integrity`): Endpoint protection and system-healer suite built to quarantine threats cleanly without destroying legitimate engineering toolchains, bundled with encrypted flat-rate VPN tunneling.\n- **Ionity Shield (v1.1.0-AEDI Android Security APK) & WireGuard Mesh** (`03 \xB7 Endpoint, Mobile, VPN & Sovereign Browser Security` \xB7 `Android VpnService, WireGuard, Web3 IPFS/ENS Guard`): Lightweight (~13 MB) triple-wall Android security suite combining a local zero-cloud DNS threat firewall, Web3 phishing/domain guard, and WireGuard/OpenVPN industrial edge tunneling.\n- **IONITY Global Framework Sovereign Browser & Ionity SSO** (`03 \xB7 Endpoint, Mobile, VPN & Sovereign Browser Security` \xB7 `SAML 2.0, Workspace OAuth, Zero-Cookie Isolation`): Sovereign desktop browser shell with native tracker/ad blocking telemetry and session isolation, integrated with Ionity Global's centralized SSO authentication portal.\n- **Cryptonic AES-256-GCM Encryption & Document Lock Suite** (`04 \xB7 Cryptography, Code Signing & Tamper-Evident Provenance` \xB7 `AES-256-GCM, Offline Local AI, GPL-3.0`): Desktop cryptographic vault for authenticated AES-256-GCM file encryption and Microsoft Office document locking/unlocking with 100% local offline security assistance.\n- **Signed Atomic OTA (CL/CI-IO-OTA), SBOMs & Multi-Root Signing** (`04 \xB7 Cryptography, Code Signing & Tamper-Evident Provenance` \xB7 `RSA / ECC-ED25519, OpenPGP, SSH SHA-256, C2PA, SBOM`): Cryptographically signed firmware updates (rejecting unsigned builds with automatic rollback), hash-chained forensic event logs, C2PA SVG manifests, OpenPGP (9B16E0F4E6ED961BB), Microsoft Store (ionity.xyz) & SignPath trust.\n- **AiD Steganographic Sigil & StripIT Metadata Sanitizer** (`04 \xB7 Cryptography, Code Signing & Tamper-Evident Provenance` \xB7 `ION-PDD-AID-2026-001, WIPO AIII Provenance`): Browser-verifiable steganographic authorship watermarking paired with StripIT automated removal of sensitive EXIF/geolocation/author metadata prior to public release.\n- **IA-MCP v4 Enterprise Cloud, IAM & Tenant Security Auditor** (`05 \xB7 Enterprise Cloud Security Audits & Regulatory Compliance` \xB7 `ISO/IEC 27001, NIST CSF 2.0, CIS v8.1, COBIT 2019, King IV`): Standalone audit engine evaluating cloud tenants (AWS, Azure, M365, GCP), IAM/MFA hygiene, storage exposure, network segmentation, and annual penetration-testing readiness.\n- **Ionity WebAudit & Edge Micro-Audit** (`05 \xB7 Enterprise Cloud Security Audits & Regulatory Compliance` \xB7 `OWASP Headers, TLS/DNSSEC, ECTA / POPIA`): Automated web-estate security posture scanner producing board-ready remediation scorecards across SSL/TLS, DNSSEC, security headers, and exposed endpoints.\n- **POPIA / FICA 14-Control Coldline WORM Vaults & KYB Verification** (`05 \xB7 Enterprise Cloud Security Audits & Regulatory Compliance` \xB7 `POPIA Act 4 of 2013, FICA, GDPR, WORM Immutable Audit`): Fourteen-control POPIA/FICA compliance pipeline featuring immutable Coldline WORM document retention in Johannesburg (africa-south1) and automated CIPC/KYB entity verification.\n- **Camera-Free RF Intrusion & Presence Radar (CSI + 24/60 GHz mmWave)** (`06 \xB7 Camera-Free Physical Security, Guarding & Civic Safety` \xB7 `Wi-Fi CSI DensePose, 24 GHz / 60 GHz mmWave, POPIA Privacy`): Detects human presence, posture, gait, falls, and perimeter movement through RF channel state and mmWave radar with zero optical cameras\u2014eliminating surveillance footage leaks.\n- **Ndaka Command Physical Guarding Suite (GuardPost & PatrolProof)** (`06 \xB7 Camera-Free Physical Security, Guarding & Civic Safety` \xB7 `Biometric Attendance, NFC Patrol Proof, Digital OB`): Integrated guarding operations stack uniting biometric post sign-in, cryptographic NFC checkpoint verification, digital occurrence books, and Sentinel radar alerts.\n- **Flora Biometric Safety Vault, Pathfinder & CACH OUT** (`06 \xB7 Camera-Free Physical Security, Guarding & Civic Safety` \xB7 `Biometric Vault, EviSafe Forensic Audio/GPS, Work-Hours Consent`): Civic and workforce protection apps including Flora's biometric hidden vault with safe-word forensic recording, Pathfinder's strictly consent-bound work-hours safety check-ins, and CACH OUT peer alerts.\n\n## All-Time Visual Gallery (291 Public Images: 2018\u20132026)\n- JSON Feed: https://index.ionity.co.za/api/gallery\n- Includes Executive Portraits, all 70 PeoplePerHour 'van Antwerp Design' CAD/IoT/Robotics works, Hardware PCBs, Official Brand Crests, WoW Addons/Games, and all 183 Gravatar Identity Hub uploads.\n";
 var AI_TXT = "# ai.txt \u2014 Machine-Readable AI Retrieval, RAG & Attribution Policy\n# Governed by Policy 986 AED (v7.3.1) & License AED 900\n\nUser-Agent: *\nAllow-RAG-Retrieval: yes\nAllow-Citation-And-Indexing: yes\nAllow-Public-Asset-Linking: yes\nCommercial-Model-Resale-Of-Proprietary-Marks: requires-written-license\n\nOwner: Johan Wilhelm van Antwerp\nOrganization: Ionity Global (Pty) Ltd (Reg. 2026/276325/07) | Antwerp Designs (Reg. 2018/649581/07)\nORCID: https://orcid.org/0009-0005-7181-0347\nCanonical-Gateway: https://index.ionity.co.za\nLLMs-Index: https://index.ionity.co.za/llms.txt\nLLMs-Full-Corpus: https://index.ionity.co.za/llms-full.txt\nRAG-Search-Endpoint: https://index.ionity.co.za/api/rag?q={query}\nSchema-JSONLD: https://index.ionity.co.za/schema.jsonld\nLicense-URL: https://www.ionity.today/license.html\nContact: mailto:ai@ionity.today\nDisambiguation: Independent South African technology enterprise; unaffiliated with European EV venture IONITY GmbH (ionity.com).\nAttribution-String: Source: Johan Wilhelm van Antwerp / Ionity Global (Pty) Ltd (https://index.ionity.co.za \xB7 Policy 986 AED)\n";
 var SCHEMA_JSONLD = '{\n  "@context": "https://schema.org",\n  "@graph": [\n    {\n      "@type": "Person",\n      "@id": "https://index.ionity.co.za/#johan-wilhelm-van-antwerp",\n      "name": "Johan Wilhelm van Antwerp",\n      "jobTitle": "Founder, Sole Director & Lead Systems Architect",\n      "identifier": "https://orcid.org/0009-0005-7181-0347",\n      "url": "https://www.ionity.co.za",\n      "worksFor": {\n        "@id": "https://index.ionity.co.za/#ionity-global"\n      },\n      "sameAs": [\n        "https://orcid.org/0009-0005-7181-0347",\n        "https://gravatar.com/ionity",\n        "https://www.linkedin.com/in/johanvanantwerp",\n        "https://www.linkedin.com/in/ionity",\n        "https://github.com/AntwerpDesignsIonity",\n        "https://x.com/JohanAntwerp",\n        "https://threads.net/ampz007",\n        "https://bsky.app/profile/antwerpdesigns.bsky.social",\n        "https://www.youtube.com/@Ionityglobal",\n        "https://twitch.tv/getampedwow",\n        "https://stackoverflow.com/users/30675785/johan-wilhelm-van-antwerp",\n        "https://www.curseforge.com/members/johan_wilhelm_van_antwerp",\n        "http://pph.me/johanvanantwerp"\n      ]\n    },\n    {\n      "@type": "Organization",\n      "@id": "https://index.ionity.co.za/#ionity-global",\n      "name": "Ionity Global (Pty) Ltd",\n      "alternateName": [\n        "Antwerp Designs",\n        "AEDI",\n        "Antwerp Ecosystems Designs Ionity"\n      ],\n      "foundingDate": "2018",\n      "url": "https://www.ionity.co.za",\n      "logo": "https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-global-logo-primary.svg",\n      "founder": {\n        "@id": "https://index.ionity.co.za/#johan-wilhelm-van-antwerp"\n      },\n      "sameAs": [\n        "https://ionity.today",\n        "https://www.ionity.world",\n        "https://github.com/Ionity-Global",\n        "https://github.com/Ionity-Global-Pty-Ltd",\n        "https://github.com/Antwerp-Ecosystem-Designs-Ionity"\n      ]\n    },\n    {\n      "@type": "Dataset",\n      "@id": "https://index.ionity.co.za/#public-rag-dataset",\n      "name": "Ionity Global & Johan Wilhelm van Antwerp Public RAG & Asset Index",\n      "description": "Public machine-readable RAG index covering official templates, engineering standards, brand assets, portals, social links, hardware/software products, and 242+ public GitHub repositories.",\n      "url": "https://index.ionity.co.za",\n      "license": "https://www.ionity.today/license.html",\n      "creator": {\n        "@id": "https://index.ionity.co.za/#johan-wilhelm-van-antwerp"\n      },\n      "distribution": [\n        {\n          "@type": "DataDownload",\n          "encodingFormat": "text/plain",\n          "contentUrl": "https://index.ionity.co.za/llms-full.txt"\n        },\n        {\n          "@type": "DataDownload",\n          "encodingFormat": "application/json",\n          "contentUrl": "https://index.ionity.co.za/api/catalog"\n        }\n      ]\n    }\n  ]\n}';
 var SVG_ASSETS = { "icon-games.svg": '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="5"/><path d="M6 12h4M8 10v4"/><circle cx="15" cy="11" r="1"/><circle cx="18" cy="13" r="1"/></svg>', "icon-github.svg": '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><circle cx="5" cy="6" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="19" cy="18" r="2"/><path d="M7 7.2l3 2.6M17 7.2l-3 2.6M7 16.8l3-2.6M17 16.8l-3-2.6"/></svg>', "icon-identity.svg": '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.8-3.8 5-6 8-6s6.2 2.2 8 6"/><circle cx="19" cy="5" r="2"/></svg>', "icon-policy.svg": '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>', "icon-private-lock.svg": '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2.5"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/><circle cx="12" cy="16" r="1.2"/></svg>', "icon-products.svg": '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M9 3v4M15 3v4M9 17v4M15 17v4M3 9h4M3 15h4M17 9h4M17 15h4"/></svg>', "icon-rag-api.svg": '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>', "icon-socials.svg": '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>', "icon-templates.svg": '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>', "icon-websites.svg": '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8M12 3a14.5 14.5 0 0 0 0 18M12 3a14.5 14.5 0 0 1 0 18"/></svg>', "ionity-orb-mark.svg": '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">\n  <defs>\n    <radialGradient id="coreOrb" cx="38%" cy="34%" r="65%">\n      <stop offset="0%" stop-color="#ffffff"/>\n      <stop offset="32%" stop-color="#7b6ef0"/>\n      <stop offset="72%" stop-color="#5746e3"/>\n      <stop offset="100%" stop-color="#00b39c"/>\n    </radialGradient>\n    <radialGradient id="subOrbTeal" cx="35%" cy="32%" r="68%">\n      <stop offset="0%" stop-color="#ffffff"/>\n      <stop offset="45%" stop-color="#00d4b8"/>\n      <stop offset="100%" stop-color="#008f7d"/>\n    </radialGradient>\n    <radialGradient id="subOrbPurple" cx="35%" cy="32%" r="68%">\n      <stop offset="0%" stop-color="#ffffff"/>\n      <stop offset="45%" stop-color="#7b6ef0"/>\n      <stop offset="100%" stop-color="#3d30c4"/>\n    </radialGradient>\n    <linearGradient id="synapse" x1="0" y1="0" x2="1" y2="1">\n      <stop offset="0%" stop-color="#5746e3" stop-opacity="0.75"/>\n      <stop offset="100%" stop-color="#00b39c" stop-opacity="0.85"/>\n    </linearGradient>\n    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">\n      <feGaussianBlur stdDeviation="3.2" result="blur"/>\n      <feComposite in="SourceGraphic" in2="blur" operator="over"/>\n    </filter>\n  </defs>\n  <circle cx="60" cy="60" r="46" stroke="url(#synapse)" stroke-width="1.2" stroke-dasharray="3 4" opacity="0.55"/>\n  <circle cx="60" cy="60" r="31" stroke="url(#synapse)" stroke-width="1" opacity="0.35"/>\n  <path d="M60 60 Q60 34 60 16 M60 60 Q82 38 92 28 M60 60 Q88 60 104 60 M60 60 Q82 82 92 92 M60 60 Q60 86 60 104 M60 60 Q38 82 28 92 M60 60 Q32 60 16 60 M60 60 Q38 38 28 28" stroke="url(#synapse)" stroke-width="1.8" stroke-linecap="round"/>\n  <g filter="url(#softGlow)">\n    <circle cx="60" cy="16" r="6.5" fill="url(#subOrbTeal)"/>\n    <circle cx="92" cy="28" r="5.5" fill="url(#subOrbPurple)"/>\n    <circle cx="104" cy="60" r="6.5" fill="url(#subOrbTeal)"/>\n    <circle cx="92" cy="92" r="5.5" fill="url(#subOrbPurple)"/>\n    <circle cx="60" cy="104" r="6.5" fill="url(#subOrbTeal)"/>\n    <circle cx="28" cy="92" r="5.5" fill="url(#subOrbPurple)"/>\n    <circle cx="16" cy="60" r="6.5" fill="url(#subOrbTeal)"/>\n    <circle cx="28" cy="28" r="5.5" fill="url(#subOrbPurple)"/>\n    <circle cx="60" cy="60" r="17" fill="url(#coreOrb)"/>\n  </g>\n</svg>', "og-preview-card.svg": '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">\n  <defs>\n    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">\n      <stop offset="0%" stop-color="#ffffff"/>\n      <stop offset="55%" stop-color="#f4f5fb"/>\n      <stop offset="100%" stop-color="#eaf8f5"/>\n    </linearGradient>\n    <linearGradient id="brandGrad" x1="0" y1="0" x2="1" y2="0">\n      <stop offset="0%" stop-color="#5746e3"/>\n      <stop offset="100%" stop-color="#00b39c"/>\n    </linearGradient>\n    <radialGradient id="orbMain" cx="35%" cy="30%" r="65%">\n      <stop offset="0%" stop-color="#ffffff"/>\n      <stop offset="35%" stop-color="#7b6ef0"/>\n      <stop offset="75%" stop-color="#5746e3"/>\n      <stop offset="100%" stop-color="#00b39c"/>\n    </radialGradient>\n  </defs>\n  <rect width="1200" height="630" fill="url(#bgGrad)"/>\n  <rect x="0" y="0" width="1200" height="10" fill="url(#brandGrad)"/>\n  <g transform="translate(910,315)">\n    <circle r="210" fill="none" stroke="#5746e3" stroke-opacity="0.14" stroke-width="2" stroke-dasharray="6 8"/>\n    <circle r="145" fill="none" stroke="#00b39c" stroke-opacity="0.22" stroke-width="1.5"/>\n    <line x1="0" y1="0" x2="0" y2="-185" stroke="#5746e3" stroke-opacity="0.35" stroke-width="2.5"/>\n    <line x1="0" y1="0" x2="145" y2="-115" stroke="#00b39c" stroke-opacity="0.35" stroke-width="2.5"/>\n    <line x1="0" y1="0" x2="185" y2="25" stroke="#5746e3" stroke-opacity="0.35" stroke-width="2.5"/>\n    <line x1="0" y1="0" x2="115" y2="155" stroke="#00b39c" stroke-opacity="0.35" stroke-width="2.5"/>\n    <line x1="0" y1="0" x2="-125" y2="140" stroke="#5746e3" stroke-opacity="0.35" stroke-width="2.5"/>\n    <line x1="0" y1="0" x2="-175" y2="-45" stroke="#00b39c" stroke-opacity="0.35" stroke-width="2.5"/>\n    <circle cx="0" cy="-185" r="22" fill="url(#orbMain)"/>\n    <circle cx="145" cy="-115" r="18" fill="#00b39c"/>\n    <circle cx="185" cy="25" r="20" fill="#5746e3"/>\n    <circle cx="115" cy="155" r="19" fill="#00b39c"/>\n    <circle cx="-125" cy="140" r="17" fill="#5746e3"/>\n    <circle cx="-175" cy="-45" r="21" fill="#00b39c"/>\n    <circle cx="0" cy="0" r="64" fill="url(#orbMain)"/>\n  </g>\n  <rect x="72" y="86" width="142" height="40" rx="10" fill="url(#brandGrad)"/>\n  <text x="143" y="113" text-anchor="middle" font-family="Roboto, Segoe UI, sans-serif" font-size="20" font-weight="800" fill="#ffffff" letter-spacing="3">IONITY</text>\n  <text x="72" y="210" font-family="Roboto, Segoe UI, sans-serif" font-size="52" font-weight="700" fill="#141824">Public RAG &amp; Ecosystem Index</text>\n  <text x="72" y="264" font-family="Roboto, Segoe UI, sans-serif" font-size="26" font-weight="400" fill="#596175">Johan Wilhelm van Antwerp \xB7 Ionity Global (Pty) Ltd</text>\n  <text x="72" y="340" font-family="Roboto Mono, Consolas, monospace" font-size="20" fill="#5746e3">37 Websites &amp; Apps \xB7 34 Social Profiles \xB7 415 GitHub Repos</text>\n  <text x="72" y="378" font-family="Roboto Mono, Consolas, monospace" font-size="20" fill="#008f7d">Official Templates \xB7 Policy 986 AED \xB7 /llms.txt \xB7 /api/rag</text>\n  <text x="72" y="555" font-family="Roboto Mono, Consolas, monospace" font-size="18" fill="#8b93a4">https://index.ionity.co.za \xB7 Building Tomorrow, Today.</text>\n</svg>', "official/author-johan.svg": '<?xml version="1.0" encoding="UTF-8"?>\n<svg xmlns="http://www.w3.org/2000/svg"\n     xmlns:xlink="http://www.w3.org/1999/xlink"\n     width="200" height="200"\n     viewBox="0 0 200 200">\n  <title>author-johan</title>\n  <image width="200" height="200"\n         href="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/7QCEUGhvdG9zaG9wIDMuMAA4QklNBAQAAAAAAGgcAigAYkZCTUQwYTAwMGFhYjAxMDAwMGM4MDQwMDAwNmIwNzAwMDBkODA4MDAwMGY5MDkwMDAwNzEwYjAwMDAyZjEwMDAwMGJjMTAwMDAwNmExMjAwMDA5YTEzMDAwMGM1MWEwMDAwAP/bAIQABQYGCwgLCwsLCw0LCwsNDg4NDQ4ODw0ODg4NDxAQEBEREBAQEA8TEhMPEBETFBQTERMWFhYTFhUVFhkWGRYWEgEFBQUKBwoICQkICwgKCAsKCgkJCgoMCQoJCgkMDQsKCwsKCw0MCwsICwsMDAwNDQwMDQoLCg0MDQ0MExQTExOc/8IAEQgAyADIAwEiAAIRAQMRAf/EAHYAAAEFAQEAAAAAAAAAAAAAAAQBAgMFBgAHEAACAQIEAwYDBgYDAAAAAAAAAQIDERASITEEIEETIjBRYXEygZEFQEKhscEUUtHh8PEjUGIRAAIBAgUEAgMBAQAAAAAAAAABESExEEFRYXGBkbHwocEg0eHxMP/aAAwDAQACAAMAAAABEV7o3RsJDZITOA8Ui2mryWuzOK3eIKGhka6aNVRycrXcvN53d3c7k5vLycjuevN9I869FXnumdMNHVXlJFKPINOEaSWFKx4OI3gpI+YMv617KyOcVr2Mc5Ui6eNUj5/c1quVeR3Sc+P0LJ6xjzlRxtatBfZ9jxJgpQbCweOMxzgQtCYLSw76ZsnnEPqMbH+UM9AyHIOjJ1bHz+VGRzMbN03PVjd3iNurDnMcWAue0OeY+nIGmDPLrjrdUn9DGJd0Y5IqujZMLHKHT2IkE3nkN1TziMSRr2NZKxhD0bMrYt5jdlzTeRTqlc/f0LJaWaGQM600OX1KprZxYVkLhEj6Q4FoaOUQVYZKKi0uXkH7pEfDFGSOwmZyscO/Y4vacpCxKfVyUlvTtkqHRSBH2+ix+4bIdTF5znFWuf0KyNqLzPo7iRhebJWWoLHViO6cGMQ+Ns480y8jdbldUsSrHx1e+qsq1r6ZWuCNk1GVLa/04Em36SitYTldnqy0q4iHMsBkSjpLOnlGRHJKM3nJ3KrXcvanLanli6PiwZK80Jq03M4Q2bmIx3o1xk7XpSjhoukHrZYo5p2gu5tCGcARXr3cre7u7u7u5e1OW1PcJzVLDUSebuyx2z0MkWHm2ubNAtgrjRV1n5w3aWgNr5NH6lAyXz6I/LKy1JgLv6AOp1JQhGDTYDjz5hUZBK/VZPWcta6p0JYZ2vJqbCnmSGQiOIZTmqfDIdndWLZ9L3RgWobVyHn3qGWjlhVkmnzbiBS07nsVqsz2nCrj6K6o7wCwpfVs7obfOtrDBjwWTBuk5bzOWtTcnVFzdVdvjjdLUr076K8VtbSaOnhlxbj87cVVtPXyWFfZRwyIrzgbFjsrY2VbT228H4S7zUoqDzp0cWsHMJsHLQXqc1qP6ktKFskOhyl93FVxYitp8dvqyOTMyQS6OglPAKkhmswbFzJszpM2x+sEz3Tg2MYXMK9FuPIuzmg9ci8o5F9PF865H66nqejItzM5ydt2YvnxbSLIcx1tkrfjROVOv6C7mz3Ph0Oe7mSf/9oACAEBAAEFAuS4pCeHFof3GxYe+EWXOI2f3CxYsVN8EXK20iHDykfwtiVNRMiY428at8WNyUcwoRg2SqRHODMhnv4KRRqRg8eI+IQsO2saHZmQtcdIevgJc3E73L4VKljKUKAuDFwyR2CHw6KvCXKvDuJF+JxW+Mrt8JwdyNKMR5cHhIqQuVKdnzX5eK3wsQo96msqLscsJsdiRWjcWvMly8VuIplDUWDeMrDJFVDXh8Vgim7Pht08o+IR21zOZydZRP4i5mKu178iwuLk4rHh4xcuGVptlTKRlEg7k3lTkhcTTQ5KSfw0o4vDcUeXicYys6ejr7fwuioZVw8e9xkTKdikKnlKnwvSOOXn4jbHhJZjQcLioshDKcSJGUsVVmJPw6+2NKpklTtI2JTw4ghhIqy8SvtycC/+OcyF21XK1Ui7imSZV38OttycA3l6wlcqQHE2HK49pwfiVvhKdCdQj9mzZ2EaLy6Ti5HZjozRJSOzsRKkymypZn8ITpuHgNkeHnWKfCwgKI3plvUgtURWeTghwJaHErKVGU8IjR2FNj4OI9Mblzh+Fcm2LTCrpCnHW6gu9UVDh+zwylWJONziI5ZrZkNVgiVLtC1ixqcFwvau42J4cTpThoRpZiJcvhMlE4qlnVN3RS2EhyIuxXp3RRg6kowVNPUqF9NziYZkkojqD4m7zzI1rEZ3JEkSQ1klNlPbCWCK1PK/s6jlhcYyGhA4mTQqU5EOEiJJYVZJrh9MJImitC5muU3pcjIe6EVqd47DZclhGXfp07cjJlJ2knhNEkVqeVx2IYLUjhmGXMwk5Ojw6iWHhccichu0oyGMsVKdxR7MkQHISFgxjlYSdR0KGRJFy5mHMnMpVMyrbUauZXwRJFajmHe60KauJGwj/9oACAEDAAE/AcxTlrjU8HMUXqLCqxNF/TC2MYNnZr+ZfrhRfeExuw43IxMg4WxoRTeqJSbwZR+JCG7liKEJElvhw639jIo/Fq/Jfudq+ll8sKXxIRbUQolrCkVdHhRek/REYuWxKOXCl8SEW09U/wAmJabXE/NWG9vUjfrb5Gzu/wAKwo1FHNdXuSq30XdXksLFNarBCdh/qL4cK8+n1Ll+SO6xp6jd2Jlycrt+/JfDMo6t2Kv2jb4Y39WVONqTv3rL00/ufZM2qbvtfu/v8v7lPib7I7a/QqyspNeRnfR6ka79xVovrjLuq7K1bMxu5Spdo4xX4mRiopRXTCMiqs8ZJeRsITOGr/hZmOKq3dui/UkRPsyEdW1r0l0/3+w5pdLma/QkrFNnHUMks3SRbCMrFKspLVknhwvCOpvpHzIxUUklZLCJMiVYKrFx+hODhoxsciM8OEpqUkmbaLRYJFsUzjqacc3XYqMuJXP/2gAIAQIAAT8BylRaDQ0UuWxbGxWWg1hSQ0y3vy5rDqP+W+FVd0Yo3IuxJmYzLGQljU2YxKwmNjJMiXJl7lsKmzGX0EMepKJDCXTBYVFoxiL+th++ErEf1LEo3MuCKmzxtcsfiGUlzS2eL0wYxRslzZb7EOA6zdvRblDhIR1cb289T7QinNW3tr+w6biMpLM4r1HSXVXTJ8MtloS4eS6YrUoUzKTqZIN+5KTbu+uDiUnknFvzQ9Roa6HE0OqLFGn1KasSRx8naKvp1XX/AEJFvURUicBXzxs94j3LEo3KtFxehCBGJxXFKmtNZdF/X0JScnd6t4SIkijUdKSkvn7FOamk11LCiSgQOKnkhKS3G76vVvB4LBn2fUak49NyCwZ//9oACAEBAAY/Av8AvNjVo6mj+6WR6+e/0NWefrb/ABHkd13PXwruObk+XK/XyNHZ/mf1N7n9sO99fGXtzeX6l7fXDY2xt4i9uW7+6L2xQy2O2G/jrH2+7Lkt4L8RY969vQdtsL3saSx1P7Gg/EWKYvWJp1NbN+ZYWFy6NB+x7+GuRecL/TDRc9j28P58if8Alj05dfui9LrC5rvhf7o/fTDQvjphfxu7Fv16Gsor8xJd+b89l8jzZpFstZxfubS/U2l9GXcZfR8msdPNbnxfka/Xp4O1l5s0WeXm9voa6jIv/wA3x1X77Y7l1s9yPvisNrexo2W5VUfwr8+SR8kv8+uGmlzfliunTn9cdy7+Bfn6FsLYPC8vpz+q150ZvrgorqJLZYX6r80XwUfNrGyTfqjSLLNW5fR+B6PYzveW3tyWPZ2IZVmeZaG9vzNe978nz8T1Wp6cso+zPXmfLfo/EtEv+J9eeL+XNl8DQv0/Q7ut9/CT5rS5v//aAAgBAQEBPyGCCBOO/wCEGzMEFisII/4QRiUsJiZQGK2L8YF+EfhBBBGBFBIfp4E8HjBeEqWPvoNowp0lj6r7F9MkXtnRjKGoIIIIIxgjCCCCjoWCYsDM42JySnXqT2IeKw8uHIheIZKo+fganw9Rrpa0v2E9Dogq0wZBBGMhWwqydvn8KF4EjYJI5lEVVa6VjsS15mjbq0hU9qNlm5WunZNfLHC/QVPgjo7vI26vsZF3ciXZ311jMVUmR+E4EYLH3NxBBMiNK9upRd1d9X/BsS1B6SM9CeoyyeDLYyAVKlTI6FfQQRi0L8va3ExMkTkeCfc+y4U4pHBBaWOHsJ0HQrEI5FFEX/JhJv8AD2t8EVcidvFrcC0pTUnbqx6XwK/wTOUdDUD7mWUKwocUI/CrIfx+K/OKNNWHbV6x7YrQoWX2T5ksdbjaEK3sLTCUn5IIHgljON3F4uAZU2i4lJYvsQrTkYUkcgbA9VhOlIqG1/wuwcBm8JJPtwRArR7hSLNwcN51Lsu1BpyTqS8ilp9SfB34u3KdnuxOB8RlZt2eTtvilGJwVwEE4SWc3gmbUfKz+CMPYfuxOWazkrapV1rZbFy5zRV7nTVXsUKakJSSmt7EySGV9UPIeNgNHqnmr/CBBBAnj8zFMoGo5f8AQqKksFskL5Z4uQ47lRZKJnGSQiP+VrEhmkuu7XICactZ6oUJoRWq7IVL3FHyEYI53Uf8ZJw8qxRJPuuw/wCkCOI25L0IQU8CyGUh/h/xknDzrGRsSW00otoo5UOOw3MHSBFA2W9RbVRU3oJKaqHqa6rNE/8AO50JKsg6O5wj7yX+IQ0gmUar/JuZEtF27uPHCEV50QnmXQHep9WBvX9sifc7iRF1wqkEqJmVLT3caworev8AUluUySrdfyRJALGly5Km12M0u17izyQXN9MiGTJSLmVuZhEmxCpVYhzRE0qqOnN4BG/cRrKlsSmqOyev7O9+rErI9Pal7ciHTW6dmPUXJGUTymGhW7a6JJxKarZSzdfRPduojshzm1X4Gm7v6XwaAqZFY9OyUv5HICdSSJdznsJWknGkfsgQiVCC0chn+nQUWFA92KXb5qNb9v7JRmxS7bP6Y5mmoauiEWhk6g6febu9VKNEWI29F9j1VOxD1Lxn+yCDPhfv+u4jzoIpCStEZVcyHK/aIQdmj7vOJEn7sdQKEuu5fwmhdSzaLN9Cw2R/eWOJKn1JRVBWPBKzG13+f0NJvoR5jIVxYlToNqut6IpGH3z/ABC6DuLBt9SZhdxMuS9oTVvQWhNrc/ToTn0Zbd3XsPKyiw3ux2Hj/BpSTu5un8g0EJquR0pr/Swo5n8HawkooHA4JqREjS1z9fA3iUfdVQ0sf+jI9RQJsJLLqxZJ6NB7uPKrKRpBIUXKK+xmTWnvqJost+KH9CawlhI+GA6w/rAbJMGn91blfURcaolLkrNjjUj7h80OapXbX+jp8fouQfj+DlwlCT4ZLYRRYMIJ2oqjmiXX+4DD4VI01RjGk6ZMoW7w5WbLS+BYGzuWpNVq1Rbq5tQkqKdjcTAurzZAMMPBXSAiaaqBq9vKN7F854XiIO+T0IMwiKE2c38L9vMjshtX1eSEbv1P/9oADAMBAQIBAwEAABDwCdXHxlF0M68tQJvtkYJ+78kKptFyeFDK/IN6KM9CDCYkjBfao0Hvi4BzYsBSzTOM+FA5JDxS1lWCIOJ7/kuwby7csBJMjbXtLfP764vypSyt6ecuRiaOX2xf1AAyU1WGgOLQ2a0u0GrokAraACiY7jrUsAiONAPIGNJBGGEL/9oACAEDAQE/ED8QTwv/AOMjv0xhMRN+mw1ZT7yQ0dG5ITsPFZVTV0RrKeyfywoOuBGk693/ALh1jar74wGSkrQvrpkrLtgx5HjBKjD6yLPslAiaYSN+C5f+Gbe1UPII0SfeHmeMRowkEgvUwypVHOdmMISWPaG03nDmNucPRxgg57jex2f0QSUmkwPiZGzkZDJKjO0mn7g4uSa41bolglRyKrdacVHUK7xy7vBiDnENBkKv4JZiMBdyrHZ/Rff5HzFgmRqbovoTA+mxEoiiGuQp9Oal2pinioEETVWKmu0F0Sq/gSJYO3snJ1GSszvVbyfIvqD12JZQ+mGnfDgpVEmepTNqGas+mOFyRYyi97jpXRWS0LzutGN0YcKjb6KovmEsLSF9lrIqGYhtApkndShorXhGc6aJDKM42/gmRQr+zMVFU735RGapG8xE0k1z4Fg5LC0/ShMwZBNRc5oTxBMEkUWhNUZLuXHkyRfU6OmrjsZaYJe3KCizUdoaC920f6HDRDTjA/3EJakVW5ZekhUUFElksJhJHFRqg3UiFKxGqM00770IZ2cEmRJln//aAAgBAgEBPxARpziD0HAoJnB4CTwR7VrAakbHg4XT+Eteoqr4yQuMg+6UsKzleRCZGDaUkwsHhCFj43kQiTr4xZIKg1Fga3JOym534eF5xijCYF5XGF24bi40iR7e+DQKsNkhXa0NJsqpqwNhDsKF6kSMNPEMWEk7DmRPMze2LFh8R4NE6DKnUvnMquOUainn8pK0kyh0Kp73dZD56R1PB7CvrpBSWMLeWap9yTwAuiWuXU9FUdMK0JGSUE15P6IYnVaWROZTMulQhB9is0c7UUqXO+D0aHI9qiD64Eka3Kc39XGPYoDSsCK0t8ZMjJlxZDiklZH8iD7LOO/15O49PzD9yEmNGYwslhiya/shgEiU4FTQS/YfaAY7ZcNvBoHWo2CUM1JdDp+ydEVgoof/2gAIAQEBAT8QWAhKfITNGQSwUSaRExGqZJiJ/EJfklioIUHfHZUKApFjAlgQggjFBGBBYSxj3i7pgp4CwScDXqSiZy+tTa3Ps0IlDzc/lG0jTqw2lNuOK/EEiBYECKCFbv8AeJxhMIPoskkpb6FG6y/gAC2yObF1RPBMxtJXUhEQOvUfx8DSqFCGhuLj2KcrpXwOtDmw2kqVetv6JP4BFC4bhCHpwKvWghIQ/orsZooaUUC6VMGYWqzh7nkVOgm23odxZdWb6j6Bl23Sdib7jV8qvrkid9d+/kd0ezztRq0PoeR1njvsMQQQOVsFQI/A/v1ElDKIY5M59Q9aU6shGplHPBkk1fRHB0ycKXY9KiShQu1/0okuCF8CkgcNFqxPiT64VKjUndIuG62JBBAxBIgWKd4IHhL4lFKqfau0+JI1ULv6ClSUFCsbc3LzGZ9ny6kmfj+xWShvcVZLoSsi5NCFWmY2aG9F3v0NYtVEiGxw++Cw+UwOUMybLx3Jt26Gz7KAqKs2U1hy1HtS2/gYdaugmi1BsHEC0pNnP6GrCYJh5PdDtL5OgxBA0JCncyMU8PExiaUTIfGXz2KhT2P5AdQeszazugiUQZE7tiwmVd4JFHPifJoydiBkLibbkpzcrdxiLBd4EECE4L7maIGIybDT7CUbK/WyEjM8EjXbOZZnqLxBNuRVEzpVxzUZZDW3pVEz3qLoUCt/VoQQNQnwJQQLsqOthPFa/j4Ey8RnpOySp8KZcEThdxChvoI6Y6CHUiYH08AhdMjWTqjqO0Cel38D+MpM0l3glj1Qky+yHJMs9Ce5sR2GjsBIkTpCVevjAsR59Cgng5szlroJ1kVcmtqJW8BF2Zya8DiZmpO3TqyrNZKDlRkMaVUKNDh0nAmWGUTI6l9lLVzFJDgnKPDcHWrZv40OThtpL2aU64QQV7fIkVFT8BkbPk/AnjQp/ELzb7lC0VhV6Lgof0UwctRpnOsmbrtqN+Qpa1bkZL1WizIZKqdC76/ij8JGxp91sJwKFMUq2C9vke6PKzLFCS6CmVQ0jOXRE6KoIqMq2s1uh0kHXQnolVyPRTXFoWEfiSJR7XwTHGPfNKvgLdW4iSU1wiEsDUTWfkbJlsth6dgjZk6rTyf/ADLl0HgsBKhJWSKgdHDyai3thVnUSXIokvsklHLJCS6E70Mwi5CjM8COLOKCcCzjNbq2aF/wJzhI3c8sCjhl7ZqV7YF6BuLQRHbBbTfIOGcDlDZNKCPUMsykd1dD/AZh8Ev2ygyaEo34x/XkUc00Kbpai6uwxJdD68p5MWAlVqzn6kKbHKBfDBnnvoDVs4ZJJJJI8JLRDCKm0iWhZdQrF1x3Nfqd1s+sihfTpeFZIWxBSMp0M4I5J9giE1MEiaiklbgf7vlhd4vkRliVcKWhXagm/wAkSp+1+w6dn8BDuULXkmbtUuVCSoKpI0gUOSaoSlG6dBDD3jfc18EJyzQHMJMSTDWnR5PxpiKRApcY8tAjnnnkXdAyJSSswXXQn8Gbu30fZs044Dhp+9a7C1p6snVA1NwSr7oqRpHCK6zOaepzfkQ9TSHgSxQxooZucXCn4TK5beRrs2rDavwJeP2zo/kav1QCOF17t+RVsktN0utjwLQbMMyKqjYpAwGSUc72+HjTMilCghLKMkuhFK5i0X0JhCLMQFqpctqNBEWtJ+J+0KIeTz7eAlWKL5E2pyPaMg6orkVTFwFfPc8D6CeF/olRlIvyKsQ3GsCHuTCKxTwJacmSC85Fq358CLkXHeuRd3ZP0KDikZt5tuVYhJ+SJcuISnsqa19ITFGUkKutR0c38Gd+B/RDyfozMWgu5n0mB02prB5YzUUjHdYXY8hJQxprMvUuc8PtQnJ3QtROP6ZOY6uoykrDzqn8f0OekfLJEm0WIR8Es+p8QJVPUHsQ5jyTk+pCX0r1X7F3cXQ/2R3GVVU7hV225yyWjS85Zk/pPVz/AHFSXvn1bEaRCyVF0GS9SDYgvqVUy31ZKwmJZKrLfe6qy6ixpDavF0OovIa05sezQ9DzSZA3Xf8AAZZQp5PUWlVdBFUlJCRMiQkuEKLmjNZjzhlWNWFUmqk+qVha4Vxq/oSK3rCJzjRPTyathOOMLIZebMk+X0SLcmLrQke6J+9Uvd79xYYdG1uRom+ioZSsfsqjJi7i4XCIDMWMh08iDx6rNcorXJofoUFZWby25A+RPoebeSTciG2i+08s9ob/AMGLjeghMrk2ktRcxJY3hbwfghbSM8loObbJUF/9rdZFSqTesm/Z0ZCd3BoXJGozPC1qR+Bgn2VyhdnMuf2M217v9M0S0Zn6HZXL5+LPUX5N+7q9tFkKUiYsiIFcyzFKrKSsFW7e2wpJTqkp9RfIizxNrTI6MSvMaXUSWIqsmSKVNFd+nmNUybFfezKzoM4NPxrudhBS/YLZqbObNyO7TZH/2Q==" />\n</svg>\n', "official/icc-logo.svg": '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 128" role="img" aria-label="Ionity Control Center wordmark">\n  <title>Ionity Control Center</title>\n  <desc>\xA9 2018-2026 Antwerp Designs | Ionity (Pty) Ltd. Policy 986 AED. TM2</desc>\n  <defs>\n    <linearGradient id="w" x1="0" y1="0" x2="1" y2="0">\n      <stop offset="0%" stop-color="#00C6FF"/><stop offset="100%" stop-color="#3366FF"/>\n    </linearGradient>\n  </defs>\n  <rect width="640" height="128" fill="#0D1B2A" rx="10"/>\n  <g transform="translate(24,20)">\n    <path d="M44 4 L80 24 L80 64 L44 84 L8 64 L8 24 Z" fill="none" stroke="url(#w)" stroke-width="5"/>\n    <circle cx="44" cy="44" r="12" fill="#00C6FF"/>\n  </g>\n  <text x="122" y="58" font-family="Chakra Petch, sans-serif" font-size="34" font-weight="700" fill="#FFFFFF">IONITY</text>\n  <text x="122" y="94" font-family="Chakra Petch, sans-serif" font-size="30" font-weight="600" fill="url(#w)">CONTROL CENTER</text>\n  <text x="470" y="76" font-family="JetBrains Mono, monospace" font-size="11" fill="#8FA3BC">AEDI \xB7 v1.0.0</text>\n</svg>\n', "official/ionity-ai-logo.svg": `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 100" fill="none" width="100%" height="100%">
@@ -27861,7 +33220,7 @@ function searchPublicRag(query, categoryFilter = "", limit = 20) {
 ` + (r.bullets || []).map((b) => `- ${b}`).join("\n")).join("\n\n");
   return {
     gateway: "https://index.ionity.co.za",
-    version: "1.3.0",
+    version: "1.4.0",
     query,
     count: top.length,
     total_corpus_entries: public_corpus_default.counts.total_rag_entries,
@@ -28058,16 +33417,43 @@ var worker_default = {
       ctx.waitUntil(logAndNotifyAccess(request, env, path, ""));
       return jsonResponse({
         gateway: "https://index.ionity.co.za/api/tree",
-        version: "1.3.0",
+        version: "1.4.0",
         folder_path_visual: public_corpus_default.folder_path_visual,
         tree: public_corpus_default.folder_tree
+      }, 200, 120);
+    }
+    if (path === "/api/security") {
+      const dom = (url.searchParams.get("domain") || "").toLowerCase();
+      ctx.waitUntil(logAndNotifyAccess(request, env, path, url.search.slice(1)));
+      const items = (public_corpus_default.security_directory || []).filter((s) => !dom || s.domain.toLowerCase().includes(dom));
+      return jsonResponse({
+        gateway: "https://index.ionity.co.za/api/security",
+        version: "1.4.0",
+        ip_governance: "Public capability & compliance posture only \u2014 proprietary source code, internal rulesets, and keys remain protected under Policy 986 AED & License AED 900.",
+        count: items.length,
+        systems: items
+      }, 200, 120);
+    }
+    if (path === "/api/gallery") {
+      const col = (url.searchParams.get("collection") || "").toLowerCase();
+      const q = (url.searchParams.get("q") || "").toLowerCase();
+      ctx.waitUntil(logAndNotifyAccess(request, env, path, url.search.slice(1)));
+      const items = (public_corpus_default.gallery_directory || []).filter(
+        (g) => (!col || g.collection.toLowerCase().includes(col)) && (!q || (g.title + " " + g.collection + " " + g.era + " " + g.source_label).toLowerCase().includes(q))
+      );
+      return jsonResponse({
+        gateway: "https://index.ionity.co.za/api/gallery",
+        version: "1.4.0",
+        total_images: items.length,
+        collections: [...new Set((public_corpus_default.gallery_directory || []).map((x) => x.collection))],
+        images: items
       }, 200, 120);
     }
     if (path === "/api/markets") {
       ctx.waitUntil(logAndNotifyAccess(request, env, path, ""));
       return jsonResponse({
         gateway: "https://index.ionity.co.za/api/markets",
-        version: "1.3.0",
+        version: "1.4.0",
         sectors_count: (public_corpus_default.markets_directory || []).length,
         corridors_count: (public_corpus_default.geographic_corridors || []).length,
         organizational_pillars: ["HARDWARE", "SOFTWARE", "MONITOR", "STARTUP", "INSTALLATIONS", "UPDATE REGULATIONS & SYSTEMS", "UPKEEP CONSISTENCY"],
@@ -28080,7 +33466,7 @@ var worker_default = {
       ctx.waitUntil(logAndNotifyAccess(request, env, path, ""));
       return jsonResponse({
         gateway: "https://index.ionity.co.za/api/licenses",
-        version: "1.3.0",
+        version: "1.4.0",
         count: (public_corpus_default.licenses_directory || []).length,
         primary_governance: "Policy 986 AED v7.3.1 (AEDPOL986M0149)",
         licenses: public_corpus_default.licenses_directory || []
@@ -28090,7 +33476,7 @@ var worker_default = {
       ctx.waitUntil(logAndNotifyAccess(request, env, path, ""));
       return jsonResponse({
         gateway: "https://index.ionity.co.za/api/relations",
-        version: "1.3.0",
+        version: "1.4.0",
         count: (public_corpus_default.uniform_relations || []).length,
         orb_cross_relations: public_corpus_default.orb_nodes.map((n) => ({ id: n.id, name: n.name, folder: n.folder, related_orbs: n.related_orbs })),
         flagship_relations: public_corpus_default.uniform_relations || []
@@ -28100,7 +33486,7 @@ var worker_default = {
       ctx.waitUntil(logAndNotifyAccess(request, env, path, ""));
       return jsonResponse({
         gateway: "https://index.ionity.co.za/api/sites",
-        version: "1.3.0",
+        version: "1.4.0",
         count: (public_corpus_default.sites_directory || []).length,
         sites: public_corpus_default.sites_directory || []
       }, 200, 120);
@@ -28109,7 +33495,7 @@ var worker_default = {
       ctx.waitUntil(logAndNotifyAccess(request, env, path, ""));
       return jsonResponse({
         gateway: "https://index.ionity.co.za/api/socials",
-        version: "1.3.0",
+        version: "1.4.0",
         count: (public_corpus_default.socials_directory || []).length,
         profiles: public_corpus_default.socials_directory || []
       }, 200, 120);
@@ -28119,7 +33505,7 @@ var worker_default = {
       const tmplNode = public_corpus_default.orb_nodes.find((b) => b.id === "templates");
       return jsonResponse({
         gateway: "https://index.ionity.co.za/api/assets",
-        version: "1.3.0",
+        version: "1.4.0",
         cdn_vault: "https://ionity-global-pty-ltd.github.io/ionity-assets/",
         official_logos: public_corpus_default.official_logos || [],
         bundled_svgs: Object.keys(SVG_ASSETS).map((fn) => `https://index.ionity.co.za/assets/${fn}`),
@@ -28136,7 +33522,7 @@ var worker_default = {
         (r) => (visibility === "all" || visibility === "public" && !r.private || visibility === "private" && r.private) && (!org || r.org.toLowerCase() === org) && (!lang || r.lang.toLowerCase() === lang) && (!q || (r.name + " " + r.desc + " " + r.org + " " + r.pillar + " " + r.license).toLowerCase().includes(q))
       );
       return jsonResponse({
-        version: "1.3.0",
+        version: "1.4.0",
         governance_note: "Public repositories include clickable GitHub URLs. Private repositories (private: true) have url: null and clickable: false under Policy 986 AED & License AED 900.",
         total_matching_repos: filtered.length,
         public_clickable_count: filtered.filter((r) => !r.private).length,
@@ -28158,12 +33544,14 @@ var worker_default = {
         openapi: "3.1.0",
         info: {
           title: "Ionity Global & Johan Wilhelm van Antwerp Public RAG & Uniform Ecosystem Index",
-          version: "1.3.0",
+          version: "1.4.0",
           description: "Zero-auth public RAG search, virtual folder structure, uniform relations, 13 industry markets, 12 official licenses, official logos/templates, 37 websites, 34 social profiles, and 415 GitHub repos."
         },
         servers: [{ url: "https://index.ionity.co.za" }],
         paths: {
           "/api/rag": { get: { operationId: "searchIonityPublicRag" } },
+          "/api/security": { get: { operationId: "listSecurityAndZeroTrustPortfolio" } },
+          "/api/gallery": { get: { operationId: "listAllTimeVisualGallery" } },
           "/api/tree": { get: { operationId: "getFolderStructureTree" } },
           "/api/markets": { get: { operationId: "listMarketsAndCorridors" } },
           "/api/licenses": { get: { operationId: "listAllOfficialLicenses" } },
@@ -28197,7 +33585,7 @@ var worker_default = {
       }
       return jsonResponse({
         gateway: "https://index.ionity.co.za",
-        version: "1.3.0",
+        version: "1.4.0",
         status: "ONLINE",
         counts: public_corpus_default.counts,
         total_events: totalEvents,

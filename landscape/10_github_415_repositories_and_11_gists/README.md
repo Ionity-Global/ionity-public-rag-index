@@ -1,11 +1,10 @@
 # GitHub Atlas (415 Repos & 11 Gists)
 
-> **Folder Path:** `/10_github_415_repositories_and_11_gists` · **Related Nodes:** `identity, sovereign_ai, hardware, software, governance` · **Governance:** Policy 986 AED v7.3.1
+> **Folder Path:** `/10_github_415_repositories_and_11_gists` · **Governance:** Policy 986 AED v7.3.1
 
 All 415 repositories across 5 GitHub namespaces (242 Public Clickable + 173 Private Non-Clickable Reference under Policy 986 AED) across 25 languages, plus all 11 GitHub Gists.
 
 ## AntwerpDesignsIonity (242 Repos)
-- **Primary Link:** https://github.com/AntwerpDesignsIonity
 - Namespace Summary: 242 Total (153 Public Clickable · 89 Private Non-Clickable).
 - 🔓 [PUBLIC] opencode (Rust · MIT / Public Open Reference · Policy 986 AED): https://github.com/AntwerpDesignsIonity/opencode — The open source coding agent.
 - 🔒 [PRIVATE — Link Disabled] Security-IONITY-Shield-Ionity-Global (Java · License AED 900 / AED 990 HARDLOCKED · Policy 986 AED) — Security — IONITY Shield v2.1 — Ionity Global (Pty) Ltd · AEDI. Sovereign Android Security, Triple-Wall DNS Firewall, DOME Guard Malware/Spyware/Stalkerware Scanner, Live Global Threat Definitions & Google OAuth2 Multi-Profile Suite. Policy 986 AED.
@@ -21,16 +20,8 @@ All 415 repositories across 5 GitHub namespaces (242 Public Clickable + 173 Priv
 - 🔒 [PRIVATE — Link Disabled] INOT (HTML · License AED 900 / AED 990 HARDLOCKED · Policy 986 AED) — INOT — Local Qwen4-35B-A3B (Strata CUDA 13) + OpenCode + AnythingLLM + Dual Raspberry Pi 5 (16 GB) MCP Memory Stack (Basic Memory & Dakera)
 - 🔒 [PRIVATE — Link Disabled] INOT-MCP3-FilerShield (Python · License AED 900 / AED 990 HARDLOCKED · Policy 986 AED) — IONITY MCP3 (FILER MCP — Host 4 / Local Node 3) — Encrypted Storage Filer, Sovereign Network Anti-Malware & Anti-Spyware DNS Threat-Shield, Ransomware Canaries & Live Device Security Monitor
 - 🔒 [PRIVATE — Link Disabled] INOT-MCP2-DeepMemory (Python · License AED 900 / AED 990 HARDLOCKED · Policy 986 AED) — IONITY MCP2 (inot-deepmemory) — Multi-tenant Temporal Vector, BM25 Hybrid & Entity Graph Deep Memory MCP Server (Dakera v0.12.3 Gateway)
-- 🔒 [PRIVATE — Link Disabled] INOT-MCP1-Memory (Python · License AED 900 / AED 990 HARDLOCKED · Policy 986 AED) — IONITY MCP1 (inot-memory) — Multi-tenant local & global Semantic Memory, ionity.md Knowledge Graph, Folder RAG, SSO/API-Key Auth & CLI/CI Installer (mcp-mem.ionity.co.za)
-- 🔒 [PRIVATE — Link Disabled] Ai-M-Artificial-Intelligence---Module- (Multi/Config · License AED 900 / AED 990 HARDLOCKED · Policy 986 AED) — Ai-M IONITY Global
-- 🔓 [PUBLIC] FANZi (C# · MIT / Public Open Reference · Policy 986 AED): https://github.com/AntwerpDesignsIonity/FANZi — Fan Control and Hardware Monitoring Program | Cross Platform | Windows, Linux , Mac, No Adds. Free | Simple layout , Low System Usage
-- 🔓 [PUBLIC] wordcraft (Rust · MIT / Public Open Reference · Policy 986 AED): https://github.com/AntwerpDesignsIonity/wordcraft — An open-source, clean-room reimplementation of Microsoft Word in pure Rust
-- 🔓 [PUBLIC] phoronix-test-suite (PHP · MIT / Public Open Reference · Policy 986 AED): https://github.com/AntwerpDesignsIonity/phoronix-test-suite — The Phoronix Test Suite open-source, cross-platform automated testing/benchmarking software.
-- 🔓 [PUBLIC] CompreFace (Java · MIT / Public Open Reference · Policy 986 AED): https://github.com/AntwerpDesignsIonity/CompreFace — Leading free and open-source face recognition system
-- **Sub-Nodes:** `🔓 opencode` · `🔒 Security-IONITY-Shield-Ionity-Global` · `🔒 IONITY-Notify` · `🔓 IONITY-ENVIROMENT-REPO-DEFUALT-1` · `🔒 sally-whatsapp-ai-onboarding`
 
 ## Ionity-Global-Pty-Ltd (67 Repos)
-- **Primary Link:** https://github.com/Ionity-Global-Pty-Ltd
 - Namespace Summary: 67 Total (31 Public Clickable · 36 Private Non-Clickable).
 - 🔓 [PUBLIC] ionity-assets (HTML · CC BY-NC-SA 4.0 · Policy 986 AED v7.3.1): https://github.com/Ionity-Global-Pty-Ltd/ionity-assets — Official Ionity Global (Pty) Ltd / AEDI public digital asset, brand kit, org avatars, license, CSS theme, metadata & 60-repo ecosystem hub — Policy 986 AED
 - 🔒 [PRIVATE — Link Disabled] FANZi-by-Ionity (C# · License AED 900 / AED 990 HARDLOCKED · Policy 986 AED) — FANZi by Ionity — Official PC Maintenance, AI Thermal Intelligence, Fan Control, NetLimiter & RGB Suite for Windows. Ionity Global (Pty) Ltd | All Rights Reserved | NOT OPEN SOURCE #OFFICAL
@@ -46,16 +37,8 @@ All 415 repositories across 5 GitHub namespaces (242 Public Clickable + 173 Priv
 - 🔓 [PUBLIC] ProGramerly (JavaScript · MIT / Public Open Reference · Policy 986 AED): https://github.com/Ionity-Global-Pty-Ltd/ProGramerly — Software Stack for Ai and Realted Software Dev - By Ionity Global (Pty) Ltd
 - 🔓 [PUBLIC] FANZi-IO-nity (HTML · MIT / Public Open Reference · Policy 986 AED): https://github.com/Ionity-Global-Pty-Ltd/FANZi-IO-nity — FANZi IO-nity — AI Thermal Intelligence, Smart Fan Control, RGB Lighting & System Health Monitoring for Windows. By Ionity Global (Pty) Ltd.
 - 🔒 [PRIVATE — Link Disabled] MM-Live-CLIENTSIDE (JavaScript · License AED 900 / AED 990 HARDLOCKED · Policy 986 AED) — MoJamind app live
-- 🔒 [PRIVATE — Link Disabled] ionity-audit-mcp-v4 (Python · License AED 900 / AED 990 HARDLOCKED · Policy 986 AED) — IONITY Audit MCP v4 - close-out: client-owned cloud, tenant move, AWS shutdown, governance (Policy 986 AED)
-- 🔓 [PUBLIC] ComfyUI (Python · MIT / Public Open Reference · Policy 986 AED): https://github.com/Ionity-Global-Pty-Ltd/ComfyUI — The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.
-- 🔓 [PUBLIC] IO-Man (HTML · MIT / Public Open Reference · Policy 986 AED): https://github.com/Ionity-Global-Pty-Ltd/IO-Man — Public Project Internal MEME
-- 🔓 [PUBLIC] WISP (JavaScript · MIT / Public Open Reference · Policy 986 AED): https://github.com/Ionity-Global-Pty-Ltd/WISP — WISP - Aura Wisp by Ionity: a glowing, colour-changeable aura around the active window and active screen. Windows, macOS, Linux. Tray app, installer + portable. Policy 986 AED
-- 🔒 [PRIVATE — Link Disabled] Iam (TypeScript · License AED 900 / AED 990 HARDLOCKED · Policy 986 AED) — Iam - the offline Bible with Scribe, an on-device AI companion. Voice, sketch, notes, Daily Text. Android (Expo/React Native). Ionity Global (Pty) Ltd - Policy 986 AED
-- 🔓 [PUBLIC] IO-Combat (HTML · MIT / Public Open Reference · Policy 986 AED): https://github.com/Ionity-Global-Pty-Ltd/IO-Combat — IO-COMBAT - original Ionity 2D arcade fighter in one HTML file. Play at ionity.fun/combat. Policy 986 AED - AED 900
-- **Sub-Nodes:** `🔓 ionity-assets` · `🔒 FANZi-by-Ionity` · `🔒 MEMORY-MCP-1` · `🔓 Book-of-Code` · `🔒 ionity-view-mobile`
 
 ## Antwerp-Ecosystem-Designs-Ionity (53 Repos)
-- **Primary Link:** https://github.com/Antwerp-Ecosystem-Designs-Ionity
 - Namespace Summary: 53 Total (29 Public Clickable · 24 Private Non-Clickable).
 - 🔓 [PUBLIC] CompreFace (Java · MIT / Public Open Reference · Policy 986 AED): https://github.com/Antwerp-Ecosystem-Designs-Ionity/CompreFace — Leading free and open-source face recognition system
 - 🔓 [PUBLIC] ASSETS-IONITY-2026- (HTML · CC BY-NC-SA 4.0 · Policy 986 AED v7.3.1): https://github.com/Antwerp-Ecosystem-Designs-Ionity/ASSETS-IONITY-2026- — Ionity Global Pty Ltd asset repository
@@ -71,16 +54,8 @@ All 415 repositories across 5 GitHub namespaces (242 Public Clickable + 173 Priv
 - 🔓 [PUBLIC] Meta-Data-AEDI (HTML · CC BY-NC-SA 4.0 · Policy 986 AED v7.3.1): https://github.com/Antwerp-Ecosystem-Designs-Ionity/Meta-Data-AEDI — AEDI - Meta-data + Ionity | JWVA
 - 🔓 [PUBLIC] Hellion-site (HTML · MIT / Public Open Reference · Policy 986 AED): https://github.com/Antwerp-Ecosystem-Designs-Ionity/Hellion-site — Hellion website
 - 🔒 [PRIVATE — Link Disabled] EDC-site (CSS · License AED 900 / AED 990 HARDLOCKED · Policy 986 AED) — EDC South Africa Website
-- 🔒 [PRIVATE — Link Disabled] Anti-Gravity-Only--RPO (HTML · License AED 900 / AED 990 HARDLOCKED · Policy 986 AED) — Private Antwerp-Ecosystem-Designs-Ionity engineering repository (source restricted under Policy 986 AED & License AED 900).
-- 🔒 [PRIVATE — Link Disabled] vlr-holdings-portfol (TypeScript · License AED 900 / AED 990 HARDLOCKED · Policy 986 AED) — Private Antwerp-Ecosystem-Designs-Ionity engineering repository (source restricted under Policy 986 AED & License AED 900).
-- 🔒 [PRIVATE — Link Disabled] Ionify (Rust · License AED 900 / AED 990 HARDLOCKED · Policy 986 AED) — Ionify — WiFi-based AIoT sensing platform by Ionity Global (Pty) Ltd
-- 🔒 [PRIVATE — Link Disabled] ionity-Network-Manager (JavaScript · License AED 900 / AED 990 HARDLOCKED · Policy 986 AED) — iNm — ionity Network Manager | Tauri v2 + React + Rust | Wi-Fi, Ethernet, BLE, AI Cluster
-- 🔓 [PUBLIC] RuView (Rust · MIT / Public Open Reference · Policy 986 AED): https://github.com/Antwerp-Ecosystem-Designs-Ionity/RuView — π RuView: WiFi DensePose turns commodity WiFi signals into real-time human pose estimation, vital sign monitoring, and presence detection — all without a single pixel of video.
-- 🔓 [PUBLIC] gemini-cli- (TypeScript · MIT / Public Open Reference · Policy 986 AED): https://github.com/Antwerp-Ecosystem-Designs-Ionity/gemini-cli- — An open-source AI agent that brings the power of Gemini directly into your terminal.
-- **Sub-Nodes:** `🔓 CompreFace` · `🔓 ASSETS-IONITY-2026-` · `🔓 AEDi-Sight--RuView-` · `🔓 RuVector` · `🔓 AEDI-CSI--RuView-`
 
 ## Ionity-Global (51 Repos)
-- **Primary Link:** https://github.com/Ionity-Global
 - Namespace Summary: 51 Total (29 Public Clickable · 22 Private Non-Clickable).
 - 🔓 [PUBLIC] opencode (Rust · MIT / Public Open Reference · Policy 986 AED): https://github.com/Ionity-Global/opencode — The open source coding agent.
 - 🔓 [PUBLIC] ionity-assets-ionity-global-jwva (JavaScript · CC BY-NC-SA 4.0 · Policy 986 AED v7.3.1): https://github.com/Ionity-Global/ionity-assets-ionity-global-jwva — Ionity Assets | Digital Assets ionity Global
@@ -96,22 +71,13 @@ All 415 repositories across 5 GitHub namespaces (242 Public Clickable + 173 Priv
 - 🔒 [PRIVATE — Link Disabled] dome-guard (PowerShell · License AED 900 / AED 990 HARDLOCKED · Policy 986 AED) — DOME Guard by Ionity - Windows device security: AV/NGAV/EPP, EDR/XDR, network, hardening, identity. Autopilot + Firebase login.
 - 🔓 [PUBLIC] ASSETS-IONITY-2026- (HTML · CC BY-NC-SA 4.0 · Policy 986 AED v7.3.1): https://github.com/Ionity-Global/ASSETS-IONITY-2026- — Ionity Global / AEDI official asset repository 2026 - logos, brand marks, stickers, media kit, design tokens, machine-readable catalogue. Policy 986 AED.
 - 🔓 [PUBLIC] hh-wra-demo (HTML · MIT / Public Open Reference · Policy 986 AED): https://github.com/Ionity-Global/hh-wra-demo — HH-WRA demo - Ionity Global
-- 🔓 [PUBLIC] IonityPartyHalo (Multi/Config · MIT / Public Open Reference · Policy 986 AED): https://github.com/Ionity-Global/IonityPartyHalo — Ionity Party Halo - a glowing compass ring of your party for WoW: Forever. Living wisps, low-HP pulse, Halo Lens pings, Hardcore Will.
-- 🔓 [PUBLIC] the-valley-releases (C# · MIT / Public Open Reference · Policy 986 AED): https://github.com/Ionity-Global/the-valley-releases — The Valley (UE5 MMORPG by Ionity) - release channel: latest.json, patch manifests, auto-updater sources and release CI. Policy 986 AED.
-- 🔒 [PRIVATE — Link Disabled] ionity-local-ai (JavaScript · License AED 900 / AED 990 HARDLOCKED · Policy 986 AED) — IONITY Local AI - offline chat, markdown memory, RAG, vision and image generation on Ollama + ComfyUI. CLI + web UI. Policy 986 AED.
-- 🔓 [PUBLIC] ionity-bench (PHP · MIT / Public Open Reference · Policy 986 AED): https://github.com/Ionity-Global/ionity-bench — Ionity Bench - the Ionity Global benchmarking platform for edge, IoT, AI and server hardware. Built on the Phoronix Test Suite backend (GPL-3.0).
-- 🔒 [PRIVATE — Link Disabled] pathfinder (JavaScript · License AED 900 / AED 990 HARDLOCKED · Policy 986 AED) — PATHFINDER by Ionity - consent-based workforce location safety & presence (Firebase). Policy 986 AED.
-- 🔓 [PUBLIC] pathfinder-android (Multi/Config · MIT / Public Open Reference · Policy 986 AED): https://github.com/Ionity-Global/pathfinder-android — Pathfinder by Ionity - Android app downloads (background check-ins). Source: Ionity-Global/pathfinder (private). Policy 986 AED.
-- **Sub-Nodes:** `🔓 opencode` · `🔓 ionity-assets-ionity-global-jwva` · `🔒 jumbe-mail` · `🔓 DATA-JWVA` · `🔓 ionity-move-gauteng`
 
 ## Shout-It-Now-South-Africa (2 Repos)
 - Namespace Summary: 2 Total (0 Public Clickable · 2 Private Non-Clickable).
 - 🔒 [PRIVATE — Link Disabled] shout-chomi-blueprint (Multi/Config · License AED 900 / AED 990 HARDLOCKED · Policy 986 AED) — Shout It Now - Chomi (BotPress Cloud) blueprint, backup manifests and migration kit. Ionity (Pty) Ltd - Policy 986 AED - CONFIDENTIAL
 - 🔒 [PRIVATE — Link Disabled] MM-Live-CLIENTSIDE (JavaScript · License AED 900 / AED 990 HARDLOCKED · Policy 986 AED) — MoJamind app live (copy of AntwerpDesignsIonity/MM-Live-CLIENTSIDE @ main)
-- **Sub-Nodes:** `🔒 shout-chomi-blueprint` · `🔒 MM-Live-CLIENTSIDE`
 
 ## GitHub Gists (11 Total: 7 Public + 4 Secret)
-- **Primary Link:** https://gist.github.com/AntwerpDesignsIonity
 - 🔓 [PUBLIC GIST] UUID-IONITY_GLOBAl (gistfile1.txt): https://gist.github.com/AntwerpDesignsIonity/a34fb9851d5e4aa27677c92425052d00
 - 🔓 [PUBLIC GIST] ai (ai, ig, jwva): https://gist.github.com/AntwerpDesignsIonity/9b1b53e0d36d0921f229529116206584
 - 🔓 [PUBLIC GIST] gistfile1.txt (gistfile1.txt, gistfile2.txt): https://gist.github.com/AntwerpDesignsIonity/320309435d2a0f2e607096907d6257a7
@@ -123,4 +89,3 @@ All 415 repositories across 5 GitHub namespaces (242 Public Clickable + 173 Priv
 - 🔒 [SECRET GIST — Non-Clickable] Fix Raspberry Pi Laggy mouse |  Free (gistfile1.txt)
 - 🔒 [SECRET GIST — Non-Clickable] BRICKS (AEDI-HOUSE-PILLAR-BRICK-1A)
 - 🔒 [SECRET GIST — Non-Clickable] First Segment : (ados-brick1A)
-- **Sub-Nodes:** `UUID-IONITY_GLOBAl` · `ai` · `gistfile1.txt` · `gistfile1.txt` · `Linux Bash install Powers he`
