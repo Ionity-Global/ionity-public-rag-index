@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 600" width="1120" height="600">
+
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07080D"/>
+      <stop offset="55%" stop-color="#0B101B"/>
+      <stop offset="100%" stop-color="#07080D"/>
+    </linearGradient>
+    <linearGradient id="cyanBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00D2FF" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#1656A2" stop-opacity="0.34"/>
+    </linearGradient>
+    <linearGradient id="goldGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF9500" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#1656A2" stop-opacity="0.16"/>
+    </linearGradient>
+    <pattern id="davinciGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1656A2" stroke-width="0.6" stroke-opacity="0.22"/>
+    </pattern>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00D2FF"/>
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FF9500"/>
+    </marker>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .title { font-family: 'Chakra Petch', 'Segoe UI', sans-serif; font-weight: 700; fill: #EEF2FB; letter-spacing: 0.8px; }
+      .subtitle { font-family: 'Inter', 'Segoe UI', sans-serif; font-weight: 400; fill: #9FB2D4; }
+      .mono { font-family: 'JetBrains Mono', 'Consolas', monospace; fill: #00D2FF; }
+      .goldMono { font-family: 'JetBrains Mono', 'Consolas', monospace; fill: #FF9500; }
+      .label { font-family: 'Inter', 'Segoe UI', sans-serif; font-weight: 600; fill: #EEF2FB; }
+      .small { font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 12px; fill: #B8C7E0; }
+      .codex { font-family: 'Georgia', serif; font-style: italic; fill: #FF9500; opacity: 0.88; }
+    </style>
+  </defs>
+
+  <rect width="1120" height="600" fill="url(#bgGrad)" rx="16"/>
+  <rect width="1120" height="600" fill="url(#davinciGrid)" rx="16"/>
+  <!-- Da Vinci Vitruvian construction geometry -->
+  <circle cx="560" cy="320" r="258.0" fill="none" stroke="#FF9500" stroke-opacity="0.11" stroke-dasharray="6 6"/>
+  <circle cx="560" cy="320" r="159.4" fill="none" stroke="#00D2FF" stroke-opacity="0.09" stroke-dasharray="3 5"/>
+  <rect x="14" y="14" width="1092" height="572" rx="12" fill="none" stroke="#1656A2" stroke-opacity="0.65" stroke-width="1.2"/>
+  <rect x="20" y="20" width="1080" height="560" rx="9" fill="none" stroke="#FF9500" stroke-opacity="0.22" stroke-width="0.7"/>
+  <!-- Header Banner -->
+  <text x="42" y="50" class="goldMono" font-size="12">PLATE III-B · IONITY GLOBAL // AEDi ARCHITECTURE CODEX</text>
+  <text x="42" y="78" class="title" font-size="22">Fast-Weight Capacity Saturation vs. Sovereign Vault Fidelity</text>
+  <text x="42" y="100" class="subtitle" font-size="13">Empirical earliest-memory recall cosine similarity as stored associations N exceed fast-weight rank d = 16</text>
+  <text x="1078" y="50" text-anchor="end" class="codex" font-size="13">Proportio Divina · φ = 1.618 · www.ionity.co.za</text>
+  <line x1="42" y1="114" x2="1078" y2="114" stroke="#1656A2" stroke-opacity="0.55" stroke-width="1"/>
+
+  <rect x="85" y="145" width="650" height="385" rx="12" fill="#0B101B" stroke="#1656A2" stroke-width="1.4"/>
+  <line x1="150" y1="480.0" x2="700" y2="480.0" stroke="#1656A2" stroke-opacity="0.3" stroke-dasharray="4 4"/>
+  <text x="140" y="484.0" text-anchor="end" class="mono" font-size="10.5">0.0</text>
+  <line x1="150" y1="422.0" x2="700" y2="422.0" stroke="#1656A2" stroke-opacity="0.3" stroke-dasharray="4 4"/>
+  <text x="140" y="426.0" text-anchor="end" class="mono" font-size="10.5">0.2</text>
+  <line x1="150" y1="364.0" x2="700" y2="364.0" stroke="#1656A2" stroke-opacity="0.3" stroke-dasharray="4 4"/>
+  <text x="140" y="368.0" text-anchor="end" class="mono" font-size="10.5">0.4</text>
+  <line x1="150" y1="306.0" x2="700" y2="306.0" stroke="#1656A2" stroke-opacity="0.3" stroke-dasharray="4 4"/>
+  <text x="140" y="310.0" text-anchor="end" class="mono" font-size="10.5">0.6</text>
+  <line x1="150" y1="248.0" x2="700" y2="248.0" stroke="#1656A2" stroke-opacity="0.3" stroke-dasharray="4 4"/>
+  <text x="140" y="252.0" text-anchor="end" class="mono" font-size="10.5">0.8</text>
+  <line x1="150" y1="190.0" x2="700" y2="190.0" stroke="#1656A2" stroke-opacity="0.3" stroke-dasharray="4 4"/>
+  <text x="140" y="194.0" text-anchor="end" class="mono" font-size="10.5">1.0</text>
+  <line x1="326.0" y1="180" x2="326.0" y2="480" stroke="#FF9500" stroke-width="1.6" stroke-dasharray="6 4"/>
+  <text x="334.0" y="197" class="goldMono" font-size="10.5">Rank Limit (N = d = 16)</text>
+  <line x1="150" y1="190.0" x2="700" y2="190.0" stroke="#00D2FF" stroke-width="2.6"/>
+  <text x="692" y="180.0" text-anchor="end" class="mono" font-size="11">fusion.vault + .ionity.ai (1.000 Lossless Exact)</text>
+  <polyline points="172.0,211.4 194.0,197.9 238.0,244.3 282.0,284.3 326.0,290.6 370.0,397.1 414.0,428.2 502.0,447.0 590.0,462.8 678.0,453.1" fill="none" stroke="#FF9500" stroke-width="2.8"/>
+  <circle cx="172.0" cy="211.4" r="5" fill="#FF9500"/>
+  <text x="172.0" y="500" text-anchor="middle" class="small" font-size="10">2</text>
+  <circle cx="194.0" cy="197.9" r="5" fill="#FF9500"/>
+  <text x="194.0" y="500" text-anchor="middle" class="small" font-size="10">4</text>
+  <circle cx="238.0" cy="244.3" r="5" fill="#FF9500"/>
+  <text x="238.0" y="500" text-anchor="middle" class="small" font-size="10">8</text>
+  <circle cx="282.0" cy="284.3" r="5" fill="#FF9500"/>
+  <text x="282.0" y="500" text-anchor="middle" class="small" font-size="10">12</text>
+  <circle cx="326.0" cy="290.6" r="5" fill="#FF9500"/>
+  <text x="326.0" y="500" text-anchor="middle" class="small" font-size="10">16</text>
+  <circle cx="370.0" cy="397.1" r="5" fill="#FF9500"/>
+  <text x="370.0" y="500" text-anchor="middle" class="small" font-size="10">20</text>
+  <circle cx="414.0" cy="428.2" r="5" fill="#FF9500"/>
+  <text x="414.0" y="500" text-anchor="middle" class="small" font-size="10">24</text>
+  <circle cx="502.0" cy="447.0" r="5" fill="#FF9500"/>
+  <text x="502.0" y="500" text-anchor="middle" class="small" font-size="10">32</text>
+  <circle cx="590.0" cy="462.8" r="5" fill="#FF9500"/>
+  <text x="590.0" y="500" text-anchor="middle" class="small" font-size="10">40</text>
+  <circle cx="678.0" cy="453.1" r="5" fill="#FF9500"/>
+  <text x="678.0" y="500" text-anchor="middle" class="small" font-size="10">48</text>
+  <text x="425.0" y="520" text-anchor="middle" class="label" font-size="12">Number of Sequential Associative Writes (N)</text>
+  <rect x="760" y="145" width="315" height="385" rx="12" fill="#0B101B" stroke="#FF9500" stroke-opacity="0.6"/>
+  <text x="780" y="177" class="title" font-size="15">Key Mathematical Insight</text>
+  <text x="780" y="211" class="goldMono" font-size="11">N &lt;= 4 (Sparse) · Cosine = 0.973</text>
+  <text x="780" y="231" class="small" font-size="11.5">Near-orthogonal keys; minimal cross-talk.</text>
+  <text x="780" y="289" class="goldMono" font-size="11">N = 16 (Rank Cap) · Cosine = 0.653</text>
+  <text x="780" y="309" class="small" font-size="11.5">Subspace basis fully saturated.</text>
+  <text x="780" y="367" class="goldMono" font-size="11">N = 32 (Overload) · Cosine = 0.114</text>
+  <text x="780" y="387" class="small" font-size="11.5">Old facts overwritten by ΔW_f decay &amp; inte</text>
+  <text x="780" y="403" class="small" font-size="11.5">rference.</text>
+  <text x="780" y="445" class="goldMono" font-size="11">Ionity Hybrid Fix · Lossless + Adaptive</text>
+  <text x="780" y="465" class="small" font-size="11.5">Keep facts in AES-256-GCM vault; adapt ran</text>
+  <text x="780" y="481" class="small" font-size="11.5">k weights online!</text>
+
+  <line x1="42" y1="554" x2="1078" y2="554" stroke="#1656A2" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="42" y="574" class="small">Computed via NumPy delta-rule Test-Time Training simulation (d=16, lr=0.70, decay=0.03)</text>
+  <text x="1078" y="574" text-anchor="end" class="mono" font-size="11">IONITY SOVEREIGN INTELLIGENCE · CLEAN-ROOM SPEC</text>
+</svg>

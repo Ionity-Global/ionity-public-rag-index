@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 640" width="1120" height="640">
+
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07080D"/>
+      <stop offset="55%" stop-color="#0B101B"/>
+      <stop offset="100%" stop-color="#07080D"/>
+    </linearGradient>
+    <linearGradient id="cyanBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00D2FF" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#1656A2" stop-opacity="0.34"/>
+    </linearGradient>
+    <linearGradient id="goldGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF9500" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#1656A2" stop-opacity="0.16"/>
+    </linearGradient>
+    <pattern id="davinciGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1656A2" stroke-width="0.6" stroke-opacity="0.22"/>
+    </pattern>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00D2FF"/>
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FF9500"/>
+    </marker>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .title { font-family: 'Chakra Petch', 'Segoe UI', sans-serif; font-weight: 700; fill: #EEF2FB; letter-spacing: 0.8px; }
+      .subtitle { font-family: 'Inter', 'Segoe UI', sans-serif; font-weight: 400; fill: #9FB2D4; }
+      .mono { font-family: 'JetBrains Mono', 'Consolas', monospace; fill: #00D2FF; }
+      .goldMono { font-family: 'JetBrains Mono', 'Consolas', monospace; fill: #FF9500; }
+      .label { font-family: 'Inter', 'Segoe UI', sans-serif; font-weight: 600; fill: #EEF2FB; }
+      .small { font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 12px; fill: #B8C7E0; }
+      .codex { font-family: 'Georgia', serif; font-style: italic; fill: #FF9500; opacity: 0.88; }
+    </style>
+  </defs>
+
+  <rect width="1120" height="640" fill="url(#bgGrad)" rx="16"/>
+  <rect width="1120" height="640" fill="url(#davinciGrid)" rx="16"/>
+  <!-- Da Vinci Vitruvian construction geometry -->
+  <circle cx="560" cy="340" r="275.2" fill="none" stroke="#FF9500" stroke-opacity="0.11" stroke-dasharray="6 6"/>
+  <circle cx="560" cy="340" r="170.1" fill="none" stroke="#00D2FF" stroke-opacity="0.09" stroke-dasharray="3 5"/>
+  <rect x="14" y="14" width="1092" height="612" rx="12" fill="none" stroke="#1656A2" stroke-opacity="0.65" stroke-width="1.2"/>
+  <rect x="20" y="20" width="1080" height="600" rx="9" fill="none" stroke="#FF9500" stroke-opacity="0.22" stroke-width="0.7"/>
+  <!-- Header Banner -->
+  <text x="42" y="50" class="goldMono" font-size="12">PLATE IV-B · IONITY GLOBAL // AEDi ARCHITECTURE CODEX</text>
+  <text x="42" y="78" class="title" font-size="22">Ionity 8-Layer Sovereign Memory Strata &amp; Trust Boundaries</text>
+  <text x="42" y="100" class="subtitle" font-size="13">Architectural separation across ephemeral Working Memory, plaintext .ionity.ai chains, encrypted fusion.vault, and ML state</text>
+  <text x="1078" y="50" text-anchor="end" class="codex" font-size="13">Proportio Divina · φ = 1.618 · www.ionity.co.za</text>
+  <line x1="42" y1="114" x2="1078" y2="114" stroke="#1656A2" stroke-opacity="0.55" stroke-width="1"/>
+
+  <rect x="46" y="132" width="1028" height="46" rx="8" fill="#0B101B" stroke="#00D2FF" stroke-opacity="0.65" stroke-width="1.3"/>
+  <text x="64" y="160" class="title" font-size="13.5" fill="#00D2FF">L1 · WORKING MEMORY</text>
+  <text x="275" y="160" class="mono" font-size="11.5">Stateless Prompt Context Window</text>
+  <text x="565" y="160" class="small" font-size="11.5">Assembles [Vault] + [N] + [I] per turn · Ephemeral RAM only</text>
+  <rect x="928" y="143" width="132" height="24" rx="12" fill="#00D2FF" fill-opacity="0.15" stroke="#00D2FF" stroke-opacity="0.5"/>
+  <text x="994" y="159" text-anchor="middle" class="mono" font-size="9.5" fill="#00D2FF">EPHEMERAL</text>
+  <rect x="46" y="186" width="1028" height="46" rx="8" fill="#0B101B" stroke="#FF9500" stroke-opacity="0.65" stroke-width="1.3"/>
+  <text x="64" y="214" class="title" font-size="13.5" fill="#FF9500">L2 · EPISODIC / AUDIT</text>
+  <text x="275" y="214" class="mono" font-size="11.5">.ionity.ai (Per Workspace Folder)</text>
+  <text x="565" y="214" class="small" font-size="11.5">HTML5 + JSON · 16 Entry Kinds · Append-Only SHA-256 Chain [N]</text>
+  <rect x="928" y="197" width="132" height="24" rx="12" fill="#FF9500" fill-opacity="0.15" stroke="#FF9500" stroke-opacity="0.5"/>
+  <text x="994" y="213" text-anchor="middle" class="mono" font-size="9.5" fill="#FF9500">TAMPER-EVIDENT</text>
+  <rect x="46" y="240" width="1028" height="46" rx="8" fill="#0B101B" stroke="#00D2FF" stroke-opacity="0.65" stroke-width="1.3"/>
+  <text x="64" y="268" class="title" font-size="13.5" fill="#00D2FF">L3 · SEMANTIC CHUNKS</text>
+  <text x="275" y="268" class="mono" font-size="11.5">fusion.vault (Chunks + Vectors)</text>
+  <text x="565" y="268" class="small" font-size="11.5">Workspace files chunked &amp; embedded (LSI/Ollama) · Skips .ionity.ai</text>
+  <rect x="928" y="251" width="132" height="24" rx="12" fill="#00D2FF" fill-opacity="0.15" stroke="#00D2FF" stroke-opacity="0.5"/>
+  <text x="994" y="267" text-anchor="middle" class="mono" font-size="9.5" fill="#00D2FF">AES-256-GCM</text>
+  <rect x="46" y="294" width="1028" height="46" rx="8" fill="#0B101B" stroke="#00D2FF" stroke-opacity="0.65" stroke-width="1.3"/>
+  <text x="64" y="322" class="title" font-size="13.5" fill="#00D2FF">L4 · DURABLE MEMORY</text>
+  <text x="275" y="322" class="mono" font-size="11.5">fusion.vault (Curated Memories)</text>
+  <text x="565" y="322" class="small" font-size="11.5">Facts, decisions, preferences, file links &amp; cross-memory graph edges</text>
+  <rect x="928" y="305" width="132" height="24" rx="12" fill="#00D2FF" fill-opacity="0.15" stroke="#00D2FF" stroke-opacity="0.5"/>
+  <text x="994" y="321" text-anchor="middle" class="mono" font-size="9.5" fill="#00D2FF">AES-256-GCM</text>
+  <rect x="46" y="348" width="1028" height="46" rx="8" fill="#0B101B" stroke="#FF9500" stroke-opacity="0.65" stroke-width="1.3"/>
+  <text x="64" y="376" class="title" font-size="13.5" fill="#FF9500">L5 · LEARNING MEMORY</text>
+  <text x="275" y="376" class="mono" font-size="11.5">Vault ML + ml/{dataset,model,preferences}</text>
+  <text x="565" y="376" class="small" font-size="11.5">PII-redacted Helpful/Not-Helpful tuning + 'AEDi learning profile'</text>
+  <rect x="928" y="359" width="132" height="24" rx="12" fill="#FF9500" fill-opacity="0.15" stroke="#FF9500" stroke-opacity="0.5"/>
+  <text x="994" y="375" text-anchor="middle" class="mono" font-size="9.5" fill="#FF9500">ONLINE ADAPTIVE</text>
+  <rect x="46" y="402" width="1028" height="46" rx="8" fill="#0B101B" stroke="#00D2FF" stroke-opacity="0.65" stroke-width="1.3"/>
+  <text x="64" y="430" class="title" font-size="13.5" fill="#00D2FF">L6 · PROCEDURAL SKILLS</text>
+  <text x="275" y="430" class="mono" font-size="11.5">SKILL.md + Sub-Agent Contracts</text>
+  <text x="565" y="430" class="small" font-size="11.5">Deterministic domain workflows &amp; tool invocation playbooks</text>
+  <rect x="928" y="413" width="132" height="24" rx="12" fill="#00D2FF" fill-opacity="0.15" stroke="#00D2FF" stroke-opacity="0.5"/>
+  <text x="994" y="429" text-anchor="middle" class="mono" font-size="9.5" fill="#00D2FF">DECLARATIVE</text>
+  <rect x="46" y="456" width="1028" height="46" rx="8" fill="#0B101B" stroke="#FF9500" stroke-opacity="0.65" stroke-width="1.3"/>
+  <text x="64" y="484" class="title" font-size="13.5" fill="#FF9500">L7 · EXTERNAL TRUTH</text>
+  <text x="275" y="484" class="mono" font-size="11.5">Ionity Index Snapshot + /api/rag</text>
+  <text x="565" y="484" class="small" font-size="11.5">Official corporate, hardware, asset &amp; Policy 986 AED facts [I]</text>
+  <rect x="928" y="467" width="132" height="24" rx="12" fill="#FF9500" fill-opacity="0.15" stroke="#FF9500" stroke-opacity="0.5"/>
+  <text x="994" y="483" text-anchor="middle" class="mono" font-size="9.5" fill="#FF9500">SIGNED ATTRIBUTION</text>
+  <rect x="46" y="510" width="1028" height="46" rx="8" fill="#0B101B" stroke="#00D2FF" stroke-opacity="0.65" stroke-width="1.3"/>
+  <text x="64" y="538" class="title" font-size="13.5" fill="#00D2FF">L8 · PROVENANCE &amp; PORT</text>
+  <text x="275" y="538" class="mono" font-size="11.5">SHA-256 Integrity + .ionityvault</text>
+  <text x="565" y="538" class="small" font-size="11.5">Recomputes all digests · Exports cognition without provider secrets</text>
+  <rect x="928" y="521" width="132" height="24" rx="12" fill="#00D2FF" fill-opacity="0.15" stroke="#00D2FF" stroke-opacity="0.5"/>
+  <text x="994" y="537" text-anchor="middle" class="mono" font-size="9.5" fill="#00D2FF">ZERO-SECRET EXPORT</text>
+
+  <line x1="42" y1="594" x2="1078" y2="594" stroke="#1656A2" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="42" y="614" class="small">Secrets Compartment Isolation: Provider API keys &amp; sessions never enter .ionity.ai, ml/dataset.jsonl, or .ionityvault</text>
+  <text x="1078" y="614" text-anchor="end" class="mono" font-size="11">IONITY SOVEREIGN INTELLIGENCE · CLEAN-ROOM SPEC</text>
+</svg>

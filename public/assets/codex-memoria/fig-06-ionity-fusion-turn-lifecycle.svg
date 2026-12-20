@@ -50,14 +50,14 @@
   <rect x="20" y="20" width="1080" height="610" rx="9" fill="none" stroke="#FF9500" stroke-opacity="0.22" stroke-width="0.7"/>
   <!-- Header Banner -->
   <text x="42" y="50" class="goldMono" font-size="12">PLATE IV-A · IONITY GLOBAL // AEDi ARCHITECTURE CODEX</text>
-  <text x="42" y="78" class="title" font-size="22">Ionity Sovereign Memory — 7-Step Turn Context & Online Learning Loop</text>
+  <text x="42" y="78" class="title" font-size="22">Ionity Sovereign Memory — 7-Step Turn Context &amp; Online Learning Loop</text>
   <text x="42" y="100" class="subtitle" font-size="13">Episodic .ionity.ai [N] + Encrypted fusion.vault (AES-256-GCM) + Official Ionity Index [I] + Real-Time Preference Tuning</text>
   <text x="1078" y="50" text-anchor="end" class="codex" font-size="13">Proportio Divina · φ = 1.618 · www.ionity.co.za</text>
   <line x1="42" y1="114" x2="1078" y2="114" stroke="#1656A2" stroke-opacity="0.55" stroke-width="1"/>
 
   <rect x="44" y="140" width="318" height="104" rx="10" fill="#0B101B" stroke="#00D2FF" stroke-width="1.6"/>
   <text x="62" y="168" class="title" font-size="14.5">1. fusion.vault (AES-256-GCM)</text>
-  <text x="62" y="192" class="mono" font-size="10.5" fill="#00D2FF">Argon2id Derived Key · Durable & Semantic</text>
+  <text x="62" y="192" class="mono" font-size="10.5" fill="#00D2FF">Argon2id Derived Key · Durable &amp; Semantic</text>
   <text x="62" y="216" class="small" font-size="11.5">Hybrid 62% Vector + 38% Keyword + Boosts</text>
   <path d="M 362 192 C 405 192, 405 312, 446 312" fill="none" stroke="#00D2FF" stroke-width="1.8" marker-end="url(#arrowCyan)"/>
   <rect x="44" y="270" width="318" height="104" rx="10" fill="#0B101B" stroke="#FF9500" stroke-width="1.6"/>
@@ -67,7 +67,7 @@
   <path d="M 362 322 C 405 322, 405 312, 446 312" fill="none" stroke="#FF9500" stroke-width="1.8" marker-end="url(#arrowCyan)"/>
   <rect x="44" y="400" width="318" height="104" rx="10" fill="#0B101B" stroke="#00D2FF" stroke-width="1.6"/>
   <text x="62" y="428" class="title" font-size="14.5">3. Ionity Index Snapshot [I]</text>
-  <text x="62" y="452" class="mono" font-size="10.5" fill="#00D2FF">Official Ecosystem & Policy 986 AED Facts</text>
+  <text x="62" y="452" class="mono" font-size="10.5" fill="#00D2FF">Official Ecosystem &amp; Policy 986 AED Facts</text>
   <text x="62" y="476" class="small" font-size="11.5">Live /api/rag + signed attribution</text>
   <path d="M 362 452 C 405 452, 405 312, 446 312" fill="none" stroke="#00D2FF" stroke-width="1.8" marker-end="url(#arrowCyan)"/>
   <rect x="452" y="205" width="256" height="220" rx="14" fill="url(#cyanBlue)" stroke="#00D2FF" stroke-width="2.2"/>
@@ -81,7 +81,7 @@
   <text x="580" y="394" text-anchor="middle" class="small" font-size="10">Zero model weight mutation</text>
   <path d="M 708 312 C 748 312, 748 192, 786 192" fill="none" stroke="#00D2FF" stroke-width="1.8" marker-end="url(#arrowGold)"/>
   <rect x="792" y="140" width="284" height="104" rx="10" fill="#0B101B" stroke="#00D2FF" stroke-width="1.6"/>
-  <text x="810" y="168" class="title" font-size="14">5. Vault Chat & Memory Commit</text>
+  <text x="810" y="168" class="title" font-size="14">5. Vault Chat &amp; Memory Commit</text>
   <text x="810" y="192" class="goldMono" font-size="10">Encrypted session + citations persisted</text>
   <text x="810" y="216" class="small" font-size="11">AES-256-GCM authenticated write</text>
   <path d="M 708 312 C 748 312, 748 322, 786 322" fill="none" stroke="#FF9500" stroke-width="1.8" marker-end="url(#arrowGold)"/>
@@ -92,13 +92,13 @@
   <path d="M 708 312 C 748 312, 748 452, 786 452" fill="none" stroke="#FF9500" stroke-width="1.8" marker-end="url(#arrowGold)"/>
   <rect x="792" y="400" width="284" height="104" rx="10" fill="#0B101B" stroke="#FF9500" stroke-width="1.6"/>
   <text x="810" y="428" class="title" font-size="14">7. Online Retrieval Learning</text>
-  <text x="810" y="452" class="goldMono" font-size="10">Helpful / Not Helpful -> Redact PII/Keys</text>
+  <text x="810" y="452" class="goldMono" font-size="10">Helpful / Not Helpful -&gt; Redact PII/Keys</text>
   <text x="810" y="476" class="small" font-size="11">Updates ml/{dataset,model,preferences} + Profile</text>
   <path d="M 934 504 L 934 566 L 200 566 L 200 248" fill="none" stroke="#FF9500" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#arrowGold)"/>
   <rect x="385" y="551" width="390" height="26" rx="6" fill="#07080D" stroke="#FF9500"/>
-  <text x="580" y="568" text-anchor="middle" class="goldMono" font-size="10.5">LIVE FEEDBACK LOOP -> TUNES 62/38 WEIGHTS &amp; SOURCE BOOSTS</text>
+  <text x="580" y="568" text-anchor="middle" class="goldMono" font-size="10.5">LIVE FEEDBACK LOOP → TUNES 62/38 WEIGHTS &amp; SOURCE BOOSTS</text>
 
   <line x1="42" y1="604" x2="1078" y2="604" stroke="#1656A2" stroke-opacity="0.45" stroke-width="1"/>
-  <text x="42" y="624" class="small">Portability: .ionityvault encrypted bundle + SHA-256 integrity audit across vault, vector index, Ionity Index & .ionity.ai</text>
+  <text x="42" y="624" class="small">Portability: .ionityvault encrypted bundle + SHA-256 integrity audit across vault, vector index, Ionity Index &amp; .ionity.ai</text>
   <text x="1078" y="624" text-anchor="end" class="mono" font-size="11">IONITY SOVEREIGN INTELLIGENCE · CLEAN-ROOM SPEC</text>
 </svg>

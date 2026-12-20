@@ -59,7 +59,7 @@
   <text x="138" y="292" text-anchor="middle" class="goldMono" font-size="11">USER / AGENT TURN</text>
   <text x="138" y="316" text-anchor="middle" class="title" font-size="15">Natural Query</text>
   <text x="138" y="338" text-anchor="middle" class="small" font-size="11">+ Intent Classifier</text>
-  <text x="138" y="356" text-anchor="middle" class="mono" font-size="10">q -> {A | L | G}</text>
+  <text x="138" y="356" text-anchor="middle" class="mono" font-size="10">q → {A | L | G}</text>
   <polygon points="315,315 370,260 425,315 370,370" fill="url(#goldGlow)" stroke="#FF9500" stroke-width="2"/>
   <text x="370" y="312" text-anchor="middle" class="label" font-size="12">AEDi</text>
   <text x="370" y="328" text-anchor="middle" class="goldMono" font-size="10">ROUTER</text>
@@ -68,22 +68,22 @@
   <rect x="502" y="145" width="338" height="92" rx="10" fill="#0B101B" stroke="#00D2FF" stroke-width="1.5"/>
   <text x="520" y="169" class="mono" font-size="10.5" fill="#00D2FF">LANE 1 · ANALYTICAL</text>
   <text x="520" y="190" class="title" font-size="14.5">Schema-Aware Text-to-Graph Query</text>
-  <text x="520" y="210" class="goldMono" font-size="10.5">SHOW SCHEMA INFO -> Cypher AST</text>
+  <text x="520" y="210" class="goldMono" font-size="10.5">SHOW SCHEMA INFO -&gt; Cypher AST</text>
   <text x="520" y="227" class="small" font-size="11">Exact aggregations, counts, shortest paths</text>
   <path d="M 840 189 C 875 189, 875 315, 908 315" fill="none" stroke="#00D2FF" stroke-width="1.9" marker-end="url(#arrowGold)"/>
   <path d="M 425 315 C 460 315, 460 316, 495 316" fill="none" stroke="#FF9500" stroke-width="1.9" marker-end="url(#arrowCyan)"/>
   <rect x="502" y="272" width="338" height="92" rx="10" fill="#0B101B" stroke="#FF9500" stroke-width="1.5"/>
   <text x="520" y="296" class="mono" font-size="10.5" fill="#FF9500">LANE 2 · LOCAL SEARCH</text>
   <text x="520" y="317" class="title" font-size="14.5">Vector Pivot + k-Hop Expansion</text>
-  <text x="520" y="337" class="goldMono" font-size="10.5">HNSW Seed -> MATCH (e)-[r*1..2]-(n)</text>
-  <text x="520" y="354" class="small" font-size="11">Entity-centric facts, dependencies & lineage</text>
+  <text x="520" y="337" class="goldMono" font-size="10.5">HNSW Seed -&gt; MATCH (e)-[r*1..2]-(n)</text>
+  <text x="520" y="354" class="small" font-size="11">Entity-centric facts, dependencies &amp; lineage</text>
   <path d="M 840 316 C 875 316, 875 315, 908 315" fill="none" stroke="#FF9500" stroke-width="1.9" marker-end="url(#arrowGold)"/>
   <path d="M 425 315 C 460 315, 460 443, 495 443" fill="none" stroke="#00D2FF" stroke-width="1.9" marker-end="url(#arrowCyan)"/>
   <rect x="502" y="399" width="338" height="92" rx="10" fill="#0B101B" stroke="#00D2FF" stroke-width="1.5"/>
   <text x="520" y="423" class="mono" font-size="10.5" fill="#00D2FF">LANE 3 · GLOBAL THEMES</text>
   <text x="520" y="444" class="title" font-size="14.5">Community Detection + Centrality</text>
   <text x="520" y="464" class="goldMono" font-size="10.5">Leiden / Louvain Clusters + PageRank</text>
-  <text x="520" y="481" class="small" font-size="11">Dataset-wide executive synthesis & themes</text>
+  <text x="520" y="481" class="small" font-size="11">Dataset-wide executive synthesis &amp; themes</text>
   <path d="M 840 443 C 875 443, 875 315, 908 315" fill="none" stroke="#00D2FF" stroke-width="1.9" marker-end="url(#arrowGold)"/>
   <rect x="914" y="205" width="162" height="220" rx="12" fill="url(#goldGlow)" stroke="#FF9500" stroke-width="2"/>
   <text x="995" y="238" text-anchor="middle" class="goldMono" font-size="10.5">ATOMIC OUTPUT</text>
@@ -97,6 +97,6 @@
   <text x="995" y="399" text-anchor="middle" class="mono" font-size="11">Stateless LLM</text>
 
   <line x1="42" y1="574" x2="1078" y2="574" stroke="#1656A2" stroke-opacity="0.45" stroke-width="1"/>
-  <text x="42" y="594" class="small">Atomic GraphRAG executes vector seed, multi-hop expansion, ranking & serialization inside one engine round-trip</text>
+  <text x="42" y="594" class="small">Atomic GraphRAG executes vector seed, multi-hop expansion, ranking &amp; serialization inside one engine round-trip</text>
   <text x="1078" y="594" text-anchor="end" class="mono" font-size="11">IONITY SOVEREIGN INTELLIGENCE · CLEAN-ROOM SPEC</text>
 </svg>

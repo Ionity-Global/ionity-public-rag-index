@@ -359,7 +359,7 @@ export default {
     }
     if (path.startsWith("/files/codex-memoria/")) {
       const fn = decodeURIComponent(path.slice("/files/codex-memoria/".length));
-      if (!/^[A-Za-z0-9_.-]+\.(jpg|jpeg|png|svg|md)$/i.test(fn)) {
+      if (!/^[A-Za-z0-9_.-]+\.(jpg|jpeg|png|svg|md|pdf)$/i.test(fn)) {
         return jsonResponse({ error: "Invalid Codex Memoria filename" }, 400, 0);
       }
       ctx.waitUntil(logAndNotifyAccess(request, env, path, ""));
@@ -367,13 +367,15 @@ export default {
       const up = await fetch(ghRaw);
       if (!up.ok) return jsonResponse({ error: "Codex Memoria asset not found on upstream vault", file: fn }, 404, 0);
       const lower = fn.toLowerCase();
-      const ctype = lower.endsWith(".jpg") || lower.endsWith(".jpeg")
-        ? "image/jpeg"
-        : lower.endsWith(".png")
-          ? "image/png"
-          : lower.endsWith(".svg")
-            ? "image/svg+xml; charset=utf-8"
-            : "text/markdown; charset=utf-8";
+      const ctype = lower.endsWith(".pdf")
+        ? "application/pdf"
+        : lower.endsWith(".jpg") || lower.endsWith(".jpeg")
+          ? "image/jpeg"
+          : lower.endsWith(".png")
+            ? "image/png"
+            : lower.endsWith(".svg")
+              ? "image/svg+xml; charset=utf-8"
+              : "text/markdown; charset=utf-8";
       return new Response(up.body, {
         status: 200,
         headers: {

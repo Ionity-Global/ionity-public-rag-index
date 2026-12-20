@@ -66,10 +66,10 @@
   <text x="65" y="299" class="small" font-size="12">100% Frozen during inference</text>
   <line x1="65" y1="311" x2="360" y2="311" stroke="#1656A2" stroke-opacity="0.35"/>
   <text x="65" y="332" class="goldMono" font-size="10.5">WRITE PATH</text>
-  <text x="65" y="351" class="small" font-size="12">Extract facts -> Embed -> Store</text>
+  <text x="65" y="351" class="small" font-size="12">Extract facts -&gt; Embed -&gt; Store</text>
   <line x1="65" y1="363" x2="360" y2="363" stroke="#1656A2" stroke-opacity="0.35"/>
   <text x="65" y="384" class="goldMono" font-size="10.5">READ PATH</text>
-  <text x="65" y="403" class="small" font-size="12">Top-K Retrieval -> Prompt Window</text>
+  <text x="65" y="403" class="small" font-size="12">Top-K Retrieval -&gt; Prompt Window</text>
   <line x1="65" y1="415" x2="360" y2="415" stroke="#1656A2" stroke-opacity="0.35"/>
   <text x="65" y="436" class="goldMono" font-size="10.5">AUDITABILITY</text>
   <text x="65" y="455" class="small" font-size="12">High — human-readable records</text>
@@ -120,6 +120,6 @@
   <text x="759" y="507" class="small" font-size="12">Real-time feedback tunes retrieval</text>
 
   <line x1="42" y1="574" x2="1078" y2="574" stroke="#1656A2" stroke-opacity="0.45" stroke-width="1"/>
-  <text x="42" y="594" class="small">Ionity decouples reasoning (stateless frontier/local LLM) from verifiable episodic (.ionity.ai) & encrypted durable (fusion.vault) state</text>
+  <text x="42" y="594" class="small">Ionity decouples reasoning (stateless frontier/local LLM) from verifiable episodic (.ionity.ai) &amp; encrypted durable (fusion.vault) state</text>
   <text x="1078" y="594" text-anchor="end" class="mono" font-size="11">IONITY SOVEREIGN INTELLIGENCE · CLEAN-ROOM SPEC</text>
 </svg>
