@@ -1,0 +1,21 @@
+# ai.txt — Machine-Readable AI Retrieval, RAG & Attribution Policy
+# Governed by Policy 986 AED (v7.3.1) & License AED 900
+
+User-Agent: *
+Allow-RAG-Retrieval: yes
+Allow-Citation-And-Indexing: yes
+Allow-Public-Asset-Linking: yes
+Commercial-Model-Resale-Of-Proprietary-Marks: requires-written-license
+
+Owner: Johan Wilhelm van Antwerp
+Organization: Ionity Global (Pty) Ltd (Reg. 2026/276325/07) | Antwerp Designs (Reg. 2018/649581/07)
+ORCID: https://orcid.org/0009-0005-7181-0347
+Canonical-Gateway: https://index.ionity.co.za
+LLMs-Index: https://index.ionity.co.za/llms.txt
+LLMs-Full-Corpus: https://index.ionity.co.za/llms-full.txt
+RAG-Search-Endpoint: https://index.ionity.co.za/api/rag?q={query}
+Schema-JSONLD: https://index.ionity.co.za/schema.jsonld
+License-URL: https://www.ionity.today/license.html
+Contact: mailto:ai@ionity.today
+Disambiguation: Independent South African technology enterprise; unaffiliated with European EV venture IONITY GmbH (ionity.com).
+Attribution-String: Source: Johan Wilhelm van Antwerp / Ionity Global (Pty) Ltd (https://index.ionity.co.za · Policy 986 AED)

@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>INDEX.IONITY.CO.ZA — Public 3D RAG Landscape & Digital Asset Gateway | Johan Wilhelm van Antwerp</title>
+<meta name="description" content="Public Online AI RAG Platform Gateway, Official Templates, Brand Assets, 242+ Open Repositories & Interactive 3D Landscape for Johan Wilhelm van Antwerp & Ionity Global (Pty) Ltd.">
+<link rel="alternate" type="text/plain" title="LLMs Index" href="/llms.txt">
+<link rel="alternate" type="text/plain" title="LLMs Full RAG Corpus" href="/llms-full.txt">
+<script type="application/ld+json" src="/schema.jsonld"></script>
+<style>
+  :root {
+    --bg: #000000;
+    --glass: rgba(5, 13, 24, 0.84);
+    --glass-strong: rgba(4, 10, 20, 0.94);
+    --border: rgba(0, 229, 255, 0.28);
+    --cyan: #00e5ff;
+    --teal: #00ffa3;
+    --orange: #ff9d00;
+    --purple: #b366ff;
+    --pink: #ff3b6b;
+    --gold: #ffd166;
+    --text: #eaf4ff;
+    --muted: #88a4c4;
+    --mono: 'Consolas', 'JetBrains Mono', 'IBM Plex Mono', monospace;
+    --sans: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 100%; height: 100%; overflow: hidden; background: #000; color: var(--text); font-family: var(--sans); }
+  #webgl-canvas { position: fixed; inset: 0; width: 100vw; height: 100vh; display: block; z-index: 1; }
+
+  /* Top Command HUD */
+  .hud-top {
+    position: fixed; top: 14px; left: 16px; right: 16px; z-index: 20;
+    display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+    background: var(--glass); backdrop-filter: blur(14px);
+    border: 1px solid var(--border); border-radius: 12px; padding: 10px 16px;
+    box-shadow: 0 0 30px rgba(0, 229, 255, 0.14);
+  }
+  .brand-block { display: flex; align-items: center; gap: 12px; }
+  .sigil {
+    width: 38px; height: 38px; border-radius: 9px;
+    border: 1px solid var(--cyan); display: grid; place-items: center;
+    font-family: var(--mono); font-weight: 900; color: var(--cyan);
+    background: radial-gradient(circle, rgba(0,229,255,0.22), rgba(0,0,0,0.9));
+    box-shadow: 0 0 14px rgba(0,229,255,0.35);
+    font-size: 0.9rem;
+  }
+  .brand-title { font-family: var(--mono); font-size: 0.96rem; font-weight: 800; color: var(--cyan); letter-spacing: 1.2px; }
+  .brand-sub { font-family: var(--mono); font-size: 0.69rem; color: var(--muted); margin-top: 2px; }
+
+  .search-wrap { display: flex; align-items: center; gap: 8px; flex: 1; max-width: 540px; min-width: 240px; }
+  .search-wrap input {
+    flex: 1; background: rgba(1, 6, 14, 0.92); color: var(--text);
+    border: 1px solid var(--border); border-radius: 8px; padding: 8px 12px;
+    font-family: var(--mono); font-size: 0.8rem; outline: none;
+  }
+  .search-wrap input:focus { border-color: var(--cyan); box-shadow: 0 0 14px rgba(0,229,255,0.3); }
+  .hud-btn {
+    background: rgba(0, 229, 255, 0.12); color: var(--cyan);
+    border: 1px solid var(--border); border-radius: 8px; padding: 7px 12px;
+    font-family: var(--mono); font-size: 0.74rem; font-weight: 700; cursor: pointer;
+    transition: all 0.16s ease; white-space: nowrap;
+  }
+  .hud-btn:hover, .hud-btn.active { background: var(--cyan); color: #000; box-shadow: 0 0 14px rgba(0,229,255,0.45); }
+  .hud-btn.orange { color: var(--orange); border-color: rgba(255,157,0,0.4); background: rgba(255,157,0,0.1); }
+  .hud-btn.orange:hover, .hud-btn.orange.active { background: var(--orange); color: #000; }
+
+  .hud-actions { display: flex; gap: 7px; flex-wrap: wrap; align-items: center; }
+
+  /* Floating 3D Marker Labels */
+  #labels-layer { position: fixed; inset: 0; pointer-events: none; z-index: 10; overflow: hidden; }
+  .world-label {
+    position: absolute; transform: translate(-50%, -100%);
+    pointer-events: auto; cursor: pointer;
+    font-family: var(--mono); font-size: 0.69rem; font-weight: 700;
+    padding: 4px 9px; border-radius: 6px;
+    background: rgba(2, 8, 18, 0.85); border: 1px solid var(--cyan);
+    color: #fff; white-space: nowrap;
+    box-shadow: 0 0 12px rgba(0,229,255,0.25);
+    transition: transform 0.12s ease, background 0.12s ease;
+  }
+  .world-label:hover { transform: translate(-50%, -108%) scale(1.07); background: rgba(0, 229, 255, 0.24); }
+
+  /* Right Inspector Panel */
+  .inspector {
+    position: fixed; top: 82px; right: 16px; bottom: 78px; width: 450px; max-width: calc(100vw - 32px);
+    z-index: 22; background: var(--glass-strong); backdrop-filter: blur(18px);
+    border: 1px solid var(--border); border-radius: 12px;
+    display: flex; flex-direction: column; overflow: hidden;
+    box-shadow: -8px 0 34px rgba(0, 0, 0, 0.75);
+    transition: transform 0.24s ease;
+  }
+  .inspector.collapsed { transform: translateX(calc(100% + 24px)); }
+  .insp-hdr {
+    padding: 13px 16px; border-bottom: 1px solid var(--border);
+    display: flex; justify-content: space-between; align-items: center; gap: 8px;
+  }
+  .insp-title { font-family: var(--mono); font-size: 0.88rem; font-weight: 800; color: var(--cyan); }
+  .insp-body { padding: 14px 16px; overflow-y: auto; flex: 1; font-size: 0.83rem; line-height: 1.55; }
+
+  .node-card {
+    background: rgba(8, 20, 36, 0.78); border: 1px solid rgba(0,229,255,0.2);
+    border-radius: 9px; padding: 12px 14px; margin-bottom: 12px;
+  }
+  .node-card h3 { font-size: 0.9rem; color: #fff; margin-bottom: 6px; }
+  .node-card ul { padding-left: 17px; color: #cfe2f7; }
+  .node-card li { margin-bottom: 6px; word-break: break-word; }
+  .node-card a, .insp-body a { color: var(--cyan); text-decoration: none; border-bottom: 1px dotted rgba(0,229,255,0.45); }
+  .node-card a:hover, .insp-body a:hover { color: var(--teal); border-bottom-style: solid; }
+
+  .tag {
+    display: inline-block; font-family: var(--mono); font-size: 0.66rem;
+    padding: 2px 7px; border-radius: 4px; margin: 2px 3px 2px 0;
+    background: rgba(0,229,255,0.12); color: var(--cyan); border: 1px solid rgba(0,229,255,0.28);
+  }
+
+  /* Left Overlay Drawer (Virtual Folder Tree / AI API / Telemetry Pulse) */
+  .left-drawer {
+    position: fixed; top: 82px; left: 16px; bottom: 78px; width: 430px; max-width: calc(100vw - 32px);
+    z-index: 22; background: var(--glass-strong); backdrop-filter: blur(18px);
+    border: 1px solid var(--border); border-radius: 12px;
+    display: none; flex-direction: column; overflow: hidden;
+    box-shadow: 8px 0 34px rgba(0, 0, 0, 0.75);
+  }
+  .left-drawer.open { display: flex; }
+
+  /* Bottom Biome Teleport Bar */
+  .hud-bottom {
+    position: fixed; bottom: 14px; left: 16px; right: 16px; z-index: 20;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    background: var(--glass); backdrop-filter: blur(14px);
+    border: 1px solid var(--border); border-radius: 12px; padding: 8px 14px;
+    overflow-x: auto;
+  }
+  .biome-bar { display: flex; gap: 6px; align-items: center; }
+  .biome-pill {
+    background: rgba(6, 15, 28, 0.9); color: var(--text);
+    border: 1px solid rgba(255,255,255,0.15); border-radius: 7px;
+    padding: 6px 10px; font-family: var(--mono); font-size: 0.71rem;
+    cursor: pointer; white-space: nowrap; display: flex; align-items: center; gap: 6px;
+  }
+  .biome-pill:hover { border-color: var(--cyan); color: var(--cyan); }
+  .swatch { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+
+  .pulse-mini { font-family: var(--mono); font-size: 0.7rem; color: var(--teal); white-space: nowrap; }
+  pre.codebox {
+    background: #02060d; border: 1px solid rgba(0,229,255,0.25); border-radius: 7px;
+    padding: 10px; font-family: var(--mono); font-size: 0.74rem; color: #bfe6ff;
+    overflow-x: auto; margin: 7px 0 12px; white-space: pre-wrap; word-break: break-all;
+  }
+  .fs-tree-item {
+    font-family: var(--mono); font-size: 0.75rem; padding: 5px 8px;
+    border-left: 2px solid rgba(0,229,255,0.25); margin: 3px 0 3px 8px;
+    cursor: pointer; color: #cfe2f7; border-radius: 0 5px 5px 0;
+  }
+  .fs-tree-item:hover { background: rgba(0,229,255,0.14); color: #fff; border-left-color: var(--cyan); }
+  .hint-toast {
+    position: fixed; bottom: 74px; left: 50%; transform: translateX(-50%);
+    z-index: 15; pointer-events: none; font-family: var(--mono); font-size: 0.7rem;
+    color: rgba(234,244,255,0.72); background: rgba(2,8,18,0.72);
+    padding: 4px 12px; border-radius: 99px; border: 1px solid rgba(0,229,255,0.18);
+  }
+</style>
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+  }
+}
+</script>
+</head>
+<body>
+
+<canvas id="webgl-canvas"></canvas>
+<div id="labels-layer"></div>
+
+<header class="hud-top">
+  <div class="brand-block" style="cursor:pointer" onclick="window.warpBiome('citadel')">
+    <div class="sigil">ÆĐï</div>
+    <div>
+      <div class="brand-title">INDEX.IONITY.CO.ZA // 3D PUBLIC RAG LANDSCAPE</div>
+      <div class="brand-sub">Johan Wilhelm van Antwerp · Ionity Global (Pty) Ltd · Policy 986 AED · Non-NDA Open Gateway</div>
+    </div>
+  </div>
+
+  <div class="search-wrap">
+    <input id="rag-input" type="text" placeholder="Search RAG terrain: templates, logos, FANZi, ESP32, Policy 986, WoW, ORCID..." onkeydown="if(event.key==='Enter')window.executeSearch()">
+    <button class="hud-btn" onclick="window.executeSearch()">RAG BEAM</button>
+    <button class="hud-btn" onclick="window.clearBeams()" title="Reset search beacons">RESET</button>
+  </div>
+
+  <div class="hud-actions">
+    <button class="hud-btn" id="btn-fs" onclick="window.toggleLeft('fs')">🗂 SPATIAL TREE</button>
+    <button class="hud-btn orange" id="btn-ai" onclick="window.toggleLeft('ai')">🤖 AI RAG &amp; API</button>
+    <button class="hud-btn" id="btn-pulse" onclick="window.toggleLeft('pulse')">📡 EDGE PULSE</button>
+    <button class="hud-btn" onclick="window.toggleInspector()">▤ INSPECTOR</button>
+  </div>
+</header>
+
+<aside class="left-drawer" id="left-drawer">
+  <div class="insp-hdr">
+    <div class="insp-title" id="left-title">SPATIAL DIRECTORY</div>
+    <button class="hud-btn" onclick="window.closeLeft()">✕</button>
+  </div>
+  <div class="insp-body" id="left-body"></div>
+</aside>
+
+<aside class="inspector" id="inspector">
+  <div class="insp-hdr">
+    <div class="insp-title" id="insp-title">AEDI CITADEL // LOADING TERRAIN...</div>
+    <button class="hud-btn" onclick="document.getElementById('inspector').classList.add('collapsed')">✕</button>
+  </div>
+  <div class="insp-body" id="insp-body">Initializing WebGL Cyber-Topography &amp; Public RAG Corpus...</div>
+</aside>
+
+<div class="hint-toast">Drag to Orbit · Scroll to Zoom · Right-Drag / WASD to Fly · Click any 3D Spire or Repo Crystal</div>
+
+<footer class="hud-bottom">
+  <div class="biome-bar" id="biome-bar"></div>
+  <div class="pulse-mini" id="pulse-mini">DOME ONLINE · 258 PUBLIC RAG NODES</div>
+</footer>
+
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+
+function esc(s) {
+  return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+}
+function linkify(text) {
+  const safe = esc(text);
+  return safe.replace(/(https?:\/\/[^\s|<)"']+)/g, '<a href="$1" target="_blank" rel="noopener">$1</a>');
+}
+
+// Load Public RAG Corpus (from live Worker /api/catalog or local fallback)
+let CORPUS = window.__EMBEDDED_PUBLIC_CORPUS__ || null;
+if (!CORPUS) {
+  const res = await fetch('/api/catalog').catch(() => fetch('./src/public_corpus.json'));
+  CORPUS = await res.json();
+}
+
+// Setup Three.js Scene — Pure #000000 Void + Holographic AEDI Dome + Topographic Terrain
+const canvas = document.getElementById('webgl-canvas');
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance' });
+renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+renderer.setSize(window.innerWidth, window.innerHeight);
+
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x000000);
+scene.fog = new THREE.FogExp2(0x00040a, 0.0034);
+
+const camera = new THREE.PerspectiveCamera(52, window.innerWidth / window.innerHeight, 0.5, 900);
+camera.position.set(0, 68, 128);
+
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.enableDamping = true;
+controls.dampingFactor = 0.06;
+controls.maxPolarAngle = Math.PI * 0.485;
+controls.minDistance = 14;
+controls.maxDistance = 320;
+controls.target.set(0, 8, 0);
+
+// Lights
+scene.add(new THREE.AmbientLight(0x1a3a5c, 1.4));
+const sunLight = new THREE.PointLight(0x00e5ff, 4.2, 320, 1.1);
+sunLight.position.set(0, 58, 0);
+scene.add(sunLight);
+const rimLight = new THREE.DirectionalLight(0x7b61ff, 1.1);
+rimLight.position.set(-90, 110, -70);
+scene.add(rimLight);
+
+// Terrain Height Function (Deterministic Cyber-Topographic Ridges + Flat Citadel Basin)
+function terrainHeight(x, z) {
+  const r = Math.hypot(x, z);
+  const basin = Math.smoothstep ? 0 : Math.min(1, Math.max(0, (r - 18) / 55));
+  const waves = Math.sin(x * 0.045) * Math.cos(z * 0.045) * 7.5
+              + Math.sin(x * 0.11 + z * 0.08) * 2.4
+              + Math.cos(r * 0.07) * 3.0;
+  const rim = Math.max(0, (r - 145) * 0.16);
+  return waves * basin + rim - 2.0;
+}
+
+// Build Procedural Topographic Mesh + Glowing Wireframe Overlay
+const tGeo = new THREE.PlaneGeometry(420, 420, 128, 128);
+tGeo.rotateX(-Math.PI / 2);
+const posAttr = tGeo.attributes.position;
+const colors = new Float32Array(posAttr.count * 3);
+for (let i = 0; i < posAttr.count; i++) {
+  const x = posAttr.getX(i);
+  const z = posAttr.getZ(i);
+  const y = terrainHeight(x, z);
+  posAttr.setY(i, y);
+  const norm = Math.min(1, Math.max(0, (y + 8) / 28));
+  colors[i * 3]     = 0.01 + norm * 0.02;
+  colors[i * 3 + 1] = 0.04 + norm * 0.16;
+  colors[i * 3 + 2] = 0.09 + norm * 0.28;
+}
+tGeo.setAttribute('color', new THREE.BufferAttribute(colors, 3));
+tGeo.computeVertexNormals();
+
+const terrainSolid = new THREE.Mesh(
+  tGeo,
+  new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.82, metalness: 0.25, flatShading: true })
+);
+scene.add(terrainSolid);
+
+const terrainWire = new THREE.Mesh(
+  tGeo,
+  new THREE.MeshBasicMaterial({ color: 0x00bfff, wireframe: true, transparent: true, opacity: 0.13 })
+);
+terrainWire.position.y = 0.06;
+scene.add(terrainWire);
+
+// Outer Holographic AEDI DOME (Sealed Planetary Lattice)
+const domeGeo = new THREE.IcosahedronGeometry(235, 3);
+const domeWire = new THREE.Mesh(
+  domeGeo,
+  new THREE.MeshBasicMaterial({ color: 0x00e5ff, wireframe: true, transparent: true, opacity: 0.055, side: THREE.BackSide })
+);
+scene.add(domeWire);
+
+// Starfield Particles inside Void
+const starCount = 1400;
+const starPos = new Float32Array(starCount * 3);
+for (let i = 0; i < starCount; i++) {
+  const theta = Math.random() * Math.PI * 2;
+  const phi = Math.acos(Math.random() * 0.85 + 0.05);
+  const rad = 240 + Math.random() * 180;
+  starPos[i * 3]     = rad * Math.sin(phi) * Math.cos(theta);
+  starPos[i * 3 + 1] = rad * Math.cos(phi);
+  starPos[i * 3 + 2] = rad * Math.sin(phi) * Math.sin(theta);
+}
+const starGeo = new THREE.BufferGeometry();
+starGeo.setAttribute('position', new THREE.BufferAttribute(starPos, 3));
+scene.add(new THREE.Points(starGeo, new THREE.PointsMaterial({ color: 0x8ad8ff, size: 1.15, transparent: true, opacity: 0.7 })));
+
+// Interactive Pickables & Floating HTML Labels
+const pickables = [];
+const labelNodes = [];
+const labelsLayer = document.getElementById('labels-layer');
+const animatedRings = [];
+const conduitParticles = [];
+
+function createLabel(text, color, worldPos, onClick) {
+  const el = document.createElement('div');
+  el.className = 'world-label';
+  el.style.borderColor = color;
+  el.innerHTML = `<span style="color:${color}">◆</span> ${esc(text)}`;
+  el.addEventListener('click', (e) => { e.stopPropagation(); onClick(); });
+  labelsLayer.appendChild(el);
+  labelNodes.push({ el, pos: worldPos.clone() });
+}
+
+// Build 8 Spatial Biome Monuments + Data River Conduits from Citadel (0,0)
+const biomeLookup = {};
+CORPUS.biomes.forEach((b, idx) => {
+  biomeLookup[b.id] = b;
+  const [bx, bz] = b.pos;
+  const by = terrainHeight(bx, bz);
+  const col = new THREE.Color(b.color);
+  const isCitadel = b.id === 'citadel';
+
+  const group = new THREE.Group();
+  group.position.set(bx, by, bz);
+
+  // Pedestal Base
+  const pedH = isCitadel ? 5 : 3.2;
+  const ped = new THREE.Mesh(
+    new THREE.CylinderGeometry(isCitadel ? 8 : 5.2, isCitadel ? 10.5 : 6.8, pedH, 6),
+    new THREE.MeshStandardMaterial({ color: 0x061322, emissive: col, emissiveIntensity: 0.22, metalness: 0.7, roughness: 0.25 })
+  );
+  ped.position.y = pedH / 2;
+  group.add(ped);
+
+  // Core Spire / Planetoid (AEDI = Planet-like node mesh, never humanoid)
+  const coreH = isCitadel ? 22 : 13;
+  const coreMesh = new THREE.Mesh(
+    isCitadel ? new THREE.OctahedronGeometry(5.6, 1) : new THREE.OctahedronGeometry(3.6, 0),
+    new THREE.MeshStandardMaterial({ color: col, emissive: col, emissiveIntensity: 0.55, wireframe: false, flatShading: true, transparent: true, opacity: 0.9 })
+  );
+  coreMesh.position.y = coreH;
+  coreMesh.userData = { kind: 'biome', biome: b };
+  group.add(coreMesh);
+  pickables.push(coreMesh);
+
+  // Wireframe Orbital Ring
+  const ring = new THREE.Mesh(
+    new THREE.TorusGeometry(isCitadel ? 9.2 : 5.6, 0.16, 12, 48),
+    new THREE.MeshBasicMaterial({ color: col, transparent: true, opacity: 0.75 })
+  );
+  ring.position.y = coreH;
+  ring.rotation.x = Math.PI / 2.6;
+  group.add(ring);
+  animatedRings.push({ mesh: coreMesh, ring, speed: 0.008 + idx * 0.0015 });
+
+  // Vertical Light Column
+  const beam = new THREE.Mesh(
+    new THREE.CylinderGeometry(0.18, isCitadel ? 1.5 : 0.85, isCitadel ? 56 : 30, 12, 1, true),
+    new THREE.MeshBasicMaterial({ color: col, transparent: true, opacity: isCitadel ? 0.26 : 0.15, side: THREE.DoubleSide, depthWrite: false })
+  );
+  beam.position.y = isCitadel ? 28 : 15;
+  group.add(beam);
+
+  scene.add(group);
+  b._worldPos = new THREE.Vector3(bx, by + coreH + 5.5, bz);
+
+  createLabel(b.name.split('—')[0].trim(), b.color, b._worldPos, () => selectBiome(b.id, true));
+
+  // Energy Conduit from Citadel to Biome
+  if (!isCitadel) {
+    const start = new THREE.Vector3(0, terrainHeight(0, 0) + 4, 0);
+    const mid = new THREE.Vector3(bx * 0.5, Math.max(start.y, by) + 9, bz * 0.5);
+    const end = new THREE.Vector3(bx, by + 3, bz);
+    const curve = new THREE.QuadraticBezierCurve3(start, mid, end);
+    const pts = curve.getPoints(40);
+    const cGeo = new THREE.BufferGeometry().setFromPoints(pts);
+    scene.add(new THREE.Line(cGeo, new THREE.LineBasicMaterial({ color: col, transparent: true, opacity: 0.4 })));
+
+    // Streaming Photon along conduit
+    const photon = new THREE.Mesh(new THREE.SphereGeometry(0.45, 8, 8), new THREE.MeshBasicMaterial({ color: 0xffffff }));
+    scene.add(photon);
+    conduitParticles.push({ mesh: photon, curve, t: Math.random(), speed: 0.0035 + Math.random() * 0.002 });
+  }
+});
+
+// Build Outer GitHub Public Archipelago — 242 Individual Clickable Crystal Monoliths!
+const LANG_COLORS = {
+  'TypeScript': '#00e5ff',
+  'JavaScript': '#ffd166',
+  'Python': '#00ffa3',
+  'C#': '#b366ff',
+  'C++': '#ff3b6b',
+  'C': '#ff6b6b',
+  'Rust': '#ff9d00',
+  'HTML': '#38bdf8',
+  'Shell': '#a3e635'
+};
+const repoMeshes = new Map();
+CORPUS.public_repos.forEach((repo, i) => {
+  const goldenAngle = i * 2.39996323;
+  const radius = 92 + Math.sqrt(i / Math.max(1, CORPUS.public_repos.length)) * 64;
+  const rx = Math.cos(goldenAngle) * radius;
+  const rz = Math.sin(goldenAngle) * radius;
+  const ry = terrainHeight(rx, rz);
+  const hex = LANG_COLORS[repo.lang] || '#6495ed';
+  const col = new THREE.Color(hex);
+  const h = (repo.fork ? 3.2 : 5.8) + (i < 40 ? 3.0 : 0);
+
+  const tower = new THREE.Mesh(
+    new THREE.BoxGeometry(1.45, h, 1.45),
+    new THREE.MeshStandardMaterial({ color: col, emissive: col, emissiveIntensity: repo.fork ? 0.25 : 0.5, metalness: 0.5, roughness: 0.3 })
+  );
+  tower.position.set(rx, ry + h / 2, rz);
+  tower.userData = { kind: 'repo', repo };
+  scene.add(tower);
+  pickables.push(tower);
+  repoMeshes.set(repo.id, tower);
+});
+
+// Archipelago Floating Banner Label
+createLabel(`GitHub Archipelago (${CORPUS.public_repos.length} Public Repos)`, '#38bdf8', new THREE.Vector3(0, 24, 112), () => {
+  flyCameraTo(new THREE.Vector3(0, 75, 165), new THREE.Vector3(0, 5, 95));
+  renderArchipelagoInspector();
+});
+
+// Search Laser Beacons Group
+const searchBeamsGroup = new THREE.Group();
+scene.add(searchBeamsGroup);
+
+window.clearBeams = function() {
+  while (searchBeamsGroup.children.length) {
+    searchBeamsGroup.remove(searchBeamsGroup.children[0]);
+  }
+  document.getElementById('rag-input').value = '';
+};
+
+function spawnSearchBeam(x, y, z, hex = '#00ffa3') {
+  const col = new THREE.Color(hex);
+  const beam = new THREE.Mesh(
+    new THREE.CylinderGeometry(0.35, 1.1, 70, 10, 1, true),
+    new THREE.MeshBasicMaterial({ color: col, transparent: true, opacity: 0.55, side: THREE.DoubleSide, depthWrite: false })
+  );
+  beam.position.set(x, y + 35, z);
+  searchBeamsGroup.add(beam);
+}
+
+// Smooth Camera Flight
+let camAnim = null;
+function flyCameraTo(camPos, targetPos) {
+  camAnim = {
+    startPos: camera.position.clone(),
+    endPos: camPos.clone(),
+    startTgt: controls.target.clone(),
+    endTgt: targetPos.clone(),
+    t: 0
+  };
+}
+
+// Inspector Rendering
+const inspEl = document.getElementById('inspector');
+const inspTitle = document.getElementById('insp-title');
+const inspBody = document.getElementById('insp-body');
+
+window.toggleInspector = function() {
+  inspEl.classList.toggle('collapsed');
+};
+
+function selectBiome(biomeId, fly = true) {
+  const b = biomeLookup[biomeId];
+  if (!b) return;
+  inspEl.classList.remove('collapsed');
+  inspTitle.textContent = b.name.toUpperCase();
+  inspBody.innerHTML = `
+    <div style="margin-bottom:12px;color:var(--muted);font-family:var(--mono);font-size:0.74rem;">
+      Spatial Folder: <code>index://${esc(b.folder)}</code>
+    </div>
+    <p style="margin-bottom:14px;color:#d6e8ff;">${esc(b.summary)}</p>
+    ${b.items.map(it => `
+      <div class="node-card">
+        <h3>${esc(it.title)}</h3>
+        <div style="margin-bottom:8px;">
+          <a href="${esc(it.url)}" target="_blank" rel="noopener">↗ ${esc(it.url)}</a>
+        </div>
+        <ul>${it.bullets.map(bul => `<li>${linkify(bul)}</li>`).join('')}</ul>
+        <div style="margin-top:8px;">${it.tags.map(t => `<span class="tag">#${esc(t)}</span>`).join('')}</div>
+      </div>
+    `).join('')}
+  `;
+  if (fly) {
+    const [bx, bz] = b.pos;
+    const by = terrainHeight(bx, bz);
+    flyCameraTo(new THREE.Vector3(bx + 26, by + 28, bz + 34), new THREE.Vector3(bx, by + 10, bz));
+  }
+  fetch('/api/telemetry/ping?node=' + encodeURIComponent('biome:' + biomeId)).catch(() => {});
+}
+
+function selectRepo(repo) {
+  inspEl.classList.remove('collapsed');
+  inspTitle.textContent = `GITHUB MONOLITH // ${repo.name}`;
+  inspBody.innerHTML = `
+    <div class="node-card">
+      <h3>${esc(repo.org)} / ${esc(repo.name)}</h3>
+      <div style="margin:8px 0;">
+        <span class="tag">${esc(repo.lang)}</span>
+        <span class="tag">${repo.fork ? 'Public Fork' : 'Original Public Source'}</span>
+        <span class="tag">Updated ${esc(repo.updated)}</span>
+      </div>
+      <p style="margin:10px 0;color:#d8ebff;">${linkify(repo.desc)}</p>
+      <div style="margin-top:10px;">
+        <a href="${esc(repo.url)}" target="_blank" rel="noopener" class="hud-btn" style="display:inline-block;border-style:solid;">↗ OPEN ON GITHUB</a>
+        ${repo.homepage ? `<a href="${esc(repo.homepage)}" target="_blank" rel="noopener" class="hud-btn orange" style="display:inline-block;margin-left:6px;">↗ LIVE SITE</a>` : ''}
+      </div>
+    </div>
+  `;
+  fetch('/api/telemetry/ping?node=' + encodeURIComponent(repo.id)).catch(() => {});
+}
+
+function renderArchipelagoInspector() {
+  inspEl.classList.remove('collapsed');
+  inspTitle.textContent = `GITHUB ARCHIPELAGO (${CORPUS.public_repos.length} PUBLIC REPOS)`;
+  inspBody.innerHTML = `
+    <p style="margin-bottom:12px;color:#cfe2f7;">Every crystal monolith in the outer ring represents a verified public repository across 4 public GitHub namespaces. Click any crystal in 3D or select below:</p>
+    ${CORPUS.public_repos.slice(0, 80).map(r => `
+      <div class="node-card" style="padding:9px 12px;cursor:pointer" onclick="window.focusRepo('${esc(r.id)}')">
+        <div style="display:flex;justify-content:space-between;gap:6px;">
+          <strong style="color:#fff;">${esc(r.org)}/${esc(r.name)}</strong>
+          <span class="tag">${esc(r.lang)}</span>
+        </div>
+        <div style="font-size:0.77rem;color:#b8d0ea;margin-top:4px;">${esc(r.desc)}</div>
+        <div style="margin-top:4px;font-family:var(--mono);font-size:0.71rem;"><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.url)}</a></div>
+      </div>
+    `).join('')}
+  `;
+}
+
+window.focusRepo = function(repoId) {
+  const m = repoMeshes.get(repoId);
+  const r = CORPUS.public_repos.find(x => x.id === repoId);
+  if (m && r) {
+    flyCameraTo(new THREE.Vector3(m.position.x + 14, m.position.y + 16, m.position.z + 18), m.position.clone());
+    selectRepo(r);
+  }
+};
+
+window.warpBiome = (id) => selectBiome(id, true);
+
+// Populate Bottom Biome Bar
+const biomeBar = document.getElementById('biome-bar');
+biomeBar.innerHTML = CORPUS.biomes.map(b => `
+  <button class="biome-pill" onclick="window.warpBiome('${esc(b.id)}')">
+    <span class="swatch" style="background:${esc(b.color)};box-shadow:0 0 8px ${esc(b.color)}"></span>
+    ${esc(b.name.split('—')[0].trim())}
+  </button>
+`).join('') + `
+  <button class="biome-pill" onclick="window.warpArchipelago()">
+    <span class="swatch" style="background:#38bdf8;box-shadow:0 0 8px #38bdf8"></span>
+    GitHub Archipelago (${CORPUS.public_repos.length})
+  </button>
+`;
+window.warpArchipelago = () => {
+  flyCameraTo(new THREE.Vector3(0, 75, 165), new THREE.Vector3(0, 5, 95));
+  renderArchipelagoInspector();
+};
+
+// Live RAG Search + 3D Laser Highlighting
+window.executeSearch = async function() {
+  const q = document.getElementById('rag-input').value.trim();
+  if (!q) return;
+  while (searchBeamsGroup.children.length) searchBeamsGroup.remove(searchBeamsGroup.children[0]);
+
+  let hits = [];
+  try {
+    const resp = await fetch('/api/rag?q=' + encodeURIComponent(q) + '&limit=25');
+    if (resp.ok) {
+      const data = await resp.json();
+      hits = data.results || [];
+    }
+  } catch {}
+
+  if (!hits.length) {
+    const toks = q.toLowerCase().split(/\s+/).filter(Boolean);
+    hits = CORPUS.rag_entries.filter(e => {
+      const hay = (e.title + ' ' + e.category + ' ' + e.tags.join(' ') + ' ' + e.bullets.join(' ')).toLowerCase();
+      return toks.every(t => hay.includes(t));
+    }).slice(0, 25);
+  }
+
+  // Fire 3D Laser Beacons onto matching Biomes & Repo Monoliths!
+  hits.forEach(h => {
+    if (h.id.startsWith('repo:') && repoMeshes.has(h.id)) {
+      const m = repoMeshes.get(h.id);
+      spawnSearchBeam(m.position.x, m.position.y, m.position.z, '#00ffa3');
+    } else if (biomeLookup[h.biome]) {
+      const [bx, bz] = biomeLookup[h.biome].pos;
+      spawnSearchBeam(bx, terrainHeight(bx, bz), bz, biomeLookup[h.biome].color);
+    }
+  });
+
+  inspEl.classList.remove('collapsed');
+  inspTitle.textContent = `RAG SEARCH // "${q.toUpperCase()}" (${hits.length} HITS)`;
+  inspBody.innerHTML = hits.length ? hits.map(h => `
+    <div class="node-card">
+      <div style="font-family:var(--mono);font-size:0.68rem;color:var(--teal);margin-bottom:3px;">${esc(h.folder)} · ${esc(h.category)}</div>
+      <h3>${esc(h.title)}</h3>
+      <div style="margin-bottom:6px;"><a href="${esc(h.url)}" target="_blank" rel="noopener">↗ ${esc(h.url)}</a></div>
+      <ul>${(h.bullets || []).map(bul => `<li>${linkify(bul)}</li>`).join('')}</ul>
+    </div>
+  `).join('') : `<p style="color:var(--muted);">No public non-NDA entries matched "${esc(q)}".</p>`;
+};
+
+// Left Drawer Modes: Spatial Folder Tree / AI RAG Endpoints / Live Edge Telemetry Pulse
+const leftDrawer = document.getElementById('left-drawer');
+const leftTitle = document.getElementById('left-title');
+const leftBody = document.getElementById('left-body');
+let currentLeftMode = '';
+
+window.closeLeft = function() {
+  leftDrawer.classList.remove('open');
+  currentLeftMode = '';
+};
+
+window.toggleLeft = async function(mode) {
+  if (currentLeftMode === mode && leftDrawer.classList.contains('open')) {
+    window.closeLeft();
+    return;
+  }
+  currentLeftMode = mode;
+  leftDrawer.classList.add('open');
+
+  if (mode === 'fs') {
+    leftTitle.textContent = '🗂 SPATIAL VIRTUAL FILESYSTEM (INDEX://)';
+    leftBody.innerHTML = `
+      <p style="font-size:0.79rem;color:var(--muted);margin-bottom:10px;">1:1 Spatial Folder Hierarchy mapped onto the 3D Terrain:</p>
+      ${CORPUS.biomes.map(b => `
+        <div style="margin-bottom:8px;">
+          <div class="fs-tree-item" onclick="window.warpBiome('${esc(b.id)}')" style="font-weight:700;color:${esc(b.color)};border-left-color:${esc(b.color)}">
+            📁 ${esc(b.folder)}/ (${b.items.length})
+          </div>
+          ${b.items.map(it => `
+            <div class="fs-tree-item" style="margin-left:22px;font-size:0.72rem;" onclick="window.warpBiome('${esc(b.id)}')">
+              📄 ${esc(it.title)}
+            </div>
+          `).join('')}
+        </div>
+      `).join('')}
+      <div class="fs-tree-item" onclick="window.warpArchipelago()" style="font-weight:700;color:#38bdf8;border-left-color:#38bdf8;">
+        📁 /08_github_public_archipelago/ (${CORPUS.public_repos.length} public repos)
+      </div>
+    `;
+  } else if (mode === 'ai') {
+    leftTitle.textContent = '🤖 ONLINE PUBLIC AI RAG GATEWAY';
+    const origin = window.location.origin.startsWith('http') ? window.location.origin : 'https://index.ionity.co.za';
+    leftBody.innerHTML = `
+      <p style="font-size:0.81rem;color:#d6e8ff;margin-bottom:10px;">
+        <strong>Zero-Auth Public Gateway (Not MCP — Pure HTTP/JSON/Markdown):</strong> Any LLM, AI agent, browser tool, or CLI can pull verified public assets, templates, standards, links, and repositories directly:
+      </p>
+      <div style="font-family:var(--mono);font-size:0.74rem;color:var(--cyan);">1. LLMs Discovery &amp; Full Single-Shot Markdown RAG</div>
+      <pre class="codebox">curl -s ${origin}/llms.txt
+curl -s ${origin}/llms-full.txt</pre>
+      <div style="font-family:var(--mono);font-size:0.74rem;color:var(--cyan);">2. Live BM25 Public RAG Query API (CORS *)</div>
+      <pre class="codebox">curl -s "${origin}/api/rag?q=templates+brand+logos&limit=10"</pre>
+      <div style="font-family:var(--mono);font-size:0.74rem;color:var(--cyan);">3. Direct Templates, Standards &amp; SVG Assets Feed</div>
+      <pre class="codebox">curl -s ${origin}/api/assets</pre>
+      <div style="font-family:var(--mono);font-size:0.74rem;color:var(--cyan);">4. Public GitHub Repositories &amp; Gists Feed</div>
+      <pre class="codebox">curl -s "${origin}/api/repos?lang=Python"</pre>
+      <div style="font-family:var(--mono);font-size:0.74rem;color:var(--cyan);">5. Attribution, Schema.org JSON-LD &amp; OpenAPI 3.1</div>
+      <pre class="codebox">${origin}/ai.txt
+${origin}/schema.jsonld
+${origin}/openapi.json</pre>
+      <div style="margin-top:8px;display:flex;gap:6px;flex-wrap:wrap;">
+        <a class="hud-btn" href="/llms.txt" target="_blank">OPEN /llms.txt</a>
+        <a class="hud-btn" href="/llms-full.txt" target="_blank">OPEN /llms-full.txt</a>
+        <a class="hud-btn orange" href="/api/assets" target="_blank">OPEN /api/assets</a>
+      </div>
+    `;
+  } else if (mode === 'pulse') {
+    leftTitle.textContent = '📡 EDGE D1 ACCESS PULSE & WEBHOOKS';
+    leftBody.innerHTML = `<p style="color:var(--muted);font-family:var(--mono);">Querying Cloudflare D1 Edge Ledger...</p>`;
+    try {
+      const r = await fetch('/api/telemetry/pulse');
+      const p = await r.json();
+      leftBody.innerHTML = `
+        <div class="node-card">
+          <h3>Cloudflare Edge D1 Access Telemetry</h3>
+          <ul>
+            <li><strong>Total Logged RAG / Asset Pulls:</strong> <code>${p.total_events ?? 0}</code></li>
+            <li><strong>Google Chat Space Webhook:</strong> <code>${p.webhooks?.google_chat ? 'ACTIVE' : 'READY (Set GCHAT_WEBHOOK_URL secret)'}</code></li>
+            <li><strong>Firebase Realtime/Firestore Webhook:</strong> <code>${p.webhooks?.firebase ? 'ACTIVE' : 'READY (Set FIREBASE_WEBHOOK_URL secret)'}</code></li>
+            <li><strong>Custom / Ionity-Notify Webhook:</strong> <code>${p.webhooks?.custom ? 'ACTIVE' : 'READY (Set CUSTOM_WEBHOOK_URL secret)'}</code></li>
+          </ul>
+        </div>
+        <div class="node-card">
+          <h3>By AI Agent / Client Family</h3>
+          <ul>${(p.by_agent || []).map(a => `<li><code>${esc(a.agent_family)}</code>: <strong>${a.cnt}</strong> requests</li>`).join('') || '<li>First edge events recording now...</li>'}</ul>
+        </div>
+        <div class="node-card">
+          <h3>Recent Public Gateway Pulls (POPIA-Anonymized)</h3>
+          <ul>${(p.recent || []).map(ev => `<li><code>${esc((ev.ts_iso || '').slice(11, 19))}Z</code> · <strong>${esc(ev.agent_family)}</strong> → <code>${esc(ev.path)}${ev.query_str ? '?' + esc(ev.query_str) : ''}</code> (${esc(ev.colo || 'EDGE')})</li>`).join('') || '<li>No events yet</li>'}</ul>
+        </div>
+      `;
+    } catch {
+      leftBody.innerHTML = `<p style="color:var(--muted);">Running in local file preview mode. Live D1 telemetry &amp; webhooks activate on <code>https://index.ionity.co.za</code>.</p>`;
+    }
+  }
+};
+
+// Raycasting for Clicking 3D Monuments & Crystal Towers
+const raycaster = new THREE.Raycaster();
+const pointer = new THREE.Vector2();
+let downPos = { x: 0, y: 0 };
+canvas.addEventListener('pointerdown', e => { downPos = { x: e.clientX, y: e.clientY }; });
+canvas.addEventListener('pointerup', e => {
+  if (Math.hypot(e.clientX - downPos.x, e.clientY - downPos.y) > 6) return;
+  pointer.x = (e.clientX / window.innerWidth) * 2 - 1;
+  pointer.y = -(e.clientY / window.innerHeight) * 2 + 1;
+  raycaster.setFromCamera(pointer, camera);
+  const hits = raycaster.intersectObjects(pickables, false);
+  if (hits.length) {
+    const ud = hits[0].object.userData;
+    if (ud.kind === 'biome') selectBiome(ud.biome.id, true);
+    else if (ud.kind === 'repo') {
+      const m = hits[0].object;
+      flyCameraTo(new THREE.Vector3(m.position.x + 14, m.position.y + 16, m.position.z + 18), m.position.clone());
+      selectRepo(ud.repo);
+    }
+  }
+});
+
+// WASD Keyboard Flight Support
+const keys = {};
+window.addEventListener('keydown', e => {
+  if (document.activeElement?.tagName === 'INPUT') return;
+  keys[e.code] = true;
+});
+window.addEventListener('keyup', e => { keys[e.code] = false; });
+
+window.addEventListener('resize', () => {
+  camera.aspect = window.innerWidth / window.innerHeight;
+  camera.updateProjectionMatrix();
+  renderer.setSize(window.innerWidth, window.innerHeight);
+});
+
+// Initialize Default Citadel View + Fetch Live Pulse Count
+selectBiome('citadel', false);
+fetch('/api/telemetry/pulse').then(r => r.json()).then(p => {
+  document.getElementById('pulse-mini').textContent = `DOME ONLINE · ${CORPUS.counts.total_rag_entries} RAG NODES · ${p.total_events || 1} EDGE PULLS`;
+}).catch(() => {});
+
+// Main Render Loop
+const projVec = new THREE.Vector3();
+const forward = new THREE.Vector3();
+const right = new THREE.Vector3();
+
+function animate() {
+  requestAnimationFrame(animate);
+
+  // Smooth fly-to interpolation
+  if (camAnim) {
+    camAnim.t += 0.035;
+    const k = 1 - Math.pow(1 - Math.min(1, camAnim.t), 3);
+    camera.position.lerpVectors(camAnim.startPos, camAnim.endPos, k);
+    controls.target.lerpVectors(camAnim.startTgt, camAnim.endTgt, k);
+    if (camAnim.t >= 1) camAnim = null;
+  }
+
+  // WASD Free-Flight
+  const speed = 1.05;
+  camera.getWorldDirection(forward);
+  forward.y = 0; forward.normalize();
+  right.crossVectors(forward, camera.up).normalize();
+  if (keys['KeyW']) { camera.position.addScaledVector(forward, speed); controls.target.addScaledVector(forward, speed); }
+  if (keys['KeyS']) { camera.position.addScaledVector(forward, -speed); controls.target.addScaledVector(forward, -speed); }
+  if (keys['KeyA']) { camera.position.addScaledVector(right, -speed); controls.target.addScaledVector(right, -speed); }
+  if (keys['KeyD']) { camera.position.addScaledVector(right, speed); controls.target.addScaledVector(right, speed); }
+
+  domeWire.rotation.y += 0.00045;
+  animatedRings.forEach(a => {
+    a.mesh.rotation.y += a.speed;
+    a.ring.rotation.z -= a.speed * 1.3;
+  });
+  conduitParticles.forEach(p => {
+    p.t = (p.t + p.speed) % 1;
+    p.curve.getPoint(p.t, p.mesh.position);
+  });
+
+  controls.update();
+  renderer.render(scene, camera);
+
+  // Project 3D Biome Labels onto 2D HUD
+  for (const ln of labelNodes) {
+    projVec.copy(ln.pos).project(camera);
+    if (projVec.z > 1 || projVec.z < -1) {
+      ln.el.style.display = 'none';
+    } else {
+      const x = (projVec.x * 0.5 + 0.5) * window.innerWidth;
+      const y = (-projVec.y * 0.5 + 0.5) * window.innerHeight;
+      ln.el.style.display = 'block';
+      ln.el.style.left = `${x}px`;
+      ln.el.style.top = `${y}px`;
+    }
+  }
+}
+animate();
+</script>
+</body>
+</html>

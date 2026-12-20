@@ -1,0 +1,35 @@
+{
+  // Official Cloudflare Worker Configuration — index.ionity.co.za
+  "name": "ionity-public-rag-index",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-20",
+  "compatibility_flags": ["nodejs_compat"],
+  "routes": [
+    {
+      "pattern": "index.ionity.co.za",
+      "custom_domain": true
+    }
+  ],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "ionity-rag-index-db",
+      "database_id": "a9612380-db6d-4ec1-bf31-611b0c5d80a0"
+    }
+  ],
+  "observability": {
+    "enabled": true,
+    "logs": {
+      "enabled": true,
+      "head_sampling_rate": 1
+    },
+    "traces": {
+      "enabled": true,
+      "head_sampling_rate": 0.1
+    }
+  }
+  // Optional Webhook Secrets (configure via `npx wrangler secret put <NAME>`):
+  // - GCHAT_WEBHOOK_URL     : Google Chat Space Incoming Webhook URL
+  // - FIREBASE_WEBHOOK_URL  : Firebase RTDB (.json) or Cloud Function Webhook URL
+  // - CUSTOM_WEBHOOK_URL    : Ionity Notify / Slack / n8n Webhook URL
+}

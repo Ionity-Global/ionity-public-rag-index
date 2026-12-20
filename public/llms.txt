@@ -1,0 +1,25 @@
+# Ionity Global (Pty) Ltd & Johan Wilhelm van Antwerp — Public AI RAG Gateway
+
+> Official public, non-sensitive Retrieval-Augmented Generation (RAG) & Digital Asset Gateway for Johan Wilhelm van Antwerp (ORCID: 0009-0005-7181-0347), Antwerp Designs (Est. 2018), and Ionity Global (Pty) Ltd (Reg. 2026/276325/07, South Africa). Governed by Policy 986 AED v7.3.1 & License AED 900. Unaffiliated with European EV network ionity.com.
+
+## Machine-Readable AI & RAG Endpoints (Zero-Auth, CORS `*`)
+- [Full Single-Shot Public RAG Corpus (Markdown)](https://index.ionity.co.za/llms-full.txt): Complete bullet-point index of identity, templates, standards, domains, socials, hardware, books, 7 public Gists, and 242 public GitHub repositories.
+- [Live Public BM25 RAG Search API](https://index.ionity.co.za/api/rag?q=templates+assets+logos): Query `?q=<keywords>&category=<biome>&limit=20` for ranked JSON + `llm_context_markdown`.
+- [Downloadable Assets, Templates & Standards JSON](https://index.ionity.co.za/api/assets): Direct links to `.docx` templates, `.pdf` engineering standards, `.svg` logos, and `.css` tokens.
+- [Public GitHub Repositories & Gists API](https://index.ionity.co.za/api/repos): Filterable JSON feed (`?org=...&lang=...&q=...`) across 242 public repos.
+- [Full Structured JSON Master Catalog](https://index.ionity.co.za/api/catalog): Complete spatial biome & ecosystem JSON graph.
+- [OpenAPI 3.1 Specification](https://index.ionity.co.za/openapi.json): Tool/Action schema for autonomous AI agents.
+- [AI Permissions & Attribution (`ai.txt`)](https://index.ionity.co.za/ai.txt): Policy 986 AED & License AED 900 machine-readable terms.
+- [Schema.org JSON-LD Graph](https://index.ionity.co.za/schema.jsonld): Linked data graph (`Person`, `Organization`, `Dataset`, `SoftwareSourceCode`).
+
+## Primary Official Portals & Asset Hubs
+- [Ionity Corporate Portal](https://www.ionity.co.za)
+- [Ionity Ecosystem & AEDI Hub](https://www.ionity.today)
+- [Ionity World Master Gateway](https://www.ionity.world)
+- [Official Brand Kit, Templates & Standards Vault (6,800+ Public Files)](https://ionity-global-pty-ltd.github.io/ionity-assets/)
+- [Gravatar Verified Identity Hub](https://gravatar.com/ionity)
+- [ORCID Research Record](https://orcid.org/0009-0005-7181-0347)
+- [GitHub Primary (@AntwerpDesignsIonity)](https://github.com/AntwerpDesignsIonity)
+- [GitHub Org (@Ionity-Global)](https://github.com/Ionity-Global)
+- [GitHub Org (@Ionity-Global-Pty-Ltd)](https://github.com/Ionity-Global-Pty-Ltd)
+- [GitHub Org (@Antwerp-Ecosystem-Designs-Ionity)](https://github.com/Antwerp-Ecosystem-Designs-Ionity)

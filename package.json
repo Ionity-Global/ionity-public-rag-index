@@ -1,0 +1,15 @@
+{
+  "name": "ionity-public-rag-index",
+  "version": "1.0.0",
+  "private": false,
+  "license": "SEE LICENSE IN https://www.ionity.today/license.html",
+  "description": "Public Online AI RAG Platform Gateway & Interactive Three.js 3D Cyber-Topographic Landscape for Johan Wilhelm van Antwerp & Ionity Global (Pty) Ltd (https://index.ionity.co.za)",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "types": "wrangler types"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

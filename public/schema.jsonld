@@ -1,0 +1,77 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://index.ionity.co.za/#johan-wilhelm-van-antwerp",
+      "name": "Johan Wilhelm van Antwerp",
+      "jobTitle": "Founder, Sole Director & Lead Systems Architect",
+      "identifier": "https://orcid.org/0009-0005-7181-0347",
+      "url": "https://www.ionity.co.za",
+      "worksFor": {
+        "@id": "https://index.ionity.co.za/#ionity-global"
+      },
+      "sameAs": [
+        "https://orcid.org/0009-0005-7181-0347",
+        "https://gravatar.com/ionity",
+        "https://www.linkedin.com/in/johanvanantwerp",
+        "https://www.linkedin.com/in/ionity",
+        "https://github.com/AntwerpDesignsIonity",
+        "https://x.com/JohanAntwerp",
+        "https://threads.net/ampz007",
+        "https://bsky.app/profile/antwerpdesigns.bsky.social",
+        "https://www.youtube.com/@Ionityglobal",
+        "https://twitch.tv/getampedwow",
+        "https://stackoverflow.com/users/30675785/johan-wilhelm-van-antwerp",
+        "https://www.curseforge.com/members/johan_wilhelm_van_antwerp",
+        "http://pph.me/johanvanantwerp"
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://index.ionity.co.za/#ionity-global",
+      "name": "Ionity Global (Pty) Ltd",
+      "alternateName": [
+        "Antwerp Designs",
+        "AEDI",
+        "Antwerp Ecosystems Designs Ionity"
+      ],
+      "foundingDate": "2018",
+      "url": "https://www.ionity.co.za",
+      "logo": "https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-global-logo-primary.svg",
+      "founder": {
+        "@id": "https://index.ionity.co.za/#johan-wilhelm-van-antwerp"
+      },
+      "sameAs": [
+        "https://ionity.today",
+        "https://www.ionity.world",
+        "https://github.com/Ionity-Global",
+        "https://github.com/Ionity-Global-Pty-Ltd",
+        "https://github.com/Antwerp-Ecosystem-Designs-Ionity"
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://index.ionity.co.za/#public-rag-dataset",
+      "name": "Ionity Global & Johan Wilhelm van Antwerp Public RAG & Asset Index",
+      "description": "Public machine-readable RAG index covering official templates, engineering standards, brand assets, portals, social links, hardware/software products, and 242+ public GitHub repositories.",
+      "url": "https://index.ionity.co.za",
+      "license": "https://www.ionity.today/license.html",
+      "creator": {
+        "@id": "https://index.ionity.co.za/#johan-wilhelm-van-antwerp"
+      },
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "text/plain",
+          "contentUrl": "https://index.ionity.co.za/llms-full.txt"
+        },
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://index.ionity.co.za/api/catalog"
+        }
+      ]
+    }
+  ]
+}
