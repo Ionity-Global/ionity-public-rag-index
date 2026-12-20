@@ -1247,7 +1247,12 @@
         .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
     }
     function linkifyBullet(text) {
-      return esc(text).replace(/(https?:\/\/[^\s|<)]+)/g, '<a href="$1" target="_blank" rel="noopener">$1</a>');
+      return esc(text)
+        .replace(/\u{1F512}/gu, ionSvg("lock"))
+        .replace(/\u{1F513}/gu, ionSvg("unlock"))
+        .replace(/\u{1F4C4}/gu, ionSvg("file"))
+        .replace(/\u{1F4CC}/gu, ionSvg("nodePin"))
+        .replace(/(https?:\/\/[^\s|<)]+)/g, '<a href="$1" target="_blank" rel="noopener">$1</a>');
     }
 
     // -------------------------------------------------------------------------
