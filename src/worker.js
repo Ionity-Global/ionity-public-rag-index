@@ -1,5 +1,5 @@
 // =====================================================================================
-// IONITY PUBLIC RAG, UNIFORM RELATIONS & 3D ECOSYSTEM INDEX v1.5.0 — CLOUDFLARE WORKER
+// IONITY PUBLIC RAG, UNIFORM RELATIONS & 3D ECOSYSTEM INDEX v1.6.0 — CLOUDFLARE WORKER
 // Domain      : https://index.ionity.co.za (Official Logos · TaxPilot Theme · Light/Dark)
 // Author      : Johan Wilhelm van Antwerp | Ionity Global (Pty) Ltd (Reg. 2026/276325/07)
 // Governance  : Policy 986 AED v7.3.1 | License AED 900 / AED 990 | RULES 991 | POPIA
@@ -24,14 +24,14 @@ function renderStandaloneLegalPage(title, badge, bodyHtml) {
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>${title} · Ionity Index (Policy 986 AED)</title>
-  <link rel="icon" type="image/svg+xml" href="/assets/official/ionity-favicon.svg">
+  <link rel="icon" type="image/svg+xml" href="/assets/official/ionity-node-mark-transparent.svg">
   <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
   <style>
     :root { --purple:#5746e3; --teal:#00b39c; --bg:#ffffff; --surf:#f8f9fb; --border:#e4e7ee; --txt:#141824; --muted:#596175; }
     body { margin:0; font:15px/1.65 'Roboto',sans-serif; background:var(--bg); color:var(--txt); }
     header { border-bottom:1px solid var(--border); padding:14px 24px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; }
     .brand { display:inline-flex; align-items:center; gap:10px; font-weight:800; color:var(--txt); text-decoration:none; }
-    .brand img { height:30px; width:auto; border-radius:6px; }
+    .brand img { height:46px; width:auto; background:transparent; }
     main { max-width:920px; margin:32px auto; padding:0 20px 60px; }
     .card { background:var(--surf); border:1px solid var(--border); border-radius:16px; padding:28px 32px; position:relative; overflow:hidden; }
     .card::before { content:''; position:absolute; top:0; left:0; right:0; height:4px; background:linear-gradient(135deg,var(--purple),var(--teal)); }
@@ -46,12 +46,9 @@ function renderStandaloneLegalPage(title, badge, bodyHtml) {
 </head>
 <body>
   <header>
-    <a class="brand" href="/">
-      <img src="/assets/official/ionity-favicon.svg" alt="Ionity">
-      <img src="https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-logo-dark.png" onerror="this.style.display='none'" alt="Ionity Global">
-    </a>
+    <a class="brand" href="/"><img src="/assets/official/ionity-node-mark-transparent.svg" alt="" style="height:40px;"><img src="/assets/official/ionity-wordmark-transparent-light.svg" alt="IONITY Global"></a>
     <nav style="display:flex;gap:14px;font-size:13.5px;">
-      <a href="/">← Back to 3D Orb Gateway</a>
+      <a href="/">← Back to 3D Node Gateway</a>
       <a href="/policy-986">Policy 986 &amp; All 12 Licenses</a>
       <a href="/terms">Terms &amp; Conditions</a>
       <a href="/cookies">Cookies &amp; Tracker</a>
@@ -135,7 +132,7 @@ function searchPublicRag(query, categoryFilter = "", limit = 20) {
 
   return {
     gateway: "https://index.ionity.co.za",
-    version: "1.5.0",
+    version: "1.6.0",
     query,
     count: top.length,
     total_corpus_entries: CORPUS.counts.total_rag_entries,
@@ -395,7 +392,7 @@ export default {
           protocol: "Model Context Protocol (Streamable HTTP JSON-RPC 2.0)",
           endpoint: "POST https://index.ionity.co.za/mcp",
           local_mirror: "J:\\GAURD RAILS  MCP  and CENTRILIZED PROFILE\\ionity_guardrails_profile_mcp.py",
-          version: "1.5.0",
+          version: "1.6.0",
           governance: "Policy 986 AED v7.3.1 | World-Standard AI Guardrails (GR-01..GR-10)",
           tools: MCP_TOOL_SCHEMAS
         }, 200, 60);
@@ -410,7 +407,7 @@ export default {
             result: {
               protocolVersion: "2024-11-05",
               capabilities: { tools: {}, resources: {}, prompts: {} },
-              serverInfo: { name: "ionity-online-guardrails-profile-mcp", version: "1.5.0" }
+              serverInfo: { name: "ionity-online-guardrails-profile-mcp", version: "1.6.0" }
             }
           }, 200, 0);
         }
@@ -459,7 +456,7 @@ export default {
       ctx.waitUntil(logAndNotifyAccess(request, env, path, ""));
       return jsonResponse({
         gateway: "https://index.ionity.co.za/api/guardrails",
-        version: "1.5.0",
+        version: "1.6.0",
         guardrails_gate: CORPUS.guardrails_gate,
         world_regulatory_sources_count: (CORPUS.world_regulatory_sources || []).length,
         world_regulatory_sources: CORPUS.world_regulatory_sources
@@ -609,7 +606,7 @@ export default {
       ctx.waitUntil(logAndNotifyAccess(request, env, path, ""));
       return jsonResponse({
         gateway: "https://index.ionity.co.za/api/tree",
-        version: "1.5.0",
+        version: "1.6.0",
         folder_path_visual: CORPUS.folder_path_visual,
         tree: CORPUS.folder_tree
       }, 200, 120);
@@ -621,7 +618,7 @@ export default {
       const items = (CORPUS.security_directory || []).filter(s => !dom || s.domain.toLowerCase().includes(dom));
       return jsonResponse({
         gateway: "https://index.ionity.co.za/api/security",
-        version: "1.5.0",
+        version: "1.6.0",
         ip_governance: "Public capability & compliance posture only — proprietary source code, internal rulesets, and keys remain protected under Policy 986 AED & License AED 900.",
         count: items.length,
         systems: items
@@ -638,7 +635,7 @@ export default {
       );
       return jsonResponse({
         gateway: "https://index.ionity.co.za/api/gallery",
-        version: "1.5.0",
+        version: "1.6.0",
         total_images: items.length,
         collections: [...new Set((CORPUS.gallery_directory || []).map(x => x.collection))],
         images: items
@@ -649,7 +646,7 @@ export default {
       ctx.waitUntil(logAndNotifyAccess(request, env, path, ""));
       return jsonResponse({
         gateway: "https://index.ionity.co.za/api/markets",
-        version: "1.5.0",
+        version: "1.6.0",
         sectors_count: (CORPUS.markets_directory || []).length,
         corridors_count: (CORPUS.geographic_corridors || []).length,
         organizational_pillars: ["HARDWARE", "SOFTWARE", "MONITOR", "STARTUP", "INSTALLATIONS", "UPDATE REGULATIONS & SYSTEMS", "UPKEEP CONSISTENCY"],
@@ -663,7 +660,7 @@ export default {
       ctx.waitUntil(logAndNotifyAccess(request, env, path, ""));
       return jsonResponse({
         gateway: "https://index.ionity.co.za/api/licenses",
-        version: "1.5.0",
+        version: "1.6.0",
         count: (CORPUS.licenses_directory || []).length,
         primary_governance: "Policy 986 AED v7.3.1 (AEDPOL986M0149)",
         licenses: CORPUS.licenses_directory || []
@@ -674,7 +671,7 @@ export default {
       ctx.waitUntil(logAndNotifyAccess(request, env, path, ""));
       return jsonResponse({
         gateway: "https://index.ionity.co.za/api/relations",
-        version: "1.5.0",
+        version: "1.6.0",
         count: (CORPUS.uniform_relations || []).length,
         orb_cross_relations: CORPUS.orb_nodes.map(n => ({ id: n.id, name: n.name, folder: n.folder, related_orbs: n.related_orbs })),
         flagship_relations: CORPUS.uniform_relations || []
@@ -685,7 +682,7 @@ export default {
       ctx.waitUntil(logAndNotifyAccess(request, env, path, ""));
       return jsonResponse({
         gateway: "https://index.ionity.co.za/api/sites",
-        version: "1.5.0",
+        version: "1.6.0",
         count: (CORPUS.sites_directory || []).length,
         sites: CORPUS.sites_directory || []
       }, 200, 120);
@@ -695,7 +692,7 @@ export default {
       ctx.waitUntil(logAndNotifyAccess(request, env, path, ""));
       return jsonResponse({
         gateway: "https://index.ionity.co.za/api/socials",
-        version: "1.5.0",
+        version: "1.6.0",
         count: (CORPUS.socials_directory || []).length,
         profiles: CORPUS.socials_directory || []
       }, 200, 120);
@@ -706,7 +703,7 @@ export default {
       const tmplNode = CORPUS.orb_nodes.find(b => b.id === "templates");
       return jsonResponse({
         gateway: "https://index.ionity.co.za/api/assets",
-        version: "1.5.0",
+        version: "1.6.0",
         cdn_vault: "https://ionity-global-pty-ltd.github.io/ionity-assets/",
         official_logos: CORPUS.official_logos || [],
         bundled_svgs: Object.keys(SVG_ASSETS).map(fn => `https://index.ionity.co.za/assets/${fn}`),
@@ -727,7 +724,7 @@ export default {
         (!q || (r.name + " " + r.desc + " " + r.org + " " + r.pillar + " " + r.license).toLowerCase().includes(q))
       );
       return jsonResponse({
-        version: "1.5.0",
+        version: "1.6.0",
         governance_note: "Public repositories include clickable GitHub URLs. Private repositories (private: true) have url: null and clickable: false under Policy 986 AED & License AED 900.",
         total_matching_repos: filtered.length,
         public_clickable_count: filtered.filter(r => !r.private).length,
@@ -751,7 +748,7 @@ export default {
         openapi: "3.1.0",
         info: {
           title: "Ionity Global & Johan Wilhelm van Antwerp Public RAG & Uniform Ecosystem Index",
-          version: "1.5.0",
+          version: "1.6.0",
           description: "Zero-auth public RAG search, virtual folder structure, uniform relations, 13 industry markets, 12 official licenses, official logos/templates, 37 websites, 34 social profiles, and 415 GitHub repos."
         },
         servers: [{ url: "https://index.ionity.co.za" }],
@@ -794,7 +791,7 @@ export default {
       }
       return jsonResponse({
         gateway: "https://index.ionity.co.za",
-        version: "1.5.0",
+        version: "1.6.0",
         status: "ONLINE",
         counts: CORPUS.counts,
         total_events: totalEvents,
