@@ -1,0 +1,1162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="/assets/official/ionity-node-mark-transparent.svg" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Global Business Directory, Automation &amp; Indexing Master Playbook — Ionity Global</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Serif:ital,wght@1,400;1,600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    /* Tier 3 · Utilitarian (Global SEO, AEO & Directory Engineering Playbook) · compact answer-first hero with single 54-node emphasis numeral · canonical NAP full-bleed band -> entity flywheel diagram -> global/USA open table -> EU & Africa 2-column hairline splits -> SVG channel yield chart + CI/CD pipeline diagram + automation table -> indexing multiplier table + 30-60-90 rollout · Space Grotesk + IBM Plex Serif italic + IBM Plex Sans + JetBrains Mono · crisp gallery white (#FFFFFF) + deep cobalt (#075985 / #0284C7) + indigo (#3730A3 / #4F46E5) · 0px image radius · 54 verified nodes emphasis moment · static horizontal multi-metric SVG bar chart */
+
+    :root {
+      --paper: #FFFFFF;
+      --ink: #0F172A;
+      --ink2: #1E293B;
+      --mute: #475569;
+      --hair: #CBD5E1;
+      --accent: #0284C7;
+      --accent-text: #075985;
+      --accent-2: #4F46E5;
+      --accent-2-text: #3730A3;
+      --pad-x: clamp(24px, 10.4vw, 112px);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 16.5px;
+      line-height: 1.62;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      padding: 64px var(--pad-x) 92px;
+    }
+
+    main {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      column-gap: 24px;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Space Grotesk', sans-serif;
+      color: var(--ink);
+      margin: 0;
+      text-wrap: pretty;
+    }
+
+    h1 {
+      font-size: clamp(36px, 4.1vw, 52px);
+      line-height: 1.08;
+      letter-spacing: -0.025em;
+      font-weight: 700;
+    }
+
+    h2 {
+      font-size: clamp(24px, 2.4vw, 31px);
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    h3 {
+      font-size: 19px;
+      line-height: 1.3;
+      letter-spacing: -0.01em;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    p {
+      margin: 0 0 16px;
+      color: var(--ink2);
+    }
+
+    .measure {
+      max-width: 68ch;
+    }
+
+    a {
+      color: var(--accent-text);
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+      font-weight: 500;
+    }
+
+    a:hover {
+      color: var(--ink);
+    }
+
+    code, .mono-val {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 13.5px;
+      color: var(--ink);
+    }
+
+    /* Hero Layout */
+    .hero-wrap {
+      grid-column: 1 / -1;
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      column-gap: 24px;
+      align-items: end;
+      padding-bottom: 36px;
+      border-bottom: 2px solid var(--ink);
+    }
+
+    .hero-main {
+      grid-column: 1 / 9;
+    }
+
+    .deck {
+      margin-top: 18px;
+      margin-bottom: 0;
+      font-size: 18px;
+      line-height: 1.55;
+      color: var(--mute);
+      max-width: 64ch;
+    }
+
+    .hero-num-col {
+      grid-column: 9 / -1;
+      border-left: 1px solid var(--hair);
+      padding-left: 24px;
+    }
+
+    .big-num {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(54px, 5.2vw, 72px);
+      line-height: 0.95;
+      letter-spacing: -0.03em;
+      font-weight: 700;
+      color: var(--accent-text);
+      white-space: nowrap;
+    }
+
+    .big-num-cap {
+      margin-top: 10px;
+      margin-bottom: 0;
+      font-size: 14px;
+      line-height: 1.45;
+      color: var(--mute);
+    }
+
+    /* Answer-first thesis row */
+    .verdict-row {
+      grid-column: 1 / -1;
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      column-gap: 24px;
+      padding-top: 28px;
+    }
+
+    .verdict-lead {
+      grid-column: 1 / 6;
+      font-family: 'IBM Plex Serif', Georgia, serif;
+      font-style: italic;
+      font-size: 24px;
+      line-height: 1.38;
+      color: var(--ink);
+      margin: 0;
+    }
+
+    .verdict-body {
+      grid-column: 6 / -1;
+    }
+
+    /* Section spacing (Tier 3 Utilitarian: 64-68px) */
+    .sec-s {
+      grid-column: 1 / -1;
+      margin-top: 66px;
+      padding-top: 28px;
+      border-top: 1px solid var(--hair);
+    }
+
+    /* Single Full-Bleed Dark Band for Canonical Submission Payload */
+    .band {
+      grid-column: 1 / -1;
+      margin-top: 56px;
+      margin-inline: calc(-1 * var(--pad-x));
+      padding: 48px var(--pad-x);
+      background: #0B1120;
+      color: #F8FAFC;
+    }
+
+    .band h2, .band h3 {
+      color: #F8FAFC;
+    }
+
+    .band p, .band dd {
+      color: #CBD5E1;
+    }
+
+    .band a {
+      color: #38BDF8;
+    }
+
+    .band code {
+      color: #7DD3FC;
+    }
+
+    .band-grid {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      column-gap: 24px;
+      row-gap: 28px;
+      margin-top: 24px;
+    }
+
+    .band-nap {
+      grid-column: 1 / 6;
+      border-top: 1px solid #334155;
+      padding-top: 16px;
+    }
+
+    .band-bios {
+      grid-column: 6 / -1;
+      border-top: 1px solid #334155;
+      padding-top: 16px;
+    }
+
+    .kv-list {
+      margin: 0;
+      padding: 0;
+    }
+
+    .kv-row {
+      display: grid;
+      grid-template-columns: 148px 1fr;
+      column-gap: 14px;
+      padding: 8px 0;
+      border-bottom: 1px solid #1E293B;
+      font-size: 14.5px;
+    }
+
+    .kv-row dt {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12.5px;
+      color: #94A3B8;
+    }
+
+    .kv-row dd {
+      margin: 0;
+      color: #F8FAFC;
+    }
+
+    .bio-copy {
+      font-size: 14.5px;
+      line-height: 1.58;
+      color: #E2E8F0;
+      padding-left: 16px;
+      border-left: 2px solid #38BDF8;
+      margin: 10px 0 20px;
+    }
+
+    /* Figures, Images & Static SVG Charts */
+    figure {
+      grid-column: 1 / -1;
+      margin: 32px 0 12px;
+      padding: 0;
+    }
+
+    .fig-title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1.3;
+      color: var(--ink);
+      margin-bottom: 12px;
+      text-wrap: pretty;
+    }
+
+    .img-wrap {
+      width: 100%;
+      border-radius: 0;
+      overflow: hidden;
+      border-top: 1px solid var(--hair);
+      border-bottom: 1px solid var(--hair);
+    }
+
+    .img-wrap img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 0;
+    }
+
+    figcaption {
+      margin-top: 10px;
+      font-size: 13px;
+      line-height: 1.45;
+      color: var(--mute);
+    }
+
+    /* SVG hover interactivity (pure CSS, zero JS) */
+    .chart-svg {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .chart-rows:hover .bar-row {
+      opacity: 0.42;
+      transition: opacity 0.16s ease;
+    }
+
+    .chart-rows .bar-row:hover {
+      opacity: 1;
+    }
+
+    /* Open Tables (Max 3, no zebra stripes) */
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin-top: 22px;
+      margin-bottom: 10px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 14.5px;
+      line-height: 1.48;
+    }
+
+    thead th {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ink);
+      padding: 10px 12px 10px 0;
+      border-bottom: 2px solid var(--ink);
+      vertical-align: bottom;
+    }
+
+    tbody td {
+      padding: 12px 14px 12px 0;
+      border-bottom: 1px solid var(--hair);
+      color: var(--ink2);
+      vertical-align: top;
+    }
+
+    td.num {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 13px;
+      white-space: nowrap;
+      color: var(--ink);
+    }
+
+    /* Asymmetric Split & Open Multi-Column Hairline Strips */
+    .split-grid {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      column-gap: 24px;
+    }
+
+    .split-left {
+      grid-column: 1 / 5;
+    }
+
+    .split-right {
+      grid-column: 5 / -1;
+    }
+
+    .two-col-dirs {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      column-gap: 36px;
+      row-gap: 32px;
+      margin-top: 26px;
+    }
+
+    .region-col {
+      border-top: 2px solid var(--ink);
+      padding-top: 18px;
+    }
+
+    .dir-list {
+      list-style: none;
+      margin: 18px 0 0;
+      padding: 0;
+    }
+
+    .dir-list li {
+      position: relative;
+      padding: 14px 0 14px 34px;
+      border-top: 1px solid var(--hair);
+      font-size: 14.5px;
+      line-height: 1.52;
+      color: var(--ink2);
+    }
+
+    .dir-list li .idx {
+      position: absolute;
+      left: 0;
+      top: 15px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--accent-text);
+    }
+
+    /* 3-Column Open Rollout Timeline */
+    .phase-strip {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      column-gap: 28px;
+      margin-top: 24px;
+    }
+
+    .phase-col {
+      border-top: 2px solid var(--accent-text);
+      padding-top: 16px;
+    }
+
+    .phase-steps {
+      margin: 12px 0 0;
+      padding-left: 18px;
+      color: var(--ink2);
+      font-size: 14.5px;
+    }
+
+    .phase-steps li {
+      margin-bottom: 10px;
+    }
+
+    /* Pull Quote */
+    blockquote.pull {
+      grid-column: 2 / 12;
+      margin: 64px 0 0;
+      padding: 28px 0;
+      border-top: 2px solid var(--ink);
+      border-bottom: 1px solid var(--hair);
+      font-family: 'IBM Plex Serif', Georgia, serif;
+      font-style: italic;
+      font-size: clamp(24px, 2.6vw, 34px);
+      line-height: 1.32;
+      color: var(--ink);
+      text-wrap: pretty;
+    }
+
+    /* Open Sources List */
+    .sources-list {
+      margin: 16px 0 0;
+      padding-left: 22px;
+      columns: 2;
+      column-gap: 36px;
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: var(--mute);
+    }
+
+    .sources-list li {
+      margin-bottom: 8px;
+      break-inside: avoid;
+    }
+
+    @media screen and (max-width: 920px) {
+      .hero-main, .hero-num-col, .verdict-lead, .verdict-body,
+      .band-nap, .band-bios, .split-left, .split-right, blockquote.pull {
+        grid-column: 1 / -1;
+      }
+      .hero-num-col {
+        border-left: none;
+        border-top: 1px solid var(--hair);
+        padding-left: 0;
+        padding-top: 18px;
+        margin-top: 18px;
+      }
+      .verdict-body {
+        margin-top: 16px;
+      }
+      .two-col-dirs, .phase-strip {
+        grid-template-columns: 1fr;
+      }
+      .sources-list {
+        columns: 1;
+      }
+    }
+
+    @media print {
+      @page { size: A4; margin: 12mm 8mm; background: var(--paper, #fff); }
+      :root { --pad-x: 4mm; }
+      html, body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      body { margin: 0 !important; padding: 0 var(--pad-x) !important; }
+      *:not(.img-wrap) { overflow: visible !important; }
+      * { white-space: normal !important; }
+      section, .sec, .sec-s { margin-top: 32px !important; }
+      table { display: table !important; width: 100% !important; max-width: 100% !important; table-layout: auto !important; border-collapse: collapse; font-size: 12px; }
+      thead { display: table-header-group; }
+      tfoot { display: table-row-group; }
+      th, td { overflow-wrap: break-word; padding: 6px 8px !important; }
+      img, svg { max-width: 100% !important; max-height: 185mm; height: auto; }
+      pre, code { white-space: pre-wrap !important; overflow-wrap: break-word; }
+      tr, li, dt, dd, img, svg, figure, blockquote, pre, article, .two-col-dirs, .phase-strip, .region-col, .phase-col, section > div > div, section > div:has(> h2:last-child, > h3:last-child) { break-inside: avoid; }
+      h1, h2, h3, h4, h5, h6, dt, :first-child:has(+ h2, + h3, + h4) { break-after: avoid; break-inside: avoid; }
+      p { orphans: 3; widows: 3; }
+      main > :last-child, section:last-child, ol:last-child, ul:last-child, li:last-child { margin-bottom: 0 !important; }
+    }
+  </style>
+</head>
+<body>
+  
+  <div style="position:sticky;top:0;z-index:99;margin: -64px calc(-1 * var(--pad-x)) 42px;padding:12px var(--pad-x);background:rgba(255,255,255,0.94);backdrop-filter:blur(14px);border-bottom:1px solid #CBD5E1;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;">
+    <a href="/" style="display:inline-flex;align-items:center;gap:12px;text-decoration:none;color:#0F172A;">
+      <img src="/assets/official/ionity-node-mark-transparent.svg" alt="" style="height:40px;width:40px;background:transparent;" />
+      <img src="/assets/official/ionity-wordmark-transparent-light.svg" alt="IONITY Global" style="height:42px;width:auto;background:transparent;" />
+      <span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#475569;border-left:1px solid #CBD5E1;padding-left:10px;">54-NODE DIRECTORY, AEO &amp; INDEXING PLAYBOOK</span>
+    </a>
+    <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-family:'JetBrains Mono',monospace;font-size:12px;">
+      <a href="/" style="padding:7px 12px;border-radius:7px;background:#0284C7;color:#fff;text-decoration:none;font-weight:600;">← Back to 3D Node Gateway</a>
+      <a href="/global-directory-playbook.md" target="_blank" style="padding:7px 12px;border-radius:7px;border:1px solid #CBD5E1;color:#0F172A;text-decoration:none;">AI / RAG Markdown (.md) ↗</a>
+      <a href="/files/playbooks/global_business_directory_automation_indexing_master_playbook_ionity_global.html" download style="padding:7px 12px;border-radius:7px;border:1px solid #CBD5E1;color:#0F172A;text-decoration:none;">Original Self-Contained HTML ↓</a>
+    </div>
+  </div>
+
+  <main>
+    <header class="hero-wrap">
+      <div class="hero-main">
+        <h1>Fifty-Four High-Authority Directories and Automated Registries Lift Ionity Global Past the .co.za Ceiling</h1>
+        <p class="deck">Global off-page citation, Answer Engine Optimization (AEO), and automated indexing master playbook for Ionity Global (Pty) Ltd (<code>https://ionity.co.za</code>), covering Global, European Union, United States, and African authority hubs as of December 2026.</p>
+      </div>
+      <div class="hero-num-col">
+        <div class="big-num">54</div>
+        <p class="big-num-cap">Verified B2B directories, regional enterprise hubs, CI/CD code registries, and indexing multipliers mapped to clean spoke URLs.</p>
+      </div>
+    </header>
+
+    <section class="verdict-row">
+      <p class="verdict-lead">Thirty verified technical and regional citations tied to one JSON-LD entity graph will outrank five hundred unvetted link-farm listings every time.</p>
+      <div class="verdict-body measure">
+        <p>Because Google geo-locks <code>.co.za</code> domains to South Africa by default and bare searches for "Ionity" collide internationally with Europe's <a href="https://www.ionity.eu/" target="_blank" rel="noopener noreferrer">IONITY GmbH</a> EV charging joint venture, raw backlink volume will not move international rankings. Winning page-one organic positions and Retrieval-Augmented Generation (RAG) recommendations across ChatGPT Search, Google AI Overviews, Perplexity, and Claude requires corroborated third-party entity proofs in the specific portals buyers and AI crawlers trust per continent.</p>
+        <p>Every listing below feeds one of three growth engines: <strong>verified B2B buyer shortlists</strong> across Global, USA, EU/UK, and African procurement portals; <strong>automated CI/CD and API syndication</strong> across MCP registries, firmware/package repositories, and map aggregators; and <strong>high-Domain-Rating (DR 80–98) indexing hubs</strong> that accelerate crawl velocity for your unbundled service spoke URLs.</p>
+      </div>
+    </section>
+
+    <section class="band">
+      <h2>Lock One Canonical Entity Payload Before Submitting a Single Form</h2>
+      <p class="measure">Audit evidence across live search results shows entity drift across Centurion, Pretoria, and Johannesburg, three phone string variants (including invalid E.164 <code>+0646...</code>), and split domain attribution between <code>ionity.co.za</code> and <code>ionity.today</code>. Paste the exact canonical strings below identically across every directory, registry, and your <code>.Indexed</code> citation engine so Google's local resolver and LLM knowledge graphs merge every external mention into <code>https://ionity.co.za/#organization</code>.</p>
+      <div class="band-grid">
+        <div class="band-nap">
+          <h3>Canonical NAP &amp; Routing Constants</h3>
+          <dl class="kv-list">
+            <div class="kv-row">
+              <dt>Legal Entity</dt>
+              <dd>Ionity Global (Pty) Ltd</dd>
+            </div>
+            <div class="kv-row">
+              <dt>Brand &amp; Lineage</dt>
+              <dd>Ionity Global (grown from Antwerp Designs, est. 2018)</dd>
+            </div>
+            <div class="kv-row">
+              <dt>Canonical URL</dt>
+              <dd><code>https://ionity.co.za/</code> (301 from <code>www.</code>, <code>http://</code>, and <code>.html</code>)</dd>
+            </div>
+            <div class="kv-row">
+              <dt>E.164 Telephone</dt>
+              <dd><code>+27 64 699 9877</code> (<code>tel:+27646999877</code>)</dd>
+            </div>
+            <div class="kv-row">
+              <dt>Headquarters</dt>
+              <dd>Centurion, Gauteng, 0157, South Africa</dd>
+            </div>
+            <div class="kv-row">
+              <dt>Primary Contact</dt>
+              <dd><code>ai@ionity.today</code> (pair with <code>@ionity.co.za</code> alias for domain-matched portals)</dd>
+            </div>
+            <div class="kv-row">
+              <dt>Cloud Stack</dt>
+              <dd>Google Cloud Platform (GCP), Microsoft Azure, Cloudflare, Firebase, On-Premise Linux</dd>
+            </div>
+            <div class="kv-row">
+              <dt>Disambiguation</dt>
+              <dd>Independent Native-AI &amp; AIoT engineering firm; unaffiliated with IONITY GmbH EV charging</dd>
+            </div>
+          </dl>
+        </div>
+        <div class="band-bios">
+          <h3>45-Word AEO Citation Bio (Short Directory Field)</h3>
+          <p class="bio-copy">Ionity Global (Pty) Ltd is a Native-AI, Edge AIoT hardware, and custom B2B software engineering company headquartered in Centurion, South Africa, serving global enterprises with custom MCP servers, air-gapped POPIA/GDPR local LLMs, ESP32-S3/Hailo firmware, and technical audits (independent of IONITY GmbH EV charging).</p>
+          <h3>105-Word Enterprise Capabilities Bio (Full Profile Field)</h3>
+          <p class="bio-copy">Grown from Antwerp Designs (est. 2018), Ionity Global (Pty) Ltd engineers end-to-end Native-AI ecosystems, embedded AIoT hardware, and production cloud software for enterprise clients across Africa, Europe, and North America. Core deliverables include custom Model Context Protocol (MCP) servers, retrieval-augmented generation (RAG), autonomous WhatsApp Business KYC and CRM agents, air-gapped Sovereign LLMs aligned with GDPR and POPIA, PCB/KiCad hardware with ESP32-S3, Raspberry Pi, and Hailo edge inference, camera-free Wi-Fi/mmWave presence sensing, AI prompt-injection red-teaming, and evidence-first infrastructure/SEO/AEO audits across Google Cloud, Microsoft Azure, Cloudflare, and Firebase. Headquartered in Centurion, Gauteng; wholly independent of European EV network IONITY GmbH.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec-s">
+      <div class="split-grid">
+        <div class="split-left">
+          <h2>Closed-Loop Entity Graphs Beat Bulk Directory Blasts</h2>
+        </div>
+        <div class="split-right measure">
+          <p>Modern AI answer engines retrieve candidate vendors from traditional search indexes (Google and Bing) and verify entity trustworthiness through cross-web co-citations before recommending a firm. An isolated directory profile that is never crawled or linked back to your schema graph contributes minimal ranking equity.</p>
+          <p>To turn directory listings into compounding global rankings, close the verification loop: point primary profiles to <code>https://ionity.co.za/</code>, route category-specific portfolios to your dedicated spoke URLs (such as <code>/services/native-ai-mcp-integration/</code> or <code>/services/aiot-edge-hardware-firmware/</code>), append every approved Tier-1 profile URL into the <code>sameAs</code> array inside <code>https://ionity.co.za/#organization</code> JSON-LD, and fire an immediate <a href="https://www.indexnow.org/documentation" target="_blank" rel="noopener noreferrer">IndexNow</a> batch ping whenever the schema updates.</p>
+        </div>
+      </div>
+
+      <figure>
+        <div class="fig-title">Reciprocal sameAs schema links and IndexNow pings convert static directory profiles into verified Knowledge Graph nodes</div>
+        <div class="img-wrap">
+          <img src="/files/playbooks/fig-01-closed-loop-entity-graph.jpg" alt="Technical architecture diagram showing Canonical Entity Hub branching into Regional B2B Portals, Automated Registries, and IndexNow Protocol, converging on Search and RAG Index with a sameAs Verification feedback loop." />
+        </div>
+        <figcaption>Closed-loop entity and citation verification architecture connecting ionity.co.za JSON-LD to external B2B portals, code registries, and search/RAG indexes.</figcaption>
+      </figure>
+    </section>
+
+    <section class="sec-s">
+      <h2>Global and USA Directories Anchor Knowledge Graph Trust and High-Ticket Enterprise Shortlists</h2>
+      <p class="measure">In the United States and global English SERPs, commercial queries like <em>"custom MCP server development company"</em> or <em>"industrial IoT edge AI engineering firm"</em> are dominated by verified B2B review marketplaces and structured entity databases. Three platforms carry outsized technical leverage here: <a href="https://www.bing.com/forbusiness/" target="_blank" rel="noopener noreferrer">Bing Places for Business</a> feeds Microsoft's Bing index that directly grounds ChatGPT Search and Copilot; <a href="https://clutch.co/" target="_blank" rel="noopener noreferrer">Clutch.co</a> automatically syndicates verified profiles to its sister shortlist site The Manifest and is heavily cited by LLM vendor comparisons; and <a href="https://www.thomasnet.com/claim/list" target="_blank" rel="noopener noreferrer">Thomasnet</a> exposes Ionity Global's PCB/KiCad, ESP32-S3, and predictive maintenance hardware engineering to 2.2 million North American industrial procurement buyers where pure software agencies cannot compete.</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Scope</th>
+              <th>Directory &amp; Entry Portal</th>
+              <th>Primary Search, Buyer &amp; AEO Signal</th>
+              <th>Target Ionity URL to Link</th>
+              <th>Access &amp; Verification</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="num">Global</td>
+              <td><a href="https://business.google.com/" target="_blank" rel="noopener noreferrer">Google Business Profile</a></td>
+              <td>Anchors Google Knowledge Panel, Gauteng local pack, and global legal entity matching</td>
+              <td><code>https://ionity.co.za/</code></td>
+              <td>Free · Video/postcard + CIPC docs</td>
+            </tr>
+            <tr>
+              <td class="num">Global / US</td>
+              <td><a href="https://www.bing.com/forbusiness/" target="_blank" rel="noopener noreferrer">Bing Places for Business</a></td>
+              <td>Primary entity feed for Bing SERPs, ChatGPT Search retrieval, and Microsoft Copilot</td>
+              <td><code>https://ionity.co.za/</code></td>
+              <td>Free · 1-click Google Profile import</td>
+            </tr>
+            <tr>
+              <td class="num">Global / US</td>
+              <td><a href="https://businessconnect.apple.com/" target="_blank" rel="noopener noreferrer">Apple Business Connect</a></td>
+              <td>Grounds Apple Intelligence, Siri voice queries, and Apple Maps corporate records</td>
+              <td><code>https://ionity.co.za/</code></td>
+              <td>Free · Domain DNS + D-U-N-S check</td>
+            </tr>
+            <tr>
+              <td class="num">Global</td>
+              <td><a href="https://www.wikidata.org/wiki/Wikidata:Main_Page" target="_blank" rel="noopener noreferrer">Wikidata</a></td>
+              <td>Machine-readable CC0 Knowledge Graph separating Ionity Global (Pty) Ltd from IONITY GmbH</td>
+              <td><code>https://ionity.co.za/</code></td>
+              <td>Free · Public third-party citations</td>
+            </tr>
+            <tr>
+              <td class="num">Global / US</td>
+              <td><a href="https://www.crunchbase.com/" target="_blank" rel="noopener noreferrer">Crunchbase</a></td>
+              <td>DR 91 corporate entity graph for founder lineage (Johan van Antwerp), HQ, and tech tags</td>
+              <td><code>https://ionity.co.za/about/</code></td>
+              <td>Free core org &amp; founder profile</td>
+            </tr>
+            <tr>
+              <td class="num">Global / US</td>
+              <td><a href="https://clutch.co/" target="_blank" rel="noopener noreferrer">Clutch.co</a> (+ The Manifest)</td>
+              <td>#1 LLM-cited B2B engineering directory in US/UK; auto-populates The Manifest shortlists</td>
+              <td><code>/services/native-ai-mcp-integration/</code></td>
+              <td>Free listing · Phone/email client reviews</td>
+            </tr>
+            <tr>
+              <td class="num">Global / US</td>
+              <td><a href="https://www.goodfirms.co/" target="_blank" rel="noopener noreferrer">GoodFirms</a></td>
+              <td>High-DR dofollow vendor profile ranking on AI integration, IoT, and custom software lists</td>
+              <td><code>/services/custom-b2b-software-cloud/</code></td>
+              <td>Free vendor &amp; software registration</td>
+            </tr>
+            <tr>
+              <td class="num">Global / US</td>
+              <td><a href="https://www.g2.com/" target="_blank" rel="noopener noreferrer">G2</a></td>
+              <td>Enterprise software &amp; AI Services category comparisons for ProGramerly, .Sensify, and AEDi</td>
+              <td><code>https://ionity.co.za/software/</code></td>
+              <td>Free product/service vendor claim</td>
+            </tr>
+            <tr>
+              <td class="num">Global / US</td>
+              <td><a href="https://www.capterra.com/" target="_blank" rel="noopener noreferrer">Capterra</a> (Gartner Digital)</td>
+              <td>One vendor claim syndicates across Capterra, GetApp, and Software Advice (DR 90+)</td>
+              <td><code>https://ionity.co.za/software/</code></td>
+              <td>Free Gartner Digital Markets portal</td>
+            </tr>
+            <tr>
+              <td class="num">Global</td>
+              <td><a href="https://www.f6s.com/" target="_blank" rel="noopener noreferrer">F6S</a></td>
+              <td>DR 73+ global founder &amp; deep-tech company graph ranking fast for brand + AIoT queries</td>
+              <td><code>https://ionity.co.za/</code></td>
+              <td>Free instant company &amp; founder listing</td>
+            </tr>
+            <tr>
+              <td class="num">USA</td>
+              <td><a href="https://www.thomasnet.com/claim/list" target="_blank" rel="noopener noreferrer">Thomasnet</a></td>
+              <td>2.2M+ North American industrial buyers sourcing IoT telemetry, PCB design, and automation</td>
+              <td><code>/services/aiot-edge-hardware-firmware/</code></td>
+              <td>Free supplier profile · Business email</td>
+            </tr>
+            <tr>
+              <td class="num">USA / Global</td>
+              <td><a href="https://www.designrush.com/" target="_blank" rel="noopener noreferrer">DesignRush</a></td>
+              <td>Strong US search &amp; AI overview visibility for software, AI agent, and technical audit firms</td>
+              <td><code>/services/technical-seo-aeo-forensic-audits/</code></td>
+              <td>Free agency listing · Editorial review</td>
+            </tr>
+            <tr>
+              <td class="num">USA / UK</td>
+              <td><a href="https://www.topdevelopers.co/" target="_blank" rel="noopener noreferrer">TopDevelopers.co</a></td>
+              <td>Curated US/UK enterprise lists for IoT hardware, AI development, and cloud platform teams</td>
+              <td><code>/services/aiot-edge-hardware-firmware/</code></td>
+              <td>Freemium profile + case study verification</td>
+            </tr>
+            <tr>
+              <td class="num">USA</td>
+              <td><a href="https://upcity.com/" target="_blank" rel="noopener noreferrer">UpCity</a></td>
+              <td>US B2B service marketplace strong for technical SEO/AEO audits and custom B2B software</td>
+              <td><code>/services/technical-seo-aeo-forensic-audits/</code></td>
+              <td>Free basic B2B partner profile</td>
+            </tr>
+            <tr>
+              <td class="num">USA / Global</td>
+              <td><a href="https://www.producthunt.com/" target="_blank" rel="noopener noreferrer">Product Hunt</a></td>
+              <td>DR 91 permanent product launch &amp; maker hubs for ProGramerly, .Sensify, and Edge Lab</td>
+              <td><code>https://ionity.co.za/software/</code></td>
+              <td>Free maker launch · High crawl speed</td>
+            </tr>
+            <tr>
+              <td class="num">Global / US</td>
+              <td><a href="https://www.dnb.com/duns-number.html" target="_blank" rel="noopener noreferrer">Dun &amp; Bradstreet (D-U-N-S)</a></td>
+              <td>Global corporate identity registry required by Apple, Microsoft, and US/EU enterprise procurement</td>
+              <td><code>https://ionity.co.za/</code></td>
+              <td>Free D-U-N-S entity record validation</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="sec-s">
+      <h2>European and African Directories Require Region-Matched Compliance Framing</h2>
+      <p class="measure">Submitting identical generic copy to European and African directories leaves massive conversion and AEO relevance on the table. Across the European Union and United Kingdom, lead with <strong>GDPR Articles 22 &amp; 28, EU AI Act readiness, air-gapped Sovereign Offline AI, and GMT+2 zero-jetlag collaboration</strong> (aligned directly with European business hours), linking to <code>/services/sovereign-offline-ai/</code> and <code>/gdpr/</code>. Across South Africa and Pan-African portals, emphasize <strong>POPIA Section 72 data residency, LiFePO4 grid-resilient edge hardware, and automated WhatsApp Business KYC/CRM pipelines</strong>.</p>
+
+      <div class="two-col-dirs">
+        <div class="region-col">
+          <h3>European Union &amp; UK High-Impact Portals</h3>
+          <ol class="dir-list">
+            <li><span class="idx">01</span><strong><a href="https://www.sortlist.com/" target="_blank" rel="noopener noreferrer">Sortlist</a> (Benelux, France, Germany, UK, Nordics):</strong> Europe's primary structured agency-matching engine. Filter categories around AI Integration, Custom Software, and Cybersecurity, highlighting GMT+2 same-timezone engineering delivery from Centurion.</li>
+            <li><span class="idx">02</span><strong><a href="https://techbehemoths.com/" target="_blank" rel="noopener noreferrer">TechBehemoths</a> (Berlin / DACH &amp; Pan-EU):</strong> Free, non-spammy B2B tech directory covering 510+ services with heavy buyer traction in Germany, Switzerland, Netherlands, and Sweden for subcontracted IoT and AI engineering.</li>
+            <li><span class="idx">03</span><strong><a href="https://dealroom.co/" target="_blank" rel="noopener noreferrer">Dealroom.co</a> (EU Enterprise &amp; Deep-Tech Graph):</strong> Europe's institutional intelligence database used by corporate innovation teams and governments tracking enterprise AI, edge hardware, and sovereign AI vendors.</li>
+            <li><span class="idx">04</span><strong><a href="https://www.eu-startups.com/directory/" target="_blank" rel="noopener noreferrer">EU-Startups Directory</a> (Pan-European Tech):</strong> High-DR European tech directory indexing companies serving EU markets under Sovereign AI, RegTech, and B2B SaaS tags.</li>
+            <li><span class="idx">05</span><strong><a href="https://aciety.com/" target="_blank" rel="noopener noreferrer">Aciety</a> (DACH, Benelux &amp; CEE Partner Network):</strong> Vetted European software outsourcing and agency-to-agency subcontracting network ideal for Rust, Python, MCP, and embedded firmware partnerships.</li>
+            <li><span class="idx">06</span><strong><a href="https://www.provenexpert.com/" target="_blank" rel="noopener noreferrer">ProvenExpert</a> (Germany / DACH Trust Aggregator):</strong> Aggregates client ratings across platforms into a high-authority DACH B2B profile that ranks well in German and European brand verification queries.</li>
+            <li><span class="idx">07</span><strong><a href="https://www.europages.co.uk/" target="_blank" rel="noopener noreferrer">Europages</a> (26-Language EU Industrial B2B):</strong> Connects industrial IoT, SCADA/DAQ, predictive maintenance, and electronic PCB/firmware suppliers with European manufacturing buyers.</li>
+            <li><span class="idx">08</span><strong><a href="https://www.kompass.com/" target="_blank" rel="noopener noreferrer">Kompass International</a> (EU Procurement Codes):</strong> Standardized B2B industrial and IT classification portal heavily scraped by European enterprise procurement databases and corporate knowledge graphs.</li>
+            <li><span class="idx">09</span><strong><a href="https://iapp.org/" target="_blank" rel="noopener noreferrer">IAPP Privacy Tech Ecosystem</a> (EU/UK GDPR Buyers):</strong> Positions Ionity Global's air-gapped Sovereign LLMs, AI red-teaming, and GDPR/POPIA cross-border controls directly in front of Data Protection Officers.</li>
+            <li><span class="idx">10</span><strong><a href="https://sifted.eu/" target="_blank" rel="noopener noreferrer">Sifted</a> &amp; Tech.eu Company Trackers (UK/EU Media):</strong> Submit announcements on sovereign edge AI and WIPO provenance frameworks to secure high-DR European editorial co-citations.</li>
+          </ol>
+        </div>
+
+        <div class="region-col">
+          <h3>Africa &amp; South Africa Enterprise &amp; Local Pack Hubs</h3>
+          <ol class="dir-list">
+            <li><span class="idx">01</span><strong><a href="https://www.itweb.co.za/office" target="_blank" rel="noopener noreferrer">ITWeb Company Directory &amp; Press Office</a> (SA &amp; Africa):</strong> South Africa's highest-authority enterprise CIO/CTO portal (<code>itweb.co.za</code> + <code>itweb.africa</code>); essential for domestic DR and AI citations on POPIA AI queries.</li>
+            <li><span class="idx">02</span><strong><a href="https://www.bizcommunity.com/Companies.aspx" target="_blank" rel="noopener noreferrer">Bizcommunity Company Listings</a> (SA / Pan-Africa):</strong> DR 78+ business directory covering 19 industries with dedicated Artificial Intelligence, Industrial Automation, ICT, and ESG categories.</li>
+            <li><span class="idx">03</span><strong><a href="https://mybroadband.co.za/" target="_blank" rel="noopener noreferrer">MyBroadband Partner &amp; Industry Hub</a> (SA Tech):</strong> Read by 4.7M+ South African technical and executive buyers monthly; sponsored technical deep-dives or press citations carry unmatched `.co.za` authority.</li>
+            <li><span class="idx">04</span><strong><a href="https://www.yellosa.co.za/location/centurion/274" target="_blank" rel="noopener noreferrer">Yellosa South Africa</a> (Centurion Verified Hub):</strong> 621,000+ company database with a dedicated Centurion index, CIPC registration fields, WhatsApp links, and Google Rating sync (one-time lifetime tier available).</li>
+            <li><span class="idx">05</span><strong><a href="https://www.brabys.com/" target="_blank" rel="noopener noreferrer">Brabys Southern Africa</a> (SA &amp; SADC Region):</strong> Long-standing Southern African B2B directory feeding local map aggregators across Gauteng, SADC industrial corridors, and Indian Ocean islands.</li>
+            <li><span class="idx">06</span><strong><a href="https://vc4a.com/" target="_blank" rel="noopener noreferrer">VC4A</a> (Pan-African Venture &amp; Partner Database):</strong> 29,000+ vetted African tech ventures scouted by international enterprise programs, DFIs, and cross-border corporate innovation teams.</li>
+            <li><span class="idx">07</span><strong><a href="https://www.govchain.co.za/" target="_blank" rel="noopener noreferrer">GovChain</a> / CIPC Verified Corporate Record:</strong> Pairs with the verification badge already in your <code>ionity.co.za</code> footer to anchor legal <code>(Pty) Ltd</code> registration data in South African entity checks.</li>
+            <li><span class="idx">08</span><strong><a href="https://www.cylex.net.za/" target="_blank" rel="noopener noreferrer">Cylex South Africa</a> (Gauteng Structured NAP):</strong> Fast-crawled structured citation directory supporting detailed service catalogs, operating hours, and exact Centurion 0157 postal matching.</li>
+            <li><span class="idx">09</span><strong><a href="https://briterbridges.com/" target="_blank" rel="noopener noreferrer">Briter Intelligence</a> Ecosystem Map (Pan-Africa):</strong> Premier African tech &amp; hardware ecosystem intelligence platform consulted by European and US multinationals sourcing African AI/IoT partners.</li>
+            <li><span class="idx">10</span><strong><a href="https://www.infoisinfo.co.za/" target="_blank" rel="noopener noreferrer">Infoisinfo South Africa</a> (Centurion B2B Cluster):</strong> Reinforces exact E.164 phone (<code>+27 64 699 9877</code>) and Gauteng regional service categorization for secondary local search engines.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec-s">
+      <h2>Automate Structured Data Aggregators and Code Registries While Keeping B2B Review Portals Human-Verified</h2>
+      <p class="measure">Never use automated form-blasting bots on B2B review marketplaces like Clutch or Sortlist—they enforce human phone/DNS verification, and unmoderated spam directories trigger Google Link Spam demotions. Instead, automate the channels designed for machine-to-machine syndication: <strong>local data aggregators</strong> (pushing one clean NAP JSON payload to 50+ voice/GPS/map networks), <strong>CI/CD package &amp; firmware registries</strong> (publishing signed metadata links on every GitHub release tag), <strong>MCP server registries</strong>, and <strong>IndexNow batch pings</strong>.</p>
+      <p class="measure"><em>November 2026 MCP Ecosystem Note:</em> <a href="https://www.smithery.ai/" target="_blank" rel="noopener noreferrer">Smithery</a> retired its hosted proxy runtime and deprecated the Smithery CLI on 31 October 2026; it now operates under Arcade as a public directory pointing buyers directly to each vendor's verified MCP URL. Automate your CI publishing against the <a href="https://registry.modelcontextprotocol.io/" target="_blank" rel="noopener noreferrer">Official MCP Registry</a> first, which downstream directories like PulseMCP and Glama ingest automatically.</p>
+
+      <figure>
+        <div class="fig-title">Verified B2B review portals, cloud partner directories, and code registries deliver up to 4.5× higher SEO and RAG citation weight than bulk directories</div>
+        <svg class="chart-svg" viewBox="0 0 700 430" width="100%" role="img" aria-label="Horizontal comparison chart showing Domain Rating floor and AEO RAG citation weight across seven directory and registry tiers">
+          <!-- Axis & Gridlines -->
+          <line x1="230" y1="42" x2="230" y2="372" stroke="#0F172A" stroke-width="1.5" />
+          <line x1="335" y1="42" x2="335" y2="372" stroke="#CBD5E1" stroke-width="1" />
+          <line x1="440" y1="42" x2="440" y2="372" stroke="#CBD5E1" stroke-width="1" />
+          <line x1="545" y1="42" x2="545" y2="372" stroke="#CBD5E1" stroke-width="1" />
+          <line x1="650" y1="42" x2="650" y2="372" stroke="#CBD5E1" stroke-width="1" />
+
+          <!-- Legend -->
+          <rect x="230" y="10" width="14" height="10" fill="#0284C7" />
+          <text x="250" y="19" font-family="IBM Plex Sans, sans-serif" font-size="13" fill="#0F172A" font-weight="600">Typical Domain Rating (DR 0–100)</text>
+          <rect x="470" y="10" width="14" height="10" fill="#4F46E5" />
+          <text x="490" y="19" font-family="IBM Plex Sans, sans-serif" font-size="13" fill="#0F172A" font-weight="600">AEO / RAG Citation Yield (0–100)</text>
+
+          <!-- Top X-Axis Ticks -->
+          <text x="230" y="35" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12.5" fill="#475569">0</text>
+          <text x="335" y="35" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12.5" fill="#475569">25</text>
+          <text x="440" y="35" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12.5" fill="#475569">50</text>
+          <text x="545" y="35" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12.5" fill="#475569">75</text>
+          <text x="650" y="35" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12.5" fill="#475569">100</text>
+
+          <g class="chart-rows">
+            <!-- Row 1: Cloud Partner & Entity Graphs -->
+            <g class="bar-row">
+              <title>Cloud Partners &amp; Entity Graphs (Microsoft, Google, Wikidata, Zenodo): Typical DR 94, AEO Citation Yield 92</title>
+              <text x="220" y="68" text-anchor="end" font-family="IBM Plex Sans, sans-serif" font-size="13.5" font-weight="600" fill="#0F172A">Cloud &amp; Knowledge Graphs</text>
+              <rect x="230" y="53" width="395" height="11" fill="#0284C7" />
+              <text x="631" y="63" font-family="JetBrains Mono, monospace" font-size="12.5" fill="#075985">94</text>
+              <rect x="230" y="67" width="386" height="11" fill="#4F46E5" />
+              <text x="622" y="77" font-family="JetBrains Mono, monospace" font-size="12.5" fill="#3730A3">92</text>
+            </g>
+
+            <!-- Row 2: Tier-1 Verified B2B Reviews -->
+            <g class="bar-row">
+              <title>Verified B2B Review Portals (Clutch, G2, Sortlist, Capterra): Typical DR 89, AEO Citation Yield 95</title>
+              <text x="220" y="116" text-anchor="end" font-family="IBM Plex Sans, sans-serif" font-size="13.5" font-weight="600" fill="#0F172A">Verified B2B Review Portals</text>
+              <rect x="230" y="101" width="374" height="11" fill="#0284C7" />
+              <text x="610" y="111" font-family="JetBrains Mono, monospace" font-size="12.5" fill="#075985">89</text>
+              <rect x="230" y="115" width="399" height="11" fill="#4F46E5" />
+              <text x="635" y="125" font-family="JetBrains Mono, monospace" font-size="12.5" fill="#3730A3">95</text>
+            </g>
+
+            <!-- Row 3: CI/CD Package & MCP Registries -->
+            <g class="bar-row">
+              <title>Automated Code &amp; MCP Registries (PyPI, Crates.io, ESP-IDF, Official MCP): Typical DR 90, AEO Citation Yield 86</title>
+              <text x="220" y="164" text-anchor="end" font-family="IBM Plex Sans, sans-serif" font-size="13.5" font-weight="600" fill="#0F172A">Code, ESP &amp; MCP Registries</text>
+              <rect x="230" y="149" width="378" height="11" fill="#0284C7" />
+              <text x="614" y="159" font-family="JetBrains Mono, monospace" font-size="12.5" fill="#075985">90</text>
+              <rect x="230" y="163" width="361" height="11" fill="#4F46E5" />
+              <text x="597" y="173" font-family="JetBrains Mono, monospace" font-size="12.5" fill="#3730A3">86</text>
+            </g>
+
+            <!-- Row 4: Search & Map Core Profiles -->
+            <g class="bar-row">
+              <title>Core Map &amp; Voice Engines (Google Business, Bing Places, Apple): Typical DR 96, AEO Citation Yield 88</title>
+              <text x="220" y="212" text-anchor="end" font-family="IBM Plex Sans, sans-serif" font-size="13.5" font-weight="600" fill="#0F172A">Google, Bing &amp; Apple Profiles</text>
+              <rect x="230" y="197" width="403" height="11" fill="#0284C7" />
+              <text x="639" y="207" font-family="JetBrains Mono, monospace" font-size="12.5" fill="#075985">96</text>
+              <rect x="230" y="211" width="370" height="11" fill="#4F46E5" />
+              <text x="606" y="221" font-family="JetBrains Mono, monospace" font-size="12.5" fill="#3730A3">88</text>
+            </g>
+
+            <!-- Row 5: Regional Tech Press & B2B Hubs -->
+            <g class="bar-row">
+              <title>Regional Enterprise &amp; Industrial Hubs (Thomasnet, ITWeb, TechBehemoths, Bizcommunity): Typical DR 78, AEO Citation Yield 82</title>
+              <text x="220" y="260" text-anchor="end" font-family="IBM Plex Sans, sans-serif" font-size="13.5" font-weight="600" fill="#0F172A">Regional Tech &amp; Industrial Hubs</text>
+              <rect x="230" y="245" width="328" height="11" fill="#0284C7" />
+              <text x="564" y="255" font-family="JetBrains Mono, monospace" font-size="12.5" fill="#075985">78</text>
+              <rect x="230" y="259" width="344" height="11" fill="#4F46E5" />
+              <text x="580" y="269" font-family="JetBrains Mono, monospace" font-size="12.5" fill="#3730A3">82</text>
+            </g>
+
+            <!-- Row 6: Automated NAP Aggregators -->
+            <g class="bar-row">
+              <title>Automated Local Data Aggregators (Data Axle, Foursquare, BrightLocal): Typical DR 72, AEO Citation Yield 64</title>
+              <text x="220" y="308" text-anchor="end" font-family="IBM Plex Sans, sans-serif" font-size="13.5" font-weight="600" fill="#0F172A">Automated NAP Aggregators</text>
+              <rect x="230" y="293" width="302" height="11" fill="#0284C7" />
+              <text x="538" y="303" font-family="JetBrains Mono, monospace" font-size="12.5" fill="#075985">72</text>
+              <rect x="230" y="307" width="269" height="11" fill="#4F46E5" />
+              <text x="505" y="317" font-family="JetBrains Mono, monospace" font-size="12.5" fill="#3730A3">64</text>
+            </g>
+
+            <!-- Row 7: Unvetted Bulk Link Farms -->
+            <g class="bar-row">
+              <title>Unvetted Bulk Free Submission Farms (Avoid): Typical DR 24, AEO Citation Yield 18</title>
+              <text x="220" y="356" text-anchor="end" font-family="IBM Plex Sans, sans-serif" font-size="13.5" font-weight="600" fill="#475569">Unvetted Bulk Link Farms</text>
+              <rect x="230" y="341" width="101" height="11" fill="#94A3B8" />
+              <text x="337" y="351" font-family="JetBrains Mono, monospace" font-size="12.5" fill="#475569">24</text>
+              <rect x="230" y="355" width="76" height="11" fill="#CBD5E1" />
+              <text x="312" y="365" font-family="JetBrains Mono, monospace" font-size="12.5" fill="#475569">18</text>
+            </g>
+          </g>
+
+          <text x="230" y="404" font-family="IBM Plex Sans, sans-serif" font-size="12.5" fill="#475569">Score scale (0 to 100): representative Domain Rating (DR) benchmark vs. modeled AI retrieval co-citation weight</text>
+        </svg>
+        <figcaption>Comparative Domain Rating benchmarks (compiled from December 2026 directory audits) alongside modeled AEO/RAG co-citation weight across off-page channel tiers. Hover rows to isolate channel scores.</figcaption>
+      </figure>
+
+      <figure>
+        <div class="fig-title">One Git release tag and canonical NAP config can syndicate backlinks and instant crawl pings across four automated lanes</div>
+        <div class="img-wrap">
+          <img src="/files/playbooks/fig-02-automated-cicd-syndication-pipeline.jpg" alt="Technical pipeline schematic showing Git Tag and NAP JSON branching into CI Package Publish, MCP and Zenodo DOI, and Aggregator API Sync, feeding PyPI Crates ESP, Official MCP and ORCID, and Map and Voice Portals into an IndexNow Batch Ping collector." />
+        </div>
+        <figcaption>Zero-spam automation pipeline pairing GitHub Actions OIDC publishing, Zenodo DOI webhooks, and local citation aggregator APIs with IndexNow batch indexing.</figcaption>
+      </figure>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Automation Class</th>
+              <th>Registry / Aggregator &amp; Endpoint</th>
+              <th>Automation Trigger or API Mechanism</th>
+              <th>Backlink &amp; Indexing Yield</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="num">Instant Crawl</td>
+              <td><a href="https://www.indexnow.org/documentation" target="_blank" rel="noopener noreferrer">IndexNow API</a> + Cloudflare Hints</td>
+              <td><code>POST /indexnow</code> JSON batch list (up to 10,000 URLs) from <code>.Indexed</code> CLI + Cloudflare Crawler Hints</td>
+              <td>Instant crawl across Bing, ChatGPT Search, Copilot, Yandex, Seznam &amp; Naver</td>
+            </tr>
+            <tr>
+              <td class="num">MCP Registry</td>
+              <td><a href="https://registry.modelcontextprotocol.io/" target="_blank" rel="noopener noreferrer">Official MCP Registry</a></td>
+              <td>Automated namespace verification &amp; <code>server.json</code> publish via GitHub Actions on release</td>
+              <td>Canonical source of record ingested by AI coding IDEs and downstream MCP catalogs</td>
+            </tr>
+            <tr>
+              <td class="num">MCP Catalog</td>
+              <td><a href="https://www.pulsemcp.com/" target="_blank" rel="noopener noreferrer">PulseMCP</a> (21,500+ servers)</td>
+              <td>Auto-ingests published servers from Official MCP Registry and public GitHub MCP tags</td>
+              <td>Indexed vendor classification page with weekly traffic rank and direct repo/site link</td>
+            </tr>
+            <tr>
+              <td class="num">MCP Catalog</td>
+              <td><a href="https://glama.ai/mcp/servers" target="_blank" rel="noopener noreferrer">Glama MCP Directory</a></td>
+              <td>Automated GitHub MCP discovery + author claim &amp; directory API metadata sync</td>
+              <td>High-ranking category &amp; tool inspection pages linking directly to vendor URL</td>
+            </tr>
+            <tr>
+              <td class="num">MCP Catalog</td>
+              <td><a href="https://mcp.so/" target="_blank" rel="noopener noreferrer">MCP.so</a> &amp; <a href="https://www.smithery.ai/" target="_blank" rel="noopener noreferrer">Smithery</a></td>
+              <td>GitHub PR / repo submission on MCP.so; claim verified direct vendor URL on Smithery (Arcade)</td>
+              <td>High-intent setup guides cited when developers ask Claude or Cursor for MCP integrations</td>
+            </tr>
+            <tr>
+              <td class="num">Embedded CI</td>
+              <td><a href="https://components.espressif.com/" target="_blank" rel="noopener noreferrer">ESP Component Registry</a></td>
+              <td>Espressif <code>idf-component-manager</code> GitHub Action auto-publishes on <code>git tag</code></td>
+              <td>DR 86+ Espressif hardware link from <code>idf_component.yml</code> <code>url:</code> field to <code>/services/aiot-edge-hardware-firmware/</code></td>
+            </tr>
+            <tr>
+              <td class="num">Python CI</td>
+              <td><a href="https://pypi.org/" target="_blank" rel="noopener noreferrer">PyPI</a> (Python Package Index)</td>
+              <td>GitHub Actions OIDC Trusted Publisher on tagged release (<code>pyproject.toml</code> <code>[project.urls]</code>)</td>
+              <td>DR 93 crawlable package hub linking Homepage &amp; Enterprise Support to <code>ionity.co.za</code></td>
+            </tr>
+            <tr>
+              <td class="num">Rust CI</td>
+              <td><a href="https://crates.io/" target="_blank" rel="noopener noreferrer">Crates.io</a> + Docs.rs</td>
+              <td>Automated <code>cargo publish</code> workflow on release; auto-builds HTML docs on <code>docs.rs</code></td>
+              <td>Two high-DR technical domains (<code>crates.io</code> + <code>docs.rs</code>) linking back to canonical spoke</td>
+            </tr>
+            <tr>
+              <td class="num">JS / TS CI</td>
+              <td><a href="https://www.npmjs.com/" target="_blank" rel="noopener noreferrer">npm Registry</a></td>
+              <td>Automated <code>npm publish --provenance</code> via GitHub Actions OIDC with <code>homepage</code> field</td>
+              <td>DR 93 package page + cryptographic SLSA build provenance matching your Trust pillar</td>
+            </tr>
+            <tr>
+              <td class="num">Container CI</td>
+              <td><a href="https://hub.docker.com/" target="_blank" rel="noopener noreferrer">Docker Hub</a> &amp; GHCR</td>
+              <td><code>docker/build-push-action</code> + automated README sync action pushing Markdown links</td>
+              <td>DR 92 container image pages for self-hosted MCP servers and Sovereign AI tooling</td>
+            </tr>
+            <tr>
+              <td class="num">DOI Archive</td>
+              <td><a href="https://zenodo.org/" target="_blank" rel="noopener noreferrer">Zenodo</a> (CERN) + ORCID</td>
+              <td>Native GitHub-Zenodo webhook auto-mints a permanent CrossRef DOI on every GitHub release</td>
+              <td>DR 92 CERN/DOI record auto-synced to ORCID (<code>0009-0005-7181-0347</code>) &amp; Google Scholar</td>
+            </tr>
+            <tr>
+              <td class="num">NAP Sync API</td>
+              <td><a href="https://www.brightlocal.com/learn/data-aggregators/" target="_blank" rel="noopener noreferrer">BrightLocal</a> / Data Axle / Foursquare</td>
+              <td>Single aggregator submission or API feed blasts verified NAP across 50+ map/GPS/voice apps</td>
+              <td>Eliminates manual form entry across secondary local directories and locks Centurion NAP</td>
+            </tr>
+            <tr>
+              <td class="num">Map Sync</td>
+              <td><a href="https://www.bing.com/forbusiness/" target="_blank" rel="noopener noreferrer">Bing Places</a> Scheduled GBP Sync</td>
+              <td>Automated recurring sync pulling hours, categories, phone, and URL from Google Business Profile</td>
+              <td>Zero-maintenance entity parity between Google Search and ChatGPT Search / Bing</td>
+            </tr>
+            <tr>
+              <td class="num">OSS Feed</td>
+              <td>Good First Issue &amp; Up For Grabs</td>
+              <td>Automated GitHub GraphQL scrapers ingest repos carrying 15–20 topics &amp; <code>good first issue</code> labels</td>
+              <td>Continuous developer discovery backlinks without manual directory registration</td>
+            </tr>
+            <tr>
+              <td class="num">Multilingual</td>
+              <td>GitHub Action README Localization</td>
+              <td>Push-triggered workflow updates <code>README.de.md</code>, <code>README.fr.md</code>, <code>README.es.md</code>, <code>README.zh-CN.md</code></td>
+              <td>Unlocks native-language organic Google rankings across EU, LATAM, and APAC</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="sec-s">
+      <h2>Twelve Non-Directory Link Hubs Accelerate Crawl Frequency and Outflank IONITY GmbH</h2>
+      <p class="measure">Beyond traditional business directories, search crawlers and AI retrieval pipelines assign massive authority to protocol registries, cloud partner marketplaces, and comparative software hubs. Because <code>ionity.co.za</code> and <code>ionity.today</code> already serve <code>/llms.txt</code> files, deploys workloads on Microsoft Azure and Google Cloud, and ships Android apps on Google Play, claiming and cleaning these twelve link surfaces gives you DR 80–98 entity validation within days.</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Category</th>
+              <th>Authority Hub &amp; Submission URL</th>
+              <th>Why Googlebot &amp; AI Answer Engines Weight It Heavily</th>
+              <th>Exact Action for Ionity Global</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="num">AI Standard</td>
+              <td><a href="https://llmstxt.site/submit" target="_blank" rel="noopener noreferrer">llmstxt.site</a> &amp; <a href="https://directory.llmstxt.cloud/" target="_blank" rel="noopener noreferrer">directory.llmstxt.cloud</a></td>
+              <td>Crawled directly by AI agent builders and RAG indexers discovering machine-readable sites</td>
+              <td>Submit <code>https://ionity.co.za/llms.txt</code> under AI / Developer Tools right after clean URL migration</td>
+            </tr>
+            <tr>
+              <td class="num">Cloud Partner</td>
+              <td><a href="https://partner.microsoft.com/en-us/partnership/find-a-partner" target="_blank" rel="noopener noreferrer">Microsoft AI Cloud Partner Directory</a></td>
+              <td>DR 96 verified corporate partner listing under Data &amp; AI (Azure) and Digital App Innovation</td>
+              <td>Publish public partner profile referencing Azure Container Apps &amp; hybrid Edge AI deployments</td>
+            </tr>
+            <tr>
+              <td class="num">Cloud Partner</td>
+              <td>Google Cloud &amp; Workspace Partner Ecosystem</td>
+              <td>High-trust Google domain validation matching your GCP, Firebase, and Workspace automation stack</td>
+              <td>Align partner profile URL strictly to <code>https://ionity.co.za/services/custom-b2b-software-cloud/</code></td>
+            </tr>
+            <tr>
+              <td class="num">Edge Partner</td>
+              <td>Cloudflare Developer &amp; Solution Showcase</td>
+              <td>Co-cites Ionity Global alongside Cloudflare Workers, Zero Trust, and hybrid edge security</td>
+              <td>Publish architecture brief on Cloudflare Worker + Firebase webhook orchestration</td>
+            </tr>
+            <tr>
+              <td class="num">App Store</td>
+              <td><a href="https://play.google.com/store/apps/dev?id=5533935049198668445" target="_blank" rel="noopener noreferrer">Google Play Developer Hub</a></td>
+              <td>DR 98 verified Google entity page already indexed for <em>Ionity Global (Pty) Ltd - South Africa</em></td>
+              <td>Remove stray <code>\. T*/</code> characters from bio; add Native-AI / offline AI summary + <code>https://ionity.co.za/</code></td>
+            </tr>
+            <tr>
+              <td class="num">Git Curated</td>
+              <td>GitHub <code>awesome-mcp-servers</code> &amp; <code>awesome-esp</code></td>
+              <td>Heavily weighted in LLM training corpora and live Perplexity/ChatGPT developer tool lookups</td>
+              <td>Open clean PRs adding your public MCP toolkits and <code>Nobify</code> 24GHz mmWave/CSI ESP32-S3 repo</td>
+            </tr>
+            <tr>
+              <td class="num">Comparison</td>
+              <td>AlternativeTo &amp; SaaSHub</td>
+              <td>Feeds AI comparison prompts (<em>"offline alternatives to..."</em>) with structured feature matrices</td>
+              <td>List <code>ProGramerly</code>, <code>.Sensify</code>, and <code>Iam</code> with canonical links to <code>/software/</code></td>
+            </tr>
+            <tr>
+              <td class="num">Tech Stack</td>
+              <td>StackShare Company Engineering Profile</td>
+              <td>Associates <code>ionity.co.za</code> with Rust, Python, ESP32, TimescaleDB, PostgreSQL, Azure &amp; GCP</td>
+              <td>Publish public stack decisions explaining why air-gapped &amp; non-AWS architectures were chosen</td>
+            </tr>
+            <tr>
+              <td class="num">IP &amp; Standards</td>
+              <td>WIPO AIII &amp; Technical Standards Networks</td>
+              <td>Institutional IP and digital provenance co-citations impossible for generic agencies to replicate</td>
+              <td>Cross-link public WIPO technical exchange contributions with your Digital Provenance service page</td>
+            </tr>
+            <tr>
+              <td class="num">Indexed Q&amp;A</td>
+              <td><a href="https://github.com/Ionity-Global" target="_blank" rel="noopener noreferrer">GitHub Discussions</a> &amp; Tagged Releases</td>
+              <td>Accepted Q&amp;A answers and keyword-titled releases rank on page 1 for niche hardware/MCP errors</td>
+              <td>Remove legacy <code>johan3645.wixsite</code> org link; seed 8–10 answered MCP &amp; ESP32-S3 architecture threads</td>
+            </tr>
+            <tr>
+              <td class="num">Syndication</td>
+              <td>Hacker News (<code>Show HN</code>) &amp; DEV Community</td>
+              <td>Triggers immediate global crawler spikes and organic developer blog backlinks</td>
+              <td>Cross-post <code>/insights/</code> deep dives on DEV with <code>canonical_url</code> pointing back to <code>ionity.co.za</code></td>
+            </tr>
+            <tr>
+              <td class="num">Graph Closure</td>
+              <td><code>https://ionity.co.za/#organization</code> <code>sameAs</code></td>
+              <td>Explicitly instructs Google &amp; AI parsers that all external profiles belong to one legal entity</td>
+              <td>Append every live Clutch, Sortlist, Crunchbase, Wikidata, GitHub, LinkedIn &amp; Play URL to JSON-LD</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="phase-strip">
+        <div class="phase-col">
+          <h3>Days 1–30: Canonical Lock &amp; Core Graphs</h3>
+          <ol class="phase-steps">
+            <li>Enforce Cloudflare 301s (<code>http://</code> and <code>www.</code> to <code>https://ionity.co.za</code>; strip <code>.html</code> extensions; <code>noindex</code> any <code>*.github.io</code> mirrors).</li>
+            <li>Clean the Google Play developer bio and remove <code>johan3645.wixsite</code> from GitHub; lock NAP to <code>+27 64 699 9877</code> and Centurion 0157.</li>
+            <li>Verify Google Business Profile, 1-click sync Bing Places, claim Apple Business Connect, D-U-N-S, Crunchbase, Wikidata, and submit <code>/llms.txt</code> to both <code>llms.txt</code> directories.</li>
+          </ol>
+        </div>
+        <div class="phase-col">
+          <h3>Days 31–60: Regional B2B &amp; CI Registries</h3>
+          <ol class="phase-steps">
+            <li>Launch the 7 dedicated service spoke URLs so regional directories can deep-link to specific capabilities instead of one catch-all page.</li>
+            <li>Submit Global/US &amp; EU Tier-1 profiles (Clutch, GoodFirms, G2, Capterra, Thomasnet, Sortlist, TechBehemoths, Dealroom, EU-Startups) + SA hubs (ITWeb, Bizcommunity, Yellosa, Brabys, VC4A).</li>
+            <li>Wire GitHub Actions to auto-publish open toolkits/SDKs to Official MCP Registry, ESP Component Registry, PyPI/Crates/npm, and Zenodo DOI.</li>
+          </ol>
+        </div>
+        <div class="phase-col">
+          <h3>Days 61–90: Reviews, Aggregators &amp; Loop Closure</h3>
+          <ol class="phase-steps">
+            <li>Collect 3–5 phone/email-verified client reviews on Clutch, Google Business Profile, and Sortlist (the single strongest AEO vendor-shortlist trigger).</li>
+            <li>Run one structured aggregator push (BrightLocal / Data Axle) to syndicate Centurion NAP across secondary map and voice networks.</li>
+            <li>Append all approved Tier-1 profile URLs into your homepage <code>@graph</code> <code>sameAs</code> array, update <code>/llms.txt</code>, and trigger an IndexNow batch ping via <code>.Indexed</code>.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <blockquote class="pull">
+      “In an AI-first search landscape, a directory listing is no longer just a backlink—it is a structured third-party witness confirming to every retrieval model who Ionity Global is, what hardware and MCP systems you ship, and why you are not a European car charger.”
+    </blockquote>
+
+    <section class="sec-s">
+      <h2>Sources</h2>
+      <ol class="sources-list">
+        <li>Ionity Global Live Web Audit — <a href="https://ionity.co.za/" target="_blank" rel="noopener noreferrer">ionity.co.za</a>, <a href="https://ionity.co.za/services.html" target="_blank" rel="noopener noreferrer">services.html</a>, <a href="https://ionity.co.za/about.html" target="_blank" rel="noopener noreferrer">about.html</a>, and <a href="https://www.ionity.today/" target="_blank" rel="noopener noreferrer">ionity.today</a> (inspected December 2026).</li>
+        <li>TechBehemoths Global &amp; European B2B IT Directory — <a href="https://techbehemoths.com/" target="_blank" rel="noopener noreferrer">techbehemoths.com</a>.</li>
+        <li>Sortlist European Agency &amp; B2B Engineering Marketplace — <a href="https://www.sortlist.com/" target="_blank" rel="noopener noreferrer">sortlist.com</a>.</li>
+        <li>Best B2B Directories for Software Development Companies (Clutch, GoodFirms, Sortlist, TechBehemoths, TopDevelopers, Aciety regional breakdown) — <a href="https://beewebsystems.com/blog/best-b2b-channels" target="_blank" rel="noopener noreferrer">beewebsystems.com/blog/best-b2b-channels</a>.</li>
+        <li>Deepage Verified B2B &amp; Startup Entity Directory Matrix (Clutch, The Manifest, GoodFirms, DesignRush, Crunchbase, F6S) — <a href="https://deepage.io/directories" target="_blank" rel="noopener noreferrer">deepage.io/directories</a>.</li>
+        <li>EU-Startups European Startup &amp; Sovereign AI Database — <a href="https://www.eu-startups.com/directory/" target="_blank" rel="noopener noreferrer">eu-startups.com/directory</a>.</li>
+        <li>Dealroom European Enterprise Software Intelligence — <a href="https://dealroom.co/lists/enterprise-software-startups-europe/" target="_blank" rel="noopener noreferrer">dealroom.co</a>.</li>
+        <li>Thomasnet North American Industrial &amp; IoT Supplier Registration — <a href="https://www.thomasnet.com/claim/list" target="_blank" rel="noopener noreferrer">thomasnet.com/claim/list</a>.</li>
+        <li>ITWeb South Africa Enterprise ICT Company Press Offices — <a href="https://www.itweb.co.za/office" target="_blank" rel="noopener noreferrer">itweb.co.za/office</a>.</li>
+        <li>Bizcommunity South Africa &amp; Africa Company Directory — <a href="https://www.bizcommunity.com/Companies.aspx" target="_blank" rel="noopener noreferrer">bizcommunity.com/Companies.aspx</a>.</li>
+        <li>Yellosa South Africa &amp; Centurion Verified Business Data Hub — <a href="https://www.yellosa.co.za/location/centurion/274" target="_blank" rel="noopener noreferrer">yellosa.co.za/location/centurion/274</a>.</li>
+        <li>Brabys Southern Africa B2B Business Directory — <a href="https://www.brabys.com/" target="_blank" rel="noopener noreferrer">brabys.com</a>.</li>
+        <li>VC4A Pan-African Venture &amp; Partner Platform — <a href="https://vc4a.com/" target="_blank" rel="noopener noreferrer">vc4a.com</a>.</li>
+        <li>Official Model Context Protocol (MCP) Registry — <a href="https://registry.modelcontextprotocol.io/" target="_blank" rel="noopener noreferrer">registry.modelcontextprotocol.io</a>.</li>
+        <li>MCP Server Directories Compared (Official Registry, Glama, mcp.so, Smithery October 2026 transition, PulseMCP) — <a href="https://dev.to/lei_qin_486b5f0693eac8f66/mcp-server-directories-compared-the-official-registry-glama-mcpso-mcp-market-smithery-53p" target="_blank" rel="noopener noreferrer">dev.to MCP Directory Analysis</a>.</li>
+        <li>Espressif ESP Component Registry (ESP-IDF / ESP32-S3) — <a href="https://components.espressif.com/" target="_blank" rel="noopener noreferrer">components.espressif.com</a>.</li>
+        <li>llms.txt Machine-Readable Directories — <a href="https://llmstxt.site/submit" target="_blank" rel="noopener noreferrer">llmstxt.site/submit</a> and <a href="https://directory.llmstxt.cloud/" target="_blank" rel="noopener noreferrer">directory.llmstxt.cloud</a>.</li>
+        <li>IndexNow Instant Indexing Protocol Specification — <a href="https://www.indexnow.org/documentation" target="_blank" rel="noopener noreferrer">indexnow.org/documentation</a>.</li>
+        <li>Microsoft AI Cloud Partner Directory — <a href="https://partner.microsoft.com/en-us/partnership/find-a-partner" target="_blank" rel="noopener noreferrer">partner.microsoft.com</a>.</li>
+        <li>BrightLocal Local Data Aggregators &amp; Citation Sync Guide — <a href="https://www.brightlocal.com/learn/data-aggregators/" target="_blank" rel="noopener noreferrer">brightlocal.com/learn/data-aggregators</a>.</li>
+        <li>Bing Places for Business &amp; Wikidata Open Knowledge Base — <a href="https://www.bing.com/forbusiness/" target="_blank" rel="noopener noreferrer">bing.com/forbusiness</a> and <a href="https://www.wikidata.org/wiki/Wikidata:Main_Page" target="_blank" rel="noopener noreferrer">wikidata.org</a>.</li>
+      </ol>
+    </section>
+  </main>
+</body>
+</html>

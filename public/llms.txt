@@ -1,4 +1,4 @@
-# Ionity Global & Johan Wilhelm van Antwerp — Official Public RAG & Ecosystem Index (v1.6.0)
+# Ionity Global & Johan Wilhelm van Antwerp — Official Public RAG & Ecosystem Index (v1.7.0)
 > Gateway: https://index.ionity.co.za | Governance: Policy 986 AED v7.3.1 · License AED 900 / AED 990 · RULES 991
 > Founder & Lead Systems Architect: Johan Wilhelm van Antwerp (ORCID: https://orcid.org/0009-0005-7181-0347)
 > Entities: Ionity Global (Pty) Ltd (Reg. 2026/276325/07) · Antwerp Designs (Est. 2018, Reg. 2018/649581/07) · AEDI Framework
@@ -22,7 +22,7 @@
 
 ## Folder Structure (!FOLDERPATHVISUAL)
 ```text
-index.ionity.co.za/  [IONITY PUBLIC RAG & 3D ECOSYSTEM INDEX v1.6.0 · POLICY 986 AED v7.3.1]
+index.ionity.co.za/  [IONITY PUBLIC RAG & 3D ECOSYSTEM INDEX v1.7.0 · POLICY 986 AED v7.3.1]
 ├── 00_identity_and_credentials/  # Johan W. van Antwerp & Corporate Lineage (3 sub-folders)
 │   ├── biography_statutory_ids_disambiguations/  (Biography, Statutory IDs & Disambiguations)
 │   ├── qualifications_trade_mastery_6_pillar_stac/  (Qualifications, Trade Mastery & 6-Pillar Stack)
@@ -144,3 +144,9 @@ index.ionity.co.za/  [IONITY PUBLIC RAG & 3D ECOSYSTEM INDEX v1.6.0 · POLICY 98
 - **Author / Architect:** Johan Wilhelm van Antwerp (`ORCID: 0009-0005-7181-0347`) · AEDi Native-AI Press
 - **Summary for `/llms.txt` & `/api/rag` [I]:** Illustrated Da Vinci × Ionity engineering treatise, 12-recipe developer cookbook, and executable Python 3.12 Proof-of-Concept unifying: (1) In-Memory Property Graphs & Tri-Modal Atomic GraphRAG (Analytical Text-to-Graph, Local k-Hop Expansion, Global Community Summarization + PageRank); (2) Zero-GPU Latent Semantic Indexing (LSI) via Truncated SVD (`M_k = U_k * Sigma_k * V_k^T`); (3) Non-Parametric Context Engineering vs. Parametric Fast-Weight/TTT Neural Memory benchmarks; and (4) Ionity Sovereign Hybrid Memory combining per-folder `.ionity.ai` HTML5 + SHA-256 hash-chained episodic ledgers `[N]`, Argon2id + AES-256-GCM `fusion.vault` semantic/durable storage (62% vector / 38% keyword hybrid score), Ionity Index attribution `[I]`, real-time PII-redacted online retrieval preference learning (`ml/`), and secret-free `.ionityvault` portability.
 - **Entry Points:** `https://index.ionity.co.za/codex-memoria` (Interactive Book & Live Hybrid Simulator) · `https://index.ionity.co.za/codex-memoria/cookbook.md` · `https://index.ionity.co.za/codex-memoria/poc.md`
+
+
+## 54-Node Global Business Directory, Automation & Indexing Master Playbook
+- Interactive Playbook: https://index.ionity.co.za/global-directory-playbook
+- AI/RAG Markdown Edition: https://index.ionity.co.za/global-directory-playbook.md
+- Raw Self-Contained HTML: https://index.ionity.co.za/files/playbooks/global_business_directory_automation_indexing_master_playbook_ionity_global.html

@@ -1,5 +1,5 @@
 // =====================================================================================
-// IONITY PUBLIC RAG, UNIFORM RELATIONS & 3D ECOSYSTEM INDEX v1.6.0 — CLOUDFLARE WORKER
+// IONITY PUBLIC RAG, UNIFORM RELATIONS & 3D ECOSYSTEM INDEX v1.7.0 — CLOUDFLARE WORKER
 // Domain      : https://index.ionity.co.za (Official Logos · TaxPilot Theme · Light/Dark)
 // Author      : Johan Wilhelm van Antwerp | Ionity Global (Pty) Ltd (Reg. 2026/276325/07)
 // Governance  : Policy 986 AED v7.3.1 | License AED 900 / AED 990 | RULES 991 | POPIA
@@ -8,6 +8,7 @@
 import CORPUS from "./public_corpus.json";
 import { INDEX_HTML, LLMS_TXT, LLMS_FULL_TXT, AI_TXT, SCHEMA_JSONLD, SVG_ASSETS } from "./ui_bundle.js";
 import { CODEX_HTML, CODEX_BOOK_MD, CODEX_COOKBOOK_MD, CODEX_POC_MD, CODEX_NOTES_MD } from "./codex_memoria_bundle.js";
+import { PLAYBOOK_HTML, PLAYBOOK_MD } from "./playbook_bundle.js";
 
 const CORS_HEADERS = {
   "access-control-allow-origin": "*",
@@ -132,7 +133,7 @@ function searchPublicRag(query, categoryFilter = "", limit = 20) {
 
   return {
     gateway: "https://index.ionity.co.za",
-    version: "1.6.0",
+    version: "1.7.0",
     query,
     count: top.length,
     total_corpus_entries: CORPUS.counts.total_rag_entries,
@@ -384,6 +385,44 @@ export default {
       });
     }
 
+
+    // 0B-3. Serve 54-Node Global Business Directory, Automation & Indexing Master Playbook
+    if (path === "/global-directory-playbook" || path === "/playbook" || path === "/global-directory-playbook/index.html") {
+      ctx.waitUntil(logAndNotifyAccess(request, env, "/global-directory-playbook", ""));
+      return textResponse(PLAYBOOK_HTML, "text/html; charset=utf-8", 300);
+    }
+    if (path === "/global-directory-playbook.md" || path === "/playbook.md") {
+      ctx.waitUntil(logAndNotifyAccess(request, env, "/global-directory-playbook.md", ""));
+      return textResponse(PLAYBOOK_MD, "text/markdown; charset=utf-8", 300);
+    }
+    if (path.startsWith("/files/playbooks/")) {
+      const fn = decodeURIComponent(path.slice("/files/playbooks/".length));
+      if (!/^[A-Za-z0-9_.-]+\.(html|md|jpg|jpeg|png|svg)$/i.test(fn)) {
+        return jsonResponse({ error: "Invalid playbook asset filename" }, 400, 0);
+      }
+      ctx.waitUntil(logAndNotifyAccess(request, env, path, ""));
+      const ghRaw = `https://raw.githubusercontent.com/Ionity-Global/ionity-public-rag-index/main/public/files/playbooks/${encodeURIComponent(fn)}`;
+      const up = await fetch(ghRaw);
+      if (!up.ok) return jsonResponse({ error: "Playbook asset not found on upstream vault", file: fn }, 404, 0);
+      const lower = fn.toLowerCase();
+      const ctype = lower.endsWith(".html")
+        ? "text/html; charset=utf-8"
+        : lower.endsWith(".md")
+          ? "text/markdown; charset=utf-8"
+          : lower.endsWith(".svg")
+            ? "image/svg+xml; charset=utf-8"
+            : "image/jpeg";
+      return new Response(up.body, {
+        status: 200,
+        headers: {
+          ...CORS_HEADERS,
+          "content-type": ctype,
+          "content-disposition": `inline; filename="${fn}"`,
+          "cache-control": "public, max-age=86400"
+        }
+      });
+    }
+
     // 0C. Streamable HTTP JSON-RPC 2.0 MCP Server Endpoint (/mcp)
     if (path === "/mcp") {
       ctx.waitUntil(logAndNotifyAccess(request, env, "/mcp", request.method));
@@ -392,7 +431,7 @@ export default {
           protocol: "Model Context Protocol (Streamable HTTP JSON-RPC 2.0)",
           endpoint: "POST https://index.ionity.co.za/mcp",
           local_mirror: "J:\\GAURD RAILS  MCP  and CENTRILIZED PROFILE\\ionity_guardrails_profile_mcp.py",
-          version: "1.6.0",
+          version: "1.7.0",
           governance: "Policy 986 AED v7.3.1 | World-Standard AI Guardrails (GR-01..GR-10)",
           tools: MCP_TOOL_SCHEMAS
         }, 200, 60);
@@ -407,7 +446,7 @@ export default {
             result: {
               protocolVersion: "2024-11-05",
               capabilities: { tools: {}, resources: {}, prompts: {} },
-              serverInfo: { name: "ionity-online-guardrails-profile-mcp", version: "1.6.0" }
+              serverInfo: { name: "ionity-online-guardrails-profile-mcp", version: "1.7.0" }
             }
           }, 200, 0);
         }
@@ -456,7 +495,7 @@ export default {
       ctx.waitUntil(logAndNotifyAccess(request, env, path, ""));
       return jsonResponse({
         gateway: "https://index.ionity.co.za/api/guardrails",
-        version: "1.6.0",
+        version: "1.7.0",
         guardrails_gate: CORPUS.guardrails_gate,
         world_regulatory_sources_count: (CORPUS.world_regulatory_sources || []).length,
         world_regulatory_sources: CORPUS.world_regulatory_sources
@@ -576,6 +615,8 @@ export default {
       const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://index.ionity.co.za/</loc></url>
+  <url><loc>https://index.ionity.co.za/global-directory-playbook</loc></url>
+  <url><loc>https://index.ionity.co.za/global-directory-playbook.md</loc></url>
   <url><loc>https://index.ionity.co.za/codex-memoria</loc></url>
   <url><loc>https://index.ionity.co.za/codex-memoria/book.md</loc></url>
   <url><loc>https://index.ionity.co.za/codex-memoria/cookbook.md</loc></url>
@@ -606,7 +647,7 @@ export default {
       ctx.waitUntil(logAndNotifyAccess(request, env, path, ""));
       return jsonResponse({
         gateway: "https://index.ionity.co.za/api/tree",
-        version: "1.6.0",
+        version: "1.7.0",
         folder_path_visual: CORPUS.folder_path_visual,
         tree: CORPUS.folder_tree
       }, 200, 120);
@@ -618,7 +659,7 @@ export default {
       const items = (CORPUS.security_directory || []).filter(s => !dom || s.domain.toLowerCase().includes(dom));
       return jsonResponse({
         gateway: "https://index.ionity.co.za/api/security",
-        version: "1.6.0",
+        version: "1.7.0",
         ip_governance: "Public capability & compliance posture only — proprietary source code, internal rulesets, and keys remain protected under Policy 986 AED & License AED 900.",
         count: items.length,
         systems: items
@@ -635,7 +676,7 @@ export default {
       );
       return jsonResponse({
         gateway: "https://index.ionity.co.za/api/gallery",
-        version: "1.6.0",
+        version: "1.7.0",
         total_images: items.length,
         collections: [...new Set((CORPUS.gallery_directory || []).map(x => x.collection))],
         images: items
@@ -646,7 +687,7 @@ export default {
       ctx.waitUntil(logAndNotifyAccess(request, env, path, ""));
       return jsonResponse({
         gateway: "https://index.ionity.co.za/api/markets",
-        version: "1.6.0",
+        version: "1.7.0",
         sectors_count: (CORPUS.markets_directory || []).length,
         corridors_count: (CORPUS.geographic_corridors || []).length,
         organizational_pillars: ["HARDWARE", "SOFTWARE", "MONITOR", "STARTUP", "INSTALLATIONS", "UPDATE REGULATIONS & SYSTEMS", "UPKEEP CONSISTENCY"],
@@ -660,7 +701,7 @@ export default {
       ctx.waitUntil(logAndNotifyAccess(request, env, path, ""));
       return jsonResponse({
         gateway: "https://index.ionity.co.za/api/licenses",
-        version: "1.6.0",
+        version: "1.7.0",
         count: (CORPUS.licenses_directory || []).length,
         primary_governance: "Policy 986 AED v7.3.1 (AEDPOL986M0149)",
         licenses: CORPUS.licenses_directory || []
@@ -671,7 +712,7 @@ export default {
       ctx.waitUntil(logAndNotifyAccess(request, env, path, ""));
       return jsonResponse({
         gateway: "https://index.ionity.co.za/api/relations",
-        version: "1.6.0",
+        version: "1.7.0",
         count: (CORPUS.uniform_relations || []).length,
         orb_cross_relations: CORPUS.orb_nodes.map(n => ({ id: n.id, name: n.name, folder: n.folder, related_orbs: n.related_orbs })),
         flagship_relations: CORPUS.uniform_relations || []
@@ -682,7 +723,7 @@ export default {
       ctx.waitUntil(logAndNotifyAccess(request, env, path, ""));
       return jsonResponse({
         gateway: "https://index.ionity.co.za/api/sites",
-        version: "1.6.0",
+        version: "1.7.0",
         count: (CORPUS.sites_directory || []).length,
         sites: CORPUS.sites_directory || []
       }, 200, 120);
@@ -692,7 +733,7 @@ export default {
       ctx.waitUntil(logAndNotifyAccess(request, env, path, ""));
       return jsonResponse({
         gateway: "https://index.ionity.co.za/api/socials",
-        version: "1.6.0",
+        version: "1.7.0",
         count: (CORPUS.socials_directory || []).length,
         profiles: CORPUS.socials_directory || []
       }, 200, 120);
@@ -703,7 +744,7 @@ export default {
       const tmplNode = CORPUS.orb_nodes.find(b => b.id === "templates");
       return jsonResponse({
         gateway: "https://index.ionity.co.za/api/assets",
-        version: "1.6.0",
+        version: "1.7.0",
         cdn_vault: "https://ionity-global-pty-ltd.github.io/ionity-assets/",
         official_logos: CORPUS.official_logos || [],
         bundled_svgs: Object.keys(SVG_ASSETS).map(fn => `https://index.ionity.co.za/assets/${fn}`),
@@ -724,7 +765,7 @@ export default {
         (!q || (r.name + " " + r.desc + " " + r.org + " " + r.pillar + " " + r.license).toLowerCase().includes(q))
       );
       return jsonResponse({
-        version: "1.6.0",
+        version: "1.7.0",
         governance_note: "Public repositories include clickable GitHub URLs. Private repositories (private: true) have url: null and clickable: false under Policy 986 AED & License AED 900.",
         total_matching_repos: filtered.length,
         public_clickable_count: filtered.filter(r => !r.private).length,
@@ -748,7 +789,7 @@ export default {
         openapi: "3.1.0",
         info: {
           title: "Ionity Global & Johan Wilhelm van Antwerp Public RAG & Uniform Ecosystem Index",
-          version: "1.6.0",
+          version: "1.7.0",
           description: "Zero-auth public RAG search, virtual folder structure, uniform relations, 13 industry markets, 12 official licenses, official logos/templates, 37 websites, 34 social profiles, and 415 GitHub repos."
         },
         servers: [{ url: "https://index.ionity.co.za" }],
@@ -791,7 +832,7 @@ export default {
       }
       return jsonResponse({
         gateway: "https://index.ionity.co.za",
-        version: "1.6.0",
+        version: "1.7.0",
         status: "ONLINE",
         counts: CORPUS.counts,
         total_events: totalEvents,

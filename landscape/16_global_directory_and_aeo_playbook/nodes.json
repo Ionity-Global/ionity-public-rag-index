@@ -1,0 +1,227 @@
+{
+  "id": "playbook",
+  "folder": "/16_global_directory_and_aeo_playbook",
+  "name": "54-Node Global Business Directory, Automation & Indexing Playbook",
+  "short_label": "54-Dir & AEO Playbook",
+  "color": "#0079E3",
+  "icon_key": "playbook",
+  "icon": "/assets/icon-markets.svg",
+  "pos": [
+    44,
+    15,
+    -24
+  ],
+  "radius": 3.2,
+  "action_tab": "sites",
+  "related_orbs": [
+    "identity",
+    "markets",
+    "sites",
+    "rag",
+    "mcp_ml"
+  ],
+  "summary": "Master off-page citation, Answer Engine Optimization (AEO), and CI/CD indexing playbook lifting Ionity Global (https://ionity.co.za) past the .co.za geo-ceiling across 54 verified Global, US, EU/UK & African hubs.",
+  "segments": [
+    {
+      "id": "pb-nap",
+      "title": "Canonical Entity Payload & AEO Bios (45w & 105w)",
+      "url": "https://index.ionity.co.za/global-directory-playbook",
+      "bullets": [
+        "Legal Entity: Ionity Global (Pty) Ltd (grown from Antwerp Designs, est. 2018) \u00b7 Unaffiliated with IONITY GmbH EV charging.",
+        "Canonical URL: https://ionity.co.za/ (301 from www., http://, and .html) \u00b7 HQ: Centurion, Gauteng, 0157, South Africa.",
+        "E.164 Telephone: +27 64 699 9877 (tel:+27646999877) \u00b7 Primary Contact: ai@ionity.today.",
+        "Closed-Loop Graph: Append every verified Tier-1 profile into https://ionity.co.za/#organization sameAs JSON-LD + fire IndexNow batch ping.",
+        "Live Playbook: https://index.ionity.co.za/global-directory-playbook | Markdown: https://index.ionity.co.za/global-directory-playbook.md"
+      ],
+      "sub_nodes": [
+        {
+          "label": "Open Full Playbook",
+          "url": "https://index.ionity.co.za/global-directory-playbook",
+          "detail": "Interactive 54-Node Playbook"
+        },
+        {
+          "label": "AI Markdown (.md)",
+          "url": "https://index.ionity.co.za/global-directory-playbook.md",
+          "detail": "Machine-readable Markdown"
+        },
+        {
+          "label": "ionity.co.za Hub",
+          "url": "https://ionity.co.za/",
+          "detail": "Canonical root entity"
+        }
+      ]
+    },
+    {
+      "id": "pb-global-us",
+      "title": "Global & USA Enterprise Directories (16 Portals)",
+      "url": "https://index.ionity.co.za/global-directory-playbook",
+      "bullets": [
+        "Global \u2014 [Google Business Profile](https://business.google.com/): Anchors Google Knowledge Panel, Gauteng local pack, and global legal entity matching -> `https://ionity.co.za/`",
+        "Global / US \u2014 [Bing Places for Business](https://www.bing.com/forbusiness/): Primary entity feed for Bing SERPs, ChatGPT Search retrieval, and Microsoft Copilot -> `https://ionity.co.za/`",
+        "Global / US \u2014 [Apple Business Connect](https://businessconnect.apple.com/): Grounds Apple Intelligence, Siri voice queries, and Apple Maps corporate records -> `https://ionity.co.za/`",
+        "Global \u2014 [Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page): Machine-readable CC0 Knowledge Graph separating Ionity Global (Pty) Ltd from IONITY GmbH -> `https://ionity.co.za/`",
+        "Global / US \u2014 [Crunchbase](https://www.crunchbase.com/): DR 91 corporate entity graph for founder lineage (Johan van Antwerp), HQ, and tech tags -> `https://ionity.co.za/about/`",
+        "Global / US \u2014 [Clutch.co](https://clutch.co/) (+ The Manifest): #1 LLM-cited B2B engineering directory in US/UK; auto-populates The Manifest shortlists -> `/services/native-ai-mcp-integration/`",
+        "Global / US \u2014 [GoodFirms](https://www.goodfirms.co/): High-DR dofollow vendor profile ranking on AI integration, IoT, and custom software lists -> `/services/custom-b2b-software-cloud/`",
+        "Global / US \u2014 [G2](https://www.g2.com/): Enterprise software & AI Services category comparisons for ProGramerly, .Sensify, and AEDi -> `https://ionity.co.za/software/`"
+      ],
+      "sub_nodes": [
+        {
+          "label": "Google Business Profile",
+          "url": "https://business.google.com/",
+          "detail": "Knowledge Panel & Local Pack"
+        },
+        {
+          "label": "Bing Places",
+          "url": "https://www.bing.com/forbusiness/",
+          "detail": "ChatGPT Search & Copilot feed"
+        },
+        {
+          "label": "Clutch.co",
+          "url": "https://clutch.co/",
+          "detail": "#1 LLM-cited B2B directory"
+        },
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Wikidata:Main_Page",
+          "detail": "CC0 disambiguation from IONITY GmbH"
+        },
+        {
+          "label": "Thomasnet (USA)",
+          "url": "https://www.thomasnet.com/claim/list",
+          "detail": "2.2M+ North American industrial buyers"
+        },
+        {
+          "label": "Dun & Bradstreet",
+          "url": "https://www.dnb.com/duns-number.html",
+          "detail": "Global D-U-N-S corporate ID"
+        }
+      ]
+    },
+    {
+      "id": "pb-eu-africa",
+      "title": "EU/UK & Africa Region-Matched Hubs (20 Portals)",
+      "url": "https://index.ionity.co.za/global-directory-playbook",
+      "bullets": [
+        "**[Sortlist](https://www.sortlist.com/) (Benelux, France, Germany, UK, Nordics):** Europe's primary structured agency-matching engine. Filter categories around AI Integration, Custom Software, and Cybersecurity, highlighting GMT+2 same-timezone engineering delivery from Centurion.",
+        "**[TechBehemoths](https://techbehemoths.com/) (Berlin / DACH & Pan-EU):** Free, non-spammy B2B tech directory covering 510+ services with heavy buyer traction in Germany, Switzerland, Netherlands, and Sweden for subcontracted IoT and AI engineering.",
+        "**[Dealroom.co](https://dealroom.co/) (EU Enterprise & Deep-Tech Graph):** Europe's institutional intelligence database used by corporate innovation teams and governments tracking enterprise AI, edge hardware, and sovereign AI vendors.",
+        "**[EU-Startups Directory](https://www.eu-startups.com/directory/) (Pan-European Tech):** High-DR European tech directory indexing companies serving EU markets under Sovereign AI, RegTech, and B2B SaaS tags.",
+        "**[ITWeb Company Directory & Press Office](https://www.itweb.co.za/office) (SA & Africa):** South Africa's highest-authority enterprise CIO/CTO portal (`itweb.co.za` + `itweb.africa`); essential for domestic DR and AI citations on POPIA AI queries.",
+        "**[Bizcommunity Company Listings](https://www.bizcommunity.com/Companies.aspx) (SA / Pan-Africa):** DR 78+ business directory covering 19 industries with dedicated Artificial Intelligence, Industrial Automation, ICT, and ESG categories.",
+        "**[MyBroadband Partner & Industry Hub](https://mybroadband.co.za/) (SA Tech):** Read by 4.7M+ South African technical and executive buyers monthly; sponsored technical deep-dives or press citations carry unmatched `.co.za` authority.",
+        "**[Yellosa South Africa](https://www.yellosa.co.za/location/centurion/274) (Centurion Verified Hub):** 621,000+ company database with a dedicated Centurion index, CIPC registration fields, WhatsApp links, and Google Rating sync (one-time lifetime tier available)."
+      ],
+      "sub_nodes": [
+        {
+          "label": "Sortlist (EU/UK)",
+          "url": "https://www.sortlist.com/",
+          "detail": "Primary EU B2B matchmaking"
+        },
+        {
+          "label": "TechBehemoths (Berlin)",
+          "url": "https://techbehemoths.com/",
+          "detail": "DACH & Pan-EU B2B directory"
+        },
+        {
+          "label": "Dealroom.co (EU)",
+          "url": "https://dealroom.co/",
+          "detail": "EU institutional tech graph"
+        },
+        {
+          "label": "ITWeb Press Office (SA)",
+          "url": "https://www.itweb.co.za/office",
+          "detail": "SA enterprise ICT authority"
+        },
+        {
+          "label": "Bizcommunity (Africa)",
+          "url": "https://www.bizcommunity.com/Companies.aspx",
+          "detail": "DR 78+ Pan-African B2B"
+        },
+        {
+          "label": "VC4A (Pan-Africa)",
+          "url": "https://vc4a.com/",
+          "detail": "29,000+ African tech ventures"
+        }
+      ]
+    },
+    {
+      "id": "pb-cicd-mcp",
+      "title": "Automated CI/CD, MCP & DOI Registries (15 Pipelines)",
+      "url": "https://index.ionity.co.za/global-directory-playbook",
+      "bullets": [
+        "Instant Crawl \u2014 [IndexNow API](https://www.indexnow.org/documentation) + Cloudflare Hints: `POST /indexnow` JSON batch list (up to 10,000 URLs) from `.Indexed` CLI + Cloudflare Crawler Hints (Instant crawl across Bing, ChatGPT Search, Copilot, Yandex, Seznam & Naver)",
+        "MCP Registry \u2014 [Official MCP Registry](https://registry.modelcontextprotocol.io/): Automated namespace verification & `server.json` publish via GitHub Actions on release (Canonical source of record ingested by AI coding IDEs and downstream MCP catalogs)",
+        "MCP Catalog \u2014 [PulseMCP](https://www.pulsemcp.com/) (21,500+ servers): Auto-ingests published servers from Official MCP Registry and public GitHub MCP tags (Indexed vendor classification page with weekly traffic rank and direct repo/site link)",
+        "MCP Catalog \u2014 [Glama MCP Directory](https://glama.ai/mcp/servers): Automated GitHub MCP discovery + author claim & directory API metadata sync (High-ranking category & tool inspection pages linking directly to vendor URL)",
+        "MCP Catalog \u2014 [MCP.so](https://mcp.so/) & [Smithery](https://www.smithery.ai/): GitHub PR / repo submission on MCP.so; claim verified direct vendor URL on Smithery (Arcade) (High-intent setup guides cited when developers ask Claude or Cursor for MCP integrations)",
+        "Embedded CI \u2014 [ESP Component Registry](https://components.espressif.com/): Espressif `idf-component-manager` GitHub Action auto-publishes on `git tag` (DR 86+ Espressif hardware link from `idf_component.yml` `url:` field to `/services/aiot-edge-hardware-firmware/`)",
+        "Python CI \u2014 [PyPI](https://pypi.org/) (Python Package Index): GitHub Actions OIDC Trusted Publisher on tagged release (`pyproject.toml` `[project.urls]`) (DR 93 crawlable package hub linking Homepage & Enterprise Support to `ionity.co.za`)",
+        "Rust CI \u2014 [Crates.io](https://crates.io/) + Docs.rs: Automated `cargo publish` workflow on release; auto-builds HTML docs on `docs.rs` (Two high-DR technical domains (`crates.io` + `docs.rs`) linking back to canonical spoke)"
+      ],
+      "sub_nodes": [
+        {
+          "label": "IndexNow Protocol",
+          "url": "https://www.indexnow.org/documentation",
+          "detail": "Instant Bing/ChatGPT/Copilot crawl"
+        },
+        {
+          "label": "Official MCP Registry",
+          "url": "https://registry.modelcontextprotocol.io/",
+          "detail": "Canonical server.json publish"
+        },
+        {
+          "label": "PulseMCP",
+          "url": "https://www.pulsemcp.com/",
+          "detail": "21,500+ indexed MCP servers"
+        },
+        {
+          "label": "Glama MCP",
+          "url": "https://glama.ai/mcp/servers",
+          "detail": "Automated GitHub MCP catalog"
+        },
+        {
+          "label": "ESP Component Registry",
+          "url": "https://components.espressif.com/",
+          "detail": "DR 86+ ESP32-S3 hardware link"
+        },
+        {
+          "label": "Zenodo DOI + ORCID",
+          "url": "https://zenodo.org/",
+          "detail": "CERN CrossRef DOI on git release"
+        }
+      ]
+    },
+    {
+      "id": "pb-multipliers",
+      "title": "12 DR 80\u201398 Link Multipliers & 30-60-90 Rollout",
+      "url": "https://index.ionity.co.za/global-directory-playbook",
+      "bullets": [
+        "AI Standard \u2014 [llmstxt.site](https://llmstxt.site/submit) & [directory.llmstxt.cloud](https://directory.llmstxt.cloud/): Submit `https://ionity.co.za/llms.txt` under AI / Developer Tools right after clean URL migration",
+        "Cloud Partner \u2014 [Microsoft AI Cloud Partner Directory](https://partner.microsoft.com/en-us/partnership/find-a-partner): Publish public partner profile referencing Azure Container Apps & hybrid Edge AI deployments",
+        "Cloud Partner \u2014 Google Cloud & Workspace Partner Ecosystem: Align partner profile URL strictly to `https://ionity.co.za/services/custom-b2b-software-cloud/`",
+        "Edge Partner \u2014 Cloudflare Developer & Solution Showcase: Publish architecture brief on Cloudflare Worker + Firebase webhook orchestration",
+        "App Store \u2014 [Google Play Developer Hub](https://play.google.com/store/apps/dev?id=5533935049198668445): Remove stray `\\. T*/` characters from bio; add Native-AI / offline AI summary + `https://ionity.co.za/`",
+        "Git Curated \u2014 GitHub `awesome-mcp-servers` & `awesome-esp`: Open clean PRs adding your public MCP toolkits and `Nobify` 24GHz mmWave/CSI ESP32-S3 repo",
+        "Comparison \u2014 AlternativeTo & SaaSHub: List `ProGramerly`, `.Sensify`, and `Iam` with canonical links to `/software/`"
+      ],
+      "sub_nodes": [
+        {
+          "label": "llmstxt.site",
+          "url": "https://llmstxt.site/submit",
+          "detail": "AI / RAG directory"
+        },
+        {
+          "label": "Microsoft Partner",
+          "url": "https://partner.microsoft.com/en-us/partnership/find-a-partner",
+          "detail": "DR 96 Data & AI partner"
+        },
+        {
+          "label": "Google Play Dev Hub",
+          "url": "https://play.google.com/store/apps/dev?id=5533935049198668445",
+          "detail": "DR 98 verified Google entity"
+        }
+      ]
+    }
+  ]
+}
