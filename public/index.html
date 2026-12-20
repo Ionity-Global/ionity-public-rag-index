@@ -580,7 +580,8 @@
     </a>
 
     <nav class="tp-tabs" aria-label="Primary Sections">
-      <button class="tp-tab active" data-tab="orb" onclick="switchTab('orb')">🪐 3D Orbs (14)</button>
+      <button class="tp-tab active" data-tab="orb" onclick="switchTab('orb')">🪐 3D Orbs (16)</button>
+      <button class="tp-tab" data-tab="guardrails" onclick="switchTab('guardrails')">🧠 Guardrails, MCP &amp; ML</button>
       <button class="tp-tab" data-tab="security" onclick="switchTab('security')">🛡️ Security (<span id="cntSecurity">18</span>)</button>
       <button class="tp-tab" data-tab="gallery" onclick="switchTab('gallery')">🖼️ Gallery (<span id="cntGallery">291</span>)</button>
       <button class="tp-tab" data-tab="tree" onclick="switchTab('tree')">📁 Folder Tree &amp; Relations</button>
@@ -612,8 +613,8 @@
       <div class="orb-hud-top">
         <div class="orb-breadcrumb-bar">
           <img src="/assets/official/ionity-favicon.svg" alt="" style="width:20px;height:20px;border-radius:5px;" />
-          <span class="orb-crumb" id="orbBreadcrumb">All 14 Ecosystem Orbs · Click an Orb to split into Sub-Orbs &amp; Sub-Items</span>
-          <button id="btnCollapseSplit" class="btn-collapse-split" onclick="collapseOrbSplit()">↺ Reset to All 14 Orbs</button>
+          <span class="orb-crumb" id="orbBreadcrumb">All 16 Ecosystem Orbs · Click an Orb to split into Sub-Orbs &amp; Sub-Items</span>
+          <button id="btnCollapseSplit" class="btn-collapse-split" onclick="collapseOrbSplit()">↺ Reset to All 16 Orbs</button>
         </div>
         <div class="orb-help-note">
           <strong>3-Level Deep Split + Uniform Relations:</strong> Click any <strong>Primary Orb</strong> to split Sub-Orbs &amp; highlight cross-related Orbs; click a <strong>Sub-Orb</strong> to split even deeper into <strong>Sub-Item Leaf Orbs</strong>.
@@ -881,6 +882,50 @@
   <!-- =========================================================================
        VIEW: SECURITY, ZERO-TRUST & CYBER DEFENSE (18 SYSTEMS — IP-SAFE POSTURE)
        ========================================================================= -->
+
+  <!-- =========================================================================
+       VIEW: WORLD-STANDARD AI GUARDRAILS, MCP FILE-TOOLS & SELF-TEACHING ML TREE
+       ========================================================================= -->
+  <section id="view-guardrails" class="tp-view">
+    <div class="tp-container">
+      <div class="tp-section-hero">
+        <div>
+          <span class="tp-kicker">STREAMABLE HTTP MCP (/mcp) · 10 WORLD GUARDRAILS · 44 REGULATORS · 00→09 SELF-TEACHING ML TREE</span>
+          <h1>AI Guardrails (World Standards), MCP File-Tool Server &amp; Self-Teaching ML Structure</h1>
+          <p>Unified governance and machine-learning hub mirroring <code>J:\GAURD RAILS  MCP  and CENTRILIZED PROFILE</code>: exposes a live JSON-RPC 2.0 <strong>MCP Server (<code>POST /mcp</code>)</strong> serving <strong>55+ verified files as tools</strong> (including all 22 Official 2027 <code>.DOCX</code>/<code>.PDF</code> templates), enforces <strong>10 World-Standard AI Guardrails</strong> across <strong>44 global regulators</strong>, and teaches AI models step-by-step from <strong>Stage 00 to Stage 09</strong> as they read.</p>
+        </div>
+        <img class="tp-hero-crest" src="/assets/official/ionity-favicon.svg" alt="Ionity MCP & Guardrails" />
+      </div>
+
+      <div class="tp-notice-banner">
+        <img src="/assets/official/ionity-favicon.svg" alt="" style="width:22px;height:22px;border-radius:5px;flex-shrink:0;" />
+        <div>
+          <strong>MANDATORY WORLD-STANDARD AI GUARDRAILS NOTE (<code>ION-GRD-WORLD-2026-001</code>):</strong> Every AI agent, RAG pipeline, MCP client, and ML workflow interacting with Ionity Global data operates under <strong>EU AI Act (Reg. 2024/1689)</strong>, <strong>ISO/IEC 42001:2023 (AIMS)</strong>, <strong>ISO/IEC 23894</strong>, <strong>NIST AI RMF 1.0</strong>, <strong>South Africa POPIA Sec. 71 (Human-in-the-Loop) &amp; Sec. 72</strong>, <strong>EU/UK GDPR &amp; EDPB Opinion 28/2024 (RAG Right-to-Erasure)</strong>, <strong>WIPO Treaties</strong>, <strong>OWASP LLM Top 10</strong>, and <strong>Policy 986 AED v7.3.1</strong>. <a href="/guardrails" target="_blank" style="color:var(--ionity-purple);font-weight:700;">Open Standalone /guardrails Notice ↗</a>
+        </div>
+      </div>
+
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px;">
+        <a class="tp-btn-primary" href="/mcp" target="_blank" rel="noopener">Inspect Live MCP Server (/mcp) ↗</a>
+        <a class="tp-btn-secondary" href="/api/guardrails" target="_blank" rel="noopener">/api/guardrails JSON ↗</a>
+        <a class="tp-btn-secondary" href="/api/tools/files" target="_blank" rel="noopener">/api/tools/files (All Tool Files) ↗</a>
+        <a class="tp-btn-secondary" href="/api/ml-training" target="_blank" rel="noopener">/api/ml-training (Stages 00→09) ↗</a>
+        <a class="tp-btn-secondary" href="https://ionity.co.za/compliance-global/" target="_blank" rel="noopener">ionity.co.za/compliance-global ↗</a>
+      </div>
+
+      <h3 class="tp-group-heading">1. Ten Mandatory World-Standard AI Guardrails (GR-01 → GR-10)</h3>
+      <div id="guardrailsControlsGrid" class="tp-grid"></div>
+
+      <h3 class="tp-group-heading">2. Self-Teaching AI Training &amp; ML Folder Curriculum (Stages 00 → 09 — Teaches AI As It Reads)</h3>
+      <div id="mlCurriculumGrid" class="tp-grid"></div>
+
+      <h3 class="tp-group-heading">3. MCP File-Serving Tool Vault (Official 2027 .DOCX/.PDF Suite, Logos, Profile &amp; ML Datasets)</h3>
+      <div id="mcpFilesGrid" class="tp-grid"></div>
+
+      <h3 class="tp-group-heading">4. All 44 Indexed Global AI, Privacy (POPIA / GDPR) &amp; WIPO Regulatory Portals</h3>
+      <div id="worldRegulatorsGrid" class="tp-grid"></div>
+    </div>
+  </section>
+
   <section id="view-security" class="tp-view">
     <div class="tp-container">
       <div class="tp-section-hero">
@@ -992,7 +1037,7 @@
       </div>
       <h2 id="consentTitle" style="margin:4px 0 8px;font-size:20px;font-weight:800;">Official Ionity Global Public RAG &amp; Ecosystem Gateway</h2>
       <p style="margin:0;font-size:13px;color:var(--ionity-text-muted);line-height:1.55;">
-        Governed by <a href="/policy-986" target="_blank" style="color:var(--ionity-purple);">Policy 986 AED (v7.3.1)</a>, <a href="#legal" onclick="saveConsent('all_v1');switchTab('legal');return false;" style="color:var(--ionity-purple);">License AED 900 / AED 990 &amp; All 12 Ecosystem Licenses</a>, and our <a href="/terms" target="_blank" style="color:var(--ionity-purple);">Terms &amp; Conditions</a>. All 173 private repositories are listed as non-clickable reference entries only.
+        Governed by <a href="/policy-986" target="_blank" style="color:var(--ionity-purple);">Policy 986 AED (v7.3.1)</a>, <a href="#legal" onclick="saveConsent('all_v1');switchTab('legal');return false;" style="color:var(--ionity-purple);">License AED 900 / AED 990 &amp; All 12 Ecosystem Licenses</a>, and our <a href="/terms" target="_blank" style="color:var(--ionity-purple);">Terms &amp; Conditions</a>. All 173 private repositories are non-clickable. AI &amp; MCP access is governed by our <a href="/guardrails" target="_blank" style="color:var(--ionity-purple);font-weight:600;">World-Standard AI Guardrails Note (EU AI Act · ISO 42001 · NIST · POPIA Sec. 71 · GDPR)</a>.
       </p>
 
       <div class="consent-grid">
@@ -1135,11 +1180,135 @@
     window.__setGalCol = function(col) {
       activeGalCol = col;
       window.renderGalleryView();
+
+    // -------------------------------------------------------------------------
+    // POPULATE GUARDRAILS (GR-01..10), 00->09 ML CURRICULUM, MCP FILES & 44 REGULATORS
+    // -------------------------------------------------------------------------
+    document.getElementById("guardrailsControlsGrid").innerHTML = ((CORPUS.guardrails_gate || {}).guardrails || []).map(g => `
+      <div class="tp-card">
+        <div>
+          <div class="tp-card-top">
+            <span class="tp-card-title">${esc(g.id)} · ${esc(g.name)}</span>
+            <span class="tp-badge">${esc(g.severity)}</span>
+          </div>
+          <p class="tp-card-desc">${esc(g.rule)}</p>
+          <div style="display:flex;flex-wrap:wrap;gap:4px;">
+            ${(g.standards || []).map(st => `<span class="seg-subchip">${esc(st)}</span>`).join("")}
+          </div>
+        </div>
+        <div class="tp-card-foot"><span>Enforced in /mcp &amp; RAG</span><span>Active</span></div>
+      </div>
+    `).join("");
+
+    document.getElementById("mlCurriculumGrid").innerHTML = (CORPUS.ml_curriculum || []).map(m => `
+      <a class="tp-card" href="/api/ml-training?stage=${esc(m.stage)}" target="_blank" rel="noopener">
+        <div>
+          <div class="tp-card-top">
+            <span class="tp-card-title">${esc(m.folder)}</span>
+            <span class="tp-badge">Stage ${esc(m.stage)}</span>
+          </div>
+          <p class="tp-card-desc">${esc((m.teach_markdown || "").split("\n").filter(l => l && !l.startsWith("#")).slice(0, 2).join(" "))}</p>
+          <div style="font-family:'Roboto Mono',monospace;font-size:10.5px;color:var(--ionity-purple);">Files: ${esc(Object.keys(m.files || {}).join(", "))}</div>
+        </div>
+        <div class="tp-card-foot"><span>Teach-On-Read JSON/MD</span><span>Inspect Stage ${esc(m.stage)} ↗</span></div>
+      </a>
+    `).join("");
+
+    document.getElementById("mcpFilesGrid").innerHTML = (CORPUS.tool_files || []).map(f => `
+      <a class="tp-card" href="${esc(f.online_url)}" target="_blank" rel="noopener">
+        <div>
+          <div class="tp-card-top">
+            <span class="tp-card-title">${esc(f.filename)}</span>
+            <span class="tp-badge">${esc(f.format)} · ${Math.max(1, Math.round((f.size_bytes||0)/1024))} KB</span>
+          </div>
+          <div style="font-family:'Roboto Mono',monospace;font-size:10.5px;color:var(--ionity-purple);margin-bottom:5px;">file_id: ${esc(f.file_id)}</div>
+          <p class="tp-card-desc">${esc(f.description)}</p>
+        </div>
+        <div class="tp-card-foot"><span>SHA-256: ${esc((f.sha256||"").slice(0, 14))}…</span><span>Download / Read ↗</span></div>
+      </a>
+    `).join("");
+
+    document.getElementById("worldRegulatorsGrid").innerHTML = (CORPUS.world_regulatory_sources || []).map(w => `
+      <a class="tp-card" href="${esc(w.url)}" target="_blank" rel="noopener">
+        <div>
+          <div class="tp-card-top">
+            <span class="tp-card-title">${esc(w.title)}</span>
+            <span class="tp-badge">${esc(w.jurisdiction)}</span>
+          </div>
+          <div style="font-family:'Roboto Mono',monospace;font-size:10.5px;color:var(--ionity-text-subtle);margin-bottom:5px;">${esc(w.attribution)}</div>
+          <p class="tp-card-desc">${esc(w.summary)}</p>
+        </div>
+        <div class="tp-card-foot"><span>${esc(w.url)}</span><span>Official Text ↗</span></div>
+      </a>
+    `).join("");
+
     };
     window.jumpToGalleryCollection = function(col) {
       activeGalCol = col || "ALL";
       window.switchTab("gallery");
       window.renderGalleryView();
+
+    // -------------------------------------------------------------------------
+    // POPULATE GUARDRAILS (GR-01..10), 00->09 ML CURRICULUM, MCP FILES & 44 REGULATORS
+    // -------------------------------------------------------------------------
+    document.getElementById("guardrailsControlsGrid").innerHTML = ((CORPUS.guardrails_gate || {}).guardrails || []).map(g => `
+      <div class="tp-card">
+        <div>
+          <div class="tp-card-top">
+            <span class="tp-card-title">${esc(g.id)} · ${esc(g.name)}</span>
+            <span class="tp-badge">${esc(g.severity)}</span>
+          </div>
+          <p class="tp-card-desc">${esc(g.rule)}</p>
+          <div style="display:flex;flex-wrap:wrap;gap:4px;">
+            ${(g.standards || []).map(st => `<span class="seg-subchip">${esc(st)}</span>`).join("")}
+          </div>
+        </div>
+        <div class="tp-card-foot"><span>Enforced in /mcp &amp; RAG</span><span>Active</span></div>
+      </div>
+    `).join("");
+
+    document.getElementById("mlCurriculumGrid").innerHTML = (CORPUS.ml_curriculum || []).map(m => `
+      <a class="tp-card" href="/api/ml-training?stage=${esc(m.stage)}" target="_blank" rel="noopener">
+        <div>
+          <div class="tp-card-top">
+            <span class="tp-card-title">${esc(m.folder)}</span>
+            <span class="tp-badge">Stage ${esc(m.stage)}</span>
+          </div>
+          <p class="tp-card-desc">${esc((m.teach_markdown || "").split("\n").filter(l => l && !l.startsWith("#")).slice(0, 2).join(" "))}</p>
+          <div style="font-family:'Roboto Mono',monospace;font-size:10.5px;color:var(--ionity-purple);">Files: ${esc(Object.keys(m.files || {}).join(", "))}</div>
+        </div>
+        <div class="tp-card-foot"><span>Teach-On-Read JSON/MD</span><span>Inspect Stage ${esc(m.stage)} ↗</span></div>
+      </a>
+    `).join("");
+
+    document.getElementById("mcpFilesGrid").innerHTML = (CORPUS.tool_files || []).map(f => `
+      <a class="tp-card" href="${esc(f.online_url)}" target="_blank" rel="noopener">
+        <div>
+          <div class="tp-card-top">
+            <span class="tp-card-title">${esc(f.filename)}</span>
+            <span class="tp-badge">${esc(f.format)} · ${Math.max(1, Math.round((f.size_bytes||0)/1024))} KB</span>
+          </div>
+          <div style="font-family:'Roboto Mono',monospace;font-size:10.5px;color:var(--ionity-purple);margin-bottom:5px;">file_id: ${esc(f.file_id)}</div>
+          <p class="tp-card-desc">${esc(f.description)}</p>
+        </div>
+        <div class="tp-card-foot"><span>SHA-256: ${esc((f.sha256||"").slice(0, 14))}…</span><span>Download / Read ↗</span></div>
+      </a>
+    `).join("");
+
+    document.getElementById("worldRegulatorsGrid").innerHTML = (CORPUS.world_regulatory_sources || []).map(w => `
+      <a class="tp-card" href="${esc(w.url)}" target="_blank" rel="noopener">
+        <div>
+          <div class="tp-card-top">
+            <span class="tp-card-title">${esc(w.title)}</span>
+            <span class="tp-badge">${esc(w.jurisdiction)}</span>
+          </div>
+          <div style="font-family:'Roboto Mono',monospace;font-size:10.5px;color:var(--ionity-text-subtle);margin-bottom:5px;">${esc(w.attribution)}</div>
+          <p class="tp-card-desc">${esc(w.summary)}</p>
+        </div>
+        <div class="tp-card-foot"><span>${esc(w.url)}</span><span>Official Text ↗</span></div>
+      </a>
+    `).join("");
+
     };
 
     window.openLightbox = function(idx) {
@@ -1168,6 +1337,68 @@
       if (e.key === "ArrowLeft") window.stepLightbox(-1);
     });
     window.renderGalleryView();
+
+    // -------------------------------------------------------------------------
+    // POPULATE GUARDRAILS (GR-01..10), 00->09 ML CURRICULUM, MCP FILES & 44 REGULATORS
+    // -------------------------------------------------------------------------
+    document.getElementById("guardrailsControlsGrid").innerHTML = ((CORPUS.guardrails_gate || {}).guardrails || []).map(g => `
+      <div class="tp-card">
+        <div>
+          <div class="tp-card-top">
+            <span class="tp-card-title">${esc(g.id)} · ${esc(g.name)}</span>
+            <span class="tp-badge">${esc(g.severity)}</span>
+          </div>
+          <p class="tp-card-desc">${esc(g.rule)}</p>
+          <div style="display:flex;flex-wrap:wrap;gap:4px;">
+            ${(g.standards || []).map(st => `<span class="seg-subchip">${esc(st)}</span>`).join("")}
+          </div>
+        </div>
+        <div class="tp-card-foot"><span>Enforced in /mcp &amp; RAG</span><span>Active</span></div>
+      </div>
+    `).join("");
+
+    document.getElementById("mlCurriculumGrid").innerHTML = (CORPUS.ml_curriculum || []).map(m => `
+      <a class="tp-card" href="/api/ml-training?stage=${esc(m.stage)}" target="_blank" rel="noopener">
+        <div>
+          <div class="tp-card-top">
+            <span class="tp-card-title">${esc(m.folder)}</span>
+            <span class="tp-badge">Stage ${esc(m.stage)}</span>
+          </div>
+          <p class="tp-card-desc">${esc((m.teach_markdown || "").split("\n").filter(l => l && !l.startsWith("#")).slice(0, 2).join(" "))}</p>
+          <div style="font-family:'Roboto Mono',monospace;font-size:10.5px;color:var(--ionity-purple);">Files: ${esc(Object.keys(m.files || {}).join(", "))}</div>
+        </div>
+        <div class="tp-card-foot"><span>Teach-On-Read JSON/MD</span><span>Inspect Stage ${esc(m.stage)} ↗</span></div>
+      </a>
+    `).join("");
+
+    document.getElementById("mcpFilesGrid").innerHTML = (CORPUS.tool_files || []).map(f => `
+      <a class="tp-card" href="${esc(f.online_url)}" target="_blank" rel="noopener">
+        <div>
+          <div class="tp-card-top">
+            <span class="tp-card-title">${esc(f.filename)}</span>
+            <span class="tp-badge">${esc(f.format)} · ${Math.max(1, Math.round((f.size_bytes||0)/1024))} KB</span>
+          </div>
+          <div style="font-family:'Roboto Mono',monospace;font-size:10.5px;color:var(--ionity-purple);margin-bottom:5px;">file_id: ${esc(f.file_id)}</div>
+          <p class="tp-card-desc">${esc(f.description)}</p>
+        </div>
+        <div class="tp-card-foot"><span>SHA-256: ${esc((f.sha256||"").slice(0, 14))}…</span><span>Download / Read ↗</span></div>
+      </a>
+    `).join("");
+
+    document.getElementById("worldRegulatorsGrid").innerHTML = (CORPUS.world_regulatory_sources || []).map(w => `
+      <a class="tp-card" href="${esc(w.url)}" target="_blank" rel="noopener">
+        <div>
+          <div class="tp-card-top">
+            <span class="tp-card-title">${esc(w.title)}</span>
+            <span class="tp-badge">${esc(w.jurisdiction)}</span>
+          </div>
+          <div style="font-family:'Roboto Mono',monospace;font-size:10.5px;color:var(--ionity-text-subtle);margin-bottom:5px;">${esc(w.attribution)}</div>
+          <p class="tp-card-desc">${esc(w.summary)}</p>
+        </div>
+        <div class="tp-card-foot"><span>${esc(w.url)}</span><span>Official Text ↗</span></div>
+      </a>
+    `).join("");
+
 
 
     function getCookie(name) {
@@ -1850,6 +2081,7 @@
       const actionRow = document.getElementById("inspActionRow");
       if (node.action_tab) {
         const labels = {
+          guardrails: `Open AI Guardrails, MCP File-Tools & ML Curriculum →`,
           security: `Open Full Security & Zero-Trust Hub (${(CORPUS.security_directory||[]).length} Systems) →`,
           gallery: `Open All-Time Visual Gallery (${(CORPUS.gallery_directory||[]).length} Images) →`,
           markets: `Open Full 13 Markets & 6 Global Corridors →`,
@@ -1913,7 +2145,7 @@
         o.userData.labelEl.classList.toggle("is-related", oid !== node.id && relSet.has(oid));
       });
 
-      document.getElementById("orbBreadcrumb").textContent = `All 14 Orbs  ›  ${node.short_label} (Split into ${node.segments.length} Sub-Orbs · Click a Sub-Orb for Level-3 Sub-Items)`;
+      document.getElementById("orbBreadcrumb").textContent = `All 16 Orbs  ›  ${node.short_label} (Split into ${node.segments.length} Sub-Orbs · Click a Sub-Orb for Level-3 Sub-Items)`;
       document.getElementById("btnCollapseSplit").classList.add("visible");
 
       // Draw Uniform Cross-Relation Arcs to Related Primary Orbs!
@@ -1996,7 +2228,7 @@
     function selectAndSplitLevel3SubOrb(node, seg, childOrb) {
       clearLeafOrbs();
       activeChildOrbs.forEach(c => c.userData.labelEl.classList.toggle("is-selected", c === childOrb));
-      document.getElementById("orbBreadcrumb").textContent = `All 14 Orbs  ›  ${node.short_label}  ›  ${seg.title}`;
+      document.getElementById("orbBreadcrumb").textContent = `All 16 Orbs  ›  ${node.short_label}  ›  ${seg.title}`;
       renderInspectorForNode(node, seg.id);
       sendTrackerBeacon("orb_split_L3", seg.id, seg.title);
 
@@ -2069,7 +2301,7 @@
         o.userData.labelEl.classList.remove("is-selected");
         o.userData.labelEl.classList.remove("is-related");
       });
-      document.getElementById("orbBreadcrumb").textContent = "All 14 Ecosystem Orbs · Click an Orb to split into Sub-Orbs & Sub-Items";
+      document.getElementById("orbBreadcrumb").textContent = "All 16 Ecosystem Orbs · Click an Orb to split into Sub-Orbs & Sub-Items";
       document.getElementById("btnCollapseSplit").classList.remove("visible");
       cameraTween = {
         fromPos: camera.position.clone(),

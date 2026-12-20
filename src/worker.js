@@ -1,5 +1,5 @@
 // =====================================================================================
-// IONITY PUBLIC RAG, UNIFORM RELATIONS & 3D ECOSYSTEM INDEX v1.4.0 — CLOUDFLARE WORKER
+// IONITY PUBLIC RAG, UNIFORM RELATIONS & 3D ECOSYSTEM INDEX v1.5.0 — CLOUDFLARE WORKER
 // Domain      : https://index.ionity.co.za (Official Logos · TaxPilot Theme · Light/Dark)
 // Author      : Johan Wilhelm van Antwerp | Ionity Global (Pty) Ltd (Reg. 2026/276325/07)
 // Governance  : Policy 986 AED v7.3.1 | License AED 900 / AED 990 | RULES 991 | POPIA
@@ -134,7 +134,7 @@ function searchPublicRag(query, categoryFilter = "", limit = 20) {
 
   return {
     gateway: "https://index.ionity.co.za",
-    version: "1.4.0",
+    version: "1.5.0",
     query,
     count: top.length,
     total_corpus_entries: CORPUS.counts.total_rag_entries,
@@ -208,6 +208,92 @@ function textResponse(body, contentType = "text/plain; charset=utf-8", cacheSec 
   });
 }
 
+
+const MCP_TOOL_SCHEMAS = [
+  {
+    name: "list_available_files",
+    description: "List official Ionity 2027 DOCX/PDF governance templates, official SVG logos, centralized profile masters, world-standard AI guardrails, and self-teaching AI/ML training files.",
+    inputSchema: { type: "object", properties: { category: { type: "string" }, format: { type: "string" } } }
+  },
+  {
+    name: "get_file_as_tool",
+    description: "Fetch a file by file_id or filename as an MCP tool result (inline text for MD/JSON/JSONL/YAML/SVG, or SHA-256 + direct HTTPS download URL for 2027 DOCX/PDF templates).",
+    inputSchema: { type: "object", properties: { file_id: { type: "string" } }, required: ["file_id"] }
+  },
+  {
+    name: "get_centralized_profile",
+    description: "Fetch the authoritative Centralized Profile of Johan Wilhelm van Antwerp, Antwerp Designs (2018), AEDI (2024), and Ionity Global (Pty) Ltd (2026).",
+    inputSchema: { type: "object", properties: { section: { type: "string" } } }
+  },
+  {
+    name: "check_world_standard_guardrails",
+    description: "Validate candidate AI outputs or prompts against GR-01..GR-10 (EU AI Act, ISO 42001, NIST AI RMF, POPIA Sec 71 HITL, GDPR/EDPB 28/2024, WIPO, OWASP LLM Top 10 & Policy 986 AED).",
+    inputSchema: { type: "object", properties: { text: { type: "string" } }, required: ["text"] }
+  },
+  {
+    name: "teach_ai_curriculum_module",
+    description: "Read Stages 00..09 of the Self-Teaching AI/ML Folder Structure so the AI learns ontology, guardrails, RAG chunking, AST code rules, SFT/DPO datasets, QLoRA configs, and signed Edge OTA.",
+    inputSchema: { type: "object", properties: { stage: { type: "string" } } }
+  },
+  {
+    name: "search_public_rag",
+    description: "Search across all 650+ public RAG entries (identity, markets, security, gallery, 12 licenses, 44 regulators, 37 sites, 40 socials, 415 repos).",
+    inputSchema: { type: "object", properties: { query: { type: "string" }, limit: { type: "number" } }, required: ["query"] }
+  }
+];
+
+function executeOnlineMcpTool(name, args = {}) {
+  if (name === "list_available_files") {
+    const cat = String(args.category || "").toLowerCase();
+    const fmt = String(args.format || "").toUpperCase();
+    const files = (CORPUS.tool_files || []).filter(f =>
+      (!cat || (f.category + " " + f.filename).toLowerCase().includes(cat)) &&
+      (!fmt || f.format === fmt)
+    ).map(({ inline_content, ...meta }) => meta);
+    return { count: files.length, files };
+  }
+  if (name === "get_file_as_tool") {
+    const target = String(args.file_id || "").trim().toLowerCase();
+    const hit = (CORPUS.tool_files || []).find(f => f.file_id.toLowerCase() === target || f.filename.toLowerCase() === target);
+    if (!hit) return { error: `File '${target}' not found. Call list_available_files first.` };
+    return hit;
+  }
+  if (name === "get_centralized_profile") {
+    const sec = String(args.section || "all").toLowerCase();
+    if (sec === "markets") return CORPUS.markets_directory;
+    if (sec === "security") return CORPUS.security_directory;
+    if (sec === "licenses") return CORPUS.licenses_directory;
+    if (sec === "websites") return CORPUS.sites_directory;
+    if (sec === "socials") return CORPUS.socials_directory;
+    if (sec === "relations") return CORPUS.uniform_relations;
+    return { subject: CORPUS.subject, counts: CORPUS.counts, governance: CORPUS.governance, guardrails: CORPUS.guardrails_gate };
+  }
+  if (name === "check_world_standard_guardrails") {
+    const txt = String(args.text || "");
+    const findings = [];
+    for (const pat of (CORPUS.guardrails_gate?.blocked_patterns || [])) {
+      if (txt.toLowerCase().includes(pat.toLowerCase())) {
+        findings.push({ guardrail: "GR-03", severity: "CRITICAL", issue: `Blocked credential pattern: ${pat}` });
+      }
+    }
+    if (txt.toLowerCase().includes("ionity.com") && !txt.toLowerCase().includes("unaffiliated") && !txt.toLowerCase().includes("independent")) {
+      findings.push({ guardrail: "GR-07", severity: "WARNING", issue: "Disambiguate Ionity Global (ionity.co.za) from European EV venture IONITY GmbH (ionity.com)." });
+    }
+    return { passed: findings.length === 0, findings, guardrails: CORPUS.guardrails_gate?.guardrails || [] };
+  }
+  if (name === "teach_ai_curriculum_module") {
+    const stg = String(args.stage || "all").trim().padStart(2, "0");
+    const mods = String(args.stage || "all") === "all"
+      ? CORPUS.ml_curriculum
+      : (CORPUS.ml_curriculum || []).filter(m => m.stage === stg);
+    return { stages_returned: mods.length, curriculum: mods };
+  }
+  if (name === "search_public_rag") {
+    return searchPublicRag(args.query || "", "", args.limit || 15);
+  }
+  return { error: `Unknown tool: ${name}` };
+}
+
 export default {
   async fetch(request, env, ctx) {
     if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: CORS_HEADERS });
@@ -222,6 +308,131 @@ export default {
         return textResponse(SVG_ASSETS[key], "image/svg+xml; charset=utf-8", 3600);
       }
       return jsonResponse({ error: "Asset not found", available: Object.keys(SVG_ASSETS) }, 404, 0);
+    }
+
+
+    // 0B. Serve Official 2027 .DOCX & .PDF Governance Templates as Direct Edge Files
+    if (path.startsWith("/files/templates-2027/")) {
+      const fn = decodeURIComponent(path.slice("/files/templates-2027/".length));
+      if (!/^[A-Za-z0-9_.-]+\.(docx|pdf|md)$/i.test(fn)) {
+        return jsonResponse({ error: "Invalid template filename" }, 400, 0);
+      }
+      ctx.waitUntil(logAndNotifyAccess(request, env, path, ""));
+      const ghRaw = `https://raw.githubusercontent.com/Ionity-Global/ionity-public-rag-index/main/public/files/templates-2027/${encodeURIComponent(fn)}`;
+      const up = await fetch(ghRaw);
+      if (!up.ok) return jsonResponse({ error: "Template not found on upstream vault", file: fn }, 404, 0);
+      const ctype = fn.toLowerCase().endsWith(".pdf")
+        ? "application/pdf"
+        : fn.toLowerCase().endsWith(".docx")
+          ? "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+          : "text/markdown; charset=utf-8";
+      return new Response(up.body, {
+        status: 200,
+        headers: {
+          ...CORS_HEADERS,
+          "content-type": ctype,
+          "content-disposition": `inline; filename="${fn}"`,
+          "cache-control": "public, max-age=3600"
+        }
+      });
+    }
+
+    // 0C. Streamable HTTP JSON-RPC 2.0 MCP Server Endpoint (/mcp)
+    if (path === "/mcp") {
+      ctx.waitUntil(logAndNotifyAccess(request, env, "/mcp", request.method));
+      if (request.method === "GET") {
+        return jsonResponse({
+          protocol: "Model Context Protocol (Streamable HTTP JSON-RPC 2.0)",
+          endpoint: "POST https://index.ionity.co.za/mcp",
+          local_mirror: "J:\\GAURD RAILS  MCP  and CENTRILIZED PROFILE\\ionity_guardrails_profile_mcp.py",
+          version: "1.5.0",
+          governance: "Policy 986 AED v7.3.1 | World-Standard AI Guardrails (GR-01..GR-10)",
+          tools: MCP_TOOL_SCHEMAS
+        }, 200, 60);
+      }
+      if (request.method === "POST") {
+        const rpc = await request.json().catch(() => null);
+        if (!rpc) return jsonResponse({ jsonrpc: "2.0", id: null, error: { code: -32700, message: "Invalid JSON" } }, 400, 0);
+        const { id = null, method = "", params = {} } = rpc;
+        if (method === "initialize") {
+          return jsonResponse({
+            jsonrpc: "2.0", id,
+            result: {
+              protocolVersion: "2024-11-05",
+              capabilities: { tools: {}, resources: {}, prompts: {} },
+              serverInfo: { name: "ionity-online-guardrails-profile-mcp", version: "1.5.0" }
+            }
+          }, 200, 0);
+        }
+        if (method === "notifications/initialized") return new Response(null, { status: 202, headers: CORS_HEADERS });
+        if (method === "tools/list") return jsonResponse({ jsonrpc: "2.0", id, result: { tools: MCP_TOOL_SCHEMAS } }, 200, 0);
+        if (method === "tools/call") {
+          const out = executeOnlineMcpTool(params.name, params.arguments || {});
+          return jsonResponse({ jsonrpc: "2.0", id, result: { content: [{ type: "text", text: JSON.stringify(out, null, 2) }] } }, 200, 0);
+        }
+        if (method === "resources/list") {
+          const resources = (CORPUS.tool_files || []).map(f => ({
+            uri: f.online_url, name: f.filename, description: f.description,
+            mimeType: f.format === "PDF" ? "application/pdf" : f.format === "SVG" ? "image/svg+xml" : "text/plain"
+          }));
+          return jsonResponse({ jsonrpc: "2.0", id, result: { resources } }, 200, 0);
+        }
+        if (method === "prompts/list") {
+          return jsonResponse({ jsonrpc: "2.0", id, result: { prompts: [
+            { name: "boot_aedi_world_guardrails", description: "Activate Ionity World-Standard AI Guardrails (GR-01..GR-10) & Centralized Profile context." }
+          ] } }, 200, 0);
+        }
+        return jsonResponse({ jsonrpc: "2.0", id, error: { code: -32601, message: `Method not found: ${method}` } }, 404, 0);
+      }
+    }
+
+    // 0D. Standalone World-Standard AI Guardrails NOTE Page (/guardrails) & REST Tool Feeds
+    if (path === "/guardrails") {
+      ctx.waitUntil(logAndNotifyAccess(request, env, path, ""));
+      const rows = (CORPUS.guardrails_gate?.guardrails || []).map(g =>
+        `<li><strong>${g.id} — ${g.name}</strong> (<code>${g.standards.join(" · ")}</code>): ${g.rule}</li>`
+      ).join("");
+      const srcs = (CORPUS.world_regulatory_sources || []).map(w =>
+        `<li><strong>${w.title}</strong> (${w.jurisdiction}): <a href="${w.url}" target="_blank">${w.url}</a> — ${w.summary}</li>`
+      ).join("");
+      return textResponse(renderStandaloneLegalPage(
+        "Mandatory Note — AI Guardrails & World Standards Compliance Matrix",
+        "ION-GRD-WORLD-2026-001 · EU AI ACT · ISO 42001 · NIST AI RMF · POPIA · GDPR · WIPO",
+        `<p>Every AI model, RAG pipeline, MCP client (<code>POST /mcp</code>), and human operator interacting with Ionity Global data enforces these <strong>10 World-Standard AI Guardrails</strong>:</p>
+         <ul>${rows}</ul>
+         <h2>44 Authoritative Global Regulatory &amp; Treaty Citations</h2>
+         <ul>${srcs}</ul>`
+      ), "text/html; charset=utf-8", 300);
+    }
+
+    if (path === "/api/guardrails") {
+      ctx.waitUntil(logAndNotifyAccess(request, env, path, ""));
+      return jsonResponse({
+        gateway: "https://index.ionity.co.za/api/guardrails",
+        version: "1.5.0",
+        guardrails_gate: CORPUS.guardrails_gate,
+        world_regulatory_sources_count: (CORPUS.world_regulatory_sources || []).length,
+        world_regulatory_sources: CORPUS.world_regulatory_sources
+      }, 200, 120);
+    }
+
+    if (path === "/api/tools/files") {
+      const cat = url.searchParams.get("category") || "";
+      const fmt = url.searchParams.get("format") || "";
+      ctx.waitUntil(logAndNotifyAccess(request, env, path, url.search.slice(1)));
+      return jsonResponse(executeOnlineMcpTool("list_available_files", { category: cat, format: fmt }), 200, 120);
+    }
+
+    if (path === "/api/tools/get-file") {
+      const fid = url.searchParams.get("id") || url.searchParams.get("file_id") || "";
+      ctx.waitUntil(logAndNotifyAccess(request, env, path, `id=${fid}`));
+      return jsonResponse(executeOnlineMcpTool("get_file_as_tool", { file_id: fid }), 200, 120);
+    }
+
+    if (path === "/api/ml-training") {
+      const stg = url.searchParams.get("stage") || "all";
+      ctx.waitUntil(logAndNotifyAccess(request, env, path, `stage=${stg}`));
+      return jsonResponse(executeOnlineMcpTool("teach_ai_curriculum_module", { stage: stg }), 200, 120);
     }
 
     // 1. Cookie & Interaction Tracker Endpoint
@@ -344,7 +555,7 @@ export default {
       ctx.waitUntil(logAndNotifyAccess(request, env, path, ""));
       return jsonResponse({
         gateway: "https://index.ionity.co.za/api/tree",
-        version: "1.4.0",
+        version: "1.5.0",
         folder_path_visual: CORPUS.folder_path_visual,
         tree: CORPUS.folder_tree
       }, 200, 120);
@@ -356,7 +567,7 @@ export default {
       const items = (CORPUS.security_directory || []).filter(s => !dom || s.domain.toLowerCase().includes(dom));
       return jsonResponse({
         gateway: "https://index.ionity.co.za/api/security",
-        version: "1.4.0",
+        version: "1.5.0",
         ip_governance: "Public capability & compliance posture only — proprietary source code, internal rulesets, and keys remain protected under Policy 986 AED & License AED 900.",
         count: items.length,
         systems: items
@@ -373,7 +584,7 @@ export default {
       );
       return jsonResponse({
         gateway: "https://index.ionity.co.za/api/gallery",
-        version: "1.4.0",
+        version: "1.5.0",
         total_images: items.length,
         collections: [...new Set((CORPUS.gallery_directory || []).map(x => x.collection))],
         images: items
@@ -384,7 +595,7 @@ export default {
       ctx.waitUntil(logAndNotifyAccess(request, env, path, ""));
       return jsonResponse({
         gateway: "https://index.ionity.co.za/api/markets",
-        version: "1.4.0",
+        version: "1.5.0",
         sectors_count: (CORPUS.markets_directory || []).length,
         corridors_count: (CORPUS.geographic_corridors || []).length,
         organizational_pillars: ["HARDWARE", "SOFTWARE", "MONITOR", "STARTUP", "INSTALLATIONS", "UPDATE REGULATIONS & SYSTEMS", "UPKEEP CONSISTENCY"],
@@ -398,7 +609,7 @@ export default {
       ctx.waitUntil(logAndNotifyAccess(request, env, path, ""));
       return jsonResponse({
         gateway: "https://index.ionity.co.za/api/licenses",
-        version: "1.4.0",
+        version: "1.5.0",
         count: (CORPUS.licenses_directory || []).length,
         primary_governance: "Policy 986 AED v7.3.1 (AEDPOL986M0149)",
         licenses: CORPUS.licenses_directory || []
@@ -409,7 +620,7 @@ export default {
       ctx.waitUntil(logAndNotifyAccess(request, env, path, ""));
       return jsonResponse({
         gateway: "https://index.ionity.co.za/api/relations",
-        version: "1.4.0",
+        version: "1.5.0",
         count: (CORPUS.uniform_relations || []).length,
         orb_cross_relations: CORPUS.orb_nodes.map(n => ({ id: n.id, name: n.name, folder: n.folder, related_orbs: n.related_orbs })),
         flagship_relations: CORPUS.uniform_relations || []
@@ -420,7 +631,7 @@ export default {
       ctx.waitUntil(logAndNotifyAccess(request, env, path, ""));
       return jsonResponse({
         gateway: "https://index.ionity.co.za/api/sites",
-        version: "1.4.0",
+        version: "1.5.0",
         count: (CORPUS.sites_directory || []).length,
         sites: CORPUS.sites_directory || []
       }, 200, 120);
@@ -430,7 +641,7 @@ export default {
       ctx.waitUntil(logAndNotifyAccess(request, env, path, ""));
       return jsonResponse({
         gateway: "https://index.ionity.co.za/api/socials",
-        version: "1.4.0",
+        version: "1.5.0",
         count: (CORPUS.socials_directory || []).length,
         profiles: CORPUS.socials_directory || []
       }, 200, 120);
@@ -441,7 +652,7 @@ export default {
       const tmplNode = CORPUS.orb_nodes.find(b => b.id === "templates");
       return jsonResponse({
         gateway: "https://index.ionity.co.za/api/assets",
-        version: "1.4.0",
+        version: "1.5.0",
         cdn_vault: "https://ionity-global-pty-ltd.github.io/ionity-assets/",
         official_logos: CORPUS.official_logos || [],
         bundled_svgs: Object.keys(SVG_ASSETS).map(fn => `https://index.ionity.co.za/assets/${fn}`),
@@ -462,7 +673,7 @@ export default {
         (!q || (r.name + " " + r.desc + " " + r.org + " " + r.pillar + " " + r.license).toLowerCase().includes(q))
       );
       return jsonResponse({
-        version: "1.4.0",
+        version: "1.5.0",
         governance_note: "Public repositories include clickable GitHub URLs. Private repositories (private: true) have url: null and clickable: false under Policy 986 AED & License AED 900.",
         total_matching_repos: filtered.length,
         public_clickable_count: filtered.filter(r => !r.private).length,
@@ -486,7 +697,7 @@ export default {
         openapi: "3.1.0",
         info: {
           title: "Ionity Global & Johan Wilhelm van Antwerp Public RAG & Uniform Ecosystem Index",
-          version: "1.4.0",
+          version: "1.5.0",
           description: "Zero-auth public RAG search, virtual folder structure, uniform relations, 13 industry markets, 12 official licenses, official logos/templates, 37 websites, 34 social profiles, and 415 GitHub repos."
         },
         servers: [{ url: "https://index.ionity.co.za" }],
@@ -529,7 +740,7 @@ export default {
       }
       return jsonResponse({
         gateway: "https://index.ionity.co.za",
-        version: "1.4.0",
+        version: "1.5.0",
         status: "ONLINE",
         counts: CORPUS.counts,
         total_events: totalEvents,

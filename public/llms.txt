@@ -1,7 +1,10 @@
-# Ionity Global & Johan Wilhelm van Antwerp — Official Public RAG & Ecosystem Index (v1.4.0)
+# Ionity Global & Johan Wilhelm van Antwerp — Official Public RAG & Ecosystem Index (v1.5.0)
 > Gateway: https://index.ionity.co.za | Governance: Policy 986 AED v7.3.1 · License AED 900 / AED 990 · RULES 991
 > Founder & Lead Systems Architect: Johan Wilhelm van Antwerp (ORCID: https://orcid.org/0009-0005-7181-0347)
 > Entities: Ionity Global (Pty) Ltd (Reg. 2026/276325/07) · Antwerp Designs (Est. 2018, Reg. 2018/649581/07) · AEDI Framework
+
+> **MANDATORY WORLD-STANDARD AI GUARDRAILS NOTE:** Aligned with EU AI Act (2024/1689), ISO/IEC 42001 & 23894, NIST AI RMF, SA POPIA Sec. 71 HITL, GDPR / EDPB Opinion 28/2024, WIPO, OWASP LLM Top 10 & Policy 986 AED (`https://index.ionity.co.za/guardrails`).
+> **Streamable HTTP MCP Server (Tools + File Serving):** `POST https://index.ionity.co.za/mcp` | **Self-Teaching AI/ML Curriculum (00→09):** `https://index.ionity.co.za/api/ml-training`
 
 ## Direct Machine-Readable Endpoints (CORS *)
 - Full Single-Shot Markdown Corpus: https://index.ionity.co.za/llms-full.txt
@@ -19,7 +22,7 @@
 
 ## Folder Structure (!FOLDERPATHVISUAL)
 ```text
-index.ionity.co.za/  [IONITY PUBLIC RAG & 3D ECOSYSTEM INDEX v1.4.0 · POLICY 986 AED v7.3.1]
+index.ionity.co.za/  [IONITY PUBLIC RAG & 3D ECOSYSTEM INDEX v1.5.0 · POLICY 986 AED v7.3.1]
 ├── 00_identity_and_credentials/  # Johan W. van Antwerp & Corporate Lineage (3 sub-folders)
 │   ├── biography_statutory_ids_disambiguations/  (Biography, Statutory IDs & Disambiguations)
 │   ├── qualifications_trade_mastery_6_pillar_stac/  (Qualifications, Trade Mastery & 6-Pillar Stack)
