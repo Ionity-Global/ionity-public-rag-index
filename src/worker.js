@@ -1,7 +1,8 @@
 // =====================================================================================
-// IONITY PUBLIC RAG & 3D ECOSYSTEM INDEX GATEWAY — CLOUDFLARE WORKER (index.ionity.co.za)
+// IONITY PUBLIC RAG & 3D ECOSYSTEM INDEX GATEWAY v1.1 — CLOUDFLARE WORKER
+// Domain      : https://index.ionity.co.za (TaxPilot Design System · Light/Dark)
 // Author      : Johan Wilhelm van Antwerp | Ionity Global (Pty) Ltd (Reg. 2026/276325/07)
-// Governance  : Policy 986 AED v7.3.1 | License AED 900 | Public Non-NDA Corpus Only
+// Governance  : Policy 986 AED v7.3.1 | License AED 900 | ECTA s43 & POPIA Cookie Tracker
 // =====================================================================================
 
 import CORPUS from "./public_corpus.json";
@@ -15,6 +16,52 @@ const CORS_HEADERS = {
   "x-robots-tag": "all"
 };
 
+function renderStandaloneLegalPage(title, badge, bodyHtml) {
+  return `<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>${title} · Ionity Index (Policy 986 AED)</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root { --purple:#5746e3; --teal:#00b39c; --bg:#ffffff; --surf:#f8f9fb; --border:#e4e7ee; --txt:#141824; --muted:#596175; }
+    body { margin:0; font:15px/1.65 'Roboto',sans-serif; background:var(--bg); color:var(--txt); }
+    header { border-bottom:1px solid var(--border); padding:16px 24px; display:flex; justify-content:space-between; align-items:center; }
+    .brand { font-weight:800; color:#fff; background:linear-gradient(135deg,var(--purple),var(--teal)); padding:5px 11px; border-radius:8px; text-decoration:none; letter-spacing:.08em; }
+    main { max-width:880px; margin:32px auto; padding:0 20px 60px; }
+    .card { background:var(--surf); border:1px solid var(--border); border-radius:16px; padding:28px 32px; position:relative; overflow:hidden; }
+    .card::before { content:''; position:absolute; top:0; left:0; right:0; height:4px; background:linear-gradient(135deg,var(--purple),var(--teal)); }
+    .badge { display:inline-block; font:600 11px/1 'Roboto Mono',monospace; padding:5px 10px; border-radius:99px; background:#f0eefe; color:var(--purple); margin-bottom:10px; }
+    h1 { margin:4px 0 14px; font-size:24px; }
+    h2 { margin:22px 0 8px; font-size:17px; color:var(--purple); }
+    p, li { color:var(--muted); }
+    code { font-family:'Roboto Mono',monospace; font-size:13px; background:#eef0f6; padding:2px 6px; border-radius:5px; color:var(--txt); }
+    a { color:var(--purple); text-decoration:none; }
+    a:hover { text-decoration:underline; }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="/">IONITY INDEX</a>
+    <nav style="display:flex;gap:14px;font-size:13.5px;">
+      <a href="/">← Back to 3D Gateway</a>
+      <a href="/policy-986">Policy 986 AED</a>
+      <a href="/terms">Terms &amp; Conditions</a>
+      <a href="/cookies">Cookies &amp; Tracker</a>
+    </nav>
+  </header>
+  <main>
+    <div class="card">
+      <span class="badge">${badge}</span>
+      <h1>${title}</h1>
+      ${bodyHtml}
+    </div>
+  </main>
+</body>
+</html>`;
+}
+
 function classifyAgent(uaRaw) {
   const ua = String(uaRaw || "").toLowerCase();
   if (!ua) return "Unknown-Client";
@@ -27,24 +74,22 @@ function classifyAgent(uaRaw) {
   if (ua.includes("opencode") || ua.includes("cursor")) return "Coding-Agent";
   if (ua.includes("curl/")) return "CLI-curl";
   if (ua.includes("python") || ua.includes("httpx") || ua.includes("aiohttp")) return "Python-Agent";
-  if (ua.includes("node") || ua.includes("undici") || ua.includes("axios")) return "Node-Agent";
-  if (ua.includes("mozilla/") || ua.includes("chrome/") || ua.includes("safari/")) return "Browser-3D-Explorer";
+  if (ua.includes("mozilla/") || ua.includes("chrome/") || ua.includes("safari/")) return "Browser-Visitor";
   return "External-Bot/Agent";
 }
 
 async function sha256Short(input) {
   const bytes = new TextEncoder().encode(input);
   const digest = await crypto.subtle.digest("SHA-256", bytes);
-  const arr = Array.from(new Uint8Array(digest)).slice(0, 8);
-  return arr.map(b => b.toString(16).padStart(2, "0")).join("");
+  return Array.from(new Uint8Array(digest)).slice(0, 8).map(b => b.toString(16).padStart(2, "0")).join("");
 }
 
 function searchPublicRag(query, biomeFilter = "", limit = 20) {
   const q = String(query || "").trim().toLowerCase();
   const tokens = q.split(/[\s,+]+/).filter(Boolean);
   const cap = Math.min(100, Math.max(1, Number(limit) || 20));
-
   const scored = [];
+
   for (const entry of CORPUS.rag_entries) {
     if (biomeFilter && entry.biome !== biomeFilter && !entry.folder.includes(biomeFilter)) continue;
     if (!tokens.length) {
@@ -68,23 +113,20 @@ function searchPublicRag(query, biomeFilter = "", limit = 20) {
     }
     if (matchedTokens > 0) {
       if (matchedTokens === tokens.length) score += 15;
-      if (!entry.id.startsWith("repo:")) score += 6; // Prioritize curated canonical asset/biome nodes
+      if (!entry.id.startsWith("repo:")) score += 6;
       scored.push({ score, entry });
     }
   }
 
   scored.sort((a, b) => b.score - a.score);
   const top = scored.slice(0, cap).map(s => ({ score: s.score, ...s.entry }));
-
   const mdContext = top.map(r => (
-    `### ${r.title} (${r.category})\n- URL: ${r.url}\n` +
-    (r.bullets || []).map(b => `- ${b}`).join("\n")
+    `### ${r.title} (${r.category})\n- URL: ${r.url}\n` + (r.bullets || []).map(b => `- ${b}`).join("\n")
   )).join("\n\n");
 
   return {
     gateway: "https://index.ionity.co.za",
     query,
-    biome_filter: biomeFilter || null,
     count: top.length,
     total_corpus_entries: CORPUS.counts.total_rag_entries,
     attribution: "Johan Wilhelm van Antwerp / Ionity Global (Pty) Ltd — Policy 986 AED",
@@ -107,26 +149,14 @@ async function logAndNotifyAccess(request, env, path, queryStr) {
     const tsIso = new Date(nowMs).toISOString();
     const eventId = `ix_${nowMs}_${crypto.randomUUID().slice(0, 8)}`;
 
-    console.log(JSON.stringify({
-      message: "index_gateway_access",
-      eventId,
-      path,
-      query: queryStr,
-      agentFamily,
-      colo,
-      country,
-      visitorHash
-    }));
+    console.log(JSON.stringify({ message: "index_gateway_access", eventId, path, query: queryStr, agentFamily, colo, country }));
 
     let shouldFireWebhook = false;
     if (env.DB) {
-      // Throttle webhook notifications to max 1 per visitorHash per 5 minutes for API/LLM pulls
       const isInterestingPull = (
-        path === "/llms.txt" ||
-        path === "/llms-full.txt" ||
-        path === "/api/rag" ||
-        path === "/api/assets" ||
-        agentFamily !== "Browser-3D-Explorer"
+        path === "/llms.txt" || path === "/llms-full.txt" || path === "/api/rag" ||
+        path === "/api/sites" || path === "/api/socials" || path === "/api/assets" ||
+        agentFamily !== "Browser-Visitor"
       );
       if (isInterestingPull) {
         const recent = await env.DB.prepare(
@@ -137,73 +167,36 @@ async function logAndNotifyAccess(request, env, path, queryStr) {
 
       await env.DB.prepare(
         "INSERT INTO access_events (event_id, ts_iso, created_ms, path, query_str, agent_family, user_agent, colo, country, visitor_hash, notified) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)"
-      ).bind(
-        eventId,
-        tsIso,
-        nowMs,
-        path.slice(0, 160),
-        String(queryStr || "").slice(0, 240),
-        agentFamily,
-        ua.slice(0, 240),
-        colo,
-        country,
-        visitorHash,
-        shouldFireWebhook ? 1 : 0
-      ).run();
+      ).bind(eventId, tsIso, nowMs, path.slice(0, 160), String(queryStr || "").slice(0, 240), agentFamily, ua.slice(0, 240), colo, country, visitorHash, shouldFireWebhook ? 1 : 0).run();
     }
 
     if (shouldFireWebhook) {
-      const summaryText = `🛰️ *INDEX.IONITY.CO.ZA RAG Pull*\n• *Agent:* \`${agentFamily}\`\n• *Endpoint:* \`${path}${queryStr ? "?" + queryStr : ""}\`\n• *Edge:* \`${colo} (${country})\` · *Time:* \`${tsIso}\``;
+      const summaryText = `🛰️ *INDEX.IONITY.CO.ZA Pull*\n• *Client:* \`${agentFamily}\`\n• *Route:* \`${path}${queryStr ? "?" + queryStr : ""}\`\n• *Edge:* \`${colo} (${country})\` · \`${tsIso}\``;
       const jobs = [];
-
       if (env.GCHAT_WEBHOOK_URL) {
-        jobs.push(fetch(env.GCHAT_WEBHOOK_URL, {
-          method: "POST",
-          headers: { "content-type": "application/json; charset=utf-8" },
-          body: JSON.stringify({ text: summaryText })
-        }).catch(err => console.error(JSON.stringify({ message: "gchat_webhook_error", error: String(err) }))));
+        jobs.push(fetch(env.GCHAT_WEBHOOK_URL, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ text: summaryText }) }).catch(() => {}));
       }
-
       if (env.FIREBASE_WEBHOOK_URL) {
-        jobs.push(fetch(env.FIREBASE_WEBHOOK_URL, {
-          method: "POST",
-          headers: { "content-type": "application/json; charset=utf-8" },
-          body: JSON.stringify({
-            eventId,
-            tsIso,
-            gateway: "index.ionity.co.za",
-            path,
-            query: queryStr,
-            agentFamily,
-            colo,
-            country,
-            visitorHash
-          })
-        }).catch(err => console.error(JSON.stringify({ message: "firebase_webhook_error", error: String(err) }))));
+        jobs.push(fetch(env.FIREBASE_WEBHOOK_URL, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ eventId, tsIso, path, query: queryStr, agentFamily, colo, country, visitorHash }) }).catch(() => {}));
       }
-
       if (env.CUSTOM_WEBHOOK_URL) {
-        jobs.push(fetch(env.CUSTOM_WEBHOOK_URL, {
-          method: "POST",
-          headers: { "content-type": "application/json; charset=utf-8" },
-          body: JSON.stringify({ eventId, tsIso, summaryText, path, query: queryStr, agentFamily, colo, country })
-        }).catch(err => console.error(JSON.stringify({ message: "custom_webhook_error", error: String(err) }))));
+        jobs.push(fetch(env.CUSTOM_WEBHOOK_URL, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ eventId, tsIso, summaryText, path, query: queryStr, agentFamily, colo, country }) }).catch(() => {}));
       }
-
       if (jobs.length) await Promise.allSettled(jobs);
     }
   } catch (err) {
-    console.error(JSON.stringify({ message: "telemetry_pipeline_error", error: err instanceof Error ? err.message : String(err) }));
+    console.error(JSON.stringify({ message: "telemetry_error", error: String(err) }));
   }
 }
 
-function jsonResponse(payload, status = 200, cacheSec = 60) {
+function jsonResponse(payload, status = 200, cacheSec = 60, extraHeaders = {}) {
   return new Response(JSON.stringify(payload, null, 2), {
     status,
     headers: {
       ...CORS_HEADERS,
       "content-type": "application/json; charset=utf-8",
-      "cache-control": cacheSec > 0 ? `public, max-age=${cacheSec}` : "no-store"
+      "cache-control": cacheSec > 0 ? `public, max-age=${cacheSec}` : "no-store",
+      ...extraHeaders
     }
   });
 }
@@ -211,24 +204,106 @@ function jsonResponse(payload, status = 200, cacheSec = 60) {
 function textResponse(body, contentType = "text/plain; charset=utf-8", cacheSec = 300) {
   return new Response(body, {
     status: 200,
-    headers: {
-      ...CORS_HEADERS,
-      "content-type": contentType,
-      "cache-control": `public, max-age=${cacheSec}`
-    }
+    headers: { ...CORS_HEADERS, "content-type": contentType, "cache-control": `public, max-age=${cacheSec}` }
   });
 }
 
 export default {
   async fetch(request, env, ctx) {
-    if (request.method === "OPTIONS") {
-      return new Response(null, { status: 204, headers: CORS_HEADERS });
-    }
+    if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: CORS_HEADERS });
 
     const url = new URL(request.url);
     const path = url.pathname === "/" ? "/" : url.pathname.replace(/\/+$/, "");
 
-    // 1. Machine-Readable AI / LLM Standard Discovery Routes
+    // 1. Cookie & Interaction Tracker Ingestion Endpoint (POST /api/tracker/event)
+    if (path === "/api/tracker/event" && request.method === "POST") {
+      try {
+        const body = await request.json().catch(() => ({}));
+        const consent = String(body.consent || "pending").slice(0, 40);
+        if (consent === "essential_v1") {
+          return jsonResponse({ ok: true, tracked: false, reason: "essential_only_respected" }, 200, 0);
+        }
+        const eventType = String(body.event_type || "interaction").slice(0, 60);
+        const target = String(body.target || "/").slice(0, 200);
+        const meta = String(body.meta || "").slice(0, 200);
+        const cid = String(body.cid || `cid_${crypto.randomUUID()}`).slice(0, 64);
+        const cf = request.cf || {};
+        const colo = String(cf.colo || "EDGE");
+        const country = String(cf.country || "XX");
+        const nowMs = Date.now();
+        const tsIso = new Date(nowMs).toISOString();
+        const tid = `trk_${nowMs}_${crypto.randomUUID().slice(0, 8)}`;
+
+        if (env.DB) {
+          ctx.waitUntil((async () => {
+            await env.DB.prepare(
+              "CREATE TABLE IF NOT EXISTS tracker_events (tid TEXT PRIMARY KEY, ts_iso TEXT, created_ms INTEGER, cid TEXT, consent TEXT, event_type TEXT, target TEXT, meta TEXT, colo TEXT, country TEXT)"
+            ).run();
+            await env.DB.prepare(
+              "INSERT INTO tracker_events (tid, ts_iso, created_ms, cid, consent, event_type, target, meta, colo, country) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)"
+            ).bind(tid, tsIso, nowMs, cid, consent, eventType, target, meta, colo, country).run();
+          })());
+        }
+
+        const setCookieHdr = `ionity_idx_cid=${encodeURIComponent(cid)}; Path=/; Max-Age=31536000; SameSite=Lax; Secure`;
+        return jsonResponse({ ok: true, tracked: true, tid }, 200, 0, { "set-cookie": setCookieHdr });
+      } catch (e) {
+        return jsonResponse({ ok: false, error: String(e) }, 400, 0);
+      }
+    }
+
+    // 2. Standalone Legal, Policy 986 AED, Terms & Cookie Routes
+    if (path === "/policy-986") {
+      ctx.waitUntil(logAndNotifyAccess(request, env, path, ""));
+      return textResponse(renderStandaloneLegalPage(
+        "Policy 986 AED (v7.3.1) & License AED 900",
+        "AEDPOL986M0149 · AUTHORITATIVE IP & AI PROVENANCE STANDARD",
+        `<p><strong>Author &amp; Principal Rights Holder:</strong> Johan Wilhelm van Antwerp (<a href="https://orcid.org/0009-0005-7181-0347" target="_blank">ORCID: 0009-0005-7181-0347</a>) · <strong>Entities:</strong> Antwerp Designs (Reg. 2018/649581/07) &amp; Ionity Global (Pty) Ltd (Reg. 2026/276325/07).</p>
+         <h2>1. Purpose &amp; Scope</h2>
+         <p>Policy 986 AED (<code>AEDstamp: AED986_DLICD_1-A</code> · SSH SHA-256: <code>2LelzbqDQ9G6J6Jttvl9eVF2SumkjHIvVessBWXwDF0</code>) establishes permanent cryptographic authorship, attribution, and licensing governance across all designs, templates, metadata, CAD/PCB schematics, software, and AI-indexed representations published by Johan Wilhelm van Antwerp and Ionity Global (Pty) Ltd.</p>
+         <h2>2. Public AI &amp; RAG Retrieval Terms</h2>
+         <ul>
+           <li>Public non-NDA endpoints on <code>https://index.ionity.co.za</code> (<code>/llms.txt</code>, <code>/llms-full.txt</code>, <code>/api/rag</code>, <code>/api/sites</code>, <code>/api/socials</code>, <code>/api/assets</code>) are open for indexing, RAG grounding, and citation, provided attribution to <strong>Johan Wilhelm van Antwerp / Ionity Global (Pty) Ltd (Policy 986 AED)</strong> is preserved.</li>
+           <li>Unlicensed commercial resale, watermark/header stripping, impersonation, or unauthorized extraction of private/client-confidential systems is strictly prohibited and subject to Policy 986 AED &amp; statutory enforcement.</li>
+         </ul>
+         <h2>3. License AED 900</h2>
+         <p>Unless a public repository explicitly carries an open-source license file (<code>MIT</code>, <code>Apache-2.0</code>, <code>GPL-3.0</code>), commercial software and HaaS/DaaS hardware integrations remain governed by <strong>License AED 900</strong> and written client agreements (<a href="mailto:ai@ionity.today">ai@ionity.today</a>).</p>`
+      ), "text/html; charset=utf-8", 300);
+    }
+
+    if (path === "/terms") {
+      ctx.waitUntil(logAndNotifyAccess(request, env, path, ""));
+      return textResponse(renderStandaloneLegalPage(
+        "Terms and Conditions of Use",
+        "ECTA SECTION 43 · REPUBLIC OF SOUTH AFRICA",
+        `<p><strong>Effective Date:</strong> 20 December 2026 · <strong>Operator:</strong> Ionity Global (Pty) Ltd (Reg. <code>2026/276325/07</code>) &amp; Antwerp Designs (Reg. <code>2018/649581/07</code>), Gauteng, Republic of South Africa · <strong>Contact:</strong> <a href="mailto:ai@ionity.today">ai@ionity.today</a> · <code>+27 64 699 9877</code>.</p>
+         <h2>1. Acceptance of Terms &amp; Policy 986 AED</h2>
+         <p>By accessing <code>https://index.ionity.co.za</code> via web browser, CLI, or autonomous AI agent, you agree to these Terms and Conditions, <a href="/policy-986">Policy 986 AED</a>, and our <a href="/cookies">Cookie &amp; Edge Tracker Policy</a>.</p>
+         <h2>2. Brand &amp; Entity Disambiguation</h2>
+         <p>Ionity Global (Pty) Ltd (<a href="https://www.ionity.co.za">ionity.co.za</a> · <a href="https://www.ionity.today">ionity.today</a> · <a href="https://www.ionity.world">ionity.world</a>) is wholly independent of and unaffiliated with European EV-charging network IONITY GmbH (<code>ionity.com</code>).</p>
+         <h2>3. Permitted Public RAG &amp; Asset Use</h2>
+         <p>Public links, brand marks, and templates provided on this gateway are shared for legitimate discovery, citation, and permitted non-commercial/partner use. Abusive scraping, DDoS flooding, or security probing is prohibited.</p>
+         <h2>4. Governing Law</h2>
+         <p>Governed exclusively by the laws of the Republic of South Africa (including ECTA Act 25 of 2002 and POPIA Act 4 of 2013).</p>`
+      ), "text/html; charset=utf-8", 300);
+    }
+
+    if (path === "/cookies" || path === "/privacy") {
+      ctx.waitUntil(logAndNotifyAccess(request, env, path, ""));
+      return textResponse(renderStandaloneLegalPage(
+        "Privacy, Cookies & Edge Access Tracker Policy",
+        "POPIA ACT 4 OF 2013 · TRANSPARENT FIRST-PARTY TELEMETRY",
+        `<p><code>index.ionity.co.za</code> uses zero third-party ad-network trackers. First-party cookies &amp; telemetry operate strictly as follows:</p>
+         <ul>
+           <li><code>ionity_idx_consent</code> (Essential · 365 days): Records your explicit consent level (<code>all_v1</code>, <code>custom_tracker_v1</code>, or <code>essential_v1</code>).</li>
+           <li><code>tp-theme</code> (Preference · LocalStorage): Stores your Light/Dark TaxPilot theme preference.</li>
+           <li><code>ionity_idx_cid</code> (Optional Telemetry Cookie · 365 days): Set only when you accept telemetry tracking; logs anonymized 3D node inspections, RAG queries, and outbound site/profile clicks into our Cloudflare D1 ledger (<code>ionity-rag-index-db</code>). IP addresses are never stored in raw form (only daily-salted SHA-256 hashes).</li>
+         </ul>
+         <p>You can switch to <strong>Essential Cookies Only</strong> at any time via the <code>🍪 Policy 986 · Terms &amp; Cookies</code> button on <a href="/">index.ionity.co.za</a>, which immediately deletes <code>ionity_idx_cid</code> and halts client beacon tracking.</p>`
+      ), "text/html; charset=utf-8", 300);
+    }
+
+    // 3. AI / LLM Standard Discovery Routes
     if (path === "/llms.txt" || path === "/.well-known/llms.txt") {
       ctx.waitUntil(logAndNotifyAccess(request, env, path, ""));
       return textResponse(LLMS_TXT);
@@ -242,9 +317,7 @@ export default {
       return textResponse(AI_TXT);
     }
     if (path === "/robots.txt") {
-      return textResponse(
-        "User-agent: *\nAllow: /\nSitemap: https://index.ionity.co.za/sitemap.xml\n# AI & RAG Index: https://index.ionity.co.za/llms.txt\n"
-      );
+      return textResponse("User-agent: *\nAllow: /\nSitemap: https://index.ionity.co.za/sitemap.xml\n# AI & RAG Index: https://index.ionity.co.za/llms.txt\n");
     }
     if (path === "/sitemap.xml") {
       const xml = `<?xml version="1.0" encoding="UTF-8"?>
@@ -252,10 +325,13 @@ export default {
   <url><loc>https://index.ionity.co.za/</loc></url>
   <url><loc>https://index.ionity.co.za/llms.txt</loc></url>
   <url><loc>https://index.ionity.co.za/llms-full.txt</loc></url>
-  <url><loc>https://index.ionity.co.za/ai.txt</loc></url>
-  <url><loc>https://index.ionity.co.za/api/catalog</loc></url>
+  <url><loc>https://index.ionity.co.za/api/sites</loc></url>
+  <url><loc>https://index.ionity.co.za/api/socials</loc></url>
   <url><loc>https://index.ionity.co.za/api/assets</loc></url>
   <url><loc>https://index.ionity.co.za/api/repos</loc></url>
+  <url><loc>https://index.ionity.co.za/policy-986</loc></url>
+  <url><loc>https://index.ionity.co.za/terms</loc></url>
+  <url><loc>https://index.ionity.co.za/cookies</loc></url>
 </urlset>`;
       return textResponse(xml, "application/xml; charset=utf-8", 600);
     }
@@ -264,37 +340,47 @@ export default {
       return textResponse(SCHEMA_JSONLD, "application/ld+json; charset=utf-8", 300);
     }
 
-    // 2. OpenAPI 3.1 Specification for Autonomous AI Agents & Actions
+    // 4. Dedicated Sites, Socials, RAG, Assets, Repos & Catalog JSON Endpoints
+    if (path === "/api/sites") {
+      ctx.waitUntil(logAndNotifyAccess(request, env, path, ""));
+      return jsonResponse({
+        gateway: "https://index.ionity.co.za/api/sites",
+        count: (CORPUS.sites_directory || []).length,
+        governance: "Policy 986 AED v7.3.1",
+        sites: CORPUS.sites_directory || []
+      }, 200, 120);
+    }
+
+    if (path === "/api/socials") {
+      ctx.waitUntil(logAndNotifyAccess(request, env, path, ""));
+      return jsonResponse({
+        gateway: "https://index.ionity.co.za/api/socials",
+        count: (CORPUS.socials_directory || []).length,
+        governance: "Policy 986 AED v7.3.1",
+        profiles: CORPUS.socials_directory || []
+      }, 200, 120);
+    }
+
     if (path === "/openapi.json") {
       ctx.waitUntil(logAndNotifyAccess(request, env, path, ""));
       return jsonResponse({
         openapi: "3.1.0",
         info: {
-          title: "Ionity Global & Johan Wilhelm van Antwerp Public RAG Gateway",
-          version: "1.0.0",
-          description: "Zero-auth public RAG search, official templates/assets manifest, and 242+ public GitHub repository index under Policy 986 AED."
+          title: "Ionity Global & Johan Wilhelm van Antwerp Public RAG & Link Gateway",
+          version: "1.1.0",
+          description: "Zero-auth public RAG search, all 36 official websites/portals, all 34 verified social/dev profiles, downloadable templates/standards, and 242+ public GitHub repos under Policy 986 AED."
         },
         servers: [{ url: "https://index.ionity.co.za" }],
         paths: {
-          "/api/rag": {
-            get: {
-              operationId: "searchIonityPublicRag",
-              summary: "Search all public Ionity & Johan Wilhelm van Antwerp assets, templates, standards, links, and public GitHub repos.",
-              parameters: [
-                { name: "q", in: "query", required: false, schema: { type: "string" } },
-                { name: "biome", in: "query", required: false, schema: { type: "string" } },
-                { name: "limit", in: "query", required: false, schema: { type: "integer", default: 20 } }
-              ]
-            }
-          },
+          "/api/rag": { get: { operationId: "searchIonityPublicRag", summary: "Search all sites, socials, templates, standards, and public repos." } },
+          "/api/sites": { get: { operationId: "listAllOfficialWebsitesAndPortals", summary: "List all 36 official websites, cloud portals, SaaS apps, and heritage domains." } },
+          "/api/socials": { get: { operationId: "listAllVerifiedSocialAndDevProfiles", summary: "List all 34 verified social media, video, streaming, research, and developer profiles." } },
           "/api/assets": { get: { operationId: "listOfficialAssetsAndTemplates", summary: "List downloadable DOCX templates, PDF standards, SVG logos, and CSS tokens." } },
-          "/api/repos": { get: { operationId: "listPublicGitHubRepos", summary: "Filter all 242+ public GitHub repositories and 7 public Gists." } },
-          "/llms-full.txt": { get: { operationId: "getFullMarkdownRagCorpus", summary: "Retrieve the complete public RAG corpus as Markdown." } }
+          "/api/repos": { get: { operationId: "listPublicGitHubRepos", summary: "Filter all 242+ public GitHub repositories and 7 public Gists." } }
         }
       }, 200, 300);
     }
 
-    // 3. Public RAG Query API (/api/rag)
     if (path === "/api/rag") {
       const q = url.searchParams.get("q") || url.searchParams.get("query") || "";
       const biome = url.searchParams.get("biome") || url.searchParams.get("category") || "";
@@ -303,7 +389,6 @@ export default {
       return jsonResponse(searchPublicRag(q, biome, limit), 200, 30);
     }
 
-    // 4. Official Assets, Templates & Standards Endpoint (/api/assets)
     if (path === "/api/assets") {
       ctx.waitUntil(logAndNotifyAccess(request, env, path, ""));
       const assetsBiome = CORPUS.biomes.find(b => b.id === "assets");
@@ -315,7 +400,6 @@ export default {
       }, 200, 120);
     }
 
-    // 5. Public GitHub Repositories & Gists Endpoint (/api/repos)
     if (path === "/api/repos") {
       const org = (url.searchParams.get("org") || "").toLowerCase();
       const lang = (url.searchParams.get("lang") || "").toLowerCase();
@@ -326,55 +410,47 @@ export default {
         (!lang || r.lang.toLowerCase() === lang) &&
         (!q || (r.name + " " + r.desc + " " + r.org).toLowerCase().includes(q))
       );
-      return jsonResponse({
-        total_matching_public_repos: filtered.length,
-        public_gists: CORPUS.public_gists,
-        repositories: filtered
-      }, 200, 120);
+      return jsonResponse({ total_matching_public_repos: filtered.length, public_gists: CORPUS.public_gists, repositories: filtered }, 200, 120);
     }
 
-    // 6. Full Structured Catalog (/api/catalog)
     if (path === "/api/catalog") {
       ctx.waitUntil(logAndNotifyAccess(request, env, path, ""));
       return jsonResponse(CORPUS, 200, 120);
     }
 
-    // 7. Interactive 3D Node Ping & Live Edge Telemetry Pulse
-    if (path === "/api/telemetry/ping") {
-      const node = url.searchParams.get("node") || "3d-view";
-      ctx.waitUntil(logAndNotifyAccess(request, env, path, `node=${node}`));
-      return jsonResponse({ ok: true }, 200, 0);
-    }
-
     if (path === "/api/telemetry/pulse") {
-      let totalEvents = 0;
-      let byAgent = [];
-      let recent = [];
+      let totalEvents = 0, totalTrackerEvents = 0, byAgent = [], recent = [], recentTracker = [];
       if (env.DB) {
-        const [cntRow, agentRows, recentRows] = await Promise.all([
+        const [cntRow, agentRows, recentRows, trkCnt, trkRows] = await Promise.all([
           env.DB.prepare("SELECT COUNT(*) AS cnt FROM access_events").first().catch(() => ({ cnt: 0 })),
           env.DB.prepare("SELECT agent_family, COUNT(*) AS cnt FROM access_events GROUP BY agent_family ORDER BY cnt DESC LIMIT 10").all().catch(() => ({ results: [] })),
-          env.DB.prepare("SELECT ts_iso, path, query_str, agent_family, colo, country FROM access_events ORDER BY created_ms DESC LIMIT 15").all().catch(() => ({ results: [] }))
+          env.DB.prepare("SELECT ts_iso, path, query_str, agent_family, colo, country FROM access_events ORDER BY created_ms DESC LIMIT 10").all().catch(() => ({ results: [] })),
+          env.DB.prepare("SELECT COUNT(*) AS cnt FROM tracker_events").first().catch(() => ({ cnt: 0 })),
+          env.DB.prepare("SELECT ts_iso, event_type, target, colo, country FROM tracker_events ORDER BY created_ms DESC LIMIT 10").all().catch(() => ({ results: [] }))
         ]);
         totalEvents = Number(cntRow?.cnt || 0);
+        totalTrackerEvents = Number(trkCnt?.cnt || 0);
         byAgent = agentRows?.results || [];
         recent = recentRows?.results || [];
+        recentTracker = trkRows?.results || [];
       }
       return jsonResponse({
         gateway: "https://index.ionity.co.za",
+        version: "1.1.0",
         status: "ONLINE",
         total_events: totalEvents,
+        total_tracker_events: totalTrackerEvents,
         webhooks: {
           google_chat: Boolean(env.GCHAT_WEBHOOK_URL),
           firebase: Boolean(env.FIREBASE_WEBHOOK_URL),
           custom: Boolean(env.CUSTOM_WEBHOOK_URL)
         },
         by_agent: byAgent,
-        recent
+        recent,
+        recent_tracker: recentTracker
       }, 200, 0);
     }
 
-    // 8. Default Route: Interactive Three.js 3D Cyber-Topographic Landscape Explorer
     if (path === "/" || path === "/index.html") {
       ctx.waitUntil(logAndNotifyAccess(request, env, "/", ""));
       const hydratedHtml = INDEX_HTML.replace(
@@ -383,17 +459,10 @@ export default {
       );
       return new Response(hydratedHtml, {
         status: 200,
-        headers: {
-          ...CORS_HEADERS,
-          "content-type": "text/html; charset=utf-8",
-          "cache-control": "public, max-age=60"
-        }
+        headers: { ...CORS_HEADERS, "content-type": "text/html; charset=utf-8", "cache-control": "public, max-age=60" }
       });
     }
 
-    return jsonResponse({
-      error: "Not Found",
-      hint: "Visit https://index.ionity.co.za/ for 3D Landscape, /llms.txt for AI RAG index, or /api/rag?q=templates"
-    }, 404, 0);
+    return jsonResponse({ error: "Not Found", hint: "Visit https://index.ionity.co.za/" }, 404, 0);
   }
 };
