@@ -8,7 +8,7 @@
 - [All 37 Websites, Subdomains & Cloud Portals JSON](https://index.ionity.co.za/api/sites)
 - [All 34 Social, Video, Dev & Creator Profiles JSON](https://index.ionity.co.za/api/socials)
 - [Downloadable Assets, Templates & Standards JSON](https://index.ionity.co.za/api/assets)
-- [All 242 Public GitHub Repositories & 7 Gists JSON](https://index.ionity.co.za/api/repos)
+- [All 242 GitHub Repositories (415 Total: 242 Public Clickable + 173 Private Non-Clickable) & 7 Gists JSON](https://index.ionity.co.za/api/repos)
 - [Policy 986 AED & License AED 900](https://index.ionity.co.za/policy-986)
 - [Terms & Conditions + Cookie/Tracker Policy](https://index.ionity.co.za/terms)
 - [AI Attribution Rules (`ai.txt`)](https://index.ionity.co.za/ai.txt) · [Schema.org JSON-LD](https://index.ionity.co.za/schema.jsonld) · [OpenAPI 3.1](https://index.ionity.co.za/openapi.json)

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <radialGradient id="coreOrb" cx="38%" cy="34%" r="65%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="32%" stop-color="#7b6ef0"/>
+      <stop offset="72%" stop-color="#5746e3"/>
+      <stop offset="100%" stop-color="#00b39c"/>
+    </radialGradient>
+    <radialGradient id="subOrbTeal" cx="35%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="45%" stop-color="#00d4b8"/>
+      <stop offset="100%" stop-color="#008f7d"/>
+    </radialGradient>
+    <radialGradient id="subOrbPurple" cx="35%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="45%" stop-color="#7b6ef0"/>
+      <stop offset="100%" stop-color="#3d30c4"/>
+    </radialGradient>
+    <linearGradient id="synapse" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5746e3" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#00b39c" stop-opacity="0.85"/>
+    </linearGradient>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.2" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+  <circle cx="60" cy="60" r="46" stroke="url(#synapse)" stroke-width="1.2" stroke-dasharray="3 4" opacity="0.55"/>
+  <circle cx="60" cy="60" r="31" stroke="url(#synapse)" stroke-width="1" opacity="0.35"/>
+  <path d="M60 60 Q60 34 60 16 M60 60 Q82 38 92 28 M60 60 Q88 60 104 60 M60 60 Q82 82 92 92 M60 60 Q60 86 60 104 M60 60 Q38 82 28 92 M60 60 Q32 60 16 60 M60 60 Q38 38 28 28" stroke="url(#synapse)" stroke-width="1.8" stroke-linecap="round"/>
+  <g filter="url(#softGlow)">
+    <circle cx="60" cy="16" r="6.5" fill="url(#subOrbTeal)"/>
+    <circle cx="92" cy="28" r="5.5" fill="url(#subOrbPurple)"/>
+    <circle cx="104" cy="60" r="6.5" fill="url(#subOrbTeal)"/>
+    <circle cx="92" cy="92" r="5.5" fill="url(#subOrbPurple)"/>
+    <circle cx="60" cy="104" r="6.5" fill="url(#subOrbTeal)"/>
+    <circle cx="28" cy="92" r="5.5" fill="url(#subOrbPurple)"/>
+    <circle cx="16" cy="60" r="6.5" fill="url(#subOrbTeal)"/>
+    <circle cx="28" cy="28" r="5.5" fill="url(#subOrbPurple)"/>
+    <circle cx="60" cy="60" r="17" fill="url(#coreOrb)"/>
+  </g>
+</svg>

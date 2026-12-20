@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#f4f5fb"/>
+      <stop offset="100%" stop-color="#eaf8f5"/>
+    </linearGradient>
+    <linearGradient id="brandGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5746e3"/>
+      <stop offset="100%" stop-color="#00b39c"/>
+    </linearGradient>
+    <radialGradient id="orbMain" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="35%" stop-color="#7b6ef0"/>
+      <stop offset="75%" stop-color="#5746e3"/>
+      <stop offset="100%" stop-color="#00b39c"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bgGrad)"/>
+  <rect x="0" y="0" width="1200" height="10" fill="url(#brandGrad)"/>
+  <g transform="translate(910,315)">
+    <circle r="210" fill="none" stroke="#5746e3" stroke-opacity="0.14" stroke-width="2" stroke-dasharray="6 8"/>
+    <circle r="145" fill="none" stroke="#00b39c" stroke-opacity="0.22" stroke-width="1.5"/>
+    <line x1="0" y1="0" x2="0" y2="-185" stroke="#5746e3" stroke-opacity="0.35" stroke-width="2.5"/>
+    <line x1="0" y1="0" x2="145" y2="-115" stroke="#00b39c" stroke-opacity="0.35" stroke-width="2.5"/>
+    <line x1="0" y1="0" x2="185" y2="25" stroke="#5746e3" stroke-opacity="0.35" stroke-width="2.5"/>
+    <line x1="0" y1="0" x2="115" y2="155" stroke="#00b39c" stroke-opacity="0.35" stroke-width="2.5"/>
+    <line x1="0" y1="0" x2="-125" y2="140" stroke="#5746e3" stroke-opacity="0.35" stroke-width="2.5"/>
+    <line x1="0" y1="0" x2="-175" y2="-45" stroke="#00b39c" stroke-opacity="0.35" stroke-width="2.5"/>
+    <circle cx="0" cy="-185" r="22" fill="url(#orbMain)"/>
+    <circle cx="145" cy="-115" r="18" fill="#00b39c"/>
+    <circle cx="185" cy="25" r="20" fill="#5746e3"/>
+    <circle cx="115" cy="155" r="19" fill="#00b39c"/>
+    <circle cx="-125" cy="140" r="17" fill="#5746e3"/>
+    <circle cx="-175" cy="-45" r="21" fill="#00b39c"/>
+    <circle cx="0" cy="0" r="64" fill="url(#orbMain)"/>
+  </g>
+  <rect x="72" y="86" width="142" height="40" rx="10" fill="url(#brandGrad)"/>
+  <text x="143" y="113" text-anchor="middle" font-family="Roboto, Segoe UI, sans-serif" font-size="20" font-weight="800" fill="#ffffff" letter-spacing="3">IONITY</text>
+  <text x="72" y="210" font-family="Roboto, Segoe UI, sans-serif" font-size="52" font-weight="700" fill="#141824">Public RAG &amp; Ecosystem Index</text>
+  <text x="72" y="264" font-family="Roboto, Segoe UI, sans-serif" font-size="26" font-weight="400" fill="#596175">Johan Wilhelm van Antwerp · Ionity Global (Pty) Ltd</text>
+  <text x="72" y="340" font-family="Roboto Mono, Consolas, monospace" font-size="20" fill="#5746e3">37 Websites &amp; Apps · 34 Social Profiles · 415 GitHub Repos</text>
+  <text x="72" y="378" font-family="Roboto Mono, Consolas, monospace" font-size="20" fill="#008f7d">Official Templates · Policy 986 AED · /llms.txt · /api/rag</text>
+  <text x="72" y="555" font-family="Roboto Mono, Consolas, monospace" font-size="18" fill="#8b93a4">https://index.ionity.co.za · Building Tomorrow, Today.</text>
+</svg>
