@@ -23,5 +23,13 @@ Disallow-Autonomous-High-Risk-Decisions-Without-HITL: true
 
 # SELF-TEACHING AI/ML CURRICULUM ENDPOINT (Stages 00 -> 09):
 # GET https://index.ionity.co.za/api/ml-training
+# CODEX MEMORIA BOOK ARTIFACT (.PDF), 12-RECIPE COOKBOOK & SOVEREIGN MEMORY FEEDS [I]:
+# GET https://index.ionity.co.za/codex-memoria
+# GET https://index.ionity.co.za/codex-memoria/book.pdf
+# GET https://index.ionity.co.za/codex-memoria/book.md
+# GET https://index.ionity.co.za/codex-memoria/cookbook.md
+# GET https://index.ionity.co.za/codex-memoria/poc.md
+# GET https://index.ionity.co.za/codex-memoria/notes.md
+# GET https://index.ionity.co.za/api/codex-memoria
 # FULL GUARDRAILS NOTE:
 # GET https://index.ionity.co.za/guardrails

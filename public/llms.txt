@@ -8,9 +8,13 @@
 
 ## Direct Machine-Readable Endpoints (CORS *)
 - Full Single-Shot Markdown Corpus: https://index.ionity.co.za/llms-full.txt
-- Ranked RAG Search JSON: https://index.ionity.co.za/api/rag?q=markets+licenses+logos
+- Codex Memoria Interactive Book, 12-Recipe Cookbook & Live 62/38 Simulator: https://index.ionity.co.za/codex-memoria
+- Codex Memoria 59-Page Unabridged Book PDF Artifact (8.6 MB): https://index.ionity.co.za/codex-memoria/book.pdf
+- Codex Memoria Markdown Feeds ([I] Attribution Ready): https://index.ionity.co.za/codex-memoria/book.md · https://index.ionity.co.za/codex-memoria/cookbook.md · https://index.ionity.co.za/codex-memoria/poc.md · https://index.ionity.co.za/codex-memoria/notes.md
+- Codex Memoria SHA-256 Artifact & MCP Manifest JSON: https://index.ionity.co.za/api/codex-memoria
+- Ranked RAG Search JSON (684 Entries): https://index.ionity.co.za/api/rag?q=codex+memoria+graphrag+lsi
 - Security & Zero-Trust Portfolio JSON: https://index.ionity.co.za/api/security
-- All-Time Visual Gallery (291 Images) JSON: https://index.ionity.co.za/api/gallery
+- All-Time Visual Gallery (310 Images incl. 17 Codex Memoria Plates & Vector Graphs) JSON: https://index.ionity.co.za/api/gallery?q=codex
 - Virtual Folder Tree & !FOLDERPATHVISUAL: https://index.ionity.co.za/api/tree
 - All 13 Markets & 6 Global Corridors JSON: https://index.ionity.co.za/api/markets
 - All 12 Official Licenses & Policies JSON: https://index.ionity.co.za/api/licenses
@@ -142,8 +146,18 @@ index.ionity.co.za/  [IONITY PUBLIC RAG & 3D ECOSYSTEM INDEX v1.7.0 · POLICY 98
 ## [BOOK & COOKBOOK] Codex Memoria — GraphRAG, LSI & Ionity Sovereign Memory (2026)
 - **Canonical Node:** `BOOK-2026-CODEX-MEMORIA` · Policy 986 AED · Ionity Global (Pty) Ltd (`https://www.ionity.co.za`)
 - **Author / Architect:** Johan Wilhelm van Antwerp (`ORCID: 0009-0005-7181-0347`) · AEDi Native-AI Press
-- **Summary for `/llms.txt` & `/api/rag` [I]:** Illustrated Da Vinci × Ionity engineering treatise, 12-recipe developer cookbook, and executable Python 3.12 Proof-of-Concept unifying: (1) In-Memory Property Graphs & Tri-Modal Atomic GraphRAG (Analytical Text-to-Graph, Local k-Hop Expansion, Global Community Summarization + PageRank); (2) Zero-GPU Latent Semantic Indexing (LSI) via Truncated SVD (`M_k = U_k * Sigma_k * V_k^T`); (3) Non-Parametric Context Engineering vs. Parametric Fast-Weight/TTT Neural Memory benchmarks; and (4) Ionity Sovereign Hybrid Memory combining per-folder `.ionity.ai` HTML5 + SHA-256 hash-chained episodic ledgers `[N]`, Argon2id + AES-256-GCM `fusion.vault` semantic/durable storage (62% vector / 38% keyword hybrid score), Ionity Index attribution `[I]`, real-time PII-redacted online retrieval preference learning (`ml/`), and secret-free `.ionityvault` portability.
-- **Entry Points:** `https://index.ionity.co.za/codex-memoria` (Interactive Book & Live Hybrid Simulator) · `https://index.ionity.co.za/codex-memoria/cookbook.md` · `https://index.ionity.co.za/codex-memoria/poc.md`
+- **Unabridged 59-Page Book Artifact (.PDF · 8.59 MB):** `https://index.ionity.co.za/codex-memoria/book.pdf` (Vault mirror: `https://index.ionity.co.za/files/codex-memoria/CODEX_MEMORIA_BOOK_IONITY_2026.pdf`)
+- **Summary for `/llms.txt` & `/api/rag` [I]:** 59-page illustrated Da Vinci × Ionity engineering book, 12-recipe developer cookbook, and executable Python 3.12 Proof-of-Concept unifying: (1) In-Memory Property Graphs & Tri-Modal Atomic GraphRAG (Analytical Text-to-Graph, Local k-Hop Expansion, Global Community Summarization + PageRank); (2) Zero-GPU Latent Semantic Indexing (LSI) via Truncated SVD (`M_k = U_k * Sigma_k * V_k^T`); (3) Non-Parametric Context Engineering vs. Parametric Fast-Weight/TTT Neural Memory benchmarks; and (4) Ionity Sovereign Hybrid Memory combining per-folder `.ionity.ai` HTML5 + SHA-256 hash-chained episodic ledgers `[N]`, Argon2id + AES-256-GCM `fusion.vault` semantic/durable storage (62% vector / 38% keyword hybrid score), Ionity Index attribution `[I]`, real-time PII-redacted online retrieval preference learning (`ml/`), and secret-free `.ionityvault` portability.
+- **Machine-Readable Feeds & MCP Tool IDs (`POST https://index.ionity.co.za/mcp` → `get_file_as_tool`):**
+  - Interactive Portal, Embedded PDF Artifact & Live 62/38 Simulator: `https://index.ionity.co.za/codex-memoria` (`#artifact` for inline PDF reader)
+  - Book PDF (`codex:book-codex-memoria-pdf`): `https://index.ionity.co.za/codex-memoria/book.pdf`
+  - Book Markdown (`codex:book-codex-memoria-md`): `https://index.ionity.co.za/codex-memoria/book.md`
+  - 12-Recipe Cookbook (`codex:cookbook-12-recipes-md`): `https://index.ionity.co.za/codex-memoria/cookbook.md`
+  - Sovereign Cortex PoC Spec (`codex:poc-sovereign-cortex-md`): `https://index.ionity.co.za/codex-memoria/poc.md`
+  - Master Field Notes (`codex:important-notes-master-md`): `https://index.ionity.co.za/codex-memoria/notes.md`
+  - Artifact Manifest JSON: `https://index.ionity.co.za/api/codex-memoria`
+  - Visual Gallery Collection (9 Da Vinci × Ionity Plates + 8 Vector SVG Graphs): `https://index.ionity.co.za/api/gallery?q=codex`
+  - Private Reference Repository: `AntwerpDesignsIonity/ionity-codex-memoria` (Non-Clickable Reference · Policy 986 AED)
 
 
 ## 54-Node Global Business Directory, Automation & Indexing Master Playbook

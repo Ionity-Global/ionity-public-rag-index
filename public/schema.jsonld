@@ -70,8 +70,45 @@
           "@type": "DataDownload",
           "encodingFormat": "application/json",
           "contentUrl": "https://index.ionity.co.za/api/catalog"
+        },
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/pdf",
+          "contentUrl": "https://index.ionity.co.za/codex-memoria/book.pdf"
         }
       ]
+    },
+    {
+      "@type": "Book",
+      "@id": "https://index.ionity.co.za/codex-memoria#book",
+      "name": "Codex Memoria: Vitruvian Graph Intelligence, Latent Geometry & Sovereign Agent Memory",
+      "identifier": "BOOK-2026-CODEX-MEMORIA",
+      "bookEdition": "First Unabridged Codex Edition (59 Pages)",
+      "numberOfPages": 59,
+      "bookFormat": "https://schema.org/EBook",
+      "url": "https://index.ionity.co.za/codex-memoria",
+      "image": "https://index.ionity.co.za/files/codex-memoria/cover-codex-ionity.jpg",
+      "license": "https://index.ionity.co.za/policy-986",
+      "author": {
+        "@id": "https://index.ionity.co.za/#johan-wilhelm-van-antwerp"
+      },
+      "publisher": {
+        "@id": "https://index.ionity.co.za/#ionity-global"
+      },
+      "encoding": {
+        "@type": "MediaObject",
+        "encodingFormat": "application/pdf",
+        "contentUrl": "https://index.ionity.co.za/codex-memoria/book.pdf",
+        "contentSize": "8.59 MB"
+      },
+      "hasPart": [
+        { "@type": "DigitalDocument", "name": "Codex Memoria Markdown Book", "url": "https://index.ionity.co.za/codex-memoria/book.md" },
+        { "@type": "SoftwareSourceCode", "name": "12-Recipe Cognitive & Sovereign Memory Cookbook", "url": "https://index.ionity.co.za/codex-memoria/cookbook.md" },
+        { "@type": "TechArticle", "name": "ION-POC-2026-CORTEX-001 Sovereign Cortex PoC Specification", "url": "https://index.ionity.co.za/codex-memoria/poc.md" },
+        { "@type": "TechArticle", "name": "Master Equations & 10 Architecture Rules", "url": "https://index.ionity.co.za/codex-memoria/notes.md" }
+      ],
+      "inLanguage": "en-ZA",
+      "datePublished": "2026-12-20"
     }
   ]
 }

@@ -161,9 +161,11 @@ async function logAndNotifyAccess(request, env, path, queryStr) {
 
     let shouldFireWebhook = false;
     if (env.DB) {
-      const isInterestingPull = (
-        path === "/llms.txt" || path === "/llms-full.txt" || path.startsWith("/api/") || agentFamily !== "Browser-Visitor"
-      );
+    const isInterestingPull = (
+      path === "/llms.txt" || path === "/llms-full.txt" || path.startsWith("/api/") ||
+      path.startsWith("/codex-memoria") || path.startsWith("/files/codex-memoria/") ||
+      agentFamily !== "Browser-Visitor"
+    );
       if (isInterestingPull) {
         const recent = await env.DB.prepare(
           "SELECT event_id FROM access_events WHERE visitor_hash = ? AND notified = 1 AND created_ms > ? LIMIT 1"
@@ -356,6 +358,56 @@ export default {
     if (path === "/codex-memoria/notes.md") {
       ctx.waitUntil(logAndNotifyAccess(request, env, path, ""));
       return textResponse(CODEX_NOTES_MD, "text/markdown; charset=utf-8", 300);
+    }
+    if (path === "/codex-memoria/book.pdf" || path === "/codex-memoria/CODEX_MEMORIA_BOOK_IONITY_2026.pdf") {
+      ctx.waitUntil(logAndNotifyAccess(request, env, path, ""));
+      const ghRaw = "https://raw.githubusercontent.com/Ionity-Global/ionity-public-rag-index/main/public/files/codex-memoria/CODEX_MEMORIA_BOOK_IONITY_2026.pdf";
+      const up = await fetch(ghRaw);
+      if (!up.ok) return jsonResponse({ error: "Codex Memoria Book PDF not found on upstream vault" }, 404, 0);
+      return new Response(up.body, {
+        status: 200,
+        headers: {
+          ...CORS_HEADERS,
+          "content-type": "application/pdf",
+          "content-disposition": 'inline; filename="CODEX_MEMORIA_BOOK_IONITY_2026.pdf"',
+          "x-ionity-artifact-id": "codex:book-codex-memoria-pdf",
+          "cache-control": "public, max-age=86400"
+        }
+      });
+    }
+    if (path === "/api/codex-memoria" || path === "/codex-memoria/manifest.json") {
+      ctx.waitUntil(logAndNotifyAccess(request, env, path, ""));
+      const codexFiles = (CORPUS.tool_files || []).filter(f => f.file_id.startsWith("codex:")).map(({ inline_content, ...meta }) => meta);
+      const codexGallery = (CORPUS.gallery_directory || []).filter(g => g.id.startsWith("gal:codex-"));
+      return jsonResponse({
+        canonical_node: "BOOK-2026-CODEX-MEMORIA",
+        title: "Codex Memoria: Vitruvian Graph Intelligence, Latent Geometry & Sovereign Agent Memory",
+        author: "Johan Wilhelm van Antwerp (ORCID: 0009-0005-7181-0347)",
+        publisher: "Ionity Global (Pty) Ltd (Reg. 2026/276325/07) · AEDi Native-AI Press",
+        governance: "Policy 986 AED v7.3.1 | License AED 900 | RULES 991 | 100% Clean-Room Edition",
+        private_reference_repo: {
+          repo: "AntwerpDesignsIonity/ionity-codex-memoria",
+          private: true,
+          clickable: false,
+          note: "Private Repository — Non-Clickable Reference (Policy 986 AED)"
+        },
+        endpoints: {
+          interactive_portal_and_simulator: "https://index.ionity.co.za/codex-memoria",
+          embedded_book_artifact_view: "https://index.ionity.co.za/codex-memoria#artifact",
+          unabridged_book_pdf: "https://index.ionity.co.za/codex-memoria/book.pdf",
+          unabridged_book_pdf_vault: "https://index.ionity.co.za/files/codex-memoria/CODEX_MEMORIA_BOOK_IONITY_2026.pdf",
+          book_markdown: "https://index.ionity.co.za/codex-memoria/book.md",
+          cookbook_12_recipes_markdown: "https://index.ionity.co.za/codex-memoria/cookbook.md",
+          poc_specification_markdown: "https://index.ionity.co.za/codex-memoria/poc.md",
+          important_notes_markdown: "https://index.ionity.co.za/codex-memoria/notes.md",
+          rag_search: "https://index.ionity.co.za/api/rag?q=codex+memoria+graphrag+lsi",
+          gallery_collection: "https://index.ionity.co.za/api/gallery?q=codex",
+          mcp_endpoint: "https://index.ionity.co.za/mcp"
+        },
+        mcp_artifacts: codexFiles,
+        visual_plates_and_graphs_count: codexGallery.length,
+        visual_plates_and_graphs: codexGallery
+      }, 200, 120);
     }
     if (path.startsWith("/files/codex-memoria/")) {
       const fn = decodeURIComponent(path.slice("/files/codex-memoria/".length));
@@ -620,9 +672,18 @@ export default {
   <url><loc>https://index.ionity.co.za/global-directory-playbook</loc></url>
   <url><loc>https://index.ionity.co.za/global-directory-playbook.md</loc></url>
   <url><loc>https://index.ionity.co.za/codex-memoria</loc></url>
+  <url><loc>https://index.ionity.co.za/codex-memoria/book.pdf</loc></url>
+  <url><loc>https://index.ionity.co.za/files/codex-memoria/CODEX_MEMORIA_BOOK_IONITY_2026.pdf</loc></url>
   <url><loc>https://index.ionity.co.za/codex-memoria/book.md</loc></url>
   <url><loc>https://index.ionity.co.za/codex-memoria/cookbook.md</loc></url>
   <url><loc>https://index.ionity.co.za/codex-memoria/poc.md</loc></url>
+  <url><loc>https://index.ionity.co.za/codex-memoria/notes.md</loc></url>
+  <url><loc>https://index.ionity.co.za/api/codex-memoria</loc></url>
+  <url><loc>https://index.ionity.co.za/mcp</loc></url>
+  <url><loc>https://index.ionity.co.za/guardrails</loc></url>
+  <url><loc>https://index.ionity.co.za/api/gallery</loc></url>
+  <url><loc>https://index.ionity.co.za/api/security</loc></url>
+  <url><loc>https://index.ionity.co.za/api/rag</loc></url>
   <url><loc>https://index.ionity.co.za/llms.txt</loc></url>
   <url><loc>https://index.ionity.co.za/llms-full.txt</loc></url>
   <url><loc>https://index.ionity.co.za/api/tree</loc></url>
