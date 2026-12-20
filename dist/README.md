@@ -1,1 +1,1 @@
-This folder contains the built output assets for the worker "ionity-public-rag-index" generated at 2026-12-20T12:46:35.975Z.
+This folder contains the built output assets for the worker "ionity-public-rag-index" generated at 2026-12-20T13:09:17.322Z.

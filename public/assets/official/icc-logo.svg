@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 128" role="img" aria-label="Ionity Control Center wordmark">
+  <title>Ionity Control Center</title>
+  <desc>© 2018-2026 Antwerp Designs | Ionity (Pty) Ltd. Policy 986 AED. TM2</desc>
+  <defs>
+    <linearGradient id="w" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00C6FF"/><stop offset="100%" stop-color="#3366FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="128" fill="#0D1B2A" rx="10"/>
+  <g transform="translate(24,20)">
+    <path d="M44 4 L80 24 L80 64 L44 84 L8 64 L8 24 Z" fill="none" stroke="url(#w)" stroke-width="5"/>
+    <circle cx="44" cy="44" r="12" fill="#00C6FF"/>
+  </g>
+  <text x="122" y="58" font-family="Chakra Petch, sans-serif" font-size="34" font-weight="700" fill="#FFFFFF">IONITY</text>
+  <text x="122" y="94" font-family="Chakra Petch, sans-serif" font-size="30" font-weight="600" fill="url(#w)">CONTROL CENTER</text>
+  <text x="470" y="76" font-family="JetBrains Mono, monospace" font-size="11" fill="#8FA3BC">AEDI · v1.0.0</text>
+</svg>

@@ -1,0 +1,260 @@
+{
+  "id": "websites",
+  "folder": "/02_websites_and_cloud_apps",
+  "name": "Websites & Cloud Portals (37)",
+  "short_label": "Websites & Apps (37)",
+  "color": "#1a58a6",
+  "pos": [
+    58,
+    3,
+    -10
+  ],
+  "radius": 4.3,
+  "action_tab": "sites",
+  "related_orbs": [
+    "identity",
+    "software",
+    "markets",
+    "governance"
+  ],
+  "summary": "All 37 official corporate websites, cloud SaaS portals, internal/partner ops endpoints, browser game hubs, and heritage Antwerp Designs domains.",
+  "segments": [
+    {
+      "id": "seg:sites_0",
+      "title": "Core Corporate & Identity",
+      "url": "https://www.ionity.co.za",
+      "tags": [
+        "websites",
+        "portals",
+        "domains"
+      ],
+      "bullets": [
+        "Ionity Global — Main Corporate Site (Primary): https://www.ionity.co.za — Flagship South African Native-AI, AIoT, Edge & Cloud corporate portal (Three.js v19.3).",
+        "Ionity Today — Ecosystem & AEDI Hub (Primary): https://www.ionity.today — Antwerp Ecosystems Designs Ionity (AEDI) hub, announcements & /iam deep-link host.",
+        "Ionity World — Master Identity Gateway (Primary): https://www.ionity.world — Canonical DOC-2026-07-001 global identity, services & master link gateway.",
+        "Ionity Index — Public AI RAG & 3D Gateway (RAG Gateway): https://index.ionity.co.za — Zero-auth online RAG index (/llms.txt, /api/rag), assets gateway & 3D ecosystem landscape.",
+        "Ionity Digital — Software & ProGramerly (Releases): https://ionity.digital — Public software releases, developer stacks & ProGramerly installer portal.",
+        "Ionity Live — Rapid Bio & Showcase (Showcase): https://ionity.live — Live showcase & rapid executive bio domain.",
+        "Policy 986 AED & License Endpoint (Governance): https://www.ionity.today/license.html — Official web publication of Policy 986 AED & License AED 900 terms.",
+        "Ionity Brand & 6,800+ Asset CDN Vault (Assets CDN): https://ionity-global-pty-ltd.github.io/ionity-assets/ — Official SVG logos, AEDI marks, DOCX templates, PDF standards, CSS tokens & ASCII art.",
+        "Ionity Public Engineering & Asset Wiki (Wiki): https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Home.html — Wiki documentation for AI agent access, brand licensing, IoT & repository architecture."
+      ],
+      "sub_nodes": [
+        {
+          "id": "leaf:site_WEB01",
+          "label": "Ionity Global — Main Corporate Site",
+          "detail": "https://www.ionity.co.za — Flagship South African Native-AI, AIoT, Edge & Cloud corporate portal (Three.js v19.3).",
+          "url": "https://www.ionity.co.za"
+        },
+        {
+          "id": "leaf:site_WEB02",
+          "label": "Ionity Today — Ecosystem & AEDI Hub",
+          "detail": "https://www.ionity.today — Antwerp Ecosystems Designs Ionity (AEDI) hub, announcements & /iam deep-link host.",
+          "url": "https://www.ionity.today"
+        },
+        {
+          "id": "leaf:site_WEB03",
+          "label": "Ionity World — Master Identity Gateway",
+          "detail": "https://www.ionity.world — Canonical DOC-2026-07-001 global identity, services & master link gateway.",
+          "url": "https://www.ionity.world"
+        },
+        {
+          "id": "leaf:site_WEB04",
+          "label": "Ionity Index — Public AI RAG & 3D Gateway",
+          "detail": "https://index.ionity.co.za — Zero-auth online RAG index (/llms.txt, /api/rag), assets gateway & 3D ecosystem landscape.",
+          "url": "https://index.ionity.co.za"
+        },
+        {
+          "id": "leaf:site_WEB05",
+          "label": "Ionity Digital — Software & ProGramerly",
+          "detail": "https://ionity.digital — Public software releases, developer stacks & ProGramerly installer portal.",
+          "url": "https://ionity.digital"
+        },
+        {
+          "id": "leaf:site_WEB06",
+          "label": "Ionity Live — Rapid Bio & Showcase",
+          "detail": "https://ionity.live — Live showcase & rapid executive bio domain.",
+          "url": "https://ionity.live"
+        }
+      ]
+    },
+    {
+      "id": "seg:sites_1",
+      "title": "Cloud SaaS & Product Portals",
+      "url": "https://taxpilot.co.za",
+      "tags": [
+        "websites",
+        "portals",
+        "domains"
+      ],
+      "bullets": [
+        "TaxPilot with AEDi (SaaS Live): https://taxpilot.co.za — AI-assisted South African SARS tax desk, reconciliations, ITA34/IRP5/IRP6 & practitioner workflows.",
+        "Ionity SSO & Global Framework Portal (Auth / SSO): https://sso.ionity.co.za — Sovereign single sign-on, SAML/Workspace bridge & Ionity Global Framework auth.",
+        "Sally (Si-Ai) — 24/7 WhatsApp Onboarding (Native-AI): https://sally.ionity.co.za — POPIA/FICA-compliant WhatsApp Cloud API client onboarding & WORM vault.",
+        "Sally Operator App Surface (Operator): https://sally-app.ionity.co.za — Operator portal for Sally AI onboarding streams (mirrored at sally.ionity.today).",
+        "Sally Today Mirror (Mirror): https://sally.ionity.today — Secondary Cloudflare custom domain for Sally (Si-Ai) portal.",
+        "Ionity Notify Studio (Productivity): https://notify.ionity.co.za — WhatsApp bullet-capture & completion-ledger studio backed by Cloudflare D1.",
+        "Ionity Office Edge Suite (Enterprise): https://office.ionity.co.za — Enterprise communication & mail-gateway edge workspace.",
+        "Ionity SEOPilot Edge (SEO / Edge): https://seo.ionity.co.za — Edge SEO indexing, schema verification & search telemetry portal.",
+        "DOME Guard & DOME VPN (Cybersecurity): https://dome.ionity.co.za — Developer-safe quarantine-first endpoint security (AV/EDR) & flat-rate VPN.",
+        "MyLaw by Ionity (LegalTech): https://law.ionity.co.za — Prepaid live verified attorney matching platform ('AEDi guides, never advises').",
+        "ION-TRAIN Interactive AEDi Tutor (EdTech): https://traning.ionity.co.za — 4-path interactive creation, cloud hosting & corporate AI/MCP training platform.",
+        "Ionity Work — Moo Orchestrator (Ops): https://ionity.work — Management Operations Orchestrator (Moo) & AEDi Pulse operational portal.",
+        "Ionity PM & Channel Vault (PMO): https://pm.ionity.co.za — Live project management register & automated attachment vault.",
+        "INOT-MCP1 Semantic Memory Endpoint (AI Memory): https://mcp-mem.ionity.co.za — Multi-tenant semantic memory & knowledge-graph gateway.",
+        "Iam + Scribe Offline Scripture & AI (Mobile App): https://ionity.today/iam — Offline 46-translation Bible reader with Scribe on-device LLM RAG.",
+        "AEDI Ionity Global Web Hub (Web App): https://aedi-ionity-global.web.app — Cloud-hosted AEDI ecosystem web application."
+      ],
+      "sub_nodes": [
+        {
+          "id": "leaf:site_APP01",
+          "label": "TaxPilot with AEDi",
+          "detail": "https://taxpilot.co.za — AI-assisted South African SARS tax desk, reconciliations, ITA34/IRP5/IRP6 & practitioner workflows.",
+          "url": "https://taxpilot.co.za"
+        },
+        {
+          "id": "leaf:site_APP02",
+          "label": "Ionity SSO & Global Framework Portal",
+          "detail": "https://sso.ionity.co.za — Sovereign single sign-on, SAML/Workspace bridge & Ionity Global Framework auth.",
+          "url": "https://sso.ionity.co.za"
+        },
+        {
+          "id": "leaf:site_APP03",
+          "label": "Sally (Si-Ai) — 24/7 WhatsApp Onboarding",
+          "detail": "https://sally.ionity.co.za — POPIA/FICA-compliant WhatsApp Cloud API client onboarding & WORM vault.",
+          "url": "https://sally.ionity.co.za"
+        },
+        {
+          "id": "leaf:site_APP04",
+          "label": "Sally Operator App Surface",
+          "detail": "https://sally-app.ionity.co.za — Operator portal for Sally AI onboarding streams (mirrored at sally.ionity.today).",
+          "url": "https://sally-app.ionity.co.za"
+        },
+        {
+          "id": "leaf:site_APP05",
+          "label": "Sally Today Mirror",
+          "detail": "https://sally.ionity.today — Secondary Cloudflare custom domain for Sally (Si-Ai) portal.",
+          "url": "https://sally.ionity.today"
+        },
+        {
+          "id": "leaf:site_APP06",
+          "label": "Ionity Notify Studio",
+          "detail": "https://notify.ionity.co.za — WhatsApp bullet-capture & completion-ledger studio backed by Cloudflare D1.",
+          "url": "https://notify.ionity.co.za"
+        }
+      ]
+    },
+    {
+      "id": "seg:sites_2",
+      "title": "Games, Interactive & Specialized Domains",
+      "url": "https://ionity.fun",
+      "tags": [
+        "websites",
+        "portals",
+        "domains"
+      ],
+      "bullets": [
+        "Ionity Fun — Games & IO-MAN Hub (Games): https://ionity.fun — Interactive games showcase hosting browser-playable IO-MAN ASCII/HTML5 platformer.",
+        "IO-Combat — HTML5 2D Arcade Fighter (Arcade): https://ionity.fun/combat — Original single-file HTML5 2D arcade fighter governed by Policy 986 AED.",
+        "The Valley — UE5 MMORPG Releases (UE5 MMORPG): https://github.com/Ionity-Global/the-valley-releases — Public patch manifests & release channel for The Valley Unreal Engine 5 MMORPG.",
+        "Ionity Space — Partner & Sensory Portal (Portal): https://ionity.space — Dedicated partner & sensory device showcase domain.",
+        "Ionity Art — Structured Return Portal (Portal): https://ionity.art — Digital architecture & platform information return web surface.",
+        "Ionity XYZ — Publisher & Audit Domain (Publisher): https://ionity.xyz — Verified Microsoft Store publisher identity & audit delivery domain."
+      ],
+      "sub_nodes": [
+        {
+          "id": "leaf:site_GAM01",
+          "label": "Ionity Fun — Games & IO-MAN Hub",
+          "detail": "https://ionity.fun — Interactive games showcase hosting browser-playable IO-MAN ASCII/HTML5 platformer.",
+          "url": "https://ionity.fun"
+        },
+        {
+          "id": "leaf:site_GAM02",
+          "label": "IO-Combat — HTML5 2D Arcade Fighter",
+          "detail": "https://ionity.fun/combat — Original single-file HTML5 2D arcade fighter governed by Policy 986 AED.",
+          "url": "https://ionity.fun/combat"
+        },
+        {
+          "id": "leaf:site_GAM03",
+          "label": "The Valley — UE5 MMORPG Releases",
+          "detail": "https://github.com/Ionity-Global/the-valley-releases — Public patch manifests & release channel for The Valley Unreal Engine 5 MMORPG.",
+          "url": "https://github.com/Ionity-Global/the-valley-releases"
+        },
+        {
+          "id": "leaf:site_GAM04",
+          "label": "Ionity Space — Partner & Sensory Portal",
+          "detail": "https://ionity.space — Dedicated partner & sensory device showcase domain.",
+          "url": "https://ionity.space"
+        },
+        {
+          "id": "leaf:site_GAM05",
+          "label": "Ionity Art — Structured Return Portal",
+          "detail": "https://ionity.art — Digital architecture & platform information return web surface.",
+          "url": "https://ionity.art"
+        },
+        {
+          "id": "leaf:site_GAM06",
+          "label": "Ionity XYZ — Publisher & Audit Domain",
+          "detail": "https://ionity.xyz — Verified Microsoft Store publisher identity & audit delivery domain.",
+          "url": "https://ionity.xyz"
+        }
+      ]
+    },
+    {
+      "id": "seg:sites_3",
+      "title": "Antwerp Designs & Craft Heritage (2018+)",
+      "url": "https://www.antwerpdesigns.com",
+      "tags": [
+        "websites",
+        "portals",
+        "domains"
+      ],
+      "bullets": [
+        "Antwerp Designs (Est. 2018) (Heritage): https://www.antwerpdesigns.com — Foundational product design, CAD/CAM & electro-mechanical studio domain.",
+        "van Antwerp Designs Heritage Domain (Heritage): https://vanantwerpdesigns.com — Retained foundational craft heritage domain.",
+        "Ionity Earth — Legacy Policy Hub (Archive): https://ionityearth.com — Historical Policy 986 AED & ecosystem publication domain.",
+        "Ionity Earth Shop — NFT-PLANT (Archive): https://ionityearth.shop — Legacy technology & RTP-NFT / NFT-PLANT portal.",
+        "Ionity Earth WordPress Archive (Blog): https://ionityearth.wordpress.com — Historical engineering & brand blog archive.",
+        "Early Antwerp Designs & Robotics Wix Archive (Archive): https://johan3645.wixsite.com/antwerpdesignss — Historical 2018+ industrial design & robotics portfolio archive."
+      ],
+      "sub_nodes": [
+        {
+          "id": "leaf:site_HER01",
+          "label": "Antwerp Designs (Est. 2018)",
+          "detail": "https://www.antwerpdesigns.com — Foundational product design, CAD/CAM & electro-mechanical studio domain.",
+          "url": "https://www.antwerpdesigns.com"
+        },
+        {
+          "id": "leaf:site_HER02",
+          "label": "van Antwerp Designs Heritage Domain",
+          "detail": "https://vanantwerpdesigns.com — Retained foundational craft heritage domain.",
+          "url": "https://vanantwerpdesigns.com"
+        },
+        {
+          "id": "leaf:site_HER03",
+          "label": "Ionity Earth — Legacy Policy Hub",
+          "detail": "https://ionityearth.com — Historical Policy 986 AED & ecosystem publication domain.",
+          "url": "https://ionityearth.com"
+        },
+        {
+          "id": "leaf:site_HER04",
+          "label": "Ionity Earth Shop — NFT-PLANT",
+          "detail": "https://ionityearth.shop — Legacy technology & RTP-NFT / NFT-PLANT portal.",
+          "url": "https://ionityearth.shop"
+        },
+        {
+          "id": "leaf:site_HER05",
+          "label": "Ionity Earth WordPress Archive",
+          "detail": "https://ionityearth.wordpress.com — Historical engineering & brand blog archive.",
+          "url": "https://ionityearth.wordpress.com"
+        },
+        {
+          "id": "leaf:site_HER06",
+          "label": "Early Antwerp Designs & Robotics Wix Archive",
+          "detail": "https://johan3645.wixsite.com/antwerpdesignss — Historical 2018+ industrial design & robotics portfolio archive.",
+          "url": "https://johan3645.wixsite.com/antwerpdesignss"
+        }
+      ]
+    }
+  ]
+}

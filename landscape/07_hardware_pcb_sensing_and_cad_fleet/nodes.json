@@ -1,0 +1,109 @@
+{
+  "id": "hardware",
+  "folder": "/07_hardware_pcb_sensing_and_cad_fleet",
+  "name": "Hardware, PCB, Sensing & CAD Fleet (20 Systems)",
+  "short_label": "Hardware & Sensing (20)",
+  "color": "#008f7d",
+  "pos": [
+    -50,
+    -2,
+    34
+  ],
+  "radius": 4.3,
+  "related_orbs": [
+    "identity",
+    "markets",
+    "sovereign_ai",
+    "github",
+    "governance"
+  ],
+  "summary": "All 20 vertical hardware builds: AI-M Tracks A & B, camera-free Wi-Fi CSI & 24/60 GHz mmWave radar, NEO 3D Space Mouse, ANS Drone LiDAR, ClusterZero 4×Pi5 rig, SPIRE-9 3D ATX case, and YOSO111-96 solar greenhouse.",
+  "segments": [
+    {
+      "id": "seg:hw-edge-energy",
+      "title": "Edge AI Motherboards, Energy PCBs & Micro-Colocation",
+      "url": "https://github.com/Ionity-Global/Ionity-EDGE-VIEW",
+      "tags": [
+        "ai-m",
+        "pcb",
+        "hailo",
+        "clusterzero",
+        "picolink",
+        "edge-view",
+        "k10"
+      ],
+      "bullets": [
+        "AI-M Track A (RPi 5 + Hailo-8/10H NPU + Dual NVMe solar vision cluster) & Ai-M Track B (AED103AIMPK26 — 9-Ch SCT-013 CT + ZMPT101B 5V/20W smart energy PCB).",
+        "PRS01 → Ai-E Industrial (LiFePO4 BMS + TimescaleDB + WireGuard) & ClusterZero CZ-01 (4 × RPi 5 16GB sovereign colocation rig).",
+        "Ionity-EDGE-VIEW (Pi Pico 2W + 10.1\" DVI HUD), IONITY PicoLink (MIT USB BT/BLE OLED dongle), IonityEdge K10 & Home-Assit 4\" TFT panel."
+      ],
+      "sub_nodes": [
+        {
+          "id": "leaf:aim-ab",
+          "label": "AI-M Track A & Track B",
+          "detail": "Hailo-8/10H Vision NPU + 9-Ch CT Smart Energy PCB"
+        },
+        {
+          "id": "leaf:cz01",
+          "label": "ClusterZero CZ-01 Rig",
+          "detail": "4 × RPi 5 16GB Sovereign Micro-Colocation"
+        },
+        {
+          "id": "leaf:edgeview",
+          "label": "EDGE-VIEW & PicoLink",
+          "detail": "Pico 2W 10.1\" DVI HUD & MIT BLE OLED Dongle",
+          "url": "https://github.com/Ionity-Global/Ionity-EDGE-VIEW"
+        },
+        {
+          "id": "leaf:aie",
+          "label": "PRS01 / Ai-E & Water ATM",
+          "detail": "Industrial BMS Telemetry, RFID Water ATM & Solar LTE"
+        }
+      ]
+    },
+    {
+      "id": "seg:hw-sensing-cad",
+      "title": "Camera-Free CSI/mmWave Radar, LiDAR, Medical & 3D CAD",
+      "url": "https://github.com/Antwerp-Ecosystem-Designs-Ionity/AEDI-CSI--RuView-",
+      "tags": [
+        "csi",
+        "ruview",
+        "mmwave",
+        "nobify",
+        "sentinel",
+        "neo",
+        "ans",
+        "spire-9",
+        "yoso"
+      ],
+      "bullets": [
+        "Camera-Free Privacy Radar: AEDI-CSI RuView / Uthinker (Wi-Fi CSI DensePose posture/fall/HR), Nobify & GateLookup (24 GHz mmWave 11m), and Ionity Sentinel (60 GHz C1001 sleep/vitals/fall).",
+        "Spatial, Security & Medical: NEO Space Mouse v0.3.0 (VL53L5CX + TFmini 3D air-gesture HID), ANS Dual-LiDAR drone ring, MSD01 Medical Sensory tag, Project NETZER & Gate^Flame.",
+        "Mechanical & CAD Builds: SPIRE-9 100% 3D-printed tempered-glass vertical ATX chassis & YOSO111-96 collapsible 2020-extrusion solar Perspex greenhouse."
+      ],
+      "sub_nodes": [
+        {
+          "id": "leaf:ruview",
+          "label": "RuView CSI & Sentinel 60GHz",
+          "detail": "Camera-Free Wi-Fi DensePose + 24/60GHz mmWave",
+          "url": "https://github.com/Antwerp-Ecosystem-Designs-Ionity/AEDI-CSI--RuView-"
+        },
+        {
+          "id": "leaf:neo",
+          "label": "NEO Space Mouse & ANS LiDAR",
+          "detail": "3D Non-Contact Air-Gesture HID & Drone LiDAR Ring"
+        },
+        {
+          "id": "leaf:netzer",
+          "label": "NETZER, Gate^Flame & MSD01",
+          "detail": "Passive Security Guardians & Biometric Medical Tag"
+        },
+        {
+          "id": "leaf:spire",
+          "label": "SPIRE-9 Case & YOSO Greenhouse",
+          "detail": "3D-Printed ATX Chassis + Collapsible Solar Greenhouse"
+        }
+      ]
+    }
+  ]
+}

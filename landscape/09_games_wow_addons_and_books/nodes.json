@@ -1,0 +1,99 @@
+{
+  "id": "games",
+  "folder": "/09_games_wow_addons_and_books",
+  "name": "Games, WoW Addons, 5 Books & Media",
+  "short_label": "Games, Addons & 5 Books",
+  "color": "#db2777",
+  "pos": [
+    -14,
+    -5,
+    -56
+  ],
+  "radius": 3.9,
+  "related_orbs": [
+    "identity",
+    "websites",
+    "socials",
+    "github"
+  ],
+  "summary": "The Valley UE5 MMORPG, IO-MAN & IO-Combat browser games on ionity.fun, published CurseForge World of Warcraft addons (WRC, Party Halo, WAR_BARS-IO), and all 5 authored books (2019–2026).",
+  "segments": [
+    {
+      "id": "seg:games-wow",
+      "title": "Original Games & World of Warcraft Addon Suite",
+      "url": "https://ionity.fun",
+      "tags": [
+        "games",
+        "the-valley",
+        "ue5",
+        "io-man",
+        "io-combat",
+        "wow",
+        "curseforge",
+        "wrc"
+      ],
+      "bullets": [
+        "The Valley (UE5 MMORPG — Humans vs Ashclaw Orcs 1h world-reset PvPvE + Qwen director): https://github.com/Ionity-Global/the-valley-releases",
+        "IO-MAN & IO-Combat HTML5/ANSI Arcade Games: https://ionity.fun | https://ionity.fun/combat",
+        "CurseForge WoW Addons (@Johan_Wilhelm_van_Antwerp): WRC — WoW Record Combat (https://github.com/Ionity-Global/WRC-Record-Combat-Ionity), Ionity Party Halo - Wisp (https://github.com/Ionity-Global/IonityPartyHalo), WAR_BARS-IO, IO WoW Screen & Mario-Windows."
+      ],
+      "sub_nodes": [
+        {
+          "id": "leaf:valley",
+          "label": "The Valley (UE5 MMORPG)",
+          "detail": "Humans vs Ashclaw Orcs · 1h PvPvE Reset",
+          "url": "https://github.com/Ionity-Global/the-valley-releases"
+        },
+        {
+          "id": "leaf:ioman",
+          "label": "IO-MAN & IO-Combat",
+          "detail": "Browser HTML5 / ANSI Games on ionity.fun",
+          "url": "https://ionity.fun"
+        },
+        {
+          "id": "leaf:wow",
+          "label": "WRC & Ionity Party Halo",
+          "detail": "CurseForge WoW Addons + WAR_BARS-IO",
+          "url": "https://www.curseforge.com/members/johan_wilhelm_van_antwerp"
+        }
+      ]
+    },
+    {
+      "id": "seg:books-5",
+      "title": "5 Authored Books & Philosophical Treatises (2019–2026)",
+      "url": "https://orcid.org/0009-0005-7181-0347",
+      "tags": [
+        "books",
+        "author",
+        "isbn",
+        "kdp",
+        "halo",
+        "symbiosis"
+      ],
+      "bullets": [
+        "Book #1 (2019): Not Just Revival, We Want Resurrection.",
+        "Book #2 (2020): Anything is Possible (ISBN-13: 979-8631712027 · Print 978-1-0370-8258-0 · eBook 978-1-0370-8259-7 · ASIN B086MHYPCJ).",
+        "Book #3 (2026 Amazon KDP): Devoted to God: Daily 365 Devotionals for Every Day of the Year (365 hand-signed pencil illustrations).",
+        "Book #4 (2026 Amazon KDP): Colorful Life for Christians (illustrated colouring book).",
+        "Book #5 (Nov 2026): HALO (2\\T/2 personal photographic & philosophical edition) + Jul 2025 treatise Human–AI Cooperative Symbiosis."
+      ],
+      "sub_nodes": [
+        {
+          "id": "leaf:b12",
+          "label": "2019–2020 Print Books",
+          "detail": "Not Just Revival + Anything is Possible (ISBN 979-8631712027)"
+        },
+        {
+          "id": "leaf:b34",
+          "label": "2026 Amazon KDP Editions",
+          "detail": "Devoted to God (365 Drawings) + Colorful Life"
+        },
+        {
+          "id": "leaf:b5",
+          "label": "HALO (2026) & Symbiosis",
+          "detail": "16 Nov 2026 Solar Halo Book + Human–AI Treatise"
+        }
+      ]
+    }
+  ]
+}

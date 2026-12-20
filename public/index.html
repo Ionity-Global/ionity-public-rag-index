@@ -4,12 +4,12 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Ionity Public RAG &amp; Ecosystem Index · Johan Wilhelm van Antwerp</title>
-  <meta name="description" content="Official Public RAG &amp; Interactive 3D Orb-Node Index for Johan Wilhelm van Antwerp &amp; Ionity Global (Pty) Ltd — 37 Websites &amp; Apps, 34 Social Profiles, Official Templates, 415 GitHub Repositories (242 Public + 173 Private Reference), and Policy 986 AED." />
+  <meta name="description" content="Official Public RAG, Uniform Relations, Folder Structure, 13 Markets, 12 Licenses &amp; 3D Splitting-Orb Index for Johan Wilhelm van Antwerp &amp; Ionity Global (Pty) Ltd — Policy 986 AED v7.3.1." />
   <meta property="og:title" content="Ionity Public RAG &amp; Ecosystem Index · Johan Wilhelm van Antwerp" />
-  <meta property="og:description" content="37 Websites &amp; Cloud Apps · 34 Social &amp; Dev Profiles · Official Templates &amp; Logos · 415 GitHub Repositories · Public AI RAG API (/llms.txt, /api/rag)" />
-  <meta property="og:image" content="https://index.ionity.co.za/assets/og-preview-card.svg" />
+  <meta property="og:description" content="Official Logos · Uniform Relations · Folder Tree · 13 Markets &amp; 6 Global Corridors · 37 Websites · 34 Socials · 12 Licenses · 415 GitHub Repos" />
+  <meta property="og:image" content="https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/04-social/ionity-global-logo-primary/ionity-global-logo-primary-og-facebook-linkedin-1200x630.png" />
   <meta property="og:url" content="https://index.ionity.co.za/" />
-  <link rel="icon" type="image/svg+xml" href="/assets/ionity-orb-mark.svg" />
+  <link rel="icon" type="image/svg+xml" href="/assets/official/ionity-favicon.svg" />
   <link rel="alternate" type="text/plain" title="LLMs Index" href="/llms.txt" />
   <link rel="alternate" type="text/plain" title="LLMs Full Corpus" href="/llms-full.txt" />
   <script>
@@ -38,7 +38,7 @@
       --ionity-bg: #ffffff;
       --ionity-surface-1: #f8f9fc;
       --ionity-surface-2: #f1f3f9;
-      --ionity-glass: rgba(255, 255, 255, 0.90);
+      --ionity-glass: rgba(255, 255, 255, 0.92);
       --ionity-border: #e2e6f0;
       --ionity-border-strong: #cbd2e1;
       --ionity-text: #141824;
@@ -65,7 +65,7 @@
       --ionity-bg: #0b0d12;
       --ionity-surface-1: #131722;
       --ionity-surface-2: #1a2030;
-      --ionity-glass: rgba(19, 23, 34, 0.88);
+      --ionity-glass: rgba(19, 23, 34, 0.90);
       --ionity-border: #252d40;
       --ionity-border-strong: #36415c;
       --ionity-text: #f1f4fa;
@@ -88,42 +88,46 @@
       -webkit-font-smoothing: antialiased;
     }
 
+    /* Official Theme-Aware Logo Visibility */
+    .logo-for-dark { display: none; }
+    .logo-for-light { display: block; }
+    [data-theme="dark"] .logo-for-dark { display: block; }
+    [data-theme="dark"] .logo-for-light { display: none; }
+
     /* Top Header Navigation */
     .tp-header {
       position: sticky; top: 0; z-index: 60;
       background: var(--ionity-glass);
       backdrop-filter: blur(16px);
       border-bottom: 1px solid var(--ionity-border);
-      padding: 10px 20px;
-      display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+      padding: 8px 18px;
+      display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
     }
     .tp-brand {
-      display: flex; align-items: center; gap: 11px; text-decoration: none; color: var(--ionity-text);
+      display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ionity-text);
     }
-    .tp-brand-logo {
-      width: 38px; height: 38px; flex-shrink: 0;
-      border-radius: 11px; background: var(--ionity-surface-1);
-      border: 1px solid var(--ionity-border); padding: 3px;
+    .tp-brand-emblem {
+      width: 36px; height: 36px; border-radius: 9px; flex-shrink: 0;
       box-shadow: var(--shadow-sm);
     }
-    .tp-brand-title {
-      font-weight: 800; font-size: 15px; letter-spacing: 0.02em; line-height: 1.15;
+    .tp-official-wordmark {
+      height: 28px; width: auto; object-fit: contain;
     }
     .tp-brand-sub {
-      font-family: 'Roboto Mono', monospace; font-size: 11px; color: var(--ionity-text-muted);
+      font-family: 'Roboto Mono', monospace; font-size: 10.5px; color: var(--ionity-text-muted);
+      line-height: 1.15;
     }
 
     .tp-tabs {
-      display: flex; align-items: center; gap: 5px; flex-wrap: wrap;
+      display: flex; align-items: center; gap: 4px; flex-wrap: wrap;
     }
     .tp-tab {
       appearance: none; border: 1px solid transparent; background: transparent;
-      color: var(--ionity-text-muted); font: 500 13px/1 'Roboto', sans-serif;
-      padding: 8px 12px; border-radius: 9px; cursor: pointer;
-      display: inline-flex; align-items: center; gap: 6px; transition: all 0.16s ease;
+      color: var(--ionity-text-muted); font: 500 12.5px/1 'Roboto', sans-serif;
+      padding: 7px 10px; border-radius: 8px; cursor: pointer;
+      display: inline-flex; align-items: center; gap: 5px; transition: all 0.16s ease;
+      white-space: nowrap;
     }
-    .tp-tab img { width: 15px; height: 15px; opacity: 0.82; }
-    [data-theme="dark"] .tp-tab img { filter: invert(0.88) hue-rotate(180deg); }
     .tp-tab:hover { background: var(--ionity-surface-2); color: var(--ionity-text); }
     .tp-tab.active {
       background: var(--ionity-purple-soft);
@@ -132,46 +136,37 @@
       font-weight: 700;
     }
 
-    .tp-actions {
-      display: flex; align-items: center; gap: 8px;
-    }
-    .tp-search-wrap {
-      position: relative; display: flex; align-items: center;
-    }
+    .tp-actions { display: flex; align-items: center; gap: 7px; }
     .tp-search-input {
-      width: 220px; padding: 7px 12px; border-radius: 9px;
+      width: 195px; padding: 7px 11px; border-radius: 8px;
       border: 1px solid var(--ionity-border); background: var(--ionity-surface-1);
-      color: var(--ionity-text); font: 400 13px/1.2 'Roboto', sans-serif;
+      color: var(--ionity-text); font: 400 12.5px/1.2 'Roboto', sans-serif;
       outline: none; transition: border-color 0.16s, width 0.2s;
     }
-    .tp-search-input:focus { border-color: var(--ionity-purple); width: 265px; }
+    .tp-search-input:focus { border-color: var(--ionity-purple); width: 240px; }
     .tp-icon-btn {
       appearance: none; border: 1px solid var(--ionity-border);
       background: var(--ionity-surface-1); color: var(--ionity-text);
-      padding: 7px 11px; border-radius: 9px; cursor: pointer;
-      font: 500 12.5px/1 'Roboto', sans-serif; display: inline-flex; align-items: center; gap: 5px;
+      padding: 7px 10px; border-radius: 8px; cursor: pointer;
+      font: 500 12px/1 'Roboto', sans-serif; display: inline-flex; align-items: center; gap: 5px;
     }
     .tp-icon-btn:hover { border-color: var(--ionity-purple); }
 
-    /* Views */
     .tp-view { display: none; }
     .tp-view.active { display: block; }
 
     /* 3D Orb Network View */
     .orb-stage {
       position: relative;
-      height: calc(100vh - 61px);
-      min-height: 580px;
+      height: calc(100vh - 58px);
+      min-height: 590px;
       width: 100%;
       overflow: hidden;
-      background: radial-gradient(circle at 50% 42%, var(--ionity-surface-1) 0%, var(--ionity-bg) 78%);
+      background: radial-gradient(circle at 46% 44%, var(--ionity-surface-1) 0%, var(--ionity-bg) 78%);
     }
-    #orbCanvas {
-      width: 100%; height: 100%; display: block; cursor: grab;
-    }
+    #orbCanvas { width: 100%; height: 100%; display: block; cursor: grab; }
     #orbCanvas:active { cursor: grabbing; }
 
-    /* Floating HTML Labels over 3D Orbs */
     #orbLabelsLayer {
       position: absolute; inset: 0; pointer-events: none; overflow: hidden; z-index: 12;
     }
@@ -183,10 +178,10 @@
       border: 1px solid var(--ionity-border);
       border-radius: 999px;
       padding: 5px 11px;
-      font-size: 12px; font-weight: 600; color: var(--ionity-text);
+      font-size: 11.5px; font-weight: 600; color: var(--ionity-text);
       white-space: nowrap; box-shadow: var(--shadow-sm);
       display: inline-flex; align-items: center; gap: 6px;
-      transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+      transition: transform 0.15s ease, border-color 0.15s ease;
       user-select: none;
     }
     .orb-label:hover {
@@ -194,65 +189,71 @@
       border-color: var(--ionity-purple);
       box-shadow: var(--shadow-md);
     }
-    .orb-label .dot {
-      width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0;
-    }
-    .orb-label.is-primary { font-size: 12.5px; font-weight: 700; padding: 6px 13px; }
+    .orb-label .dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+    .orb-label.is-primary { font-size: 12px; font-weight: 700; padding: 5px 12px; }
     .orb-label.is-selected {
       border-color: var(--ionity-purple);
-      box-shadow: 0 0 0 2px rgba(87, 70, 227, 0.22), var(--shadow-md);
+      box-shadow: 0 0 0 2px rgba(87, 70, 227, 0.25), var(--shadow-md);
+    }
+    .orb-label.is-related {
+      border-color: var(--ionity-teal);
+      box-shadow: 0 0 0 1.5px rgba(0, 179, 156, 0.30);
     }
     .orb-label.is-child {
-      font-size: 11.5px; font-weight: 600;
+      font-size: 11px; font-weight: 600;
       background: var(--ionity-surface-1);
-      border-style: solid;
+      border-color: var(--ionity-purple-light);
       padding: 4px 10px;
     }
+    .orb-label.is-leaf {
+      font-size: 10.5px; font-weight: 500;
+      background: var(--ionity-teal-soft);
+      color: var(--ionity-teal-dark);
+      border-color: var(--ionity-teal);
+      padding: 3px 9px;
+    }
     .orb-split-hint {
-      font-family: 'Roboto Mono', monospace; font-size: 10px;
+      font-family: 'Roboto Mono', monospace; font-size: 9.5px;
       color: var(--ionity-teal-dark); background: var(--ionity-teal-soft);
-      padding: 2px 6px; border-radius: 99px;
+      padding: 2px 5px; border-radius: 99px;
     }
 
-    /* Top-Left Breadcrumb & Split Controls Overlay */
+    /* HUD Overlays on 3D Stage */
     .orb-hud-top {
-      position: absolute; top: 16px; left: 16px; z-index: 20;
-      display: flex; flex-direction: column; gap: 8px; max-width: min(560px, calc(100vw - 32px));
+      position: absolute; top: 14px; left: 14px; z-index: 20;
+      display: flex; flex-direction: column; gap: 7px; max-width: min(600px, calc(100vw - 32px));
     }
     .orb-breadcrumb-bar {
       background: var(--ionity-glass); backdrop-filter: blur(14px);
       border: 1px solid var(--ionity-border); border-radius: 12px;
-      padding: 10px 14px; box-shadow: var(--shadow-sm);
-      display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+      padding: 9px 13px; box-shadow: var(--shadow-sm);
+      display: flex; align-items: center; gap: 9px; flex-wrap: wrap;
     }
-    .orb-crumb {
-      font-size: 12.5px; font-weight: 600; color: var(--ionity-text);
-    }
+    .orb-crumb { font-size: 12px; font-weight: 600; color: var(--ionity-text); }
     .orb-help-note {
-      font-size: 12px; color: var(--ionity-text-muted);
+      font-size: 11.5px; color: var(--ionity-text-muted);
       background: var(--ionity-glass); backdrop-filter: blur(12px);
       border: 1px solid var(--ionity-border); border-radius: 10px;
-      padding: 7px 12px; box-shadow: var(--shadow-sm);
+      padding: 6px 11px; box-shadow: var(--shadow-sm);
     }
     .btn-collapse-split {
       appearance: none; border: none; background: var(--grad); color: #fff;
-      font: 600 12px/1 'Roboto', sans-serif; padding: 7px 12px; border-radius: 8px;
+      font: 600 11.5px/1 'Roboto', sans-serif; padding: 6px 11px; border-radius: 8px;
       cursor: pointer; display: none; align-items: center; gap: 5px;
     }
     .btn-collapse-split.visible { display: inline-flex; }
 
-    /* Bottom-Left Clear Category Selector Strip */
     .orb-quick-strip {
-      position: absolute; bottom: 16px; left: 16px; z-index: 20;
-      display: flex; flex-wrap: wrap; gap: 6px;
-      max-width: min(740px, calc(100vw - 420px));
+      position: absolute; bottom: 14px; left: 14px; z-index: 20;
+      display: flex; flex-wrap: wrap; gap: 5px;
+      max-width: min(780px, calc(100vw - 430px));
     }
     .orb-pill-btn {
       appearance: none; border: 1px solid var(--ionity-border);
       background: var(--ionity-glass); backdrop-filter: blur(12px);
-      color: var(--ionity-text); font: 500 12px/1 'Roboto', sans-serif;
-      padding: 7px 11px; border-radius: 999px; cursor: pointer;
-      display: inline-flex; align-items: center; gap: 6px;
+      color: var(--ionity-text); font: 500 11.5px/1 'Roboto', sans-serif;
+      padding: 6px 10px; border-radius: 999px; cursor: pointer;
+      display: inline-flex; align-items: center; gap: 5px;
       box-shadow: var(--shadow-sm); transition: all 0.15s;
     }
     .orb-pill-btn:hover, .orb-pill-btn.active {
@@ -260,81 +261,79 @@
       background: var(--ionity-purple-soft);
       color: var(--ionity-purple); font-weight: 700;
     }
-    .orb-pill-dot { width: 8px; height: 8px; border-radius: 50%; }
+    .orb-pill-dot { width: 7px; height: 7px; border-radius: 50%; }
 
-    /* Right Inspector Panel on 3D Stage */
+    /* Right Inspector Panel */
     .orb-inspector {
-      position: absolute; top: 16px; right: 16px; bottom: 16px;
-      width: 400px; max-width: calc(100vw - 32px); z-index: 25;
+      position: absolute; top: 14px; right: 14px; bottom: 14px;
+      width: 410px; max-width: calc(100vw - 28px); z-index: 25;
       background: var(--ionity-glass); backdrop-filter: blur(18px);
       border: 1px solid var(--ionity-border); border-radius: 16px;
       box-shadow: var(--shadow-md);
       display: flex; flex-direction: column; overflow: hidden;
     }
-    .orb-inspector::before {
-      content: ''; display: block; height: 4px; background: var(--grad); flex-shrink: 0;
-    }
-    .insp-head {
-      padding: 16px 18px 12px; border-bottom: 1px solid var(--ionity-border);
-    }
+    .orb-inspector::before { content: ''; display: block; height: 4px; background: var(--grad); flex-shrink: 0; }
+    .insp-head { padding: 14px 16px 11px; border-bottom: 1px solid var(--ionity-border); }
     .insp-kicker {
-      font-family: 'Roboto Mono', monospace; font-size: 11px; font-weight: 600;
-      color: var(--ionity-purple); text-transform: uppercase; letter-spacing: 0.05em;
+      font-family: 'Roboto Mono', monospace; font-size: 10.5px; font-weight: 600;
+      color: var(--ionity-purple); letter-spacing: 0.03em;
     }
-    .insp-title { margin: 5px 0 6px; font-size: 18px; font-weight: 800; line-height: 1.25; }
-    .insp-desc { margin: 0; font-size: 13px; color: var(--ionity-text-muted); line-height: 1.5; }
+    .insp-title { margin: 4px 0 5px; font-size: 17px; font-weight: 800; line-height: 1.25; }
+    .insp-desc { margin: 0; font-size: 12.5px; color: var(--ionity-text-muted); line-height: 1.48; }
+    .insp-rel-pills { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 8px; }
+    .insp-rel-pill {
+      font-family: 'Roboto Mono', monospace; font-size: 10px;
+      padding: 3px 7px; border-radius: 99px; cursor: pointer;
+      background: var(--ionity-teal-soft); color: var(--ionity-teal-dark);
+      border: 1px solid rgba(0, 179, 156, 0.25);
+    }
     .insp-body {
-      padding: 14px 18px 20px; overflow-y: auto; flex: 1;
-      display: flex; flex-direction: column; gap: 12px;
+      padding: 12px 16px 18px; overflow-y: auto; flex: 1;
+      display: flex; flex-direction: column; gap: 11px;
     }
     .seg-card {
       background: var(--ionity-surface-1);
       border: 1px solid var(--ionity-border);
-      border-radius: 12px; padding: 12px 14px;
-      transition: border-color 0.15s;
+      border-radius: 12px; padding: 11px 13px;
     }
     .seg-card.highlighted {
       border-color: var(--ionity-purple);
-      box-shadow: 0 0 0 2px rgba(87, 70, 227, 0.16);
+      box-shadow: 0 0 0 2px rgba(87, 70, 227, 0.18);
     }
-    .seg-card-head {
-      display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 8px;
-    }
-    .seg-card-title { font-weight: 700; font-size: 14px; color: var(--ionity-text); }
-    .seg-open-link {
-      font-family: 'Roboto Mono', monospace; font-size: 11px; font-weight: 600;
-      color: var(--ionity-purple); text-decoration: none; white-space: nowrap;
-    }
-    .seg-open-link:hover { text-decoration: underline; }
-    .seg-bullets {
-      margin: 0; padding-left: 17px; font-size: 12.5px; line-height: 1.55; color: var(--ionity-text-muted);
-    }
-    .seg-bullets li { margin-bottom: 5px; word-break: break-word; }
+    .seg-card-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 7px; }
+    .seg-card-title { font-weight: 700; font-size: 13.5px; color: var(--ionity-text); cursor: pointer; }
+    .seg-card-title:hover { color: var(--ionity-purple); }
+    .seg-open-link { font-family: 'Roboto Mono', monospace; font-size: 11px; font-weight: 600; color: var(--ionity-purple); text-decoration: none; white-space: nowrap; }
+    .seg-bullets { margin: 0; padding-left: 16px; font-size: 12px; line-height: 1.52; color: var(--ionity-text-muted); }
+    .seg-bullets li { margin-bottom: 4px; word-break: break-word; }
     .seg-bullets a { color: var(--ionity-purple); font-weight: 500; text-decoration: none; }
-    .seg-bullets a:hover { text-decoration: underline; }
-
-    /* Standard Directory Pages (Websites, Socials, Templates, GitHub 415, RAG API, Policy 986) */
-    .tp-container {
-      max-width: 1320px; margin: 0 auto; padding: 28px 22px 80px;
+    .seg-subchips { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 8px; padding-top: 7px; border-top: 1px dashed var(--ionity-border); }
+    .seg-subchip {
+      font-family: 'Roboto Mono', monospace; font-size: 10.5px;
+      background: var(--ionity-bg); border: 1px solid var(--ionity-border);
+      padding: 3px 7px; border-radius: 6px; color: var(--ionity-text);
+      text-decoration: none;
     }
+    a.seg-subchip:hover { border-color: var(--ionity-purple); color: var(--ionity-purple); }
+
+    /* Standard Containers & Grids */
+    .tp-container { max-width: 1340px; margin: 0 auto; padding: 26px 20px 80px; }
     .tp-section-hero {
       background: var(--ionity-surface-1); border: 1px solid var(--ionity-border);
-      border-radius: 16px; padding: 24px 28px; margin-bottom: 22px;
+      border-radius: 16px; padding: 22px 26px; margin-bottom: 20px;
       position: relative; overflow: hidden;
+      display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap;
     }
-    .tp-section-hero::before {
-      content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: var(--grad);
-    }
-    .tp-section-hero h1 { margin: 4px 0 8px; font-size: 26px; font-weight: 800; }
-    .tp-section-hero p { margin: 0; color: var(--ionity-text-muted); font-size: 14.5px; line-height: 1.6; max-width: 920px; }
+    .tp-section-hero::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: var(--grad); }
+    .tp-section-hero h1 { margin: 5px 0 7px; font-size: 24px; font-weight: 800; }
+    .tp-section-hero p { margin: 0; color: var(--ionity-text-muted); font-size: 14px; line-height: 1.58; max-width: 880px; }
+    .tp-hero-crest { height: 64px; width: auto; border-radius: 10px; object-fit: contain; flex-shrink: 0; }
     .tp-kicker {
-      display: inline-block; font-family: 'Roboto Mono', monospace; font-size: 11px; font-weight: 600;
+      display: inline-block; font-family: 'Roboto Mono', monospace; font-size: 10.5px; font-weight: 600;
       padding: 4px 10px; border-radius: 999px; background: var(--ionity-purple-soft); color: var(--ionity-purple);
     }
 
-    .tp-filter-bar {
-      display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 18px;
-    }
+    .tp-filter-bar { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }
     .tp-chip {
       appearance: none; border: 1px solid var(--ionity-border);
       background: var(--ionity-surface-1); color: var(--ionity-text-muted);
@@ -342,9 +341,7 @@
       cursor: pointer; transition: all 0.15s;
     }
     .tp-chip:hover { color: var(--ionity-text); border-color: var(--ionity-border-strong); }
-    .tp-chip.active {
-      background: var(--ionity-purple); color: #ffffff; border-color: var(--ionity-purple); font-weight: 600;
-    }
+    .tp-chip.active { background: var(--ionity-purple); color: #ffffff; border-color: var(--ionity-purple); font-weight: 600; }
     .tp-select, .tp-inline-input {
       padding: 8px 12px; border-radius: 9px; border: 1px solid var(--ionity-border);
       background: var(--ionity-surface-1); color: var(--ionity-text);
@@ -356,11 +353,8 @@
       display: flex; align-items: center; gap: 8px; color: var(--ionity-text);
       border-bottom: 1px solid var(--ionity-border); padding-bottom: 8px;
     }
-    .tp-grid {
-      display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 14px;
-    }
+    .tp-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(315px, 1fr)); gap: 14px; }
 
-    /* Clickable Public Card vs Non-Clickable Private Card */
     .tp-card {
       display: flex; flex-direction: column; justify-content: space-between;
       background: var(--ionity-bg); border: 1px solid var(--ionity-border);
@@ -368,21 +362,14 @@
       box-shadow: var(--shadow-sm); transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
       position: relative; overflow: hidden;
     }
-    a.tp-card:hover {
-      transform: translateY(-2px);
-      border-color: var(--ionity-purple);
-      box-shadow: var(--shadow-md);
-    }
-    /* Strictly Non-Clickable Private Repository Card */
+    a.tp-card:hover { transform: translateY(-2px); border-color: var(--ionity-purple); box-shadow: var(--shadow-md); }
     div.tp-card-private {
       background: var(--private-bg);
       border: 1px dashed var(--private-border);
       cursor: not-allowed;
       box-shadow: none;
     }
-    .tp-card-top {
-      display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 8px;
-    }
+    .tp-card-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 8px; }
     .tp-card-title { font-weight: 700; font-size: 15px; line-height: 1.3; word-break: break-word; }
     .tp-badge {
       font-family: 'Roboto Mono', monospace; font-size: 10.5px; font-weight: 600;
@@ -394,18 +381,68 @@
       display: inline-flex; align-items: center; gap: 4px;
     }
     .tp-badge-private img { width: 12px; height: 12px; }
-    .tp-card-desc {
-      margin: 0 0 12px; font-size: 13px; color: var(--ionity-text-muted); line-height: 1.5;
-    }
+    .tp-card-desc { margin: 0 0 11px; font-size: 13px; color: var(--ionity-text-muted); line-height: 1.5; }
     .tp-card-foot {
-      font-family: 'Roboto Mono', monospace; font-size: 11.5px;
+      font-family: 'Roboto Mono', monospace; font-size: 11px;
       color: var(--ionity-purple); display: flex; align-items: center; justify-content: space-between; gap: 8px;
-      padding-top: 9px; border-top: 1px solid var(--ionity-border);
-      word-break: break-all;
+      padding-top: 9px; border-top: 1px solid var(--ionity-border); word-break: break-word;
     }
-    .tp-card-private .tp-card-foot {
-      color: var(--ionity-text-subtle);
+    .tp-card-private .tp-card-foot { color: var(--ionity-text-subtle); }
+
+    /* Official Logo Preview Stage */
+    .logo-preview-stage {
+      height: 125px; border-radius: 10px; margin-bottom: 12px;
+      display: flex; align-items: center; justify-content: center; padding: 14px;
+      border: 1px solid var(--ionity-border); overflow: hidden;
     }
+    .logo-preview-stage.bg-dark {
+      background: radial-gradient(circle at 50% 50%, #1a2236 0%, #0b0e17 100%);
+    }
+    .logo-preview-stage.bg-light {
+      background: linear-gradient(135deg, #ffffff 0%, #f1f4fa 100%);
+    }
+    .logo-preview-stage img { max-width: 100%; max-height: 96px; object-fit: contain; }
+
+    /* Interactive Folder Tree & Uniform Relations Table */
+    .folder-explorer-grid {
+      display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 16px; margin-bottom: 24px;
+    }
+    .tree-box, .ascii-box {
+      background: var(--ionity-surface-1); border: 1px solid var(--ionity-border);
+      border-radius: 14px; padding: 16px 18px; max-height: 540px; overflow: auto;
+    }
+    .ascii-pre {
+      margin: 0; font: 400 11.5px/1.5 'Roboto Mono', monospace;
+      color: var(--ionity-text); white-space: pre;
+    }
+    details.ft-node { margin-left: 14px; padding: 3px 0; }
+    details.ft-root { margin-left: 0; }
+    details.ft-node > summary {
+      cursor: pointer; font: 600 13px/1.45 'Roboto Mono', monospace;
+      color: var(--ionity-text); list-style: none; display: flex; align-items: center; gap: 7px;
+      padding: 3px 6px; border-radius: 6px;
+    }
+    details.ft-node > summary:hover { background: var(--ionity-surface-2); }
+    .ft-meta { font: 400 11.5px/1.3 'Roboto', sans-serif; color: var(--ionity-text-muted); margin-left: 6px; }
+    .ft-leaf {
+      margin-left: 28px; padding: 4px 8px; border-left: 2px solid var(--ionity-border);
+      font-size: 12.5px; display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    }
+    .ft-leaf a { color: var(--ionity-purple); font-weight: 600; text-decoration: none; font-family: 'Roboto Mono', monospace; font-size: 11px; }
+
+    .rel-table-wrap {
+      overflow-x: auto; border: 1px solid var(--ionity-border); border-radius: 14px; background: var(--ionity-bg);
+    }
+    table.rel-table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+    table.rel-table th {
+      text-align: left; padding: 11px 13px; background: var(--ionity-surface-2);
+      font-family: 'Roboto Mono', monospace; font-size: 11px; text-transform: uppercase;
+      border-bottom: 1px solid var(--ionity-border); color: var(--ionity-text);
+    }
+    table.rel-table td {
+      padding: 10px 13px; border-bottom: 1px solid var(--ionity-border); vertical-align: top;
+    }
+    table.rel-table tr:hover td { background: var(--ionity-surface-1); }
 
     .tp-notice-banner {
       background: var(--ionity-amber-soft); border: 1px solid rgba(180, 83, 9, 0.28);
@@ -413,20 +450,29 @@
       font-size: 13px; line-height: 1.5; margin-bottom: 16px;
       display: flex; align-items: center; gap: 10px;
     }
-
     .tp-btn-primary {
       appearance: none; border: none; background: var(--grad); color: #ffffff;
-      font: 600 13px/1 'Roboto', sans-serif; padding: 10px 16px; border-radius: 10px;
+      font: 600 12.5px/1 'Roboto', sans-serif; padding: 9px 15px; border-radius: 9px;
       cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 6px;
     }
     .tp-btn-secondary {
       appearance: none; border: 1px solid var(--ionity-border-strong);
       background: var(--ionity-surface-1); color: var(--ionity-text);
-      font: 600 13px/1 'Roboto', sans-serif; padding: 10px 15px; border-radius: 10px;
+      font: 600 12.5px/1 'Roboto', sans-serif; padding: 9px 14px; border-radius: 9px;
       cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 6px;
     }
 
-    /* Persistent Bottom-Right Cookie & Policy 986 Pill */
+    /* Official RULES 991 & Policy 986 Global Footer */
+    .tp-footer {
+      border-top: 1px solid var(--ionity-border);
+      background: var(--ionity-surface-1);
+      padding: 22px 24px 56px; font-size: 12.5px; color: var(--ionity-text-muted);
+    }
+    .tp-footer-inner {
+      max-width: 1340px; margin: 0 auto;
+      display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+    }
+
     .cookie-floating-pill {
       position: fixed; bottom: 14px; right: 16px; z-index: 70;
       appearance: none; border: 1px solid var(--ionity-border-strong);
@@ -436,7 +482,7 @@
       box-shadow: var(--shadow-sm);
     }
 
-    /* On-Landing Policy 986 AED + Terms & Conditions + Cookie Tracker Gate Modal */
+    /* Consent Modal */
     .consent-backdrop {
       position: fixed; inset: 0; z-index: 100;
       background: rgba(12, 15, 24, 0.62); backdrop-filter: blur(6px);
@@ -444,105 +490,82 @@
     }
     .consent-backdrop.open { display: flex; }
     .consent-modal {
-      width: 100%; max-width: 660px; max-height: 90vh; overflow-y: auto;
+      width: 100%; max-width: 670px; max-height: 90vh; overflow-y: auto;
       background: var(--ionity-bg); border: 1px solid var(--ionity-border);
       border-radius: 18px; padding: 24px 26px; box-shadow: var(--shadow-lg);
       position: relative;
     }
-    .consent-modal::before {
-      content: ''; position: absolute; top: 0; left: 0; right: 0; height: 5px; background: var(--grad);
-    }
-    .consent-grid {
-      display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 14px 0;
-    }
-    .consent-box {
-      background: var(--ionity-surface-1); border: 1px solid var(--ionity-border);
-      border-radius: 11px; padding: 11px 13px; font-size: 12.5px;
-    }
+    .consent-modal::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 5px; background: var(--grad); }
+    .consent-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 14px 0; }
+    .consent-box { background: var(--ionity-surface-1); border: 1px solid var(--ionity-border); border-radius: 11px; padding: 11px 13px; font-size: 12.5px; }
 
-    @media (max-width: 960px) {
-      .orb-inspector {
-        top: auto; left: 10px; right: 10px; bottom: 10px; width: auto; height: 42vh;
-      }
+    @media (max-width: 1024px) {
+      .orb-inspector { top: auto; left: 10px; right: 10px; bottom: 10px; width: auto; height: 42vh; }
       .orb-quick-strip { display: none; }
-      .consent-grid { grid-template-columns: 1fr; }
+      .folder-explorer-grid, .consent-grid { grid-template-columns: 1fr; }
     }
   </style>
 </head>
 <body>
-  <!-- TOP HEADER -->
+  <!-- TOP HEADER WITH OFFICIAL IONITY LOGOS (LIGHT & DARK AWARE) -->
   <header class="tp-header">
     <a class="tp-brand" href="#orb" onclick="switchTab('orb');return false;">
-      <img class="tp-brand-logo" src="/assets/ionity-orb-mark.svg" alt="Ionity Orb Network Emblem" />
+      <img class="tp-brand-emblem" src="/assets/official/ionity-favicon.svg" alt="Official Ionity Emblem" />
+      <img class="tp-official-wordmark logo-for-light" src="https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-logo-dark.png" onerror="this.src='/assets/official/ionity-logo-primary-clean.svg'" alt="Ionity Global Official Logo" />
+      <img class="tp-official-wordmark logo-for-dark" src="https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-logo-white.png" onerror="this.src='/assets/official/ionity-today-logo.svg'" alt="Ionity Global Official White Logo" />
       <div>
-        <div class="tp-brand-title">IONITY PUBLIC INDEX</div>
         <div class="tp-brand-sub">Johan W. van Antwerp · Policy 986 AED</div>
       </div>
     </a>
 
     <nav class="tp-tabs" aria-label="Primary Sections">
-      <button class="tp-tab active" data-tab="orb" onclick="switchTab('orb')">
-        <img src="/assets/ionity-orb-mark.svg" alt="" /> 3D Orb Network
-      </button>
-      <button class="tp-tab" data-tab="sites" onclick="switchTab('sites')">
-        <img src="/assets/icon-websites.svg" alt="" /> Websites &amp; Apps (<span id="cntSites">37</span>)
-      </button>
-      <button class="tp-tab" data-tab="socials" onclick="switchTab('socials')">
-        <img src="/assets/icon-socials.svg" alt="" /> Socials &amp; Profiles (<span id="cntSocials">34</span>)
-      </button>
-      <button class="tp-tab" data-tab="assets" onclick="switchTab('assets')">
-        <img src="/assets/icon-templates.svg" alt="" /> Templates &amp; Brand Kit
-      </button>
-      <button class="tp-tab" data-tab="repos" onclick="switchTab('repos')">
-        <img src="/assets/icon-github.svg" alt="" /> GitHub Repos (<span id="cntRepos">415</span>)
-      </button>
-      <button class="tp-tab" data-tab="rag" onclick="switchTab('rag')">
-        <img src="/assets/icon-rag-api.svg" alt="" /> Public AI RAG API
-      </button>
-      <button class="tp-tab" data-tab="legal" onclick="switchTab('legal')">
-        <img src="/assets/icon-policy.svg" alt="" /> Policy 986 &amp; Terms
-      </button>
+      <button class="tp-tab active" data-tab="orb" onclick="switchTab('orb')">🪐 3D Orb Network</button>
+      <button class="tp-tab" data-tab="tree" onclick="switchTab('tree')">📁 Folder Tree &amp; Relations</button>
+      <button class="tp-tab" data-tab="markets" onclick="switchTab('markets')">🌍 Markets (<span id="cntMarkets">13</span>)</button>
+      <button class="tp-tab" data-tab="sites" onclick="switchTab('sites')">🌐 Websites (<span id="cntSites">37</span>)</button>
+      <button class="tp-tab" data-tab="socials" onclick="switchTab('socials')">👤 Socials (<span id="cntSocials">34</span>)</button>
+      <button class="tp-tab" data-tab="assets" onclick="switchTab('assets')">🎨 Official Logos &amp; Templates</button>
+      <button class="tp-tab" data-tab="repos" onclick="switchTab('repos')">💻 GitHub (<span id="cntRepos">415</span>)</button>
+      <button class="tp-tab" data-tab="legal" onclick="switchTab('legal')">⚖️ All Licenses (<span id="cntLicenses">12</span>)</button>
+      <button class="tp-tab" data-tab="rag" onclick="switchTab('rag')">🤖 AI RAG API</button>
     </nav>
 
     <div class="tp-actions">
-      <div class="tp-search-wrap">
-        <input id="globalSearchInput" class="tp-search-input" type="search" placeholder="Search sites, socials, templates, repos..." onkeydown="if(event.key==='Enter') runGlobalSearch(this.value)" />
-      </div>
-      <button class="tp-icon-btn" id="themeToggleBtn" onclick="toggleTheme()" title="Toggle Light / Dark Theme">
+      <input id="globalSearchInput" class="tp-search-input" type="search" placeholder="Search all 558 entries..." onkeydown="if(event.key==='Enter') runGlobalSearch(this.value)" />
+      <button class="tp-icon-btn" id="themeToggleBtn" onclick="toggleTheme()" title="Toggle TaxPilot Light / Dark Theme">
         <span id="themeIcon">🌙</span> <span id="themeLabel">Dark</span>
       </button>
     </div>
   </header>
 
   <!-- =========================================================================
-       VIEW 1: REALISTIC 3D SPLITTING ORB-NODE NETWORK
+       VIEW 1: REALISTIC 3D 3-LEVEL SPLITTING ORB NETWORK + UNIFORM RELATIONS
        ========================================================================= -->
   <section id="view-orb" class="tp-view active">
     <div class="orb-stage">
       <canvas id="orbCanvas"></canvas>
       <div id="orbLabelsLayer"></div>
 
-      <!-- Top-Left Breadcrumb & Collapse Button -->
       <div class="orb-hud-top">
         <div class="orb-breadcrumb-bar">
-          <span class="orb-crumb" id="orbBreadcrumb">All 9 Ecosystem Orbs · Click any Orb to split into sub-segments</span>
-          <button id="btnCollapseSplit" class="btn-collapse-split" onclick="collapseOrbSplit()">↺ Collapse Split (All Orbs)</button>
+          <img src="/assets/official/ionity-favicon.svg" alt="" style="width:20px;height:20px;border-radius:5px;" />
+          <span class="orb-crumb" id="orbBreadcrumb">All 12 Ecosystem Orbs · Click an Orb to split into Sub-Orbs &amp; Sub-Items</span>
+          <button id="btnCollapseSplit" class="btn-collapse-split" onclick="collapseOrbSplit()">↺ Reset to All 12 Orbs</button>
         </div>
         <div class="orb-help-note">
-          Drag to orbit · Scroll to zoom · <strong>Click any primary Orb</strong> to split its smaller sub-segment Orbs around it.
+          <strong>3-Level Deep Split + Uniform Relations:</strong> Click any <strong>Primary Orb</strong> to split Sub-Orbs &amp; highlight cross-related Orbs; click a <strong>Sub-Orb</strong> to split even deeper into <strong>Sub-Item Leaf Orbs</strong>.
         </div>
       </div>
 
-      <!-- Bottom-Left Plain-Language Category Strip -->
       <div id="orbQuickStrip" class="orb-quick-strip"></div>
 
-      <!-- Right Inspector Panel -->
       <aside class="orb-inspector" aria-live="polite">
         <div class="insp-head">
-          <div class="insp-kicker" id="inspKicker">/00_identity_and_services</div>
-          <h2 class="insp-title" id="inspTitle">Johan W. van Antwerp &amp; Ionity Global</h2>
-          <p class="insp-desc" id="inspDesc">Click any 3D Orb to watch it split into smaller sub-segment nodes and inspect verified links here.</p>
-          <div id="inspActionRow" style="margin-top:10px;display:none;"></div>
+          <div class="insp-kicker" id="inspKicker">/00_identity_and_credentials</div>
+          <h2 class="insp-title" id="inspTitle">Johan W. van Antwerp &amp; Corporate Lineage</h2>
+          <p class="insp-desc" id="inspDesc"></p>
+          <div id="inspRelationsRow" class="insp-rel-pills"></div>
+          <div id="inspActionRow" style="margin-top:9px;display:none;"></div>
         </div>
         <div class="insp-body" id="inspBody"></div>
       </aside>
@@ -550,14 +573,96 @@
   </section>
 
   <!-- =========================================================================
-       VIEW 2: WEBSITES & CLOUD APPS (37)
+       VIEW 2: INTERACTIVE FOLDER STRUCTURE (!FOLDERPATHVISUAL) & UNIFORM RELATIONS
+       ========================================================================= -->
+  <section id="view-tree" class="tp-view">
+    <div class="tp-container">
+      <div class="tp-section-hero">
+        <div>
+          <span class="tp-kicker">!FOLDERPATHVISUAL · UNIFORM ECOSYSTEM HIERARCHY</span>
+          <h1>Interactive Folder Structure &amp; Uniform Relations Matrix</h1>
+          <p>Browse the complete 12-folder hierarchical taxonomy (`Root → Category Folder → Sub-Folder → Sub-Item`) alongside the uniform relational mapping connecting Corporate Entities, 6 Engineering Pillars, Live Domains, GitHub Repositories, Governing Licenses, and Markets Entered.</p>
+        </div>
+        <img class="tp-hero-crest" src="https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/aedi-antwerp-designs-ionity-global.png" onerror="this.src='/assets/official/ionity-favicon.svg'" alt="AEDi Antwerp Designs Ionity Global" />
+      </div>
+
+      <div class="tp-filter-bar">
+        <button class="tp-btn-secondary" onclick="toggleAllFolders(true)">➕ Expand All Folders</button>
+        <button class="tp-btn-secondary" onclick="toggleAllFolders(false)">➖ Collapse Sub-Folders</button>
+        <button class="tp-btn-primary" onclick="copyFolderAscii()">📋 Copy !FOLDERPATHVISUAL ASCII Tree</button>
+        <a class="tp-btn-secondary" href="/api/tree" target="_blank" rel="noopener">Open /api/tree JSON ↗</a>
+        <a class="tp-btn-secondary" href="/api/relations" target="_blank" rel="noopener">Open /api/relations JSON ↗</a>
+      </div>
+
+      <div class="folder-explorer-grid">
+        <div class="tree-box" id="interactiveFolderTree"></div>
+        <div class="ascii-box">
+          <div style="font-weight:700;font-size:13px;margin-bottom:8px;color:var(--ionity-purple);">!FOLDERPATHVISUAL — Canonical Directory Map</div>
+          <pre class="ascii-pre" id="asciiFolderPre"></pre>
+        </div>
+      </div>
+
+      <h3 class="tp-group-heading">Uniform Ecosystem Relations Matrix (Entity ➔ Pillar ➔ System ➔ Domain ➔ Repo ➔ License ➔ Market)</h3>
+      <div class="rel-table-wrap">
+        <table class="rel-table">
+          <thead>
+            <tr>
+              <th>Flagship System</th>
+              <th>Parent Entity</th>
+              <th>Engineering Pillar</th>
+              <th>Live Portal</th>
+              <th>GitHub Repository</th>
+              <th>Governing License</th>
+              <th>Market Entered</th>
+            </tr>
+          </thead>
+          <tbody id="uniformRelationsBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       VIEW 3: MARKETS ENTERED (13 SECTORS + SUB-MARKETS) & 6 GLOBAL CORRIDORS
+       ========================================================================= -->
+  <section id="view-markets" class="tp-view">
+    <div class="tp-container">
+      <div class="tp-section-hero">
+        <div>
+          <span class="tp-kicker">13 INDUSTRY VERTICALS · 6 GLOBAL CORRIDORS · SaaS / BaaS / PaaS / HaaS / DaaS</span>
+          <h1>Markets We Enter, Sub-Markets &amp; International Footprint</h1>
+          <p>Sixteen years of cross-sector delivery spanning underground mining, ~5µm medical/aerospace EDM tooling, national digital health, defence/cyber security, camera-free smart spaces, LegalTech/SARS tax, solar/water utilities, industrial automation, logistics, fintech colocation, education, agriculture, and gaming.</p>
+        </div>
+        <img class="tp-hero-crest" src="/assets/official/ionity-favicon.svg" alt="Ionity Global" />
+      </div>
+
+      <div class="seg-card" style="margin-bottom:18px;">
+        <div class="seg-card-title" style="margin-bottom:6px;">7 Core Organizational Delivery Pillars &amp; 5 Commercial Models</div>
+        <div style="font-size:13px;color:var(--ionity-text-muted);line-height:1.6;">
+          <strong>7 Organizational Pillars:</strong> <code>01 HARDWARE</code> · <code>02 SOFTWARE</code> · <code>03 MONITOR</code> · <code>04 STARTUP</code> · <code>05 INSTALLATIONS</code> · <code>06 UPDATE REGULATIONS &amp; SYSTEMS</code> · <code>07 UPKEEP CONSISTENCY</code><br/>
+          <strong>5 Commercial Delivery Models:</strong> <code>SaaS</code> (Software-as-a-Service) · <code>BaaS</code> (Backend-as-a-Service) · <code>PaaS</code> (Platform-as-a-Service) · <code>HaaS</code> (Hardware-as-a-Service — Ionity-owned &amp; maintained field appliances) · <code>DaaS</code> (Data/Telemetry-as-a-Service)
+        </div>
+      </div>
+
+      <h3 class="tp-group-heading">13 Industry Sectors &amp; Sub-Markets Entered</h3>
+      <div id="marketsGrid" class="tp-grid"></div>
+
+      <h3 class="tp-group-heading">6 International Delivery &amp; Engineering Corridors</h3>
+      <div id="corridorsGrid" class="tp-grid"></div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       VIEW 4: WEBSITES & CLOUD APPS (37)
        ========================================================================= -->
   <section id="view-sites" class="tp-view">
     <div class="tp-container">
       <div class="tp-section-hero">
-        <span class="tp-kicker">OFFICIAL DOMAINS &amp; CLOUD PLATFORMS</span>
-        <h1>Websites, Cloud SaaS Portals &amp; Heritage Domains (37)</h1>
-        <p>Every verified corporate website, cloud software portal, AI onboarding hub, browser game portal, and foundational Antwerp Designs heritage domain operated by Johan Wilhelm van Antwerp and Ionity Global (Pty) Ltd.</p>
+        <div>
+          <span class="tp-kicker">OFFICIAL DOMAINS &amp; CLOUD PLATFORMS</span>
+          <h1>Websites, Cloud SaaS Portals &amp; Heritage Domains (37)</h1>
+          <p>Every verified corporate website, cloud software portal, AI onboarding hub, browser game portal, and foundational Antwerp Designs heritage domain.</p>
+        </div>
       </div>
       <div id="sitesFilterBar" class="tp-filter-bar"></div>
       <div id="sitesContainer"></div>
@@ -565,14 +670,16 @@
   </section>
 
   <!-- =========================================================================
-       VIEW 3: SOCIAL MEDIA, CREATOR & DEVELOPER PROFILES (34)
+       VIEW 5: SOCIAL MEDIA, CREATOR & DEVELOPER PROFILES (34)
        ========================================================================= -->
   <section id="view-socials" class="tp-view">
     <div class="tp-container">
       <div class="tp-section-hero">
-        <span class="tp-kicker">VERIFIED PUBLIC IDENTITY LINKS</span>
-        <h1>Social Media, Video, Research &amp; Developer Profiles (34)</h1>
-        <p>Direct verified links across LinkedIn, GitHub (5 namespaces), ORCID, Gravatar, X, Threads, Bluesky, TikTok, Facebook, YouTube, Twitch, Vimeo, CurseForge, Stack Overflow, Credly, PeoplePerHour, Patreon, and Buy Me a Coffee.</p>
+        <div>
+          <span class="tp-kicker">VERIFIED PUBLIC IDENTITY LINKS</span>
+          <h1>Social Media, Video, Research &amp; Developer Profiles (34)</h1>
+          <p>Direct verified links across LinkedIn, GitHub (5 namespaces), ORCID, Gravatar, X, Threads, Bluesky, TikTok, Facebook, YouTube, Twitch, Vimeo, CurseForge, Stack Overflow, Credly, PeoplePerHour, Patreon, and Buy Me a Coffee.</p>
+        </div>
       </div>
       <div id="socialsFilterBar" class="tp-filter-bar"></div>
       <div id="socialsContainer"></div>
@@ -580,49 +687,50 @@
   </section>
 
   <!-- =========================================================================
-       VIEW 4: TEMPLATES, BRAND KIT & STANDARDS PDFS
+       VIEW 6: OFFICIAL LOGOS, TEMPLATES (.DOCX), STANDARDS (.PDF) & BRAND KIT
        ========================================================================= -->
   <section id="view-assets" class="tp-view">
     <div class="tp-container">
       <div class="tp-section-hero">
-        <span class="tp-kicker">DOWNLOADABLE TEMPLATES &amp; BRAND SYSTEM</span>
-        <h1>Official Word Templates (.DOCX), Standards (.PDF) &amp; SVG Brand Kit</h1>
-        <p>Direct zero-auth downloads for Ionity Global 2026 document templates, software/cloud architecture standards, Policy 986 AED / License AED 900 notices, official SVG vector logos, and custom gateway assets.</p>
+        <div>
+          <span class="tp-kicker">OFFICIAL LOGOS · WORD TEMPLATES · STANDARDS PDFS · DESIGN TOKENS</span>
+          <h1>Official Ionity Global, AEDi &amp; Antwerp Designs Logos &amp; Templates</h1>
+          <p>Authentic official vector (`.SVG`) and raster (`.PNG` / `.WEBP`) brand marks from `ionity-assets`, plus downloadable 2026 `.DOCX` working/meeting templates, `.PDF` cloud architecture standards, and CSS/JSON design tokens.</p>
+        </div>
+        <img class="tp-hero-crest" src="https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-global-pty-ltd-transparent-1000.png" onerror="this.src='/assets/official/ionity-favicon.svg'" alt="Ionity Global Official Crest" />
       </div>
       <div id="assetsContainer"></div>
     </div>
   </section>
 
   <!-- =========================================================================
-       VIEW 5: ALL 415 GITHUB REPOSITORIES (242 PUBLIC + 173 PRIVATE NON-CLICKABLE)
+       VIEW 7: ALL 415 GITHUB REPOSITORIES + 11 GISTS (PRIVATE NON-CLICKABLE)
        ========================================================================= -->
   <section id="view-repos" class="tp-view">
     <div class="tp-container">
       <div class="tp-section-hero">
-        <span class="tp-kicker">5 GITHUB ORGANIZATIONS · COMPLETE REPOSITORY ATLAS</span>
-        <h1>GitHub Repositories (415 Total) &amp; Public Gists (7)</h1>
-        <p>Complete engineering catalog across <strong>AntwerpDesignsIonity</strong>, <strong>Ionity-Global-Pty-Ltd</strong>, <strong>Antwerp-Ecosystem-Designs-Ionity</strong>, <strong>Ionity-Global</strong>, and <strong>Shout-It-Now-South-Africa</strong>. Public repositories open directly on GitHub; private repositories are listed for ecosystem completeness with links disabled.</p>
+        <div>
+          <span class="tp-kicker">5 GITHUB ORGANIZATIONS · 25 LANGUAGES · UNIFORM PILLAR &amp; LICENSE TAGS</span>
+          <h1>GitHub Repositories (415 Total) &amp; GitHub Gists (11)</h1>
+          <p>Complete multi-organization code estate mapped uniformly by Engineering Pillar and Governing License. Public repositories (`242`) and Public Gists (`7`) are directly clickable; Private repositories (`173`) and Secret Gists (`4`) are non-clickable reference cards.</p>
+        </div>
       </div>
 
       <div class="tp-notice-banner">
         <img src="/assets/icon-private-lock.svg" alt="Lock" style="width:20px;height:20px;flex-shrink:0;" />
         <div>
-          <strong>Private Repository Link Policy:</strong> All <strong>242 Public Repositories</strong> are directly clickable links. The <strong>173 Private Repositories</strong> are intentionally rendered as <strong>non-clickable reference cards (no URL)</strong> because source access is restricted under <strong>Policy 986 AED &amp; License AED 900</strong>.
+          <strong>Strict Private Repository Rule:</strong> All <strong>242 Public Repositories</strong> open on GitHub. All <strong>173 Private Repositories</strong> (and <strong>4 Secret Gists</strong>) have <code>url: null</code> and render as non-clickable reference cards under <strong>Policy 986 AED &amp; License AED 900 / AED 990 HARDLOCKED</strong>.
         </div>
       </div>
 
       <div class="tp-filter-bar">
-        <button class="tp-chip active" data-vis="all" onclick="setRepoVis('all')">All Repositories (415)</button>
+        <button class="tp-chip active" data-vis="all" onclick="setRepoVis('all')">All Repos (415)</button>
         <button class="tp-chip" data-vis="public" onclick="setRepoVis('public')">🔓 Public Clickable (242)</button>
         <button class="tp-chip" data-vis="private" onclick="setRepoVis('private')">🔒 Private Non-Clickable (173)</button>
-        <button class="tp-chip" data-vis="gists" onclick="setRepoVis('gists')">📜 Public Gists (7)</button>
-        <select id="repoOrgSelect" class="tp-select" onchange="renderReposDirectory()">
-          <option value="">All 5 GitHub Namespaces</option>
-        </select>
-        <select id="repoLangSelect" class="tp-select" onchange="renderReposDirectory()">
-          <option value="">All Languages</option>
-        </select>
-        <input id="repoFilterInput" class="tp-inline-input" type="search" placeholder="Filter 415 repos by name or topic..." oninput="renderReposDirectory()" />
+        <button class="tp-chip" data-vis="gists" onclick="setRepoVis('gists')">📜 All Gists (11: 7 Pub + 4 Sec)</button>
+        <select id="repoOrgSelect" class="tp-select" onchange="renderReposDirectory()"></select>
+        <select id="repoLangSelect" class="tp-select" onchange="renderReposDirectory()"></select>
+        <input id="repoFilterInput" class="tp-inline-input" type="search" placeholder="Filter by repo, pillar, license..." oninput="renderReposDirectory()" />
       </div>
 
       <div id="reposStatsLine" style="font-family:'Roboto Mono',monospace;font-size:12px;color:var(--ionity-text-muted);margin-bottom:14px;"></div>
@@ -631,130 +739,132 @@
   </section>
 
   <!-- =========================================================================
-       VIEW 6: PUBLIC AI RAG API & LIVE SEARCH PLAYGROUND
+       VIEW 8: ALL 12 LICENSES, POLICY 986 AED, RULES 991 & DISAMBIGUATIONS
        ========================================================================= -->
-  <section id="view-rag" class="tp-view">
+  <section id="view-legal" class="tp-view">
     <div class="tp-container">
       <div class="tp-section-hero">
-        <span class="tp-kicker">ZERO-AUTH ONLINE AI &amp; LLM GATEWAY (CORS *)</span>
-        <h1>Public AI RAG Search &amp; Machine-Readable Endpoints</h1>
-        <p>Any online AI assistant (ChatGPT, Claude, Gemini, Perplexity, Grok, DeepSeek) or script can fetch verified public information, templates, websites, social profiles, and repository metadata directly via standard HTTPS—no MCP server required.</p>
-      </div>
-
-      <div style="background:var(--ionity-surface-1);border:1px solid var(--ionity-border);border-radius:14px;padding:18px 20px;margin-bottom:22px;">
-        <div style="font-weight:700;margin-bottom:10px;">Live Public RAG Search Tester (<code>GET /api/rag?q=...</code>)</div>
-        <div style="display:flex;gap:8px;flex-wrap:wrap;">
-          <input id="ragQueryBox" class="tp-inline-input" style="flex:1;min-width:240px;" value="templates logos social fanzi" onkeydown="if(event.key==='Enter') executeRagPlayground()" />
-          <button class="tp-btn-primary" onclick="executeRagPlayground()">Run RAG Query</button>
-          <a class="tp-btn-secondary" href="/llms.txt" target="_blank" rel="noopener">Open /llms.txt ↗</a>
-          <a class="tp-btn-secondary" href="/llms-full.txt" target="_blank" rel="noopener">Open /llms-full.txt ↗</a>
+        <div>
+          <span class="tp-kicker">COMPLETE 12-INSTRUMENT LICENSING, IP PROVENANCE &amp; COMPLIANCE SUITE</span>
+          <h1>All Official Licenses, Policy 986 AED (v7.3.1), EULA &amp; Treaties</h1>
+          <p>Every governing license across Antwerp Designs, AEDI, and Ionity Global (Pty) Ltd: Policy 986 AED, License AED 900 / AED 990 HARDLOCKED, Multi-Section Master License (Sections 0–9), HaaS EULA, AEDstamp/ORCHID, MIT, Apache-2.0, GPL-3.0, CC 4.0, RTP-NFT, RULES 991, ECTA s43 &amp; POPIA.</p>
         </div>
-        <div id="ragResultsBox" class="tp-grid" style="margin-top:16px;"></div>
+        <img class="tp-hero-crest" src="/assets/official/author-johan.svg" alt="Author Stamp" />
       </div>
 
-      <h3 class="tp-group-heading">Machine-Readable Discovery &amp; JSON Endpoints</h3>
-      <div class="tp-grid">
-        <a class="tp-card" href="/llms.txt" target="_blank" rel="noopener">
-          <div><div class="tp-card-top"><span class="tp-card-title">/llms.txt</span><span class="tp-badge">Markdown</span></div>
-          <p class="tp-card-desc">Concise structured index of identity, all 37 websites, all 34 social profiles, templates, and APIs.</p></div>
-          <div class="tp-card-foot"><span>https://index.ionity.co.za/llms.txt</span><span>↗</span></div>
-        </a>
-        <a class="tp-card" href="/llms-full.txt" target="_blank" rel="noopener">
-          <div><div class="tp-card-top"><span class="tp-card-title">/llms-full.txt</span><span class="tp-badge">Full RAG</span></div>
-          <p class="tp-card-desc">Complete single-shot Markdown corpus including all ecosystem sections and all 415 GitHub repositories.</p></div>
-          <div class="tp-card-foot"><span>https://index.ionity.co.za/llms-full.txt</span><span>↗</span></div>
-        </a>
-        <a class="tp-card" href="/api/sites" target="_blank" rel="noopener">
-          <div><div class="tp-card-top"><span class="tp-card-title">/api/sites</span><span class="tp-badge">JSON · 37</span></div>
-          <p class="tp-card-desc">Structured JSON feed of all 37 official websites, cloud apps, game portals, and heritage domains.</p></div>
-          <div class="tp-card-foot"><span>https://index.ionity.co.za/api/sites</span><span>↗</span></div>
-        </a>
-        <a class="tp-card" href="/api/socials" target="_blank" rel="noopener">
-          <div><div class="tp-card-top"><span class="tp-card-title">/api/socials</span><span class="tp-badge">JSON · 34</span></div>
-          <p class="tp-card-desc">Structured JSON feed of all 34 verified social, streaming, academic, and developer profiles.</p></div>
-          <div class="tp-card-foot"><span>https://index.ionity.co.za/api/socials</span><span>↗</span></div>
-        </a>
-        <a class="tp-card" href="/api/repos" target="_blank" rel="noopener">
-          <div><div class="tp-card-top"><span class="tp-card-title">/api/repos</span><span class="tp-badge">JSON · 415</span></div>
-          <p class="tp-card-desc">All 415 repositories (`?visibility=all|public|private&amp;org=...`). Private repos return `url: null, clickable: false`.</p></div>
-          <div class="tp-card-foot"><span>https://index.ionity.co.za/api/repos</span><span>↗</span></div>
-        </a>
-        <a class="tp-card" href="/api/telemetry/pulse" target="_blank" rel="noopener">
-          <div><div class="tp-card-top"><span class="tp-card-title">/api/telemetry/pulse</span><span class="tp-badge">D1 Ledger</span></div>
-          <p class="tp-card-desc">Live anonymized Cloudflare D1 edge pull counter, AI bot breakdown, and webhook status.</p></div>
-          <div class="tp-card-foot"><span>https://index.ionity.co.za/api/telemetry/pulse</span><span>↗</span></div>
-        </a>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px;">
+        <a class="tp-btn-primary" href="/policy-986" target="_blank">Standalone /policy-986 ↗</a>
+        <a class="tp-btn-secondary" href="/terms" target="_blank">Standalone /terms (ECTA s43) ↗</a>
+        <a class="tp-btn-secondary" href="/cookies" target="_blank">Standalone /cookies (POPIA) ↗</a>
+        <a class="tp-btn-secondary" href="/api/licenses" target="_blank">/api/licenses JSON ↗</a>
+        <button class="tp-btn-secondary" onclick="openConsentModal()">🍪 Open Cookie &amp; Tracker Settings</button>
+      </div>
+
+      <div id="licensesGrid" class="tp-grid"></div>
+
+      <h3 class="tp-group-heading">Mandatory Ionity 2026 NOTES &amp; Anti-Obfuscation Disambiguations (RULES 991)</h3>
+      <div class="seg-card">
+        <ul class="seg-bullets">
+          <li><strong>Entity &amp; Brand Disambiguation:</strong> Ionity Global (Pty) Ltd (<code>ionity.co.za</code> · <code>ionity.today</code> · <code>ionity.world</code>, Reg. <code>2026/276325/07</code>) and Antwerp Designs (Reg. <code>2018/649581/07</code>) are 100% independent of and unaffiliated with European EV-charging network IONITY GmbH (<code>ionity.com</code>).</li>
+          <li><strong>ORCID vs. Internal ORCHID:</strong> Academic researcher ID <code>ORCID 0009-0005-7181-0347</code> is distinct from Ionity's internal <code>ORCHID</code> (*Orchid of Antwerp*) AEDstamp enterprise license registry.</li>
+          <li><strong>AEDi Framework vs. AEDi.africa:</strong> In-house <code>AEDI / ÆĐï</code> (*Antwerp Ecosystems Designs Ionity*) is distinct from external grant partner <code>AEDi.africa</code>.</li>
+          <li><strong>AI-M Dual Hardware Tracks:</strong> <code>AI-M Track A</code> = Raspberry Pi 5 + Hailo-8/10H NPU vision cluster; <code>Ai-M Track B</code> (<code>AED103AIMPK26</code>) = 9-channel SCT-013 CT smart energy-metering PCB.</li>
+          <li><strong>Privacy &amp; Credential Hygiene:</strong> All passwords, API keys, raw national ID numbers, street numbers, private chat transcripts, and NDA client financials are strictly excluded under Policy 986 AED.</li>
+        </ul>
       </div>
     </div>
   </section>
 
   <!-- =========================================================================
-       VIEW 7: POLICY 986 AED, TERMS & CONDITIONS, AND COOKIE TRACKER
+       VIEW 9: PUBLIC AI RAG API & SEARCH PLAYGROUND
        ========================================================================= -->
-  <section id="view-legal" class="tp-view">
+  <section id="view-rag" class="tp-view">
     <div class="tp-container">
       <div class="tp-section-hero">
-        <span class="tp-kicker">AEDPOL986M0149 · GOVERNANCE, ECTA s43 &amp; POPIA</span>
-        <h1>Policy 986 AED (v7.3.1), Terms &amp; Conditions, and Cookie Tracker</h1>
-        <p>Authoritative intellectual-property provenance, licensing governance, South African ECTA Section 43 disclosures, and transparent first-party Cloudflare D1 cookie/access tracking.</p>
+        <div>
+          <span class="tp-kicker">ZERO-AUTH ONLINE AI &amp; LLM GATEWAY (CORS *)</span>
+          <h1>Public AI RAG Search &amp; Machine-Readable Endpoints</h1>
+          <p>Pull verified identity, markets, all 12 licenses, folder structure, official logos, templates, 37 websites, 34 social profiles, and 415 repository records directly into any LLM or script over standard HTTPS.</p>
+        </div>
       </div>
+
+      <div style="background:var(--ionity-surface-1);border:1px solid var(--ionity-border);border-radius:14px;padding:18px 20px;margin-bottom:22px;">
+        <div style="font-weight:700;margin-bottom:10px;">Live Public RAG Search Tester (<code>GET /api/rag?q=...</code> across 558 entries)</div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <input id="ragQueryBox" class="tp-inline-input" style="flex:1;min-width:240px;" value="official logos licenses markets mining" onkeydown="if(event.key==='Enter') executeRagPlayground()" />
+          <button class="tp-btn-primary" onclick="executeRagPlayground()">Run RAG Query</button>
+          <a class="tp-btn-secondary" href="/llms.txt" target="_blank" rel="noopener">/llms.txt ↗</a>
+          <a class="tp-btn-secondary" href="/llms-full.txt" target="_blank" rel="noopener">/llms-full.txt ↗</a>
+        </div>
+        <div id="ragResultsBox" class="tp-grid" style="margin-top:16px;"></div>
+      </div>
+
+      <h3 class="tp-group-heading">Complete JSON &amp; Markdown API Endpoints</h3>
       <div class="tp-grid">
-        <div class="tp-card">
-          <div>
-            <div class="tp-card-top"><span class="tp-card-title">Policy 986 AED &amp; License AED 900</span><span class="tp-badge">v7.3.1</span></div>
-            <p class="tp-card-desc">Establishes cryptographic authorship (`AEDstamp: AED986_DLICD_1-A` · ORCID `0009-0005-7181-0347`) across all Ionity Global &amp; Antwerp Designs assets. Public RAG citation is welcomed with attribution; private repositories (`173`) and proprietary commercial systems remain restricted under License AED 900.</p>
-          </div>
-          <div class="tp-card-foot"><a href="/policy-986" target="_blank" style="color:var(--ionity-purple);text-decoration:none;">Open Standalone /policy-986 ↗</a></div>
-        </div>
-        <div class="tp-card">
-          <div>
-            <div class="tp-card-top"><span class="tp-card-title">Terms &amp; Conditions of Use</span><span class="tp-badge">ECTA s43</span></div>
-            <p class="tp-card-desc">Operated by Ionity Global (Pty) Ltd (Reg. `2026/276325/07`) &amp; Antwerp Designs (Reg. `2018/649581/07`), Gauteng, South Africa (`ai@ionity.today` · `+27 64 699 9877`). Wholly independent of European EV network IONITY GmbH (`ionity.com`).</p>
-          </div>
-          <div class="tp-card-foot"><a href="/terms" target="_blank" style="color:var(--ionity-purple);text-decoration:none;">Open Standalone /terms ↗</a></div>
-        </div>
-        <div class="tp-card">
-          <div>
-            <div class="tp-card-top"><span class="tp-card-title">POPIA Cookie &amp; Edge Access Tracker</span><span class="tp-badge">First-Party D1</span></div>
-            <p class="tp-card-desc">Zero third-party ad cookies. Stores `ionity_idx_consent` (preference), `tp-theme` (Light/Dark), and—when accepted—`ionity_idx_cid` for anonymized node/click telemetry in Cloudflare D1 (`ionity-rag-index-db`).</p>
-          </div>
-          <div class="tp-card-foot">
-            <button class="tp-btn-secondary" style="padding:6px 10px;font-size:11.5px;" onclick="openConsentModal()">Manage Cookie Preferences</button>
-            <a href="/cookies" target="_blank" style="color:var(--ionity-purple);text-decoration:none;">/cookies ↗</a>
-          </div>
-        </div>
+        <a class="tp-card" href="/llms.txt" target="_blank"><div><div class="tp-card-top"><span class="tp-card-title">/llms.txt</span><span class="tp-badge">Markdown</span></div><p class="tp-card-desc">Concise index with !FOLDERPATHVISUAL tree, 13 markets, 12 licenses, and official logos.</p></div><div class="tp-card-foot"><span>/llms.txt</span><span>↗</span></div></a>
+        <a class="tp-card" href="/llms-full.txt" target="_blank"><div><div class="tp-card-top"><span class="tp-card-title">/llms-full.txt</span><span class="tp-badge">Full RAG</span></div><p class="tp-card-desc">Complete single-shot Markdown corpus including all 37 sites, 34 socials, uniform relations, and 415 repos.</p></div><div class="tp-card-foot"><span>/llms-full.txt</span><span>↗</span></div></a>
+        <a class="tp-card" href="/api/tree" target="_blank"><div><div class="tp-card-top"><span class="tp-card-title">/api/tree</span><span class="tp-badge">Folder JSON</span></div><p class="tp-card-desc">Full 12-folder hierarchical directory tree + !FOLDERPATHVISUAL ASCII map.</p></div><div class="tp-card-foot"><span>/api/tree</span><span>↗</span></div></a>
+        <a class="tp-card" href="/api/markets" target="_blank"><div><div class="tp-card-top"><span class="tp-card-title">/api/markets</span><span class="tp-badge">13 + 6 JSON</span></div><p class="tp-card-desc">All 13 industry sectors, sub-markets, flagship systems, and 6 global corridors.</p></div><div class="tp-card-foot"><span>/api/markets</span><span>↗</span></div></a>
+        <a class="tp-card" href="/api/licenses" target="_blank"><div><div class="tp-card-top"><span class="tp-card-title">/api/licenses</span><span class="tp-badge">12 Licenses</span></div><p class="tp-card-desc">Policy 986 AED, License AED 900/990, Sections 0–9, EULA, MIT, Apache-2.0, GPL-3.0, CC 4.0 &amp; RTP-NFT.</p></div><div class="tp-card-foot"><span>/api/licenses</span><span>↗</span></div></a>
+        <a class="tp-card" href="/api/relations" target="_blank"><div><div class="tp-card-top"><span class="tp-card-title">/api/relations</span><span class="tp-badge">Uniform Map</span></div><p class="tp-card-desc">Uniform cross-reference matrix linking Entity, Pillar, Domain, Repo, License, and Market.</p></div><div class="tp-card-foot"><span>/api/relations</span><span>↗</span></div></a>
+        <a class="tp-card" href="/api/sites" target="_blank"><div><div class="tp-card-top"><span class="tp-card-title">/api/sites</span><span class="tp-badge">37 Sites</span></div><p class="tp-card-desc">All 37 official corporate websites, cloud SaaS apps, game hubs, and heritage domains.</p></div><div class="tp-card-foot"><span>/api/sites</span><span>↗</span></div></a>
+        <a class="tp-card" href="/api/socials" target="_blank"><div><div class="tp-card-top"><span class="tp-card-title">/api/socials</span><span class="tp-badge">34 Profiles</span></div><p class="tp-card-desc">All 34 verified social media, streaming, academic, and developer accounts.</p></div><div class="tp-card-foot"><span>/api/socials</span><span>↗</span></div></a>
+        <a class="tp-card" href="/api/repos" target="_blank"><div><div class="tp-card-top"><span class="tp-card-title">/api/repos</span><span class="tp-badge">415 Repos</span></div><p class="tp-card-desc">All 415 repositories (`242` clickable public + `173` non-clickable private) + 11 Gists.</p></div><div class="tp-card-foot"><span>/api/repos</span><span>↗</span></div></a>
       </div>
     </div>
   </section>
 
+  <!-- OFFICIAL RULES 991 & POLICY 986 FOOTER -->
+  <footer class="tp-footer">
+    <div class="tp-footer-inner">
+      <div style="display:flex;align-items:center;gap:10px;">
+        <img src="/assets/official/ionity-favicon.svg" alt="Ionity" style="width:28px;height:28px;border-radius:7px;" />
+        <div>
+          <strong>© 2018–2026 Antwerp Designs | Ionity Global (Pty) Ltd (Reg. 2026/276325/07) — All Rights Reserved — TM</strong><br/>
+          <span>POL 986 AED (v7.3.1) · License AED 900 / AED 990 · RULES 991 · ORCID <a href="https://orcid.org/0009-0005-7181-0347" target="_blank" style="color:var(--ionity-purple);">0009-0005-7181-0347</a> · Building Tomorrow, Today.</span>
+        </div>
+      </div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;">
+        <a href="https://www.ionity.co.za" target="_blank" style="color:var(--ionity-purple);">ionity.co.za</a>
+        <a href="https://www.ionity.today" target="_blank" style="color:var(--ionity-purple);">ionity.today</a>
+        <a href="https://www.ionity.world" target="_blank" style="color:var(--ionity-purple);">ionity.world</a>
+        <a href="/policy-986" style="color:var(--ionity-purple);">Policy 986 AED</a>
+        <a href="/terms" style="color:var(--ionity-purple);">Terms</a>
+        <a href="/cookies" style="color:var(--ionity-purple);">Cookies</a>
+      </div>
+    </div>
+  </footer>
+
   <!-- PERSISTENT COOKIE / POLICY PILL -->
   <button class="cookie-floating-pill" onclick="openConsentModal()">
-    🍪 Policy 986 · Terms &amp; Cookies
+    🍪 Policy 986 · Licenses &amp; Cookies
   </button>
 
-  <!-- ON-LANDING POLICY 986 AED + TERMS + COOKIE TRACKER MODAL -->
+  <!-- ON-LANDING POLICY 986 AED + ALL LICENSES + TERMS + COOKIE TRACKER MODAL -->
   <div id="consentBackdrop" class="consent-backdrop" role="dialog" aria-modal="true" aria-labelledby="consentTitle">
     <div class="consent-modal">
-      <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px;">
-        <img src="/assets/ionity-orb-mark.svg" alt="Ionity" style="width:32px;height:32px;" />
-        <span class="tp-kicker">POLICY 986 AED · TERMS &amp; COOKIE TRACKER</span>
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:10px;flex-wrap:wrap;">
+        <img src="/assets/official/ionity-favicon.svg" alt="Official Ionity Mark" style="width:38px;height:38px;border-radius:9px;" />
+        <img class="logo-for-light" src="https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-logo-dark.png" onerror="this.style.display='none'" alt="Ionity" style="height:26px;width:auto;" />
+        <img class="logo-for-dark" src="https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-logo-white.png" onerror="this.style.display='none'" alt="Ionity" style="height:26px;width:auto;" />
+        <span class="tp-kicker">POLICY 986 AED v7.3.1 · LICENSE AED 900 · ECTA s43 &amp; POPIA</span>
       </div>
-      <h2 id="consentTitle" style="margin:4px 0 8px;font-size:20px;font-weight:800;">Welcome to the Ionity Public RAG &amp; Ecosystem Index</h2>
-      <p style="margin:0;font-size:13.5px;color:var(--ionity-text-muted);line-height:1.55;">
-        This gateway provides verified public links, downloadable templates, and AI RAG endpoints for <strong>Johan Wilhelm van Antwerp</strong> &amp; <strong>Ionity Global (Pty) Ltd</strong> under <a href="/policy-986" target="_blank" style="color:var(--ionity-purple);">Policy 986 AED (v7.3.1)</a> and our <a href="/terms" target="_blank" style="color:var(--ionity-purple);">Terms &amp; Conditions</a>. Private GitHub repositories are listed for reference only and are non-clickable.
+      <h2 id="consentTitle" style="margin:4px 0 8px;font-size:20px;font-weight:800;">Official Ionity Global Public RAG &amp; Ecosystem Gateway</h2>
+      <p style="margin:0;font-size:13px;color:var(--ionity-text-muted);line-height:1.55;">
+        Governed by <a href="/policy-986" target="_blank" style="color:var(--ionity-purple);">Policy 986 AED (v7.3.1)</a>, <a href="#legal" onclick="saveConsent('all_v1');switchTab('legal');return false;" style="color:var(--ionity-purple);">License AED 900 / AED 990 &amp; All 12 Ecosystem Licenses</a>, and our <a href="/terms" target="_blank" style="color:var(--ionity-purple);">Terms &amp; Conditions</a>. All 173 private repositories are listed as non-clickable reference entries only.
       </p>
 
       <div class="consent-grid">
         <div class="consent-box">
-          <strong>✅ Essential Governance &amp; Theme (Always Active)</strong>
-          <div style="color:var(--ionity-text-muted);margin-top:4px;">Stores your Policy 986 / Terms acknowledgment (<code>ionity_idx_consent</code>) and TaxPilot Light/Dark theme (<code>tp-theme</code>).</div>
+          <strong>✅ Essential Governance &amp; Theme (Active)</strong>
+          <div style="color:var(--ionity-text-muted);margin-top:4px;">Stores your Policy 986 / Terms acknowledgment (<code>ionity_idx_consent</code>) and Light/Dark theme (<code>tp-theme</code>).</div>
         </div>
         <div class="consent-box">
           <label style="display:flex;align-items:flex-start;gap:8px;cursor:pointer;">
             <input id="chkTelemetryCookie" type="checkbox" checked style="margin-top:3px;" />
             <span>
-              <strong>📊 First-Party Edge &amp; Click Tracker (Optional)</strong>
-              <span style="display:block;color:var(--ionity-text-muted);margin-top:3px;">Sets <code>ionity_idx_cid</code> to log anonymized 3D orb splits, RAG searches, and outbound link clicks in Cloudflare D1 (<a href="/cookies" target="_blank" style="color:var(--ionity-purple);">POPIA Cookie Policy</a>).</span>
+              <strong>📊 First-Party Edge &amp; Click Tracker</strong>
+              <span style="display:block;color:var(--ionity-text-muted);margin-top:3px;">Sets <code>ionity_idx_cid</code> to log anonymized 3D orb splits, RAG queries, and outbound clicks in Cloudflare D1 (<a href="/cookies" target="_blank" style="color:var(--ionity-purple);">POPIA Cookie Policy</a>).</span>
             </span>
           </label>
         </div>
@@ -773,7 +883,6 @@
     window.__CORPUS__ = window.__EMBEDDED_PUBLIC_CORPUS__ || null;
   </script>
 
-  <!-- THREE.JS IMPORT MAP -->
   <script type="importmap">
     {
       "imports": {
@@ -788,18 +897,17 @@
     import { OrbitControls } from "three/addons/controls/OrbitControls.js";
     import { RoomEnvironment } from "three/addons/environments/RoomEnvironment.js";
 
-    // -------------------------------------------------------------------------
-    // 1. STATE, THEME & TRACKER HELPERS
-    // -------------------------------------------------------------------------
     let CORPUS = window.__CORPUS__;
     if (!CORPUS) {
       const res = await fetch("/api/catalog");
       CORPUS = await res.json();
     }
 
+    document.getElementById("cntMarkets").textContent = CORPUS.markets_directory.length;
     document.getElementById("cntSites").textContent = CORPUS.sites_directory.length;
     document.getElementById("cntSocials").textContent = CORPUS.socials_directory.length;
     document.getElementById("cntRepos").textContent = CORPUS.all_repos.length;
+    document.getElementById("cntLicenses").textContent = CORPUS.licenses_directory.length;
 
     function getCookie(name) {
       const m = document.cookie.match(new RegExp("(^| )" + name + "=([^;]+)"));
@@ -811,7 +919,6 @@
     function deleteCookie(name) {
       document.cookie = `${name}=; Path=/; Max-Age=0; SameSite=Lax; Secure`;
     }
-
     function sendTrackerBeacon(eventType, target, meta = "") {
       try {
         const consent = getCookie("ionity_idx_consent") || localStorage.getItem("ionity_idx_consent") || "";
@@ -830,9 +937,7 @@
       } catch (e) {}
     }
 
-    window.openConsentModal = function() {
-      document.getElementById("consentBackdrop").classList.add("open");
-    };
+    window.openConsentModal = () => document.getElementById("consentBackdrop").classList.add("open");
     window.saveConsent = function(level) {
       setCookie("ionity_idx_consent", level, 365);
       try { localStorage.setItem("ionity_idx_consent", level); } catch(e){}
@@ -844,7 +949,6 @@
       }
       document.getElementById("consentBackdrop").classList.remove("open");
     };
-
     if (!(getCookie("ionity_idx_consent") || localStorage.getItem("ionity_idx_consent"))) {
       setTimeout(() => document.getElementById("consentBackdrop").classList.add("open"), 250);
     }
@@ -879,7 +983,6 @@
       window.executeRagPlayground();
     };
 
-    // Outbound click tracker
     document.addEventListener("click", (ev) => {
       const a = ev.target.closest("a[href]");
       if (a && a.href && a.href.startsWith("http")) {
@@ -887,26 +990,109 @@
       }
     });
 
-    // -------------------------------------------------------------------------
-    // 2. POPULATE DIRECTORY VIEWS (SITES, SOCIALS, ASSETS, 415 REPOS, RAG)
-    // -------------------------------------------------------------------------
     function esc(s) {
       return String(s == null ? "" : s)
         .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
     }
     function linkifyBullet(text) {
-      const safe = esc(text);
-      return safe.replace(/(https?:\/\/[^\s|<)]+)/g, '<a href="$1" target="_blank" rel="noopener">$1</a>');
+      return esc(text).replace(/(https?:\/\/[^\s|<)]+)/g, '<a href="$1" target="_blank" rel="noopener">$1</a>');
     }
 
-    // 2A. Websites & Apps (37)
+    // -------------------------------------------------------------------------
+    // POPULATE FOLDER STRUCTURE (!FOLDERPATHVISUAL) & UNIFORM RELATIONS VIEW
+    // -------------------------------------------------------------------------
+    document.getElementById("asciiFolderPre").textContent = CORPUS.folder_path_visual || "";
+    window.copyFolderAscii = function() {
+      navigator.clipboard.writeText(CORPUS.folder_path_visual || "");
+    };
+    window.toggleAllFolders = function(openState) {
+      document.querySelectorAll("#interactiveFolderTree details").forEach(d => { d.open = openState; });
+    };
+
+    function renderFolderTree() {
+      const root = CORPUS.folder_tree;
+      const html = `<details class="ft-node ft-root" open>
+        <summary>🗂️ <strong>${esc(root.name)}</strong> <span class="ft-meta">${esc(root.meta)}</span></summary>
+        ${(root.children || []).map(cat => `
+          <details class="ft-node" open>
+            <summary>📁 <span>${esc(cat.name)}</span> <span class="ft-meta">— ${esc(cat.meta)}</span></summary>
+            ${(cat.children || []).map(sub => `
+              <details class="ft-node">
+                <summary>📂 <span>${esc(sub.name)}</span> <span class="ft-meta">(${esc(sub.meta)})</span></summary>
+                ${(sub.children || []).map(lf => `
+                  <div class="ft-leaf">
+                    <span>📄 <strong>${esc(lf.label)}</strong> <span style="color:var(--ionity-text-muted);">— ${esc(lf.meta)}</span></span>
+                    ${lf.clickable && lf.url ? `<a href="${esc(lf.url)}" target="_blank" rel="noopener">Open ↗</a>` : `<span style="font-family:'Roboto Mono',monospace;font-size:10.5px;color:var(--ionity-text-subtle);">Node Ref</span>`}
+                  </div>
+                `).join("")}
+              </details>
+            `).join("")}
+          </details>
+        `).join("")}
+      </details>`;
+      document.getElementById("interactiveFolderTree").innerHTML = html;
+    }
+    renderFolderTree();
+
+    document.getElementById("uniformRelationsBody").innerHTML = (CORPUS.uniform_relations || []).map(r => `
+      <tr>
+        <td><strong>${esc(r.system)}</strong></td>
+        <td>${esc(r.entity)}</td>
+        <td><span class="tp-badge">${esc(r.pillar)}</span></td>
+        <td><a href="${esc(r.live_url)}" target="_blank" rel="noopener" style="color:var(--ionity-purple);font-family:'Roboto Mono',monospace;font-size:11.5px;">${esc(r.live_url)}</a></td>
+        <td>${r.repo_clickable && r.repo_url
+          ? `<a href="${esc(r.repo_url)}" target="_blank" rel="noopener" style="color:var(--ionity-teal-dark);font-family:'Roboto Mono',monospace;font-size:11.5px;">🔓 ${esc(r.repo)} ↗</a>`
+          : `<span style="color:var(--ionity-amber);font-family:'Roboto Mono',monospace;font-size:11.5px;">🔒 ${esc(r.repo)}</span>`}</td>
+        <td style="font-family:'Roboto Mono',monospace;font-size:11px;">${esc(r.license)}</td>
+        <td>${esc(r.market)}</td>
+      </tr>
+    `).join("");
+
+    // -------------------------------------------------------------------------
+    // POPULATE MARKETS (13 SECTORS + SUB-MARKETS) & 6 GLOBAL CORRIDORS
+    // -------------------------------------------------------------------------
+    document.getElementById("marketsGrid").innerHTML = (CORPUS.markets_directory || []).map(m => `
+      <div class="tp-card">
+        <div>
+          <div class="tp-card-top">
+            <span class="tp-card-title">${esc(m.sector)}</span>
+            <span class="tp-badge">${esc(m.era)}</span>
+          </div>
+          <div style="font-family:'Roboto Mono',monospace;font-size:11px;color:var(--ionity-purple);margin-bottom:7px;">Regions: ${esc(m.regions.join(" · "))}</div>
+          <div style="font-size:12px;font-weight:700;margin-bottom:4px;">Sub-Markets &amp; Capabilities:</div>
+          <ul class="seg-bullets" style="margin-bottom:9px;">${m.sub_markets.map(sm => `<li>${esc(sm)}</li>`).join("")}</ul>
+          <div style="font-size:12px;color:var(--ionity-text-muted);"><strong>Deployed Systems:</strong> ${esc(m.flagship_systems.join(" · "))}</div>
+        </div>
+        <div class="tp-card-foot">
+          <span>Models: ${esc(m.delivery_models.join(" · "))}</span>
+          <span>${esc(m.code)}</span>
+        </div>
+      </div>
+    `).join("");
+
+    document.getElementById("corridorsGrid").innerHTML = (CORPUS.geographic_corridors || []).map(c => `
+      <div class="tp-card">
+        <div>
+          <div class="tp-card-top">
+            <span class="tp-card-title">${esc(c.region)}</span>
+            <span class="tp-badge">Global Corridor</span>
+          </div>
+          <div style="font-family:'Roboto Mono',monospace;font-size:11.5px;color:var(--ionity-purple);margin-bottom:7px;">${esc(c.locations)}</div>
+          <p class="tp-card-desc">${esc(c.focus)}</p>
+        </div>
+        <div class="tp-card-foot"><span>Ionity Global Delivery Footprint</span><span>Active</span></div>
+      </div>
+    `).join("");
+
+    // -------------------------------------------------------------------------
+    // POPULATE WEBSITES (37) & SOCIALS (34)
+    // -------------------------------------------------------------------------
     let activeSiteGroup = "ALL";
     function renderSitesView() {
       const groups = ["ALL", ...new Set(CORPUS.sites_directory.map(s => s.group))];
       document.getElementById("sitesFilterBar").innerHTML = groups.map(g =>
         `<button class="tp-chip ${activeSiteGroup===g?'active':''}" onclick="window.__setSiteGrp('${esc(g)}')">${esc(g === 'ALL' ? 'All Websites & Apps (' + CORPUS.sites_directory.length + ')' : g)}</button>`
       ).join("");
-
       const targetGroups = activeSiteGroup === "ALL" ? groups.slice(1) : [activeSiteGroup];
       document.getElementById("sitesContainer").innerHTML = targetGroups.map(g => {
         const items = CORPUS.sites_directory.filter(s => s.group === g);
@@ -914,10 +1100,7 @@
           <div class="tp-grid">${items.map(s => `
             <a class="tp-card" href="${esc(s.url)}" target="_blank" rel="noopener">
               <div>
-                <div class="tp-card-top">
-                  <span class="tp-card-title">${esc(s.name)}</span>
-                  <span class="tp-badge">${esc(s.badge)}</span>
-                </div>
+                <div class="tp-card-top"><span class="tp-card-title">${esc(s.name)}</span><span class="tp-badge">${esc(s.badge)}</span></div>
                 <p class="tp-card-desc">${esc(s.desc)}</p>
               </div>
               <div class="tp-card-foot"><span>${esc(s.url)}</span><span>Open ↗</span></div>
@@ -927,14 +1110,12 @@
     window.__setSiteGrp = (g) => { activeSiteGroup = g; renderSitesView(); };
     renderSitesView();
 
-    // 2B. Social Media & Profiles (34)
     let activeSocGroup = "ALL";
     function renderSocialsView() {
       const groups = ["ALL", ...new Set(CORPUS.socials_directory.map(s => s.group))];
       document.getElementById("socialsFilterBar").innerHTML = groups.map(g =>
         `<button class="tp-chip ${activeSocGroup===g?'active':''}" onclick="window.__setSocGrp('${esc(g)}')">${esc(g === 'ALL' ? 'All Profiles (' + CORPUS.socials_directory.length + ')' : g)}</button>`
       ).join("");
-
       const targetGroups = activeSocGroup === "ALL" ? groups.slice(1) : [activeSocGroup];
       document.getElementById("socialsContainer").innerHTML = targetGroups.map(g => {
         const items = CORPUS.socials_directory.filter(s => s.group === g);
@@ -942,10 +1123,7 @@
           <div class="tp-grid">${items.map(s => `
             <a class="tp-card" href="${esc(s.url)}" target="_blank" rel="noopener">
               <div>
-                <div class="tp-card-top">
-                  <span class="tp-card-title">${esc(s.platform)}</span>
-                  <span class="tp-badge">${esc(s.handle)}</span>
-                </div>
+                <div class="tp-card-top"><span class="tp-card-title">${esc(s.platform)}</span><span class="tp-badge">${esc(s.handle)}</span></div>
                 <p class="tp-card-desc">${esc(s.desc)}</p>
               </div>
               <div class="tp-card-foot"><span>${esc(s.url)}</span><span>Profile ↗</span></div>
@@ -955,35 +1133,65 @@
     window.__setSocGrp = (g) => { activeSocGroup = g; renderSocialsView(); };
     renderSocialsView();
 
-    // 2C. Templates, Brand Kit & Custom Gateway Assets
+    // -------------------------------------------------------------------------
+    // POPULATE OFFICIAL LOGOS GALLERY + TEMPLATES & STANDARDS
+    // -------------------------------------------------------------------------
     function renderAssetsView() {
+      const logosHtml = `<h3 class="tp-group-heading">Official Ionity Global, AEDi &amp; Antwerp Designs Brand Marks (${CORPUS.official_logos.length})</h3>
+        <div class="tp-grid">${CORPUS.official_logos.map(lg => `
+          <div class="tp-card">
+            <div>
+              <div class="logo-preview-stage ${lg.bg === 'light' ? 'bg-light' : 'bg-dark'}">
+                <img src="${esc(lg.preview_url)}" onerror="this.src='/assets/official/ionity-favicon.svg'" alt="${esc(lg.name)}" />
+              </div>
+              <div class="tp-card-top">
+                <span class="tp-card-title">${esc(lg.name)}</span>
+              </div>
+              <p class="tp-card-desc"><strong>Entity:</strong> ${esc(lg.entity)}<br/><strong>License:</strong> ${esc(lg.license)}</p>
+            </div>
+            <div class="tp-card-foot">
+              <a href="${esc(lg.download_url)}" target="_blank" rel="noopener" style="color:var(--ionity-purple);text-decoration:none;font-weight:700;">Master Vector/File ↗</a>
+              <a href="${esc(lg.png_url)}" target="_blank" rel="noopener" style="color:var(--ionity-teal-dark);text-decoration:none;font-weight:700;">PNG Render ↗</a>
+            </div>
+          </div>
+        `).join("")}</div>`;
+
       const tmplNode = CORPUS.orb_nodes.find(n => n.id === "templates");
-      const customAssets = [
-        { name: "Ionity 3D Orb Network Emblem (SVG)", url: "/assets/ionity-orb-mark.svg", badge: "Custom SVG", desc: "Custom vector orb-network emblem created for index.ionity.co.za." },
-        { name: "OpenGraph Social Preview Card (SVG)", url: "/assets/og-preview-card.svg", badge: "1200×630 SVG", desc: "Official OpenGraph & social sharing card for the Ionity Public Index." },
-        { name: "Category & Private Lock Vector Icons", url: "/assets/icon-private-lock.svg", badge: "Icon Set", desc: "Custom clean line-vector icons (/assets/icon-websites.svg, icon-socials.svg, icon-templates.svg, icon-github.svg)." }
-      ];
-      let html = tmplNode.segments.map(seg => `
+      const docsHtml = tmplNode.segments.slice(1).map(seg => `
         <h3 class="tp-group-heading">${esc(seg.title)}</h3>
         <div class="seg-card" style="margin-bottom:14px;">
           <ul class="seg-bullets">${seg.bullets.map(b => `<li>${linkifyBullet(b)}</li>`).join("")}</ul>
         </div>
       `).join("");
 
-      html += `<h3 class="tp-group-heading">Custom Index Visual Assets (/assets/*)</h3>
-        <div class="tp-grid">${customAssets.map(a => `
-          <a class="tp-card" href="${esc(a.url)}" target="_blank" rel="noopener">
-            <div>
-              <div class="tp-card-top"><span class="tp-card-title">${esc(a.name)}</span><span class="tp-badge">${esc(a.badge)}</span></div>
-              <p class="tp-card-desc">${esc(a.desc)}</p>
-            </div>
-            <div class="tp-card-foot"><span>https://index.ionity.co.za${esc(a.url)}</span><span>View SVG ↗</span></div>
-          </a>`).join("")}</div>`;
-      document.getElementById("assetsContainer").innerHTML = html;
+      document.getElementById("assetsContainer").innerHTML = logosHtml + docsHtml;
     }
     renderAssetsView();
 
-    // 2D. 415 GitHub Repositories (242 Public Clickable <a> + 173 Private Non-Clickable <div>!)
+    // -------------------------------------------------------------------------
+    // POPULATE ALL 12 OFFICIAL LICENSES & POLICIES
+    // -------------------------------------------------------------------------
+    document.getElementById("licensesGrid").innerHTML = (CORPUS.licenses_directory || []).map(l => `
+      <div class="tp-card">
+        <div>
+          <div class="tp-card-top">
+            <span class="tp-card-title">${esc(l.name)}</span>
+            <span class="tp-badge">${esc(l.code)}</span>
+          </div>
+          <div style="font-family:'Roboto Mono',monospace;font-size:11px;color:var(--ionity-purple);margin-bottom:6px;">Ref: ${esc(l.ref_id)}</div>
+          <div style="font-size:12px;margin-bottom:6px;"><strong>Applies To:</strong> ${esc(l.applies_to)}</div>
+          <p class="tp-card-desc">${esc(l.summary)}</p>
+        </div>
+        <div class="tp-card-foot">
+          <a href="${esc(l.url)}" target="_blank" rel="noopener" style="color:var(--ionity-purple);text-decoration:none;font-weight:700;">Primary Document ↗</a>
+          <a href="${esc(l.pdf_url)}" target="_blank" rel="noopener" style="color:var(--ionity-teal-dark);text-decoration:none;">Reference / PDF ↗</a>
+        </div>
+      </div>
+    `).join("");
+
+    // -------------------------------------------------------------------------
+    // POPULATE 415 GITHUB REPOSITORIES + 11 GISTS (PRIVATE STRICTLY NON-CLICKABLE)
+    // -------------------------------------------------------------------------
     let repoVisFilter = "all";
     const orgsList = [...new Set(CORPUS.all_repos.map(r => r.org))];
     const langsList = [...new Set(CORPUS.all_repos.map(r => r.lang))].sort();
@@ -997,7 +1205,6 @@
       document.querySelectorAll("[data-vis]").forEach(b => b.classList.toggle("active", b.dataset.vis === vis));
       window.renderReposDirectory();
     };
-
     window.jumpToOrgRepos = function(orgName) {
       repoVisFilter = "all";
       document.querySelectorAll("[data-vis]").forEach(b => b.classList.toggle("active", b.dataset.vis === "all"));
@@ -1011,18 +1218,31 @@
       const stats = document.getElementById("reposStatsLine");
 
       if (repoVisFilter === "gists") {
-        stats.textContent = `Showing ${CORPUS.public_gists.length} Public GitHub Gists (Clickable)`;
-        grid.innerHTML = CORPUS.public_gists.map(g => `
-          <a class="tp-card" href="${esc(g.url)}" target="_blank" rel="noopener">
-            <div>
-              <div class="tp-card-top">
-                <span class="tp-card-title">${esc(g.title)}</span>
-                <span class="tp-badge">Public Gist</span>
+        const gists = CORPUS.all_gists || CORPUS.public_gists || [];
+        const pubG = gists.filter(g => g.clickable).length;
+        const secG = gists.length - pubG;
+        stats.textContent = `Showing all ${gists.length} GitHub Gists (${pubG} Public Clickable · ${secG} Secret Non-Clickable Reference)`;
+        grid.innerHTML = gists.map(g => {
+          if (!g.clickable) {
+            return `<div class="tp-card tp-card-private" aria-disabled="true">
+              <div>
+                <div class="tp-card-top">
+                  <span class="tp-card-title">${esc(g.title)}</span>
+                  <span class="tp-badge tp-badge-private"><img src="/assets/icon-private-lock.svg" alt="" /> Secret Gist</span>
+                </div>
+                <p class="tp-card-desc">Files: ${esc((g.files || []).join(", "))} · ${esc(g.license || "Policy 986 AED")}</p>
               </div>
-              <p class="tp-card-desc">Files: ${esc((g.files || []).join(", "))} · Updated ${esc(g.updated || "")}</p>
+              <div class="tp-card-foot"><span>${esc(g.updated || "")}</span><span>🔒 Link Disabled</span></div>
+            </div>`;
+          }
+          return `<a class="tp-card" href="${esc(g.url)}" target="_blank" rel="noopener">
+            <div>
+              <div class="tp-card-top"><span class="tp-card-title">${esc(g.title)}</span><span class="tp-badge">🔓 Public Gist</span></div>
+              <p class="tp-card-desc">Files: ${esc((g.files || []).join(", "))} · ${esc(g.license || "MIT / Policy 986")}</p>
             </div>
             <div class="tp-card-foot"><span>${esc(g.url)}</span><span>Open Gist ↗</span></div>
-          </a>`).join("");
+          </a>`;
+        }).join("");
         return;
       }
 
@@ -1035,7 +1255,7 @@
         if (repoVisFilter === "private" && !r.private) return false;
         if (orgVal && r.org !== orgVal) return false;
         if (langVal && r.lang !== langVal) return false;
-        if (qVal && !(r.name + " " + r.org + " " + r.desc + " " + r.lang).toLowerCase().includes(qVal)) return false;
+        if (qVal && !(r.name + " " + r.org + " " + r.desc + " " + r.lang + " " + r.pillar + " " + r.license).toLowerCase().includes(qVal)) return false;
         return true;
       });
 
@@ -1045,18 +1265,18 @@
 
       grid.innerHTML = filtered.map(r => {
         if (r.private) {
-          // STRICTLY NON-CLICKABLE <div> FOR PRIVATE REPOSITORIES (NO HREF / NO URL)
-          return `<div class="tp-card tp-card-private" aria-disabled="true" title="Private repository — link intentionally disabled under Policy 986 AED">
+          return `<div class="tp-card tp-card-private" aria-disabled="true" title="Private repository — link disabled under Policy 986 AED &amp; License AED 900">
             <div>
               <div class="tp-card-top">
                 <span class="tp-card-title">${esc(r.org)} / ${esc(r.name)}</span>
                 <span class="tp-badge tp-badge-private"><img src="/assets/icon-private-lock.svg" alt="" /> Private · No Link</span>
               </div>
+              <div style="font-family:'Roboto Mono',monospace;font-size:10.5px;color:var(--ionity-text-subtle);margin-bottom:5px;">${esc(r.pillar)} · ${esc(r.lang)}</div>
               <p class="tp-card-desc">${esc(r.desc)}</p>
             </div>
             <div class="tp-card-foot">
-              <span>${esc(r.lang)} · Updated ${esc(r.updated)}</span>
-              <span>🔒 Non-Clickable (Policy 986 AED)</span>
+              <span>${esc(r.license)}</span>
+              <span>🔒 Non-Clickable (${esc(r.updated)})</span>
             </div>
           </div>`;
         }
@@ -1066,6 +1286,7 @@
               <span class="tp-card-title">${esc(r.org)} / ${esc(r.name)}</span>
               <span class="tp-badge">🔓 Public · ${esc(r.lang)}</span>
             </div>
+            <div style="font-family:'Roboto Mono',monospace;font-size:10.5px;color:var(--ionity-purple);margin-bottom:5px;">${esc(r.pillar)} · ${esc(r.license)}</div>
             <p class="tp-card-desc">${esc(r.desc)}</p>
           </div>
           <div class="tp-card-foot">
@@ -1077,16 +1298,18 @@
     };
     window.renderReposDirectory();
 
-    // 2E. RAG Playground
+    // -------------------------------------------------------------------------
+    // RAG PLAYGROUND
+    // -------------------------------------------------------------------------
     window.executeRagPlayground = async function() {
       const q = document.getElementById("ragQueryBox").value.trim();
       const box = document.getElementById("ragResultsBox");
-      box.innerHTML = `<div style="font-size:13px;color:var(--ionity-text-muted);">Searching public RAG corpus...</div>`;
+      box.innerHTML = `<div style="font-size:13px;color:var(--ionity-text-muted);">Searching 558 RAG entries...</div>`;
       sendTrackerBeacon("rag_search", q);
       const res = await fetch(`/api/rag?q=${encodeURIComponent(q)}&limit=18`);
       const data = await res.json();
       if (!data.results || !data.results.length) {
-        box.innerHTML = `<div style="font-size:13px;color:var(--ionity-text-muted);">No matching entries found for "${esc(q)}".</div>`;
+        box.innerHTML = `<div style="font-size:13px;color:var(--ionity-text-muted);">No matching entries found.</div>`;
         return;
       }
       box.innerHTML = data.results.map(item => {
@@ -1111,9 +1334,9 @@
     };
     window.executeRagPlayground();
 
-    // -------------------------------------------------------------------------
-    // 3. REALISTIC THREE.JS 3D SPLITTING ORB-NODE ENGINE (ZERO BLOCKY SHAPES!)
-    // -------------------------------------------------------------------------
+    // =========================================================================
+    // REALISTIC 3D 3-LEVEL SPLITTING ORB ENGINE + UNIFORM CROSS-RELATIONS
+    // =========================================================================
     const canvas = document.getElementById("orbCanvas");
     const stageEl = canvas.parentElement;
     const labelsLayer = document.getElementById("orbLabelsLayer");
@@ -1127,30 +1350,28 @@
     const pmrem = new THREE.PMREMGenerator(renderer);
     scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
 
-    const camera = new THREE.PerspectiveCamera(44, 1, 0.5, 900);
-    camera.position.set(0, 42, 118);
+    const camera = new THREE.PerspectiveCamera(44, 1, 0.5, 950);
+    camera.position.set(0, 46, 128);
 
     const controls = new OrbitControls(camera, canvas);
     controls.enableDamping = true;
     controls.dampingFactor = 0.065;
-    controls.minDistance = 22;
-    controls.maxDistance = 220;
-    controls.maxPolarAngle = Math.PI * 0.62;
+    controls.minDistance = 18;
+    controls.maxDistance = 240;
+    controls.maxPolarAngle = Math.PI * 0.63;
 
-    // Smooth Studio Lighting
     const ambientLight = new THREE.AmbientLight(0xffffff, 1.05);
     scene.add(ambientLight);
-    const keyLight = new THREE.DirectionalLight(0xffffff, 1.8);
+    const keyLight = new THREE.DirectionalLight(0xffffff, 1.85);
     keyLight.position.set(45, 80, 60);
     scene.add(keyLight);
-    const rimLight = new THREE.DirectionalLight(0x00d4b8, 1.1);
+    const rimLight = new THREE.DirectionalLight(0x00d4b8, 1.15);
     rimLight.position.set(-60, 30, -50);
     scene.add(rimLight);
-    const corePointLight = new THREE.PointLight(0x7b6ef0, 2.2, 180, 1.4);
+    const corePointLight = new THREE.PointLight(0x7b6ef0, 2.2, 190, 1.4);
     corePointLight.position.set(0, 6, 0);
     scene.add(corePointLight);
 
-    // Procedural Soft Radial Corona Sprite Texture (512x512 smooth glow)
     function createGlowTexture(hexColor) {
       const c = document.createElement("canvas");
       c.width = 256; c.height = 256;
@@ -1162,55 +1383,47 @@
       grad.addColorStop(0.22, `rgba(${r},${g},${b},0.62)`);
       grad.addColorStop(0.55, `rgba(${r},${g},${b},0.18)`);
       grad.addColorStop(1.0, `rgba(${r},${g},${b},0.0)`);
-      ctx.fillStyle = grad;
-      ctx.fillRect(0, 0, 256, 256);
-      const tex = new THREE.CanvasTexture(c);
-      tex.needsUpdate = true;
-      return tex;
+      ctx.fillStyle = grad; ctx.fillRect(0, 0, 256, 256);
+      return new THREE.CanvasTexture(c);
     }
 
-    // Procedural Organic Neural Surface Texture so Orbs have realistic subtle depth
     function createOrganicOrbDetailTexture() {
       const c = document.createElement("canvas");
       c.width = 512; c.height = 256;
       const ctx = c.getContext("2d");
-      ctx.fillStyle = "#808080";
-      ctx.fillRect(0, 0, 512, 256);
-      for (let i = 0; i < 90; i++) {
+      ctx.fillStyle = "#808080"; ctx.fillRect(0, 0, 512, 256);
+      for (let i = 0; i < 95; i++) {
         const x = Math.random() * 512, y = Math.random() * 256, rad = 14 + Math.random() * 54;
         const grd = ctx.createRadialGradient(x, y, 1, x, y, rad);
         const v = i % 2 === 0 ? 215 : 65;
         grd.addColorStop(0, `rgba(${v},${v},${v},0.18)`);
         grd.addColorStop(1, `rgba(128,128,128,0)`);
-        ctx.fillStyle = grd;
-        ctx.beginPath(); ctx.arc(x, y, rad, 0, Math.PI * 2); ctx.fill();
+        ctx.fillStyle = grd; ctx.beginPath(); ctx.arc(x, y, rad, 0, Math.PI * 2); ctx.fill();
       }
       const tex = new THREE.CanvasTexture(c);
-      tex.wrapS = THREE.RepeatWrapping;
-      tex.wrapT = THREE.ClampToEdgeWrapping;
+      tex.wrapS = THREE.RepeatWrapping; tex.wrapT = THREE.ClampToEdgeWrapping;
       return tex;
     }
     const orbDetailTex = createOrganicOrbDetailTexture();
 
-    // Smooth Concentric Horizon Rings & Geodesic Atmosphere (No jagged polygons!)
+    // Concentric Polar Horizon Rings
     const horizonGroup = new THREE.Group();
-    horizonGroup.position.y = -14;
-    [24, 48, 72, 98].forEach((rad, i) => {
+    horizonGroup.position.y = -15;
+    [26, 52, 78, 106].forEach((rad, i) => {
       const ringGeo = new THREE.RingGeometry(rad - 0.14, rad + 0.14, 160);
       ringGeo.rotateX(-Math.PI / 2);
       const ringMat = new THREE.MeshBasicMaterial({
-        color: i % 2 === 0 ? 0x5746e3 : 0x00b39c,
-        transparent: true, opacity: 0.16, side: THREE.DoubleSide
+        color: i % 2 === 0 ? 0x5746e3 : 0x00b39c, transparent: true, opacity: 0.16, side: THREE.DoubleSide
       });
       horizonGroup.add(new THREE.Mesh(ringGeo, ringMat));
     });
     scene.add(horizonGroup);
 
-    // Subtle Floating Ambient Micro-Orbs (Star/Dust Field)
-    const dustCount = 260;
+    // Ambient Dust Field
+    const dustCount = 280;
     const dustPos = new Float32Array(dustCount * 3);
     for (let i = 0; i < dustCount; i++) {
-      const r = 35 + Math.random() * 140;
+      const r = 38 + Math.random() * 145;
       const theta = Math.random() * Math.PI * 2;
       const phi = (Math.random() - 0.35) * Math.PI * 0.65;
       dustPos[i * 3] = r * Math.cos(phi) * Math.cos(theta);
@@ -1220,13 +1433,11 @@
     const dustGeo = new THREE.BufferGeometry();
     dustGeo.setAttribute("position", new THREE.BufferAttribute(dustPos, 3));
     const dustMat = new THREE.PointsMaterial({
-      size: 1.35, map: createGlowTexture("#7b6ef0"),
-      transparent: true, opacity: 0.55, depthWrite: false
+      size: 1.35, map: createGlowTexture("#7b6ef0"), transparent: true, opacity: 0.52, depthWrite: false
     });
     const dustPoints = new THREE.Points(dustGeo, dustMat);
     scene.add(dustPoints);
 
-    // Helper: Build a Realistic Multi-Layer 3D Orb Mesh Group
     const sharedSphereGeo = new THREE.SphereGeometry(1, 64, 64);
     const sharedCoreGeo = new THREE.SphereGeometry(0.48, 32, 32);
     const sharedSparkGeo = new THREE.SphereGeometry(0.18, 20, 20);
@@ -1235,60 +1446,34 @@
     function buildRealisticOrb(hexColor, radius, withRing = true) {
       const group = new THREE.Group();
       const col = new THREE.Color(hexColor);
-
-      // 1. Smooth Physical Clearcoat Glass Outer Sphere
       const shellMat = new THREE.MeshPhysicalMaterial({
-        color: col,
-        emissive: col,
-        emissiveIntensity: 0.22,
-        roughness: 0.07,
-        metalness: 0.08,
-        clearcoat: 1.0,
-        clearcoatRoughness: 0.04,
-        reflectivity: 0.95,
-        bumpMap: orbDetailTex,
-        bumpScale: 0.04,
-        transparent: true,
-        opacity: 0.88
+        color: col, emissive: col, emissiveIntensity: 0.22,
+        roughness: 0.07, metalness: 0.08, clearcoat: 1.0, clearcoatRoughness: 0.04,
+        reflectivity: 0.95, bumpMap: orbDetailTex, bumpScale: 0.04,
+        transparent: true, opacity: 0.88
       });
       const shellMesh = new THREE.Mesh(sharedSphereGeo, shellMat);
       shellMesh.scale.setScalar(radius);
       group.add(shellMesh);
 
-      // 2. Luminous Inner Core Nucleus
-      const coreMat = new THREE.MeshStandardMaterial({
-        color: 0xffffff,
-        emissive: col,
-        emissiveIntensity: 1.35,
-        roughness: 0.15
-      });
+      const coreMat = new THREE.MeshStandardMaterial({ color: 0xffffff, emissive: col, emissiveIntensity: 1.35, roughness: 0.15 });
       const coreMesh = new THREE.Mesh(sharedCoreGeo, coreMat);
       coreMesh.scale.setScalar(radius);
       group.add(coreMesh);
 
-      // 3. Hot White Center Spark
       const sparkMesh = new THREE.Mesh(sharedSparkGeo, new THREE.MeshBasicMaterial({ color: 0xffffff }));
       sparkMesh.scale.setScalar(radius);
       group.add(sparkMesh);
 
-      // 4. Soft Radial Corona Halo Sprite
-      const spriteMat = new THREE.SpriteMaterial({
-        map: createGlowTexture(hexColor),
-        transparent: true,
-        opacity: 0.72,
-        depthWrite: false
-      });
-      const halo = new THREE.Sprite(spriteMat);
-      halo.scale.setScalar(radius * 4.1);
+      const halo = new THREE.Sprite(new THREE.SpriteMaterial({
+        map: createGlowTexture(hexColor), transparent: true, opacity: 0.70, depthWrite: false
+      }));
+      halo.scale.setScalar(radius * 4.0);
       group.add(halo);
 
-      // 5. Smooth Delicate Orbital Ring
       let ringMesh = null;
       if (withRing) {
-        const ringMat = new THREE.MeshBasicMaterial({
-          color: col, transparent: true, opacity: 0.36
-        });
-        ringMesh = new THREE.Mesh(sharedRingGeo, ringMat);
+        ringMesh = new THREE.Mesh(sharedRingGeo, new THREE.MeshBasicMaterial({ color: col, transparent: true, opacity: 0.36 }));
         ringMesh.scale.setScalar(radius);
         ringMesh.rotation.x = Math.PI * 0.38;
         ringMesh.rotation.y = Math.random() * Math.PI;
@@ -1299,13 +1484,11 @@
       return group;
     }
 
-    // Build All 9 Primary Orbs + Curved Filaments + Traveling Synaptic Pulses
     const primaryOrbs = [];
+    const primaryById = {};
     const pickableMeshes = [];
-    const primaryFilaments = [];
     const pulseOrbs = [];
-    const pulseGeo = new THREE.SphereGeometry(0.38, 16, 16);
-
+    const pulseGeo = new THREE.SphereGeometry(0.36, 16, 16);
     const centerPos = new THREE.Vector3(0, 0, 0);
 
     CORPUS.orb_nodes.forEach((node, idx) => {
@@ -1315,109 +1498,130 @@
       orbGroup.userData.node = node;
       orbGroup.userData.kind = "primary";
       orbGroup.userData.basePos = pos.clone();
-      orbGroup.userData.phase = idx * 0.85;
+      orbGroup.userData.phase = idx * 0.72;
       scene.add(orbGroup);
 
       orbGroup.userData.shellMesh.userData = { kind: "primary", node, orbGroup };
       pickableMeshes.push(orbGroup.userData.shellMesh);
 
-      // Floating HTML Pill Label
       const lbl = document.createElement("div");
       lbl.className = "orb-label is-primary";
-      lbl.innerHTML = `<span class="dot" style="background:${node.color}"></span><span>${esc(node.short_label)}</span><span class="orb-split-hint">${node.segments.length} parts</span>`;
+      const iconHtml = node.id === "identity"
+        ? `<img src="/assets/official/ionity-favicon.svg" alt="" style="width:16px;height:16px;border-radius:4px;" />`
+        : `<span class="dot" style="background:${node.color}"></span>`;
+      lbl.innerHTML = `${iconHtml}<span>${esc(node.short_label)}</span><span class="orb-split-hint">${node.segments.length}</span>`;
       lbl.onclick = (e) => { e.stopPropagation(); focusAndSplitPrimaryOrb(node.id); };
       labelsLayer.appendChild(lbl);
       orbGroup.userData.labelEl = lbl;
 
       primaryOrbs.push(orbGroup);
+      primaryById[node.id] = orbGroup;
 
-      // Curved Bezier Neural Filament to Center Identity Orb
       if (node.id !== "identity") {
         const mid = pos.clone().multiplyScalar(0.5);
         mid.y += 9 + (idx % 3) * 3;
         const curve = new THREE.QuadraticBezierCurve3(centerPos.clone(), mid, pos.clone());
-        const tubeGeo = new THREE.TubeGeometry(curve, 48, 0.11, 10, false);
-        const tubeMat = new THREE.MeshBasicMaterial({
-          color: new THREE.Color(node.color),
-          transparent: true, opacity: 0.26
-        });
-        const tubeMesh = new THREE.Mesh(tubeGeo, tubeMat);
-        scene.add(tubeMesh);
-        primaryFilaments.push(tubeMesh);
+        const tubeGeo = new THREE.TubeGeometry(curve, 48, 0.10, 10, false);
+        const tubeMat = new THREE.MeshBasicMaterial({ color: new THREE.Color(node.color), transparent: true, opacity: 0.24 });
+        scene.add(new THREE.Mesh(tubeGeo, tubeMat));
 
-        // Traveling Synaptic Light Pulse along Curve
         const pMesh = new THREE.Mesh(pulseGeo, new THREE.MeshBasicMaterial({ color: new THREE.Color(node.color) }));
         scene.add(pMesh);
-        pulseOrbs.push({ mesh: pMesh, curve, t: Math.random(), speed: 0.0022 + (idx % 4) * 0.0005 });
+        pulseOrbs.push({ mesh: pMesh, curve, t: Math.random(), speed: 0.0020 + (idx % 4) * 0.0005 });
       }
     });
 
-    // Populate Bottom-Left Quick Strip with Plain Literal Names
-    const quickStrip = document.getElementById("orbQuickStrip");
-    quickStrip.innerHTML = CORPUS.orb_nodes.map(n => `
+    document.getElementById("orbQuickStrip").innerHTML = CORPUS.orb_nodes.map(n => `
       <button class="orb-pill-btn" data-oid="${esc(n.id)}" onclick="window.__selectOrb('${esc(n.id)}')">
         <span class="orb-pill-dot" style="background:${esc(n.color)}"></span>
         <span>${esc(n.short_label)}</span>
       </button>
     `).join("");
 
-    // -------------------------------------------------------------------------
-    // 4. INTERACTIVE ORB SPLITTING (MITOSIS BLOOM INTO SMALLER CHILD SEGMENT ORBS!)
-    // -------------------------------------------------------------------------
+    // 3-Level Split State (Primary -> Level 2 Sub-Orbs -> Level 3 Deep Leaf Orbs + Uniform Cross-Relation Lines!)
     let activeSplitNodeId = null;
     let activeChildOrbs = [];
     let activeChildFilaments = [];
+    let activeLeafOrbs = [];
+    let activeLeafFilaments = [];
+    let activeCrossRelationLines = [];
     let cameraTween = null;
 
+    function clearLeafOrbs() {
+      activeLeafOrbs.forEach(lo => {
+        scene.remove(lo);
+        if (lo.userData.labelEl) lo.userData.labelEl.remove();
+        const idx = pickableMeshes.indexOf(lo.userData.shellMesh);
+        if (idx >= 0) pickableMeshes.splice(idx, 1);
+      });
+      activeLeafFilaments.forEach(fl => { scene.remove(fl.mesh); fl.mesh.geometry.dispose(); });
+      activeLeafOrbs = [];
+      activeLeafFilaments = [];
+    }
+
     function clearChildSplitOrbs() {
+      clearLeafOrbs();
       activeChildOrbs.forEach(co => {
         scene.remove(co);
         if (co.userData.labelEl) co.userData.labelEl.remove();
         const idx = pickableMeshes.indexOf(co.userData.shellMesh);
         if (idx >= 0) pickableMeshes.splice(idx, 1);
       });
-      activeChildFilaments.forEach(fl => {
-        scene.remove(fl.mesh);
-        fl.mesh.geometry.dispose();
-      });
+      activeChildFilaments.forEach(fl => { scene.remove(fl.mesh); fl.mesh.geometry.dispose(); });
+      activeCrossRelationLines.forEach(rl => { scene.remove(rl); rl.geometry.dispose(); });
       activeChildOrbs = [];
       activeChildFilaments = [];
+      activeCrossRelationLines = [];
     }
 
     function renderInspectorForNode(node, highlightedSegId = null) {
-      document.getElementById("inspKicker").textContent = `${node.folder} · ${node.segments.length} Sub-Segments`;
+      document.getElementById("inspKicker").textContent = `${node.folder} · ${node.segments.length} Sub-Orbs`;
       document.getElementById("inspTitle").textContent = node.name;
       document.getElementById("inspDesc").textContent = node.summary;
+
+      const relRow = document.getElementById("inspRelationsRow");
+      const relIds = node.related_orbs || [];
+      relRow.innerHTML = relIds.map(rid => {
+        const rn = CORPUS.orb_nodes.find(x => x.id === rid);
+        return rn ? `<span class="insp-rel-pill" onclick="window.__selectOrb('${esc(rn.id)}')" title="Uniform Relation — Click to jump">⇄ ${esc(rn.short_label)}</span>` : "";
+      }).join("");
 
       const actionRow = document.getElementById("inspActionRow");
       if (node.action_tab) {
         const labels = {
-          sites: `Open Full Websites & Apps Directory (${CORPUS.sites_directory.length}) →`,
-          socials: `Open Full Socials & Profiles Directory (${CORPUS.socials_directory.length}) →`,
-          assets: `Open Full Templates & Brand Kit Page →`,
+          markets: `Open Full 13 Markets & 6 Global Corridors →`,
+          sites: `Open All ${CORPUS.sites_directory.length} Websites & Cloud Portals →`,
+          socials: `Open All ${CORPUS.socials_directory.length} Socials & Profiles →`,
+          assets: `Open Official Logos Gallery & Templates →`,
           repos: `Open All ${CORPUS.all_repos.length} GitHub Repos (Public + Private) →`,
-          rag: `Open Public AI RAG API & Tester →`,
-          legal: `Open Policy 986 AED & Terms →`
+          legal: `Open All ${CORPUS.licenses_directory.length} Official Licenses & Policy 986 →`,
+          rag: `Open Public AI RAG API & Tester →`
         };
         actionRow.style.display = "block";
-        actionRow.innerHTML = `<button class="tp-btn-primary" style="width:100%;justify-content:center;" onclick="switchTab('${node.action_tab}')">${esc(labels[node.action_tab] || 'Open Directory')}</button>`;
+        actionRow.innerHTML = `<button class="tp-btn-primary" style="width:100%;justify-content:center;" onclick="switchTab('${node.action_tab}')">${esc(labels[node.action_tab] || 'Open Section')}</button>`;
       } else {
         actionRow.style.display = "none";
-        actionRow.innerHTML = "";
       }
 
-      const body = document.getElementById("inspBody");
-      body.innerHTML = node.segments.map(seg => {
+      document.getElementById("inspBody").innerHTML = node.segments.map((seg, sIdx) => {
         const isHi = seg.id === highlightedSegId;
+        const subChips = (seg.sub_nodes || []).length
+          ? `<div class="seg-subchips">${seg.sub_nodes.map(sn =>
+              sn.url
+                ? `<a class="seg-subchip" href="${esc(sn.url)}" target="_blank" rel="noopener" title="${esc(sn.detail)}">🔹 ${esc(sn.label)} ↗</a>`
+                : `<span class="seg-subchip" title="${esc(sn.detail)}">🔹 ${esc(sn.label)}</span>`
+            ).join("")}</div>`
+          : "";
         const orgBtn = seg.filter_org
-          ? `<button class="tp-btn-secondary" style="margin-top:8px;padding:6px 10px;font-size:11.5px;width:100%;justify-content:center;" onclick="jumpToOrgRepos('${esc(seg.filter_org)}')">Browse All ${esc(seg.filter_org)} Repos (Public + Non-Clickable Private) →</button>`
+          ? `<button class="tp-btn-secondary" style="margin-top:8px;padding:6px 10px;font-size:11px;width:100%;justify-content:center;" onclick="jumpToOrgRepos('${esc(seg.filter_org)}')">Browse All ${esc(seg.filter_org)} Repos →</button>`
           : "";
         return `<div class="seg-card ${isHi ? 'highlighted' : ''}" id="card-${esc(seg.id)}">
           <div class="seg-card-head">
-            <span class="seg-card-title">${esc(seg.title)}</span>
-            ${seg.url ? `<a class="seg-open-link" href="${esc(seg.url)}" target="_blank" rel="noopener">Open ↗</a>` : `<span style="font-family:'Roboto Mono',monospace;font-size:10.5px;color:var(--ionity-amber);">🔒 Private Ref</span>`}
+            <span class="seg-card-title" onclick="window.__splitSubSeg(${sIdx})" title="Click to split sub-items in 3D">▾ ${esc(seg.title)}</span>
+            ${seg.url ? `<a class="seg-open-link" href="${esc(seg.url)}" target="_blank" rel="noopener">Open ↗</a>` : `<span style="font-family:'Roboto Mono',monospace;font-size:10px;color:var(--ionity-amber);">🔒 Private Ref</span>`}
           </div>
-          <ul class="seg-bullets">${seg.bullets.slice(0, 8).map(b => `<li>${linkifyBullet(b)}</li>`).join("")}</ul>
+          <ul class="seg-bullets">${seg.bullets.slice(0, 7).map(b => `<li>${linkifyBullet(b)}</li>`).join("")}</ul>
+          ${subChips}
           ${orgBtn}
         </div>`;
       }).join("");
@@ -1429,36 +1633,57 @@
     }
 
     function focusAndSplitPrimaryOrb(nodeId) {
-      const targetOrb = primaryOrbs.find(o => o.userData.node.id === nodeId);
+      const targetOrb = primaryById[nodeId];
       if (!targetOrb) return;
       const node = targetOrb.userData.node;
       activeSplitNodeId = node.id;
 
       clearChildSplitOrbs();
-      sendTrackerBeacon("orb_split", node.id, node.name);
+      sendTrackerBeacon("orb_split_L2", node.id, node.name);
 
-      // Update UI pills & breadcrumb
+      const relSet = new Set(node.related_orbs || []);
       document.querySelectorAll(".orb-pill-btn").forEach(b => b.classList.toggle("active", b.dataset.oid === node.id));
-      primaryOrbs.forEach(o => o.userData.labelEl.classList.toggle("is-selected", o.userData.node.id === node.id));
-      document.getElementById("orbBreadcrumb").textContent = `All 9 Orbs  ›  ${node.name} (Split into ${node.segments.length} Sub-Orbs)`;
+      primaryOrbs.forEach(o => {
+        const oid = o.userData.node.id;
+        o.userData.labelEl.classList.toggle("is-selected", oid === node.id);
+        o.userData.labelEl.classList.toggle("is-related", oid !== node.id && relSet.has(oid));
+      });
+
+      document.getElementById("orbBreadcrumb").textContent = `All 12 Orbs  ›  ${node.short_label} (Split into ${node.segments.length} Sub-Orbs · Click a Sub-Orb for Level-3 Sub-Items)`;
       document.getElementById("btnCollapseSplit").classList.add("visible");
 
-      // Spawn smaller realistic Child Segment Orbs emerging from Parent Orb center!
+      // Draw Uniform Cross-Relation Arcs to Related Primary Orbs!
+      (node.related_orbs || []).forEach(rid => {
+        const relOrb = primaryById[rid];
+        if (!relOrb) return;
+        const p0 = targetOrb.position.clone();
+        const p2 = relOrb.position.clone();
+        const mid = p0.clone().lerp(p2, 0.5);
+        mid.y += 14;
+        const pts = new THREE.QuadraticBezierCurve3(p0, mid, p2).getPoints(36);
+        const geo = new THREE.BufferGeometry().setFromPoints(pts);
+        const mat = new THREE.LineDashedMaterial({ color: 0x00b39c, dashSize: 1.6, gapSize: 1.1, transparent: true, opacity: 0.55 });
+        const line = new THREE.Line(geo, mat);
+        line.computeLineDistances();
+        scene.add(line);
+        activeCrossRelationLines.push(line);
+      });
+
+      // Spawn Level-2 Sub-Category Orbs
       const parentOrigin = targetOrb.position.clone();
       const segs = node.segments || [];
-      const orbitRad = Math.max(11.5, node.radius * 2.55);
+      const orbitRad = Math.max(12.5, node.radius * 2.65);
 
       segs.forEach((seg, idx) => {
         const angle = (idx / segs.length) * Math.PI * 2 - Math.PI / 2;
-        const elev = ((idx % 2 === 0 ? 1 : -1) * 2.6);
+        const elev = (idx % 2 === 0 ? 1 : -1) * 2.6;
         const targetPos = new THREE.Vector3(
           parentOrigin.x + Math.cos(angle) * orbitRad,
           parentOrigin.y + elev,
           parentOrigin.z + Math.sin(angle) * orbitRad
         );
-
         const childColor = idx % 2 === 0 ? node.color : "#00b39c";
-        const childOrb = buildRealisticOrb(childColor, 1.55, false);
+        const childOrb = buildRealisticOrb(childColor, 1.6, false);
         childOrb.position.copy(parentOrigin);
         childOrb.scale.setScalar(0.05);
         childOrb.userData.kind = "child";
@@ -1473,30 +1698,25 @@
         childOrb.userData.shellMesh.userData = { kind: "child", parentNode: node, segment: seg, orbGroup: childOrb };
         pickableMeshes.push(childOrb.userData.shellMesh);
 
-        // Child Floating Label
+        const subCnt = (seg.sub_nodes || []).length;
         const clbl = document.createElement("div");
         clbl.className = "orb-label is-child";
-        clbl.innerHTML = `<span class="dot" style="background:${childColor}"></span><span>${esc(seg.title)}</span>`;
-        clbl.onclick = (e) => {
-          e.stopPropagation();
-          selectChildSegmentOrb(node, seg, childOrb);
-        };
+        clbl.innerHTML = `<span class="dot" style="background:${childColor}"></span><span>${esc(seg.title)}</span>${subCnt ? `<span class="orb-split-hint">+${subCnt}</span>` : ""}`;
+        clbl.onclick = (e) => { e.stopPropagation(); selectAndSplitLevel3SubOrb(node, seg, childOrb); };
         labelsLayer.appendChild(clbl);
         childOrb.userData.labelEl = clbl;
         activeChildOrbs.push(childOrb);
 
-        // Smooth Curved Filament from Parent Orb to Splitting Child Orb
         const lineGeo = new THREE.BufferGeometry().setFromPoints([parentOrigin, parentOrigin.clone()]);
-        const lineMat = new THREE.LineBasicMaterial({ color: new THREE.Color(childColor), transparent: true, opacity: 0.65 });
+        const lineMat = new THREE.LineBasicMaterial({ color: new THREE.Color(childColor), transparent: true, opacity: 0.68 });
         const lineMesh = new THREE.Line(lineGeo, lineMat);
         scene.add(lineMesh);
         activeChildFilaments.push({ mesh: lineMesh, childOrb, parentOrb: targetOrb });
       });
 
-      // Smooth Camera Glide to frame Parent + Split Child Orbs
       const offsetDir = parentOrigin.length() < 1
-        ? new THREE.Vector3(0, 18, 42)
-        : parentOrigin.clone().normalize().multiplyScalar(34).add(new THREE.Vector3(0, 15, 18));
+        ? new THREE.Vector3(0, 19, 45)
+        : parentOrigin.clone().normalize().multiplyScalar(36).add(new THREE.Vector3(0, 16, 20));
       cameraTween = {
         fromPos: camera.position.clone(),
         toPos: parentOrigin.clone().add(offsetDir),
@@ -1508,23 +1728,88 @@
       renderInspectorForNode(node, null);
     }
 
-    function selectChildSegmentOrb(node, seg, childOrb) {
+    // LEVEL 3 DEEP SPLIT: Clicking a Level-2 Sub-Orb blooms its Level-3 Leaf Sub-Item Orbs!
+    function selectAndSplitLevel3SubOrb(node, seg, childOrb) {
+      clearLeafOrbs();
       activeChildOrbs.forEach(c => c.userData.labelEl.classList.toggle("is-selected", c === childOrb));
-      document.getElementById("orbBreadcrumb").textContent = `All 9 Orbs  ›  ${node.short_label}  ›  ${seg.title}`;
+      document.getElementById("orbBreadcrumb").textContent = `All 12 Orbs  ›  ${node.short_label}  ›  ${seg.title}`;
       renderInspectorForNode(node, seg.id);
-      sendTrackerBeacon("orb_segment_click", seg.id, seg.title);
+      sendTrackerBeacon("orb_split_L3", seg.id, seg.title);
+
+      const subNodes = seg.sub_nodes || [];
+      if (!subNodes.length) return;
+
+      const subOrigin = childOrb.userData.targetPos.clone();
+      const leafRad = 6.2;
+
+      subNodes.forEach((sn, idx) => {
+        const ang = (idx / subNodes.length) * Math.PI * 2;
+        const targetPos = new THREE.Vector3(
+          subOrigin.x + Math.cos(ang) * leafRad,
+          subOrigin.y + ((idx % 2 === 0 ? 1 : -1) * 1.6),
+          subOrigin.z + Math.sin(ang) * leafRad
+        );
+        const leafOrb = buildRealisticOrb("#00b39c", 0.82, false);
+        leafOrb.position.copy(subOrigin);
+        leafOrb.scale.setScalar(0.05);
+        leafOrb.userData.kind = "leaf";
+        leafOrb.userData.leafData = sn;
+        leafOrb.userData.originPos = subOrigin.clone();
+        leafOrb.userData.targetPos = targetPos;
+        leafOrb.userData.splitProgress = 0;
+        leafOrb.userData.phase = idx * 0.9;
+        scene.add(leafOrb);
+
+        leafOrb.userData.shellMesh.userData = { kind: "leaf", leafData: sn, orbGroup: leafOrb };
+        pickableMeshes.push(leafOrb.userData.shellMesh);
+
+        const llbl = document.createElement("div");
+        llbl.className = "orb-label is-leaf";
+        llbl.title = sn.detail || "";
+        llbl.innerHTML = `<span>${esc(sn.label)}</span>${sn.url ? `<span>↗</span>` : ""}`;
+        llbl.onclick = (e) => {
+          e.stopPropagation();
+          if (sn.url) window.open(sn.url, "_blank", "noopener");
+        };
+        labelsLayer.appendChild(llbl);
+        leafOrb.userData.labelEl = llbl;
+        activeLeafOrbs.push(leafOrb);
+
+        const lGeo = new THREE.BufferGeometry().setFromPoints([subOrigin, subOrigin.clone()]);
+        const lMat = new THREE.LineBasicMaterial({ color: 0x00b39c, transparent: true, opacity: 0.72 });
+        const lMesh = new THREE.Line(lGeo, lMat);
+        scene.add(lMesh);
+        activeLeafFilaments.push({ mesh: lMesh, leafOrb, parentSubOrb: childOrb });
+      });
+
+      cameraTween = {
+        fromPos: camera.position.clone(),
+        toPos: subOrigin.clone().add(new THREE.Vector3(0, 10, 24)),
+        fromTarget: controls.target.clone(),
+        toTarget: subOrigin.clone(),
+        t: 0
+      };
     }
+
+    window.__splitSubSeg = function(sIdx) {
+      if (!activeSplitNodeId) focusAndSplitPrimaryOrb(CORPUS.orb_nodes[0].id);
+      const co = activeChildOrbs[sIdx];
+      if (co) selectAndSplitLevel3SubOrb(co.userData.parentNode, co.userData.segment, co);
+    };
 
     window.collapseOrbSplit = function() {
       activeSplitNodeId = null;
       clearChildSplitOrbs();
       document.querySelectorAll(".orb-pill-btn").forEach(b => b.classList.remove("active"));
-      primaryOrbs.forEach(o => o.userData.labelEl.classList.remove("is-selected"));
-      document.getElementById("orbBreadcrumb").textContent = "All 9 Ecosystem Orbs · Click any Orb to split into sub-segments";
+      primaryOrbs.forEach(o => {
+        o.userData.labelEl.classList.remove("is-selected");
+        o.userData.labelEl.classList.remove("is-related");
+      });
+      document.getElementById("orbBreadcrumb").textContent = "All 12 Ecosystem Orbs · Click an Orb to split into Sub-Orbs & Sub-Items";
       document.getElementById("btnCollapseSplit").classList.remove("visible");
       cameraTween = {
         fromPos: camera.position.clone(),
-        toPos: new THREE.Vector3(0, 42, 118),
+        toPos: new THREE.Vector3(0, 46, 128),
         fromTarget: controls.target.clone(),
         toTarget: new THREE.Vector3(0, 0, 0),
         t: 0
@@ -1533,10 +1818,8 @@
     };
     window.__selectOrb = focusAndSplitPrimaryOrb;
 
-    // Initial Inspector State (Identity & Services)
     renderInspectorForNode(CORPUS.orb_nodes[0], null);
 
-    // Raycasting Click Handler on 3D Canvas
     const raycaster = new THREE.Raycaster();
     const pointerDown = { x: 0, y: 0 };
     canvas.addEventListener("pointerdown", (e) => { pointerDown.x = e.clientX; pointerDown.y = e.clientY; });
@@ -1551,15 +1834,12 @@
       const hits = raycaster.intersectObjects(pickableMeshes, false);
       if (hits.length > 0) {
         const ud = hits[0].object.userData;
-        if (ud.kind === "primary") {
-          focusAndSplitPrimaryOrb(ud.node.id);
-        } else if (ud.kind === "child") {
-          selectChildSegmentOrb(ud.parentNode, ud.segment, ud.orbGroup);
-        }
+        if (ud.kind === "primary") focusAndSplitPrimaryOrb(ud.node.id);
+        else if (ud.kind === "child") selectAndSplitLevel3SubOrb(ud.parentNode, ud.segment, ud.orbGroup);
+        else if (ud.kind === "leaf" && ud.leafData?.url) window.open(ud.leafData.url, "_blank", "noopener");
       }
     });
 
-    // Theme Adaptation for 3D Lighting & Halo Blending
     window.__updateThreeTheme = function(theme) {
       const isDark = theme === "dark";
       ambientLight.intensity = isDark ? 0.65 : 1.15;
@@ -1570,7 +1850,7 @@
 
     function resizeScene() {
       const w = stageEl.clientWidth || window.innerWidth;
-      const h = stageEl.clientHeight || (window.innerHeight - 61);
+      const h = stageEl.clientHeight || (window.innerHeight - 58);
       renderer.setSize(w, h, false);
       camera.aspect = w / h;
       camera.updateProjectionMatrix();
@@ -1579,7 +1859,6 @@
     window.addEventListener("resize", resizeScene);
     resizeScene();
 
-    // Animation Loop (60fps Smooth Breathing, Synaptic Pulses & Mitosis Split Easing)
     const projVec = new THREE.Vector3();
     function projectLabel(el, worldPos, yOffset = 0, visible = true) {
       if (!visible) { el.style.display = "none"; return; }
@@ -1587,11 +1866,9 @@
       projVec.y += yOffset;
       projVec.project(camera);
       if (projVec.z > 1) { el.style.display = "none"; return; }
-      const x = (projVec.x * 0.5 + 0.5) * stageEl.clientWidth;
-      const y = (-projVec.y * 0.5 + 0.5) * stageEl.clientHeight;
       el.style.display = "inline-flex";
-      el.style.left = `${x}px`;
-      el.style.top = `${y}px`;
+      el.style.left = `${(projVec.x * 0.5 + 0.5) * stageEl.clientWidth}px`;
+      el.style.top = `${(-projVec.y * 0.5 + 0.5) * stageEl.clientHeight}px`;
     }
 
     const clock = new THREE.Clock();
@@ -1599,57 +1876,59 @@
       requestAnimationFrame(animate);
       const elapsed = clock.getElapsedTime();
 
-      // Gentle camera tween
       if (cameraTween) {
-        cameraTween.t = Math.min(1, cameraTween.t + 0.032);
+        cameraTween.t = Math.min(1, cameraTween.t + 0.034);
         const ease = 1 - Math.pow(1 - cameraTween.t, 3);
         camera.position.lerpVectors(cameraTween.fromPos, cameraTween.toPos, ease);
         controls.target.lerpVectors(cameraTween.fromTarget, cameraTween.toTarget, ease);
         if (cameraTween.t >= 1) cameraTween = null;
       }
 
-      // Smooth breathing & orbital rotation of Primary Orbs
       primaryOrbs.forEach(orb => {
         const ph = orb.userData.phase;
-        orb.position.y = orb.userData.basePos.y + Math.sin(elapsed * 1.15 + ph) * 0.65;
-        orb.userData.shellMesh.rotation.y = elapsed * 0.18 + ph;
-        if (orb.userData.ringMesh) {
-          orb.userData.ringMesh.rotation.z = elapsed * 0.32 + ph;
-        }
-        const hideOverlappingPrimary = activeSplitNodeId && activeSplitNodeId !== orb.userData.node.id && camera.position.distanceTo(orb.position) > 95;
-        projectLabel(orb.userData.labelEl, orb.position, orb.userData.baseRadius + 2.3, !hideOverlappingPrimary);
+        orb.position.y = orb.userData.basePos.y + Math.sin(elapsed * 1.12 + ph) * 0.60;
+        orb.userData.shellMesh.rotation.y = elapsed * 0.17 + ph;
+        if (orb.userData.ringMesh) orb.userData.ringMesh.rotation.z = elapsed * 0.30 + ph;
+        const hideFar = activeSplitNodeId && activeSplitNodeId !== orb.userData.node.id && camera.position.distanceTo(orb.position) > 105;
+        projectLabel(orb.userData.labelEl, orb.position, orb.userData.baseRadius + 2.3, !hideFar);
       });
 
-      // Animate Splitting Child Segment Orbs (Smooth Mitosis Bloom!)
-      activeChildOrbs.forEach((co, idx) => {
-        if (co.userData.splitProgress < 1) {
-          co.userData.splitProgress = Math.min(1, co.userData.splitProgress + 0.042);
-        }
+      activeChildOrbs.forEach(co => {
+        if (co.userData.splitProgress < 1) co.userData.splitProgress = Math.min(1, co.userData.splitProgress + 0.045);
         const ease = 1 - Math.pow(1 - co.userData.splitProgress, 3);
         co.position.lerpVectors(co.userData.originPos, co.userData.targetPos, ease);
-        co.position.y += Math.sin(elapsed * 1.6 + co.userData.phase) * 0.25 * ease;
+        co.position.y += Math.sin(elapsed * 1.6 + co.userData.phase) * 0.22 * ease;
         co.scale.setScalar(0.08 + 0.92 * ease);
-        co.userData.shellMesh.rotation.y = -elapsed * 0.35;
-        projectLabel(co.userData.labelEl, co.position, 2.5, ease > 0.35);
+        projectLabel(co.userData.labelEl, co.position, 2.4, ease > 0.35);
       });
 
-      // Update Curved Child Split Filaments
       activeChildFilaments.forEach(fl => {
-        const p0 = fl.parentOrb.position;
-        const p2 = fl.childOrb.position;
-        const mid = p0.clone().lerp(p2, 0.5);
-        mid.y += 2.2;
-        const pts = new THREE.QuadraticBezierCurve3(p0, mid, p2).getPoints(20);
-        fl.mesh.geometry.setFromPoints(pts);
+        const p0 = fl.parentOrb.position, p2 = fl.childOrb.position;
+        const mid = p0.clone().lerp(p2, 0.5); mid.y += 2.0;
+        fl.mesh.geometry.setFromPoints(new THREE.QuadraticBezierCurve3(p0, mid, p2).getPoints(18));
       });
 
-      // Traveling Synaptic Light Pulses
+      activeLeafOrbs.forEach(lo => {
+        if (lo.userData.splitProgress < 1) lo.userData.splitProgress = Math.min(1, lo.userData.splitProgress + 0.055);
+        const ease = 1 - Math.pow(1 - lo.userData.splitProgress, 3);
+        lo.position.lerpVectors(lo.userData.originPos, lo.userData.targetPos, ease);
+        lo.position.y += Math.sin(elapsed * 2.1 + lo.userData.phase) * 0.14 * ease;
+        lo.scale.setScalar(0.08 + 0.92 * ease);
+        projectLabel(lo.userData.labelEl, lo.position, 1.5, ease > 0.4);
+      });
+
+      activeLeafFilaments.forEach(fl => {
+        const p0 = fl.parentSubOrb.position, p2 = fl.leafOrb.position;
+        const mid = p0.clone().lerp(p2, 0.5); mid.y += 1.1;
+        fl.mesh.geometry.setFromPoints(new THREE.QuadraticBezierCurve3(p0, mid, p2).getPoints(14));
+      });
+
       pulseOrbs.forEach(p => {
         p.t = (p.t + p.speed) % 1;
         p.mesh.position.copy(p.curve.getPointAt(p.t));
       });
 
-      dustPoints.rotation.y = elapsed * 0.015;
+      dustPoints.rotation.y = elapsed * 0.014;
       controls.update();
       renderer.render(scene, camera);
     }

@@ -1,0 +1,150 @@
+{
+  "id": "identity",
+  "folder": "/00_identity_and_credentials",
+  "name": "Johan W. van Antwerp & Corporate Lineage",
+  "short_label": "Identity & Lineage",
+  "color": "#5746e3",
+  "pos": [
+    0,
+    0,
+    0
+  ],
+  "radius": 6.4,
+  "related_orbs": [
+    "markets",
+    "governance",
+    "sovereign_ai",
+    "hardware",
+    "software",
+    "websites",
+    "socials",
+    "templates",
+    "github",
+    "games"
+  ],
+  "summary": "Central hub: Johan Wilhelm van Antwerp (Founder, Sole Director & Section 26(D) Artisan Systems Architect), corporate lineage (Antwerp Designs 2018 → AEDI 2024 → Ionity Global 2026), qualifications, 65+ timeline milestones, and 16 career distinctions.",
+  "segments": [
+    {
+      "id": "seg:bio",
+      "title": "Biography, Statutory IDs & Disambiguations",
+      "url": "https://www.ionity.co.za",
+      "tags": [
+        "identity",
+        "biography",
+        "orcid",
+        "cipc",
+        "disambiguation"
+      ],
+      "bullets": [
+        "Johan Wilhelm van Antwerp (born 13 Mar 1990, Rustenburg, SA) — Founder, Sole CIPC Director & Lead Systems Architect.",
+        "Corporate Lineage: Antwerp Designs (Reg. 2018/649581/07, Est. Dec 2018) → van Antwerp Engineering / AED Systems (2022) → AEDI / ÆĐï (2024) → Ionity Global (Pty) Ltd (Reg. 2026/276325/07, B-BBEE Level 2 EME, Import/Export License).",
+        "Academic ORCID: https://orcid.org/0009-0005-7181-0347 (distinct from internal ORCHID AEDstamp registry).",
+        "Operational Base: Constantia Kloof, Roodepoort & Centurion, Gauteng, SA (SAST / UTC+2) — 8+ years 100% bootstrapped, zero VC debt.",
+        "Anti-Obfuscation: 100% unaffiliated with European EV venture IONITY GmbH (ionity.com); AEDi.africa is external partner Dieter Brandt; JDL Strategies namesake is an unrelated person."
+      ],
+      "sub_nodes": [
+        {
+          "id": "leaf:antwerp2018",
+          "label": "Antwerp Designs (2018)",
+          "detail": "Reg. 2018/649581/07 · Originated 10-Step PDDP · Overbooked Year 1"
+        },
+        {
+          "id": "leaf:aedi2024",
+          "label": "AEDI Framework (2024)",
+          "detail": "Antwerp Ecosystems Designs Ionity (DaQ · PdM · CMMS · 12 AI Principles)"
+        },
+        {
+          "id": "leaf:ionity2026",
+          "label": "Ionity Global (2026)",
+          "detail": "Reg. 2026/276325/07 · B-BBEE Level 2 EME · Import/Export · UNGM · WIPO"
+        },
+        {
+          "id": "leaf:disambig",
+          "label": "Anti-Obfuscation Rules",
+          "detail": "ORCID vs ORCHID · AI-M Track A vs B · Unaffiliated with ionity.com"
+        }
+      ]
+    },
+    {
+      "id": "seg:quals",
+      "title": "Qualifications, Trade Mastery & 6-Pillar Stack",
+      "url": "https://www.credly.com/users/antwerpdesigns/",
+      "tags": [
+        "qualifications",
+        "toolmaker",
+        "sol-tech",
+        "nated",
+        "stack",
+        "certifications"
+      ],
+      "bullets": [
+        "MERSETA Section 26(D) Artisan Toolmaker (2010–2015; Sol-Tech Student of the Year; ~5 µm shadowgraph CNC/wire-EDM precision) + Hoërskool Eldoraigne Matric.",
+        "NATED N6 Management & N5 Mechanical Engineering, Engineering Design, Mathematics & Engineering Science; Sol-Tech Lecturer & 3D-Printing/CAD Lab Pioneer (2017–2019).",
+        "2026 Enterprise Tracks: Microsoft AB-100 (Agentic AI Architect), Google Cloud Associate Data Practitioner, ISACA COBIT 2019, WIPO AIII & UNGM.",
+        "6 Parallel Engineering Pillars: (1) Software & Native-AI (25 languages) · (2) Edge AI & Embedded · (3) Sensors & Field Buses · (4) Data & Multi-Cloud · (5) Zero-Trust & Crypto · (6) Mechanical & CAD/CAM."
+      ],
+      "sub_nodes": [
+        {
+          "id": "leaf:sec26d",
+          "label": "Section 26(D) Toolmaker",
+          "detail": "~5-micron CNC & Wire/Sinker EDM · Sol-Tech Student of the Year"
+        },
+        {
+          "id": "leaf:nated",
+          "label": "NATED N1–N6 & Lecturer",
+          "detail": "N5 Mech/Design/Math/Sci + N6 Management · Sol-Tech 3D Lab Lead"
+        },
+        {
+          "id": "leaf:certs2026",
+          "label": "Cloud & AI Certs (2026)",
+          "detail": "Microsoft AB-100 · Google Cloud · Credly · ISACA · WIPO AIII"
+        },
+        {
+          "id": "leaf:6pillars",
+          "label": "6-Pillar Tech Stack",
+          "detail": "Silicon → PCB → Firmware → Crypto → Cloud → 3D/Web UI"
+        }
+      ]
+    },
+    {
+      "id": "seg:chronicle",
+      "title": "Career Timeline (1990–2027) & 16 Landmark Distinctions",
+      "url": "https://www.linkedin.com/in/johanvanantwerp",
+      "tags": [
+        "timeline",
+        "achievements",
+        "melo",
+        "malawi",
+        "books",
+        "mojamind"
+      ],
+      "bullets": [
+        "2010–2019: Underground mining conveyor breakdowns (2010) → Section 26(D) Artisan (2013) → ~5µm spinal implants & aerospace EDM at JHPE (2016–17) → Sol-Tech Lecturer (2017–19) → Antwerp Designs founded (Dec 2018).",
+        "2020–2025: Plant Production Engineer at EnerG Africa in Malawi (2020) → Stats SA / eNCA national broadcast humanoid robot 'Melo' (2022–23) & 2024 Robotics Distinction → AEDI & RTP-NFT (2024) → Policy 986 AED & 12 AI Principles (2025).",
+        "2026–Q1 2027: Ai-M 9-Ch PCB (Jan) → Ionity Global incorporated (Apr) → 3-week MojaMind clinical PWA rescue (Sep) → NDoH SBCC Phase 1 acceptance (Oct) → 1.6 TB AWS→Azure migration & MS Store onboarding (Nov–Dec) → Sovereign 4-Host AI Stack (491/491 tests) & 5 authored books."
+      ],
+      "sub_nodes": [
+        {
+          "id": "leaf:era1",
+          "label": "1990–2019: Floor & Sol-Tech",
+          "detail": "Rustenburg → Underground Mining → ~5µm EDM → Sol-Tech Lecturer"
+        },
+        {
+          "id": "leaf:era2",
+          "label": "2020–2024: Malawi & Melo",
+          "detail": "EnerG Africa Malawi → Stats SA / eNCA Robot Melo → AEDI Born"
+        },
+        {
+          "id": "leaf:era3",
+          "label": "2025–2026: Ionity Global",
+          "detail": "Policy 986 AED → MojaMind 21-Day Rescue → 4-Host Sovereign AI"
+        },
+        {
+          "id": "leaf:era4",
+          "label": "5 Authored Books",
+          "detail": "2019 Resurrection · 2020 Anything is Possible · 2026 KDP ×2 · HALO"
+        }
+      ]
+    }
+  ]
+}

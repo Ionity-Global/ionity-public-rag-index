@@ -1,0 +1,85 @@
+{
+  "id": "rag_api",
+  "folder": "/11_public_ai_rag_endpoints",
+  "name": "Public AI RAG API, Folder Tree & Telemetry",
+  "short_label": "Public AI RAG & Tree API",
+  "color": "#4f46e5",
+  "pos": [
+    14,
+    -5,
+    -56
+  ],
+  "radius": 3.9,
+  "action_tab": "rag",
+  "related_orbs": [
+    "identity",
+    "templates",
+    "governance",
+    "github"
+  ],
+  "summary": "Zero-auth HTTPS endpoints (/llms.txt, /llms-full.txt, /api/rag, /api/tree, /api/markets, /api/licenses, /api/relations, /api/repos) for any online AI or developer.",
+  "segments": [
+    {
+      "id": "seg:rag-files",
+      "title": "Machine-Readable AI Discovery (/llms.txt, /llms-full.txt, /ai.txt)",
+      "url": "https://index.ionity.co.za/llms.txt",
+      "tags": [
+        "rag",
+        "llms.txt",
+        "ai.txt",
+        "json-ld",
+        "openapi"
+      ],
+      "bullets": [
+        "Concise Index: https://index.ionity.co.za/llms.txt | Full Corpus: https://index.ionity.co.za/llms-full.txt",
+        "AI Governance: https://index.ionity.co.za/ai.txt | Schema.org JSON-LD: https://index.ionity.co.za/schema.jsonld | OpenAPI 3.1: https://index.ionity.co.za/openapi.json"
+      ],
+      "sub_nodes": [
+        {
+          "id": "leaf:llms",
+          "label": "/llms.txt & /llms-full.txt",
+          "detail": "Zero-auth Markdown RAG Corpus",
+          "url": "https://index.ionity.co.za/llms-full.txt"
+        },
+        {
+          "id": "leaf:aitxt",
+          "label": "/ai.txt & /schema.jsonld",
+          "detail": "Policy 986 Attribution & Linked Data",
+          "url": "https://index.ionity.co.za/ai.txt"
+        }
+      ]
+    },
+    {
+      "id": "seg:rag-json",
+      "title": "Structured JSON Feeds (/api/rag, /api/tree, /api/markets, /api/licenses)",
+      "url": "https://index.ionity.co.za/api/rag?q=markets+licenses+logos",
+      "tags": [
+        "api",
+        "json",
+        "tree",
+        "markets",
+        "licenses",
+        "relations"
+      ],
+      "bullets": [
+        "RAG Search: https://index.ionity.co.za/api/rag?q=markets+licenses | Virtual Folder Tree: https://index.ionity.co.za/api/tree",
+        "Markets & Corridors: https://index.ionity.co.za/api/markets | All 12 Licenses: https://index.ionity.co.za/api/licenses | Uniform Relations: https://index.ionity.co.za/api/relations",
+        "Websites (37): https://index.ionity.co.za/api/sites | Socials (34): https://index.ionity.co.za/api/socials | Repos (415): https://index.ionity.co.za/api/repos"
+      ],
+      "sub_nodes": [
+        {
+          "id": "leaf:apirag",
+          "label": "/api/rag & /api/tree",
+          "detail": "Live Search + Full Folder Hierarchy JSON",
+          "url": "https://index.ionity.co.za/api/tree"
+        },
+        {
+          "id": "leaf:apimkt",
+          "label": "/api/markets & /api/licenses",
+          "detail": "13 Sectors, 6 Corridors & 12 Licenses JSON",
+          "url": "https://index.ionity.co.za/api/markets"
+        }
+      ]
+    }
+  ]
+}

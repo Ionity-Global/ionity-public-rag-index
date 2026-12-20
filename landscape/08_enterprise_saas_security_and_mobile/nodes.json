@@ -1,0 +1,112 @@
+{
+  "id": "software",
+  "folder": "/08_enterprise_saas_security_and_mobile",
+  "name": "Enterprise SaaS, Security, Desktop & Mobile (25 Suites)",
+  "short_label": "SaaS, Security & Apps (25)",
+  "color": "#0284c7",
+  "pos": [
+    -22,
+    6,
+    54
+  ],
+  "radius": 4.3,
+  "related_orbs": [
+    "identity",
+    "websites",
+    "markets",
+    "github",
+    "governance"
+  ],
+  "summary": "All 25 software platforms: Sally Si-Ai, Seamless Law, TaxPilot, MojaMind, Azure View, Ionity SSO, ION-TRAIN, FANZi/iCC, ProGramerly, DOME Guard/VPN, Ionity Shield, Cryptonic, Iam + Scribe, Rainbow Nation, Flora, MyLaw & Pathfinder.",
+  "segments": [
+    {
+      "id": "seg:sw-cloud",
+      "title": "Cloud SaaS, Clinical PWAs & Operations Suites (11)",
+      "url": "https://taxpilot.co.za",
+      "tags": [
+        "sally",
+        "seamless",
+        "taxpilot",
+        "mojamind",
+        "azure-view",
+        "sso",
+        "moo",
+        "ion-train"
+      ],
+      "bullets": [
+        "Legal, Tax & Onboarding: Sally Si-Ai (sally.ionity.co.za), Seamless Law v0.5.4 (101/101 tests), TaxPilot (taxpilot.co.za), and MyLaw (law.ionity.co.za).",
+        "Health, Cloud & Ops: MojaMind PWA, AEDi Gateway & Navigator, Azure View EXE, Ionity SSO & Zero-Cookie Browser (sso.ionity.co.za), Ionity View 3D Globe, Moo (ionity.work), Channel Vault (pm.ionity.co.za), and ION-TRAIN / ITe (traning.ionity.co.za)."
+      ],
+      "sub_nodes": [
+        {
+          "id": "leaf:s-tax",
+          "label": "TaxPilot, Seamless & MyLaw",
+          "detail": "SARS OCR, 3-Branch Legal/Tax & Attorney Matching",
+          "url": "https://taxpilot.co.za"
+        },
+        {
+          "id": "leaf:s-sally",
+          "label": "Sally Si-Ai & Channel Vault",
+          "detail": "24/7 WhatsApp WORM Onboarding & PMO Intake",
+          "url": "https://sally.ionity.co.za"
+        },
+        {
+          "id": "leaf:s-health",
+          "label": "MojaMind & AEDi Gateway",
+          "detail": "Clinical PWA & FHIR/DHIS2 Health Front-Door"
+        },
+        {
+          "id": "leaf:s-ops",
+          "label": "SSO, Azure View, Moo & Train",
+          "detail": "Sovereign Browser, Cloud Topology & AI Tutor",
+          "url": "https://sso.ionity.co.za"
+        }
+      ]
+    },
+    {
+      "id": "seg:sw-desk-mob",
+      "title": "Endpoint Security, Desktop Utilities & Offline Mobile Apps (14)",
+      "url": "https://github.com/AntwerpDesignsIonity/FANZi",
+      "tags": [
+        "fanzi",
+        "programerly",
+        "dome",
+        "shield",
+        "cryptonic",
+        "iam",
+        "rainbow-nation",
+        "flora",
+        "pathfinder"
+      ],
+      "bullets": [
+        "Desktop & Endpoint Security: FANZi & iCC (fanzi.ionity.co.za), ProGramerly 62-item installer (ionity.digital), DOME Guard + VPN (dome.ionity.co.za), Ionity Shield Android DNS/WireGuard firewall, Cryptonic AES-256-GCM, ROPE multi-org cloner & ssh-log-cli.",
+        "Civic & On-Device AI Mobile: Iam + Scribe (46 Bible translations + on-device LLM RAG, ionity.today/iam), Rainbow Nation (12 SA languages offline APK), Flora GBVF biometric vault, Pathfinder geolocation safety, Geonity, Tuin-Hier, Ionity NoMore & CACH OUT."
+      ],
+      "sub_nodes": [
+        {
+          "id": "leaf:d-fanzi",
+          "label": "FANZi, iCC & ProGramerly",
+          "detail": "Cross-Platform Thermal Control & 62-Tool Installer",
+          "url": "https://github.com/AntwerpDesignsIonity/FANZi"
+        },
+        {
+          "id": "leaf:d-dome",
+          "label": "DOME Guard, Shield & Cryptonic",
+          "detail": "Endpoint AV/OpenVPN, Android Firewall & AES-256",
+          "url": "https://dome.ionity.co.za"
+        },
+        {
+          "id": "leaf:m-iam",
+          "label": "Iam + Scribe & Rainbow Nation",
+          "detail": "On-Device LLM Scripture & 12-Language SA Heritage",
+          "url": "https://ionity.today/iam"
+        },
+        {
+          "id": "leaf:m-civic",
+          "label": "Flora, Pathfinder & Geonity",
+          "detail": "Safety Vault, Workforce Check-In & Fleet Tracking"
+        }
+      ]
+    }
+  ]
+}
