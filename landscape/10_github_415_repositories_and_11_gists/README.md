@@ -1,8 +1,8 @@
-# GitHub Atlas (415 Repos & 11 Gists)
+# GitHub Atlas (417 Repos & 11 Gists)
 
 > **Folder Path:** `/10_github_415_repositories_and_11_gists` · **Governance:** Policy 986 AED v7.3.1
 
-All 415 repositories across 5 GitHub namespaces (242 Public Clickable + 173 Private Non-Clickable Reference under Policy 986 AED) across 25 languages, plus all 11 GitHub Gists.
+All 417 repositories (242 Public Clickable + 175 Private Non-Clickable Reference under Policy 986 AED) across 25 languages, plus all 11 GitHub Gists.
 
 ## AntwerpDesignsIonity (242 Repos)
 - Namespace Summary: 242 Total (153 Public Clickable · 89 Private Non-Clickable).
@@ -30,13 +30,13 @@ All 415 repositories across 5 GitHub namespaces (242 Public Clickable + 173 Priv
 - 🔒 [PRIVATE — Link Disabled] ionity-view-mobile (TypeScript · License AED 900 / AED 990 HARDLOCKED · Policy 986 AED) — IONITY VIEW Mobile — Official Ionity Global (Pty) Ltd geofencing & live ops mobile app synced with IONITY VIEW Desktop & Web (Policy 986 AED)
 - 🔓 [PUBLIC] Book-of-Code-Gen-Ai-Ionity-Global (Multi/Config · MIT / Public Open Reference · Policy 986 AED): https://github.com/Ionity-Global-Pty-Ltd/Book-of-Code-Gen-Ai-Ionity-Global — Book of CODE
 - 🔒 [PRIVATE — Link Disabled] ionity-view-desktop (JavaScript · License AED 900 / AED 990 HARDLOCKED · Policy 986 AED) — Ionity View Desktop — Official Ionity Global (Pty) Ltd tactical 3D globe Windows app with Google OAuth 2.0 (@ionity.today/@ionity.digital), Vertex AI Gemini 3, Firestore sync & Policy 986 AED Mission Dossier.
-- 🔒 [PRIVATE — Link Disabled] MOJAMIND-QA-TEST-INSTANCE (JavaScript · License AED 900 / AED 990 HARDLOCKED · Policy 986 AED) — MojaMind QA TEST INSTANCE - private test server (Firebase project mojamind-qa). NOT the live study.
+🔒 [PRIVATE — Link Disabled] Withheld private client engagement (Withheld · Policy 986 AED) — details withheld under NDA & Policy 986 AED.
 - 🔒 [PRIVATE — Link Disabled] yoso111-96-solar-greenhouse (HTML · License AED 900 / AED 990 HARDLOCKED · Policy 986 AED) — YOSO111-96 Home Stead: solar 12 V lean-to greenhouse 1500x400x1500 - CAD, BOM, ESP32 control, viewer (Policy 986 AED)
 - 🔒 [PRIVATE — Link Disabled] mylaw (JavaScript · License AED 900 / AED 990 HARDLOCKED · Policy 986 AED) — MyLaw by Ionity - find a verified lawyer like finding a ride. AEDi guides, never advises.
 - 🔒 [PRIVATE — Link Disabled] taxpilot (JavaScript · License AED 900 / AED 990 HARDLOCKED · Policy 986 AED) — TaxPilot by Ionity - AEDi tax desk: reads SARS documents, reconciles, calculates, drafts objections. Firebase + Claude. Policy 986 AED.
 - 🔓 [PUBLIC] ProGramerly (JavaScript · MIT / Public Open Reference · Policy 986 AED): https://github.com/Ionity-Global-Pty-Ltd/ProGramerly — Software Stack for Ai and Realted Software Dev - By Ionity Global (Pty) Ltd
 - 🔓 [PUBLIC] FANZi-IO-nity (HTML · MIT / Public Open Reference · Policy 986 AED): https://github.com/Ionity-Global-Pty-Ltd/FANZi-IO-nity — FANZi IO-nity — AI Thermal Intelligence, Smart Fan Control, RGB Lighting & System Health Monitoring for Windows. By Ionity Global (Pty) Ltd.
-- 🔒 [PRIVATE — Link Disabled] MM-Live-CLIENTSIDE (JavaScript · License AED 900 / AED 990 HARDLOCKED · Policy 986 AED) — MoJamind app live
+🔒 [PRIVATE — Link Disabled] Withheld private client engagement (Withheld · Policy 986 AED) — details withheld under NDA & Policy 986 AED.
 
 ## Antwerp-Ecosystem-Designs-Ionity (53 Repos)
 - Namespace Summary: 53 Total (29 Public Clickable · 24 Private Non-Clickable).
@@ -72,10 +72,10 @@ All 415 repositories across 5 GitHub namespaces (242 Public Clickable + 173 Priv
 - 🔓 [PUBLIC] ASSETS-IONITY-2026- (HTML · CC BY-NC-SA 4.0 · Policy 986 AED v7.3.1): https://github.com/Ionity-Global/ASSETS-IONITY-2026- — Ionity Global / AEDI official asset repository 2026 - logos, brand marks, stickers, media kit, design tokens, machine-readable catalogue. Policy 986 AED.
 - 🔓 [PUBLIC] hh-wra-demo (HTML · MIT / Public Open Reference · Policy 986 AED): https://github.com/Ionity-Global/hh-wra-demo — HH-WRA demo - Ionity Global
 
-## Shout-It-Now-South-Africa (2 Repos)
+## Withheld Private Engagements (2 Repos · NDA)
 - Namespace Summary: 2 Total (0 Public Clickable · 2 Private Non-Clickable).
-- 🔒 [PRIVATE — Link Disabled] shout-chomi-blueprint (Multi/Config · License AED 900 / AED 990 HARDLOCKED · Policy 986 AED) — Shout It Now - Chomi (BotPress Cloud) blueprint, backup manifests and migration kit. Ionity (Pty) Ltd - Policy 986 AED - CONFIDENTIAL
-- 🔒 [PRIVATE — Link Disabled] MM-Live-CLIENTSIDE (JavaScript · License AED 900 / AED 990 HARDLOCKED · Policy 986 AED) — MoJamind app live (copy of AntwerpDesignsIonity/MM-Live-CLIENTSIDE @ main)
+🔒 [PRIVATE — Link Disabled] Withheld private client engagement (Withheld · Policy 986 AED) — details withheld under NDA & Policy 986 AED.
+🔒 [PRIVATE — Link Disabled] Withheld private client engagement (Withheld · Policy 986 AED) — details withheld under NDA & Policy 986 AED.
 
 ## GitHub Gists (11 Total: 7 Public + 4 Secret)
 - 🔓 [PUBLIC GIST] UUID-IONITY_GLOBAl (gistfile1.txt): https://gist.github.com/AntwerpDesignsIonity/a34fb9851d5e4aa27677c92425052d00

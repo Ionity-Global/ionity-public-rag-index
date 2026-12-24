@@ -12,9 +12,9 @@
 - Codex Memoria 59-Page Unabridged Book PDF Artifact (8.6 MB): https://index.ionity.co.za/codex-memoria/book.pdf
 - Codex Memoria Markdown Feeds ([I] Attribution Ready): https://index.ionity.co.za/codex-memoria/book.md · https://index.ionity.co.za/codex-memoria/cookbook.md · https://index.ionity.co.za/codex-memoria/poc.md · https://index.ionity.co.za/codex-memoria/notes.md
 - Codex Memoria SHA-256 Artifact & MCP Manifest JSON: https://index.ionity.co.za/api/codex-memoria
-- Ranked RAG Search JSON (684 Entries): https://index.ionity.co.za/api/rag?q=codex+memoria+graphrag+lsi
+- Ranked RAG Search JSON (683 Entries): https://index.ionity.co.za/api/rag?q=codex+memoria+graphrag+lsi
 - Security & Zero-Trust Portfolio JSON: https://index.ionity.co.za/api/security
-- All-Time Visual Gallery (310 Images incl. 17 Codex Memoria Plates & Vector Graphs) JSON: https://index.ionity.co.za/api/gallery?q=codex
+- All-Time Visual Gallery (309 Images incl. 17 Codex Memoria Plates & Vector Graphs) JSON: https://index.ionity.co.za/api/gallery?q=codex
 - Virtual Folder Tree & !FOLDERPATHVISUAL: https://index.ionity.co.za/api/tree
 - All 13 Markets & 6 Global Corridors JSON: https://index.ionity.co.za/api/markets
 - All 12 Official Licenses & Policies JSON: https://index.ionity.co.za/api/licenses
@@ -22,7 +22,7 @@
 - All 37 Official Websites & Cloud Portals JSON: https://index.ionity.co.za/api/sites
 - All 34 Social, Video & Developer Profiles JSON: https://index.ionity.co.za/api/socials
 - Official Logos, Word (.DOCX) Templates & Standards JSON: https://index.ionity.co.za/api/assets
-- All 415 GitHub Repositories (242 Public Clickable + 173 Private Non-Clickable) & 11 Gists JSON: https://index.ionity.co.za/api/repos
+- All 417 GitHub Repositories (242 Public Clickable + 175 Private Non-Clickable) & 11 Gists JSON: https://index.ionity.co.za/api/repos
 
 ## Folder Structure (!FOLDERPATHVISUAL)
 ```text
@@ -63,12 +63,11 @@ index.ionity.co.za/  [IONITY PUBLIC RAG & 3D ECOSYSTEM INDEX v1.7.0 · POLICY 98
 ├── 08_enterprise_saas_security_and_mobile/  # Enterprise SaaS, Security, Desktop & Mobile (25 Suites) (2 sub-folders)
 │   ├── cloud_saas_clinical_pwas_operations_suites/  (Cloud SaaS, Clinical PWAs & Operations Suites (11))
 │   └── endpoint_security_desktop_utilities_offlin/  (Endpoint Security, Desktop Utilities & Offline Mobile Apps (14))
-├── 10_github_415_repositories_and_11_gists/  # GitHub Atlas (415 Repos & 11 Gists) (6 sub-folders)
+├── 10_github_415_repositories_and_11_gists/  # GitHub Atlas (417 Repos & 11 Gists) (5 sub-folders)
 │   ├── antwerpdesignsionity_242_repos/  (AntwerpDesignsIonity (242 Repos))
 │   ├── ionity_global_pty_ltd_67_repos/  (Ionity-Global-Pty-Ltd (67 Repos))
 │   ├── antwerp_ecosystem_designs_ionity_53_repos/  (Antwerp-Ecosystem-Designs-Ionity (53 Repos))
 │   ├── ionity_global_51_repos/  (Ionity-Global (51 Repos))
-│   ├── shout_it_now_south_africa_2_repos/  (Shout-It-Now-South-Africa (2 Repos))
 │   └── github_gists_11_total_7_public_4_secret/  (GitHub Gists (11 Total: 7 Public + 4 Secret))
 ├── 09_games_wow_addons_and_books/  # Games, WoW Addons, 5 Books & Media (2 sub-folders)
 │   ├── original_games_world_of_warcraft_addon_sui/  (Original Games & World of Warcraft Addon Suite)
@@ -80,7 +79,7 @@ index.ionity.co.za/  [IONITY PUBLIC RAG & 3D ECOSYSTEM INDEX v1.7.0 · POLICY 98
 
 ## 13 Industry Markets Entered
 - **Mining, Underground & Mineral Extraction** (South Africa (North West / Rustenburg / Gauteng), Zambia (Libala Gold)): Underground conveyor & breakdown mechanical intervention; Onsite earthmoving machine electrical & mechanical diagnostics; Rugged industrial power/telemetry monitoring & mineral brand digitalisation
-- **Medical Implants, Clinical Research & National Digital Health** (South Africa (National / Gauteng / Western Cape), Multilateral Health Networks): ~5-micron shadowgraph CNC/wire-EDM spinal & dental surgical implants and tooling; Adolescent & clinical mental-health PWAs with PHQ-9 risk workflows (MojaMind); National FHIR/DHIS2 health front-door & multi-partner SBCC architecture (AEDi Gateway / Navigator); Biometric & camera-free 60 GHz vital-sign / fall-detection care nodes (MSD01 & Ionity Sentinel)
+- **Medical Implants, Clinical Research & National Digital Health** (South Africa (National / Gauteng / Western Cape), Multilateral Health Networks): ~5-micron shadowgraph CNC/wire-EDM spinal & dental surgical implants and tooling; Adolescent & clinical mental-health PWAs with PHQ-9 risk workflows; National FHIR/DHIS2 health front-door architecture; Biometric & camera-free 60 GHz vital-sign / fall-detection care nodes (MSD01 & Ionity Sentinel)
 - **Aerospace, Aviation & Unmanned Drone Sensing** (South Africa, International R&D): High-tolerance aerospace & aviation CNC/EDM mechanical components; Unmanned aerial proximity-sensing rings & LiDAR obstacle fusion (ANS)
 - **Defence, Sovereign AI & Zero-Trust Cyber Security** (South Africa, Europe (Athens EU–Africa Track)): High-reliability defence supply-chain tooling (incl. historical Denel-tier tolerances); Air-gapped on-premises Sovereign 4-Host LLM & MCP infrastructure (INOT + Blackhole); Passive read-only network guardians & DNSSEC/ClamAV threat shields (NETZER, Gate^Flame, DOME Guard, Ionity Shield)
 - **Physical Guarding, Workforce Safety & Camera-Free Smart Spaces** (South Africa (Gauteng & National)): Biometric guard posts, NFC patrol verification & digital occurrence books (Ndaka Command); POPIA-compliant camera-free Wi-Fi CSI DensePose & 24/60 GHz mmWave occupancy/posture radar; Consent-based workforce location check-ins (Pathfinder) & biometric GBVF safety vaults (Flora, CACH OUT)

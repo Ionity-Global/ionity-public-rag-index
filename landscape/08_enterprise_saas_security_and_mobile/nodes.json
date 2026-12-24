@@ -17,7 +17,7 @@
     "github",
     "governance"
   ],
-  "summary": "All 25 software platforms: Sally Si-Ai, Seamless Law, TaxPilot, MojaMind, Azure View, Ionity SSO, ION-TRAIN, FANZi/iCC, ProGramerly, DOME Guard/VPN, Ionity Shield, Cryptonic, Iam + Scribe, Rainbow Nation, Flora, MyLaw & Pathfinder.",
+  "summary": "All 25 software platforms: Sally Si-Ai, Seamless Law, TaxPilot, Private Health PWA (NDA), Azure View, Ionity SSO, ION-TRAIN, FANZi/iCC, ProGramerly, DOME Guard/VPN, Ionity Shield, Cryptonic, Iam + Scribe, Rainbow Nation, Flora, MyLaw & Pathfinder.",
   "segments": [
     {
       "id": "seg:sw-cloud",
@@ -27,7 +27,6 @@
         "sally",
         "seamless",
         "taxpilot",
-        "mojamind",
         "azure-view",
         "sso",
         "moo",
@@ -35,7 +34,7 @@
       ],
       "bullets": [
         "Legal, Tax & Onboarding: Sally Si-Ai (sally.ionity.co.za), Seamless Law v0.5.4 (101/101 tests), TaxPilot (taxpilot.co.za), and MyLaw (law.ionity.co.za).",
-        "Health, Cloud & Ops: MojaMind PWA, AEDi Gateway & Navigator, Azure View EXE, Ionity SSO & Zero-Cookie Browser (sso.ionity.co.za), Ionity View 3D Globe, Moo (ionity.work), Channel Vault (pm.ionity.co.za), and ION-TRAIN / ITe (traning.ionity.co.za)."
+        "Health, Cloud & Ops: Private Health PWA (NDA), Azure View EXE, Ionity SSO & Zero-Cookie Browser (sso.ionity.co.za), Ionity View 3D Globe, Moo (ionity.work), Channel Vault (pm.ionity.co.za), and ION-TRAIN / ITe (traning.ionity.co.za)."
       ],
       "sub_nodes": [
         {
@@ -52,8 +51,8 @@
         },
         {
           "id": "leaf:s-health",
-          "label": "MojaMind & AEDi Gateway",
-          "detail": "Clinical PWA & FHIR/DHIS2 Health Front-Door"
+          "label": "Private Health PWA (NDA)",
+          "detail": "Engagement details withheld under NDA"
         },
         {
           "id": "leaf:s-ops",

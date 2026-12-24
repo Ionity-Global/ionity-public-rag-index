@@ -59,7 +59,6 @@ Complete 291-image visual archive spanning 2018–2026: Johan W. van Antwerp por
 - IO-MAN Boot Screen Emblem (2026 · Public App / Media Channels): https://ionity-global-pty-ltd.github.io/ionity-assets/media/images/io-man/previews/IOMAN41_boot_logo.png
 - The Valley (Unreal Engine 5 MMORPG) Client Crest (2026 · Public App / Media Channels): https://ionity-global-pty-ltd.github.io/ionity-assets/media/images/ig-the-valley-releases/client/IonityLogo.png
 - FANZi by Ionity — Microsoft Store App Tile (300×300) (2026 · Public App / Media Channels): https://ionity-global-pty-ltd.github.io/ionity-assets/media/images/fanzi-by-ionity/packaging/msstore/store-art/StoreLogo-300x300.png
-- MojaMind Clinical PWA Official Emblem (2026 · Public App / Media Channels): https://ionity-global-pty-ltd.github.io/ionity-assets/brand/logos/mojamind-logo-360.webp
 - YouTube Featured Showcase Video Frame (@Ionityglobal) (2026 · Public App / Media Channels): https://i.ytimg.com/vi/7kp34dicsXI/hqdefault.jpg
 - YouTube 2025 Personal & Tribute Broadcast Frame (2025 · Public App / Media Channels): https://i.ytimg.com/vi/w8N5MWXQyH8/hqdefault.jpg
 - Buy Me a Coffee Golden Tier Emblem (2025 · Public App / Media Channels): https://cdn.buymeacoffee.com/uploads/membership_level/2025/12/T0ISUvrfxT1HqNBLbWGbt2IDeo3Mf0ovAoxuN8bp.png@800w_0e.webp

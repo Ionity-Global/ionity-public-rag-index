@@ -78,7 +78,7 @@
         "government"
       ],
       "bullets": [
-        "Medical Implants, Clinical Research & National Digital Health: ~5-micron shadowgraph CNC/wire-EDM spinal & dental surgical implants and tooling, Adolescent & clinical mental-health PWAs with PHQ-9 risk workflows (MojaMind) — Systems: MojaMind Clinical PWA, AEDi Gateway & Navigator",
+        "Medical Implants, Clinical Research & National Digital Health: ~5-micron shadowgraph CNC/wire-EDM spinal & dental surgical implants and tooling, Adolescent & clinical mental-health PWAs with PHQ-9 risk workflows — private health-sector systems withheld under NDA",
         "Defence, Sovereign AI & Zero-Trust Cyber Security: High-reliability defence supply-chain tooling (incl. historical Denel-tier tolerances), Air-gapped on-premises Sovereign 4-Host LLM & MCP infrastructure (INOT + Blackhole) — Systems: Sovereign 4-Host Stack (491/491 Tests), MCP-SERVER-BLACKHOLE",
         "Physical Guarding, Workforce Safety & Camera-Free Smart Spaces: Biometric guard posts, NFC patrol verification & digital occurrence books (Ndaka Command), POPIA-compliant camera-free Wi-Fi CSI DensePose & 24/60 GHz mmWave occupancy/posture radar — Systems: AEDI-CSI RuView / Uthinker, Nobify & GateLookup (24 GHz)",
         "LegalTech, Tax, Accounting & FICA/POPIA Onboarding: SARS practitioner OCR, reconciliations & WhatsApp-only client signing (TaxPilot), Unified 3-branch Legal, Finance, Tax & Deceased Estates workbenches (Seamless Law) — Systems: TaxPilot (taxpilot.co.za), Seamless Law v0.5.4",
@@ -88,7 +88,7 @@
         {
           "id": "leaf:m-med",
           "label": "Medical & Digital Health",
-          "detail": "~5µm spinal implants, MojaMind PWA, FHIR/DHIS2 Gateway & Sentinel 60GHz"
+          "detail": "~5µm spinal implants, private health PWA (NDA), FHIR/DHIS2 Gateway & Sentinel 60GHz"
         },
         {
           "id": "leaf:m-sec",

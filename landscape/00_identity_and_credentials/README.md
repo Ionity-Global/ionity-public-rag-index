@@ -20,4 +20,4 @@ Central hub: Johan Wilhelm van Antwerp (Founder, Sole Director & Section 26(D) A
 ## Career Timeline (1990–2027) & 16 Landmark Distinctions
 - 2010–2019: Underground mining conveyor breakdowns (2010) → Section 26(D) Artisan (2013) → ~5µm spinal implants & aerospace EDM at JHPE (2016–17) → Sol-Tech Lecturer (2017–19) → Antwerp Designs founded (Dec 2018).
 - 2020–2025: Plant Production Engineer at EnerG Africa in Malawi (2020) → Stats SA / eNCA national broadcast humanoid robot 'Melo' (2022–23) & 2024 Robotics Distinction → AEDI & RTP-NFT (2024) → Policy 986 AED & 12 AI Principles (2025).
-- 2026–Q1 2027: Ai-M 9-Ch PCB (Jan) → Ionity Global incorporated (Apr) → 3-week MojaMind clinical PWA rescue (Sep) → NDoH SBCC Phase 1 acceptance (Oct) → 1.6 TB AWS→Azure migration & MS Store onboarding (Nov–Dec) → Sovereign 4-Host AI Stack (491/491 tests) & 5 authored books.
+- 2026–Q1 2027: Ai-M 9-Ch PCB (Jan) → Ionity Global incorporated (Apr) → 3-week private health PWA rescue (NDA) (Sep) → national health programme Phase 1 acceptance (NDA) (Oct) → 1.6 TB AWS→Azure migration & MS Store onboarding (Nov–Dec) → Sovereign 4-Host AI Stack (491/491 tests) & 5 authored books.
