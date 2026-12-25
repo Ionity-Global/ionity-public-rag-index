@@ -672,6 +672,9 @@ export default {
   <url><loc>https://index.ionity.co.za/global-directory-playbook</loc></url>
   <url><loc>https://index.ionity.co.za/global-directory-playbook.md</loc></url>
   <url><loc>https://index.ionity.co.za/codex-memoria</loc></url>
+  <url><loc>https://index.ionity.co.za/wiki/business-core</loc></url>
+  <url><loc>https://deck.ionity.co.za</loc></url>
+  <url><loc>https://deck.ionity.co.za/llms.txt</loc></url>
   <url><loc>https://index.ionity.co.za/codex-memoria/book.pdf</loc></url>
   <url><loc>https://index.ionity.co.za/files/codex-memoria/CODEX_MEMORIA_BOOK_IONITY_2026.pdf</loc></url>
   <url><loc>https://index.ionity.co.za/codex-memoria/book.md</loc></url>
@@ -872,6 +875,41 @@ export default {
       }, 200, 300);
     }
 
+    // ---- BUSINESS CORE node registry (deck.ionity.co.za -> index.ionity.co.za) ----
+    if (path === "/api/nodes" || path === "/nodes") {
+      ctx.waitUntil(logAndNotifyAccess(request, env, path, ""));
+      const bc = CORPUS.business_core || {};
+      const businessCore = {
+        node_id: bc.node_id || "business-core",
+        label: bc.label || "BUSINESS CORE",
+        name: bc.name || "Ionity Global — Business Core",
+        url: bc.url || "https://deck.ionity.co.za",
+        parent: "https://index.ionity.co.za",
+        pillar: bc.pillar || "Business Core · Cloud & AI Implementation",
+        governance: bc.governance || "Policy 986 AED v7.3.1 · License AED 900 / AED 990 · RULES 991",
+        repo: bc.repo || "https://github.com/Ionity-Global-Pty-Ltd/ionity-business-core-deck",
+        wiki: bc.wiki || "https://github.com/Ionity-Global-Pty-Ltd/ionity-business-core-deck/wiki",
+        index_wiki: "https://index.ionity.co.za/wiki/business-core",
+        documents: bc.documents || [],
+        endpoints: bc.endpoints || {},
+        indexed_at: "2026-12-26",
+        status: "ONLINE"
+      };
+      return jsonResponse({
+        gateway: "https://index.ionity.co.za/api/nodes",
+        name: "Ionity Ecosystem Node Registry",
+        version: "1.8.0",
+        count: 1,
+        nodes: [businessCore],
+        note: "BUSINESS CORE is the business-information node of Ionity Global (Pty) Ltd for Cloud & AI implementation, hosted at deck.ionity.co.za and indexed here."
+      }, 200, 30);
+    }
+
+    if (path === "/api/business-core") {
+      ctx.waitUntil(logAndNotifyAccess(request, env, path, ""));
+      return jsonResponse(CORPUS.business_core || { error: "business_core block missing" }, 200, 30);
+    }
+
     if (path === "/api/catalog") {
       ctx.waitUntil(logAndNotifyAccess(request, env, path, ""));
       return jsonResponse(CORPUS, 200, 120);
@@ -925,6 +963,7 @@ export default {
         "/wiki": ["wiki/index.html", "text/html; charset=utf-8"],
         "/wiki/": ["wiki/index.html", "text/html; charset=utf-8"],
         "/wiki/index.html": ["wiki/index.html", "text/html; charset=utf-8"],
+        "/wiki/business-core": ["wiki/business-core.html", "text/html; charset=utf-8"],
         "/splitz": ["index.html", "text/html; charset=utf-8"],
         "/splitz/": ["index.html", "text/html; charset=utf-8"],
         "/ionity.mcp.json": ["ionity.mcp.json", "application/json; charset=utf-8"],

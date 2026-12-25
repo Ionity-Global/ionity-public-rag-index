@@ -7,6 +7,20 @@
 **Corporate Lineage:** Antwerp Designs (`2018/649581/07`) → AEDI (`2024`) → Ionity Global (Pty) Ltd (`2026/276325/07`)  
 **Governance & World AI Guardrails (`ION-GRD-WORLD-2026-001`):** Policy 986 AED (`v7.3.1`) · License AED 900 / AED 990 · EU AI Act (`2024/1689`) · ISO/IEC 42001:2023 & 23894:2023 · NIST AI RMF 1.0 · SA POPIA Sec. 71/72 · EU/UK GDPR · OWASP LLM Top 10 (`44` Authoritative Regulators)
 
+## BUSINESS CORE Node (`deck.ionity.co.za`)
+
+**Node:** `BUSINESS CORE` → **https://deck.ionity.co.za** · **Registry:** `GET https://index.ionity.co.za/api/nodes` · **Index wiki:** https://index.ionity.co.za/wiki/business-core
+
+| Document | ID | URL |
+|---|---|---|
+| IONITY GLOBAL — Business Overview 2026 | `ION-BIZ-CORE-2026-001` | https://deck.ionity.co.za/01_IONITY_GLOBAL_BUSINESS_OVERVIEW_2026.md |
+| IONITY GLOBAL — Cloud & AI Implementation Blueprint 2026 | `ION-CAI-BLUEPRINT-2026-001` | https://deck.ionity.co.za/02_CLOUD_AI_IMPLEMENTATION_BLUEPRINT_2026.md |
+| IONITY GLOBAL — GitHub Delivery & Hosting (BUSINESS CORE Node) | `ION-DECK-DELIVERY-2026-001` | https://deck.ionity.co.za/03_GITHUB_DELIVERY_AND_HOSTING_README.md |
+
+- Repository: https://github.com/Ionity-Global-Pty-Ltd/ionity-business-core-deck · Wiki: https://github.com/Ionity-Global-Pty-Ltd/ionity-business-core-deck/wiki
+- Machine-readable: `https://deck.ionity.co.za/llms.txt` · `/llms-full.txt` · `/business_corpus.json` · `/.well-known/ionity-node.json`
+- Index APIs: `GET /api/nodes` (node registry) · `GET /api/business-core` · `GET /api/rag?q=business+core` (RAG entry `bc:digest`)
+
 ---
 
 ## `!FOLDERPATHVISUAL` — Canonical 16-Folder Ecosystem Structure (`v1.5.0`)

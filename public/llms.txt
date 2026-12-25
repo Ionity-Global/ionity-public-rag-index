@@ -216,3 +216,12 @@ index.ionity.co.za/  [IONITY PUBLIC RAG & 3D ECOSYSTEM INDEX v1.7.0 · POLICY 98
 - **IO-Combat** (Games & Gaming Utilities · Web (Browser) · Policy 986 AED · AED 900): Original Ionity 2D arcade fighter in a single HTML file — playable directly at ionity.fun/combat. — https://www.ionity.fun/combat/ | GitHub: https://github.com/Ionity-Global-Pty-Ltd/IO-Combat
 - **Ionity Party Halo** (Games & Gaming Utilities · Windows (WoW Addon) · Public): Glowing WISP compass ring of your party for World of Warcraft with living wisps, low-HP pulse, Halo Lens pings and Hardcore Will. — https://github.com/Ionity-Global/IonityPartyHalo
 - **WRC (WoW Record Combat)** (Games & Gaming Utilities · Windows (WoW + Python) · Public): WoW addon + Python/FFmpeg recorder that automatically records PvP clips when the opposite faction appears. — https://github.com/Ionity-Global/WRC-Record-Combat-Ionity
+
+
+## BUSINESS CORE Node (deck.ionity.co.za) — Ionity Global Business Core
+- Node: BUSINESS CORE -> https://deck.ionity.co.za | Registry: https://index.ionity.co.za/api/nodes | Index wiki: https://index.ionity.co.za/wiki/business-core
+- 01 Business Overview 2026 (ION-BIZ-CORE-2026-001): https://deck.ionity.co.za/01_IONITY_GLOBAL_BUSINESS_OVERVIEW_2026.md
+- 02 Cloud & AI Implementation Blueprint 2026 (ION-CAI-BLUEPRINT-2026-001): https://deck.ionity.co.za/02_CLOUD_AI_IMPLEMENTATION_BLUEPRINT_2026.md
+- 03 GitHub Delivery & Hosting README (ION-DECK-DELIVERY-2026-001): https://deck.ionity.co.za/03_GITHUB_DELIVERY_AND_HOSTING_README.md
+- Machine-readable: https://deck.ionity.co.za/llms.txt · /llms-full.txt · /business_corpus.json · /.well-known/ionity-node.json
+- GitHub: https://github.com/Ionity-Global-Pty-Ltd/ionity-business-core-deck · Wiki: https://github.com/Ionity-Global-Pty-Ltd/ionity-business-core-deck/wiki
