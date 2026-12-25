@@ -911,6 +911,48 @@ export default {
       }, 200, 0);
     }
 
+
+    // ================= IONITY OFFICIAL — SPLITZ v0.5 (POLICY-986aed) =================
+    // Routes: /wiki, /wiki/*, /splitz, /ionity.mcp.json, /ionity.schema.json,
+    // /mcp-registry-entry.json, /splitz.css, /ionity-api.js, /ionity-static.js,
+    // /packs/SPLITZ-v0.5.ttf, /packs/SPLITZ-v0.5-specimen.png, /packs/splitz-ansi-pack.json,
+    // /packs/splitz-charmap.txt, /IONITY-POLICY-986aed-POC.md, /SPLITZ-v0.5.ttf,
+    // /assets/fonts/SPLITZ-v0.5.ttf, /.well-known/mcp.json, /.well-known/ionity-text.json
+    // ================= IONITY_SPLITZ_ROUTES =================
+    {
+      const SPLITZ_RAW = "https://raw.githubusercontent.com/Ionity-Global/ionity-public-rag-index/main/public/";
+      const SPLITZ_FILES = {
+        "/wiki": ["wiki/index.html", "text/html; charset=utf-8"],
+        "/wiki/": ["wiki/index.html", "text/html; charset=utf-8"],
+        "/wiki/index.html": ["wiki/index.html", "text/html; charset=utf-8"],
+        "/splitz": ["index.html", "text/html; charset=utf-8"],
+        "/splitz/": ["index.html", "text/html; charset=utf-8"],
+        "/ionity.mcp.json": ["ionity.mcp.json", "application/json; charset=utf-8"],
+        "/ionity.schema.json": ["ionity.schema.json", "application/json; charset=utf-8"],
+        "/mcp-registry-entry.json": ["mcp-registry-entry.json", "application/json; charset=utf-8"],
+        "/splitz.css": ["splitz.css", "text/css; charset=utf-8"],
+        "/ionity-api.js": ["ionity-api.js", "application/javascript; charset=utf-8"],
+        "/ionity-static.js": ["ionity-static.js", "application/javascript; charset=utf-8"],
+        "/packs/SPLITZ-v0.5.ttf": ["packs/SPLITZ-v0.5.ttf", "font/ttf"],
+        "/packs/SPLITZ-v0.5-specimen.png": ["packs/SPLITZ-v0.5-specimen.png", "image/png"],
+        "/packs/splitz-ansi-pack.json": ["packs/splitz-ansi-pack.json", "application/json; charset=utf-8"],
+        "/packs/splitz-charmap.txt": ["packs/splitz-charmap.txt", "text/plain; charset=utf-8"],
+        "/IONITY-POLICY-986aed-POC.md": ["IONITY-POLICY-986aed-POC.md", "text/markdown; charset=utf-8"],
+        "/SPLITZ-v0.5.ttf": ["SPLITZ-v0.5.ttf", "font/ttf"],
+        "/assets/fonts/SPLITZ-v0.5.ttf": ["assets/fonts/SPLITZ-v0.5.ttf", "font/ttf"],
+        "/.well-known/mcp.json": [".well-known/mcp.json", "application/json; charset=utf-8"],
+        "/.well-known/ionity-text.json": [".well-known/ionity-text.json", "application/json; charset=utf-8"]
+      };
+      if (SPLITZ_FILES[path]) {
+        const [rel, ctype] = SPLITZ_FILES[path];
+        const up = await fetch(SPLITZ_RAW + rel);
+        if (up.ok) {
+          return new Response(up.body, { status: 200, headers: { ...CORS_HEADERS, "content-type": ctype, "cache-control": "public, max-age=300" } });
+        }
+      }
+    }
+    // ================= /IONITY_SPLITZ_ROUTES =================
+
     if (path === "/" || path === "/index.html") {
       ctx.waitUntil(logAndNotifyAccess(request, env, "/", ""));
       const hydratedHtml = INDEX_HTML.replace(
